@@ -179,8 +179,10 @@ class ParentDashboard extends StatelessWidget {
                     icon: const Icon(Icons.restart_alt_rounded),
                     label: Text(l.resetProgress),
                     onPressed: () async {
+                      final services = AppScope.servicesOf(context);
                       if (await _confirm(context, l.resetProgressConfirm)) {
                         await state.resetProgress();
+                        await services.progress.clear();
                       }
                     },
                   ),
@@ -193,8 +195,11 @@ class ParentDashboard extends StatelessWidget {
                     label: Text(l.deleteAllData),
                     onPressed: () async {
                       final navigator = Navigator.of(context);
+                      final services = AppScope.servicesOf(context);
                       if (await _confirm(context, l.deleteAllDataConfirm)) {
                         await state.deleteAllData();
+                        await services.progress.clear();
+                        await services.media.clear();
                         navigator.popUntil((route) => route.isFirst);
                       }
                     },

@@ -15,11 +15,11 @@ Expo da uygun bir seçenekti. Flutter ile devam edilmesinin nedenleri:
 | İhtiyaç | Expo'daki karşılığı | Lernzeit'te |
 |---|---|---|
 | Ayarlar (anahtar–değer) | AsyncStorage | `shared_preferences` ✅ |
-| Yerel veritabanı | expo-sqlite / WatermelonDB | `sqflite` 🔜 |
+| Yerel veritabanı | expo-sqlite / WatermelonDB | `sqflite` ✅ |
 | Cihaz içi metin okuma (TTS) | expo-speech | `flutter_tts` ✅ |
-| Ses oynatma (hız, ileri/geri sarma) | expo-av | `just_audio` 🔜 |
-| Dosya / medya önbelleği | expo-file-system | `path_provider` + `dart:io` 🔜 |
-| İçerik indirme | fetch | `http` 🔜 |
+| Ses oynatma (hız, ileri/geri sarma) | expo-av | `just_audio` ✅ |
+| Dosya / medya önbelleği | expo-file-system | `path_provider` + `dart:io` ✅ |
+| İçerik indirme | fetch | `http` ✅ |
 | PIN özeti | expo-crypto | `crypto` ✅ |
 
 **Çevrimdışı öncelikli (offline-first) ilkesi:** Uygulamanın temel içeriği uygulama paketinin içinde gelir. İnternet yalnızca *yeni* içerik indirmek için kullanılır; bağlantı olmasa da her özellik çalışır. Yapay zekâ servisi kullanılmaz.
@@ -32,10 +32,11 @@ lernzeit/
 ├── l10n.yaml                     # Çeviri üretimi (TR / DE / EN)
 ├── assets/
 │   ├── fonts/                    # ✅ Andika (okul yazısı), OpenDyslexic + lisansları
-│   └── content/                  # 🔜 Paketle gelen başlangıç içeriği (JSON + ses + görsel)
+│   ├── audio/                    # ✅ Efektler ve müzik (Lernzeit için sentezlendi)
+│   └── content/                  # ✅ Paketle gelen başlangıç içeriği
 │       ├── manifest.json
-│       ├── stories/
-│       └── word_packs/
+│       ├── stories/              # ✅ 12 hikâye
+│       └── word_packs/           # 🔜 Adım 3
 ├── content/                      # 🔜 Kurucunun yayınladığı uzak içerik (GitHub Pages'te)
 │   ├── manifest.json
 │   └── ...                       # Hikâye / kelime paketleri ve medya
@@ -45,7 +46,9 @@ lernzeit/
 │   ├── app.dart                  # ✅ MaterialApp, tema, dil, yazı boyutu, mola katmanı
 │   ├── core/
 │   │   ├── app_state.dart        # ✅ Profil, stil, ses, ilerleme, ekran süresi, PIN
-│   │   ├── app_scope.dart        # ✅ Durumu ağaca dağıtan InheritedNotifier
+│   │   ├── app_scope.dart        # ✅ Durum + servisleri ağaca dağıtır
+│   │   ├── app_services.dart     # ✅ Veritabanı, ses, indirme, hikâye servisleri
+│   │   ├── platform_storage*.dart # ✅ Mobil: yerel SQLite / Web: WebAssembly SQLite
 │   │   └── theme.dart            # ✅ Stil + seviyeden ThemeData üreten tema fabrikası
 │   ├── models/
 │   │   ├── profile.dart          # ✅ Profile + AgeLevel (primary / secondary)
@@ -53,23 +56,25 @@ lernzeit/
 │   │   ├── sound_settings.dart   # ✅ Sesli okuma, müzik, efekt
 │   │   ├── subject.dart          # ✅ Mevcut dersler
 │   │   ├── question.dart         # ✅ Çoktan seçmeli soru
-│   │   ├── story.dart            # 🔜 Adım 2
+│   │   ├── story.dart            # ✅ Hikâye + cümleler
 │   │   ├── word_pack.dart        # 🔜 Adım 3
 │   │   └── badge.dart            # 🔜 Adım 3
-│   ├── data/                     # 🔜 Adım 2–4
-│   │   ├── database.dart         # sqflite bağlantısı + sürümlü göçler (migrations)
-│   │   ├── story_repository.dart
-│   │   ├── word_repository.dart
-│   │   └── progress_repository.dart
+│   ├── data/
+│   │   ├── database.dart         # ✅ sqflite bağlantısı + sürümlü göçler (migrations)
+│   │   ├── story_repository.dart # ✅ Paketle gelen + uzaktan gelen hikâyeler
+│   │   ├── word_repository.dart  # 🔜 Adım 3
+│   │   └── progress_repository.dart # ✅ Yıldız, tamamlama, en iyi süre
 │   ├── services/
 │   │   ├── pin_service.dart      # ✅
 │   │   ├── speech_service.dart   # ✅ Cihaz içi TTS
-│   │   ├── audio_service.dart    # 🔜 Adım 2: hikâye oynatıcı, müzik, efektler
-│   │   ├── media_cache.dart      # 🔜 Adım 2: indirilen ses/görsel dosyaları
+│   │   ├── audio_service.dart    # ✅ Müzik ve efekt sesleri
+│   │   ├── story_player.dart     # ✅ Cihaz sesi + ses dosyası motorları
+│   │   ├── media_file_store*.dart # ✅ Dosya saklama (mobil)
+│   │   ├── media_cache.dart      # ✅ İndirilen ses/görsel dosyaları
 │   │   └── content_sync.dart     # 🔜 Adım 4: uzak içerik senkronizasyonu
 │   ├── content/                  # ✅ Mevcut ders içerikleri (matematik, kelime, din ve ahlak)
 │   ├── screens/                  # ✅ Karşılama, ana sayfa, profil/stil, quiz, ebeveyn …
-│   │   ├── stories/              # 🔜 Adım 2: kütüphane + oynatıcı
+│   │   ├── stories/              # ✅ Kütüphane + oynatıcı
 │   │   └── memory/               # 🔜 Adım 3: hafıza kartı oyunu
 │   ├── widgets/                  # ✅ Ortak bileşenler
 │   └── l10n/                     # ✅ app_tr.arb, app_de.arb, app_en.arb
@@ -114,23 +119,48 @@ Saklanan biçim (`shared_preferences`):
 
 Bilinmeyen bir değer okunursa varsayılan değer kullanılır. Böylece yeni bir sürüm yeni bir tema eklediğinde eski sürümler bozulmaz.
 
-### 3.3 Hikâye 🔜 (Adım 2)
+### 3.3 Hikâye ✅ (`lib/models/story.dart`)
 
 ```dart
 class Story {
-  final String id;                 // "story-the-brave-fox"
+  final String id;                 // "de-flo-und-der-dunkle-wald"
   final int version;               // İçerik güncellendikçe artar
-  final Map<String, String> title; // {"tr": "...", "de": "...", "en": "..."}
-  final String language;           // Hikâyenin dili: "de"
+  final String language;           // Hikâyenin dili: "de" | "tr" | "en"
+  final String title;              // Hikâyenin kendi dilinde
   final List<AgeLevel> levels;     // [primary]
   final int minAge, maxAge;        // 6, 8
-  final String coverUrl;           // Uzak kapak görseli
-  final String audioUrl;           // Uzak ses dosyası (mp3 / m4a)
-  final int durationMs;
-  final List<StorySegment> text;   // Metin takibi için zaman damgalı bölümler
+  final String coverEmoji;         // Kapak (görsel yoksa)
+  final Color coverColor;
+  final String? coverUrl;          // Opsiyonel uzak kapak görseli (https)
+  final String? audioUrl;          // Opsiyonel ses kaydı (https, mp3/m4a)
+  final int? durationMs;
+  final List<StorySegment> segments; // Cümleler
 }
 
-class StorySegment { final int startMs; final int endMs; final String text; }
+class StorySegment { String text; int? startMs; int? endMs; bool newParagraph; }
+```
+
+Hikâye JSON örneği (paketle gelen ve uzaktan gelen hikâyeler aynı biçimi kullanır):
+
+```json
+{
+  "id": "de-flo-und-der-dunkle-wald",
+  "version": 1,
+  "language": "de",
+  "levels": ["primary"],
+  "minAge": 6, "maxAge": 8,
+  "title": "Flo und der dunkle Wald",
+  "cover": { "emoji": "🦊", "color": "#F28C38" },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    { "text": "Flo ist ein kleiner Fuchs mit einem buschigen roten Schwanz." },
+    { "text": "Eines Tages nimmt Flo all seinen Mut zusammen.", "newParagraph": true }
+  ]
+}
+```
+
+**Oynatma:** `audioUrl` yoksa hikâyeyi cihazın metin okuma motoru cümle cümle okur; bu her zaman internetsiz çalışır. `audioUrl` varsa ses kaydı çalınır. Kayıt cihaza indirildiyse oradan, indirilmediyse internetten açılır. Kayıt hiç yüklenemezse (ör. internet yoksa) cihaz sesine geçilir. Cümlelerde `startMs`/`endMs` varsa metin kayıtla birlikte ilerler; yoksa konum kelime sayısına göre tahmin edilir.
 ```
 
 ### 3.4 Kelime paketi ve kart 🔜 (Adım 3)
@@ -163,7 +193,9 @@ class BadgeDefinition { String id; String emoji; Map<String,String> title; Strin
 // rule: "stories_completed" | "word_packs_completed" | "stars_total" | "streak_days"
 ```
 
-## 4. Yerel veritabanı şeması (SQLite, `sqflite`) 🔜
+## 4. Yerel veritabanı şeması (SQLite, `sqflite`)
+
+✅ Şema sürüm 1 (`content_meta`, `stories`, `media_files`, `progress`) `lib/data/database.dart` içinde. 🔜 `word_packs`, `words` ve `earned_badges` Adım 3'te sürüm 2 göçüyle eklenecek.
 
 Ayarlar ve küçük durumlar `shared_preferences`'ta kalır. İçerik ve ilerleme kayıtları sorgulanabilir ve büyüyebilir olduğu için SQLite'a taşınır. Şema sürüm numarasıyla yönetilir: her değişiklik `onUpgrade` içinde sıralı bir göç (migration) olarak eklenir.
 
@@ -174,29 +206,25 @@ CREATE TABLE content_meta (
   value TEXT NOT NULL
 );
 
--- Hikâyeler
+-- Kurucunun yayınladığı hikâyeler (paketle gelenler assets/content içinde kalır).
+-- Doğrulanmış hikâye JSON'u olduğu gibi saklanır; böylece yeni alanlar şema
+-- değişikliği gerektirmez.
 CREATE TABLE stories (
-  id            TEXT PRIMARY KEY,
-  version       INTEGER NOT NULL,
-  title_json    TEXT NOT NULL,     -- {"tr": "...", "de": "...", "en": "..."}
-  language      TEXT NOT NULL,
-  levels        TEXT NOT NULL,     -- 'primary,secondary'
-  min_age       INTEGER NOT NULL,
-  max_age       INTEGER NOT NULL,
-  cover_url     TEXT,
-  audio_url     TEXT NOT NULL,
-  duration_ms   INTEGER NOT NULL,
-  segments_json TEXT NOT NULL,     -- [{startMs, endMs, text}]
-  source        TEXT NOT NULL,     -- 'bundled' | 'remote'
-  deleted       INTEGER NOT NULL DEFAULT 0  -- kurucu kaldırdıysa 1
+  id         TEXT PRIMARY KEY,
+  version    INTEGER NOT NULL,
+  language   TEXT NOT NULL,
+  json       TEXT NOT NULL,        -- Story.toJson()
+  source     TEXT NOT NULL,        -- 'remote'
+  deleted    INTEGER NOT NULL DEFAULT 0,  -- kurucu kaldırdıysa 1
+  updated_at INTEGER NOT NULL
 );
+CREATE INDEX idx_stories_language ON stories(language);
 
 -- İndirilmiş medya dosyaları (çevrimdışı dinleme)
 CREATE TABLE media_files (
-  url         TEXT PRIMARY KEY,
-  local_path  TEXT NOT NULL,
-  bytes       INTEGER NOT NULL,
-  sha256      TEXT,
+  url           TEXT PRIMARY KEY,
+  local_path    TEXT NOT NULL,     -- uygulamanın özel klasöründeki dosya adı
+  bytes         INTEGER NOT NULL,
   downloaded_at INTEGER NOT NULL
 );
 
@@ -318,6 +346,6 @@ flutter build ipa --release
 |---|---|---|
 | 0 | İlk sürüm: matematik, kelime, din ve ahlak dersleri, ebeveyn alanı, ekran süresi | ✅ |
 | 1 | Kişisel stil: 5 renk teması, açık/koyu mod, avatar, 3 yazı tipi, 4 yazı boyutu, seviye altyapısı | ✅ |
-| 2 | Sesli hikâye kütüphanesi: oynatıcı (oynat/duraklat, ±10 sn, 0.75×/1×/1.25×), metin takibi, çevrimdışı indirme, SQLite | 🔜 |
+| 2 | Sesli hikâye kütüphanesi: 12 hikâye (6 DE, 3 TR, 3 EN), oynatıcı (oynat/duraklat, ±10 sn, 0.75×/1×/1.25×), metin takibi, çevrimdışı indirme, SQLite, müzik ve efekt sesleri | ✅ |
 | 3 | Hafıza kartı oyunu (4×2, 4×3, 4×4), sesli telaffuz, kelime paketleri, yıldız ve rozetler | 🔜 |
 | 4 | Kurucu içerik senkronizasyonu (`content/manifest.json`), ebeveyn panelinde "İçeriği güncelle" | 🔜 |

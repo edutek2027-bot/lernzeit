@@ -1,0 +1,108 @@
+import 'package:sqflite/sqflite.dart';
+
+import 'database.dart';
+
+/// Kinds of activities whose progress is tracked.
+enum ProgressType { story, wordPack, quiz }
+
+/// A stored result for one activity.
+class ProgressEntry {
+  const ProgressEntry({
+    required this.type,
+    required this.itemId,
+    required this.stars,
+    required this.attempts,
+    this.completedAt,
+    this.bestTimeMs,
+  });
+
+  final ProgressType type;
+  final String itemId;
+  final int stars;
+  final int attempts;
+  final DateTime? completedAt;
+  final int? bestTimeMs;
+
+  bool get completed => completedAt != null;
+}
+
+/// Reads and writes learning progress (stars, completions, best times).
+class ProgressRepository {
+  ProgressRepository(this._database);
+
+  final AppDatabase _database;
+  Database get _db => _database.db;
+
+  Future<ProgressEntry?> get(ProgressType type, String itemId) async {
+    final rows = await _db.query(
+      'progress',
+      where: 'item_type = ? AND item_id = ?',
+      whereArgs: [type.name, itemId],
+      limit: 1,
+    );
+    return rows.isEmpty ? null : _fromRow(rows.first);
+  }
+
+  Future<Map<String, ProgressEntry>> all(ProgressType type) async {
+    final rows = await _db.query('progress', where: 'item_type = ?', whereArgs: [type.name]);
+    return {for (final r in rows) r['item_id'] as String: _fromRow(r)};
+  }
+
+  /// Records a finished attempt, keeping the best stars and time.
+  Future<ProgressEntry> recordCompletion(
+    ProgressType type,
+    String itemId, {
+    required int stars,
+    int? timeMs,
+    DateTime? at,
+  }) async {
+    return _db.transaction((txn) async {
+      final rows = await txn.query(
+        'progress',
+        where: 'item_type = ? AND item_id = ?',
+        whereArgs: [type.name, itemId],
+        limit: 1,
+      );
+      final old = rows.isEmpty ? null : _fromRow(rows.first);
+      final bestTime = switch ((old?.bestTimeMs, timeMs)) {
+        (final a?, final b?) => a < b ? a : b,
+        (final a, final b) => a ?? b,
+      };
+      final entry = ProgressEntry(
+        type: type,
+        itemId: itemId,
+        stars: (old?.stars ?? 0) > stars ? old!.stars : stars.clamp(0, 3),
+        attempts: (old?.attempts ?? 0) + 1,
+        completedAt: old?.completedAt ?? (at ?? DateTime.now()),
+        bestTimeMs: bestTime,
+      );
+      await txn.insert('progress', {
+        'item_type': type.name,
+        'item_id': itemId,
+        'stars': entry.stars,
+        'attempts': entry.attempts,
+        'completed_at': entry.completedAt!.millisecondsSinceEpoch,
+        'best_time_ms': entry.bestTimeMs,
+      }, conflictAlgorithm: ConflictAlgorithm.replace);
+      return entry;
+    });
+  }
+
+  Future<int> totalStars() async {
+    final rows = await _db.rawQuery('SELECT COALESCE(SUM(stars), 0) AS s FROM progress');
+    return (rows.first['s'] as num).toInt();
+  }
+
+  Future<void> clear() => _db.delete('progress');
+
+  static ProgressEntry _fromRow(Map<String, Object?> r) => ProgressEntry(
+    type: ProgressType.values.byName(r['item_type'] as String),
+    itemId: r['item_id'] as String,
+    stars: r['stars'] as int,
+    attempts: r['attempts'] as int,
+    completedAt: r['completed_at'] == null
+        ? null
+        : DateTime.fromMillisecondsSinceEpoch(r['completed_at'] as int),
+    bestTimeMs: r['best_time_ms'] as int?,
+  );
+}

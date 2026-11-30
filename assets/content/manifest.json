@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "version": 1,
+  "publishedAt": "2026-11-30T00:00:00Z",
+  "stories": [
+    {
+      "id": "de-flo-und-der-dunkle-wald",
+      "version": 1,
+      "url": "stories/de-flo-und-der-dunkle-wald.json"
+    },
+    {
+      "id": "de-lina-und-der-rote-ball",
+      "version": 1,
+      "url": "stories/de-lina-und-der-rote-ball.json"
+    },
+    {
+      "id": "de-das-kleine-samenkorn",
+      "version": 1,
+      "url": "stories/de-das-kleine-samenkorn.json"
+    },
+    {
+      "id": "de-ben-lernt-fahrrad-fahren",
+      "version": 1,
+      "url": "stories/de-ben-lernt-fahrrad-fahren.json"
+    },
+    {
+      "id": "de-der-mond-der-nicht-schlafen-konnte",
+      "version": 1,
+      "url": "stories/de-der-mond-der-nicht-schlafen-konnte.json"
+    },
+    {
+      "id": "de-die-igel-familie-im-herbst",
+      "version": 1,
+      "url": "stories/de-die-igel-familie-im-herbst.json"
+    },
+    {
+      "id": "tr-minik-kaplumbaga-tosbi",
+      "version": 1,
+      "url": "stories/tr-minik-kaplumbaga-tosbi.json"
+    },
+    {
+      "id": "tr-elifin-kirmizi-ucurtmasi",
+      "version": 1,
+      "url": "stories/tr-elifin-kirmizi-ucurtmasi.json"
+    },
+    {
+      "id": "tr-paylasmayi-ogrenen-sincap",
+      "version": 1,
+      "url": "stories/tr-paylasmayi-ogrenen-sincap.json"
+    },
+    {
+      "id": "en-the-little-cloud",
+      "version": 1,
+      "url": "stories/en-the-little-cloud.json"
+    },
+    {
+      "id": "en-sams-big-sandwich",
+      "version": 1,
+      "url": "stories/en-sams-big-sandwich.json"
+    },
+    {
+      "id": "en-the-snail-who-wanted-to-race",
+      "version": 1,
+      "url": "stories/en-the-snail-who-wanted-to-race.json"
+    }
+  ],
+  "wordPacks": [],
+  "removed": []
+}

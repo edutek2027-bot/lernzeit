@@ -1,0 +1,64 @@
+{
+  "id": "de-ben-lernt-fahrrad-fahren",
+  "version": 1,
+  "language": "de",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 9,
+  "title": "Ben lernt Fahrrad fahren",
+  "cover": {
+    "emoji": "🚲",
+    "color": "#E5484D"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Ben hat zum Geburtstag ein blaues Fahrrad bekommen."
+    },
+    {
+      "text": "Er möchte sofort losfahren, genau wie seine große Schwester."
+    },
+    {
+      "text": "Doch beim ersten Versuch kippt das Fahrrad um. Bumm!"
+    },
+    {
+      "text": "Beim zweiten Versuch fährt Ben in einen Busch."
+    },
+    {
+      "text": "Ben setzt sich auf den Bordstein und ist traurig.",
+      "newParagraph": true
+    },
+    {
+      "text": "„Ich kann das nicht!“"
+    },
+    {
+      "text": "Papa setzt sich neben ihn."
+    },
+    {
+      "text": "„Noch nicht“, sagt er. „Aber jeden Tag ein bisschen mehr.“"
+    },
+    {
+      "text": "Am nächsten Tag hält Papa den Sattel fest, und Ben tritt in die Pedale.",
+      "newParagraph": true
+    },
+    {
+      "text": "Am Tag danach hält Papa nur noch ganz leicht."
+    },
+    {
+      "text": "Und dann, ohne dass Ben es merkt, lässt Papa los."
+    },
+    {
+      "text": "Ben fährt allein, den ganzen Weg bis zur Ecke!"
+    },
+    {
+      "text": "„Ich kann es!“, ruft er und klingelt mit seiner Klingel.",
+      "newParagraph": true
+    },
+    {
+      "text": "Seitdem weiß Ben: Wer übt und nicht aufgibt, schafft fast alles."
+    }
+  ]
+}

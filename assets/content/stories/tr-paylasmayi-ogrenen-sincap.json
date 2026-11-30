@@ -1,0 +1,60 @@
+{
+  "id": "tr-paylasmayi-ogrenen-sincap",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Paylaşmayı Öğrenen Sincap",
+  "cover": {
+    "emoji": "🐿️",
+    "color": "#B5651D"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Fındık adında bir sincap, kış için ağacının kovuğuna yiyecek toplar."
+    },
+    {
+      "text": "Kovuğu cevizlerle, fındıklarla ve palamutlarla doludur."
+    },
+    {
+      "text": "Bir sabah kapısını minik bir fare çalar."
+    },
+    {
+      "text": "“Çok açım,” der fare. “Bana biraz yiyecek verebilir misin?”"
+    },
+    {
+      "text": "Fındık önce düşünür.",
+      "newParagraph": true
+    },
+    {
+      "text": "“Ama bunlar benim,” der."
+    },
+    {
+      "text": "Fare boynunu büker ve sessizce gider."
+    },
+    {
+      "text": "O gece Fındık bir türlü uyuyamaz."
+    },
+    {
+      "text": "Aklına üşüyen ve aç kalan fare gelir."
+    },
+    {
+      "text": "Sabah olunca bir sepet doldurur ve farenin yuvasına götürür.",
+      "newParagraph": true
+    },
+    {
+      "text": "Fare sevinçle ona sarılır."
+    },
+    {
+      "text": "O kış ikisi birlikte yer, birlikte güler, birlikte oyun oynar."
+    },
+    {
+      "text": "Fındık o zaman anlar: Paylaşınca hiçbir şey azalmaz, mutluluk çoğalır."
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 import 'dart:math' as math;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:lernzeit/app.dart';
 import 'package:lernzeit/core/app_state.dart';
 import 'package:lernzeit/core/theme.dart';
 import 'package:lernzeit/models/profile.dart';
 import 'package:lernzeit/models/sound_settings.dart';
 import 'package:lernzeit/models/user_style.dart';
-import 'package:lernzeit/services/speech_service.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import 'helpers.dart';
 
 /// WCAG contrast ratio between two opaque colours.
 double contrast(Color a, Color b) {
@@ -133,16 +133,13 @@ void main() {
   });
 
   testWidgets('child can change theme, brightness, font and text size', (tester) async {
-    SharedPreferences.setMockInitialValues({
-      'language': 'en',
-      'profile': '{"name":"Mia","avatar":"🦊"}',
-    });
-    final state = await AppState.load(await SharedPreferences.getInstance());
-    tester.view.physicalSize = const Size(1080, 2400);
-    tester.view.devicePixelRatio = 2.75;
-    addTearDown(tester.view.reset);
-    await tester.pumpWidget(LernzeitApp(state: state, speech: SilentSpeechService()));
-    await tester.pumpAndSettle();
+    final app = await TestApp.start(
+      tester,
+
+      prefs: {'language': 'en', 'profile': '{"name":"Mia","avatar":"🦊"}'},
+    );
+    final state = app.state;
+    await app.pump(tester);
 
     await tester.tap(find.byKey(const Key('profileButton')));
     await tester.pumpAndSettle();

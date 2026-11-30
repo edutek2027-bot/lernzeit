@@ -370,4 +370,88 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get ageLevelSecondary => 'Ortaokul (11–14)';
+
+  @override
+  String get storiesTitle => 'Hikâyeler';
+
+  @override
+  String get storiesSubtitle => 'Dinle ve birlikte oku';
+
+  @override
+  String storyAges(int min, int max) {
+    return '$min–$max yaş';
+  }
+
+  @override
+  String storyMinutes(int minutes) {
+    return '$minutes dk';
+  }
+
+  @override
+  String get storyOnDevice => 'Cihazda';
+
+  @override
+  String get storyDownload => 'İndir';
+
+  @override
+  String get storyDownloaded => 'İndirildi';
+
+  @override
+  String get storyDownloading => 'İndiriliyor…';
+
+  @override
+  String get storyDownloadFailed =>
+      'İndirme başarısız. Lütfen internet bağlantısını kontrol edin.';
+
+  @override
+  String get storyRemoveDownload => 'İndirmeyi sil';
+
+  @override
+  String get storyCompleted => 'Dinlendi';
+
+  @override
+  String get storyNoneForLanguage => 'Bu dilde henüz hikâye yok.';
+
+  @override
+  String get playerPlay => 'Oynat';
+
+  @override
+  String get playerPause => 'Duraklat';
+
+  @override
+  String get playerBack10 => '10 saniye geri';
+
+  @override
+  String get playerForward10 => '10 saniye ileri';
+
+  @override
+  String get playerSpeed => 'Hız';
+
+  @override
+  String get playerShowText => 'Metni göster';
+
+  @override
+  String get playerHideText => 'Metni gizle';
+
+  @override
+  String get storyFinishedTitle => 'Hikâye bitti!';
+
+  @override
+  String get storyFinishedText => 'Bu hikâye için bir yıldız kazandın.';
+
+  @override
+  String get storyListenAgain => 'Tekrar dinle';
+
+  @override
+  String get storyVoiceFallback =>
+      'Ses kaydı yüklenemedi, hikâyeyi cihazın sesi okuyor.';
+
+  @override
+  String get soundTitle => 'Sesler';
+
+  @override
+  String get musicSetting => 'Arka plan müziği';
+
+  @override
+  String get effectsSetting => 'Ödül ve efekt sesleri';
 }

@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/profile.dart';
 import '../models/sound_settings.dart';
+import '../models/story.dart' show storyLanguages;
 import '../models/subject.dart';
 import '../models/user_style.dart';
 import '../services/pin_service.dart';
@@ -24,6 +25,7 @@ class AppState extends ChangeNotifier {
   static const _kLegacySound = 'sound'; // bool, before SoundSettings existed
   static const _kSoundSettings = 'sound_settings';
   static const _kStyle = 'style';
+  static const _kStoryLanguage = 'story_language';
   static const _kDailyLimit = 'daily_limit_minutes';
   static const _kUsageDate = 'usage_date';
   static const _kUsageSeconds = 'usage_seconds';
@@ -38,6 +40,7 @@ class AppState extends ChangeNotifier {
   String? _language;
   SoundSettings _sound = const SoundSettings();
   UserStyle _style = const UserStyle();
+  String _storyLanguage = 'de';
   int _dailyLimitMinutes = 0;
   String _usageDate = '';
   int _usageSeconds = 0;
@@ -67,6 +70,8 @@ class AppState extends ChangeNotifier {
       _sound = _sound.copyWith(readAloud: legacySound);
     }
     _style = UserStyle.fromJson(_decode(_kStyle));
+    final storyLanguage = _prefs.getString(_kStoryLanguage);
+    _storyLanguage = storyLanguages.contains(storyLanguage) ? storyLanguage! : 'de';
     final limit = _prefs.getInt(_kDailyLimit) ?? 0;
     _dailyLimitMinutes = dailyLimitOptions.contains(limit) ? limit : 0;
     _usageDate = _prefs.getString(_kUsageDate) ?? '';
@@ -127,6 +132,19 @@ class AppState extends ChangeNotifier {
     _sound = value;
     await _prefs.setString(_kSoundSettings, jsonEncode(value.toJson()));
     await _prefs.remove(_kLegacySound);
+    notifyListeners();
+  }
+
+  // ---------------------------------------------------------------- stories
+
+  /// Language of the story library. German first: it is the main learning
+  /// language, Turkish and English can be chosen.
+  String get storyLanguage => _storyLanguage;
+
+  Future<void> setStoryLanguage(String code) async {
+    if (!storyLanguages.contains(code) || code == _storyLanguage) return;
+    _storyLanguage = code;
+    await _prefs.setString(_kStoryLanguage, code);
     notifyListeners();
   }
 
@@ -224,6 +242,7 @@ class AppState extends ChangeNotifier {
     _language = null;
     _sound = const SoundSettings();
     _style = const UserStyle();
+    _storyLanguage = 'de';
     _dailyLimitMinutes = 0;
     _usageSeconds = 0;
     _stars.clear();

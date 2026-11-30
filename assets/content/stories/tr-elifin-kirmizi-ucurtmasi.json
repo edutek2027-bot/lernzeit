@@ -1,0 +1,60 @@
+{
+  "id": "tr-elifin-kirmizi-ucurtmasi",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Elif’in Kırmızı Uçurtması",
+  "cover": {
+    "emoji": "🪁",
+    "color": "#E5484D"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Elif’in kırmızı, uzun kuyruklu bir uçurtması var."
+    },
+    {
+      "text": "Rüzgârlı bir günde dedesiyle birlikte sahile gider."
+    },
+    {
+      "text": "Elif koşar, uçurtma havalanır ama hemen yere düşer."
+    },
+    {
+      "text": "Bir kez daha dener. Yine düşer."
+    },
+    {
+      "text": "“Dede, bu uçurtma uçmak istemiyor,” der Elif.",
+      "newParagraph": true
+    },
+    {
+      "text": "Dedesi gülümser."
+    },
+    {
+      "text": "“Rüzgârı dinlemen gerek. Sırtını rüzgâra ver ve ipi yavaşça bırak.”"
+    },
+    {
+      "text": "Elif gözlerini kapatır ve rüzgârı yüzünde hisseder."
+    },
+    {
+      "text": "Sonra ipi yavaş yavaş bırakır.",
+      "newParagraph": true
+    },
+    {
+      "text": "Uçurtma yükselir, yükselir, martıların yanına kadar çıkar."
+    },
+    {
+      "text": "Kırmızı kuyruğu gökyüzünde dans eder."
+    },
+    {
+      "text": "“Başardım!” diye bağırır Elif."
+    },
+    {
+      "text": "Dedesi ona sarılır: “Sabırla denersen, en yükseğe sen de çıkarsın.”"
+    }
+  ]
+}

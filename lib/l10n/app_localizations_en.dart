@@ -369,4 +369,89 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ageLevelSecondary => 'Middle school (11–14)';
+
+  @override
+  String get storiesTitle => 'Stories';
+
+  @override
+  String get storiesSubtitle => 'Listen and read along';
+
+  @override
+  String storyAges(int min, int max) {
+    return 'Ages $min–$max';
+  }
+
+  @override
+  String storyMinutes(int minutes) {
+    return '$minutes min';
+  }
+
+  @override
+  String get storyOnDevice => 'On this device';
+
+  @override
+  String get storyDownload => 'Download';
+
+  @override
+  String get storyDownloaded => 'Downloaded';
+
+  @override
+  String get storyDownloading => 'Downloading…';
+
+  @override
+  String get storyDownloadFailed =>
+      'Download failed. Please check the internet connection.';
+
+  @override
+  String get storyRemoveDownload => 'Remove download';
+
+  @override
+  String get storyCompleted => 'Finished';
+
+  @override
+  String get storyNoneForLanguage =>
+      'There are no stories in this language yet.';
+
+  @override
+  String get playerPlay => 'Play';
+
+  @override
+  String get playerPause => 'Pause';
+
+  @override
+  String get playerBack10 => 'Back 10 seconds';
+
+  @override
+  String get playerForward10 => 'Forward 10 seconds';
+
+  @override
+  String get playerSpeed => 'Speed';
+
+  @override
+  String get playerShowText => 'Show text';
+
+  @override
+  String get playerHideText => 'Hide text';
+
+  @override
+  String get storyFinishedTitle => 'The end!';
+
+  @override
+  String get storyFinishedText => 'You earned a star for this story.';
+
+  @override
+  String get storyListenAgain => 'Listen again';
+
+  @override
+  String get storyVoiceFallback =>
+      'The recording could not be loaded, so the device voice is reading the story.';
+
+  @override
+  String get soundTitle => 'Sounds';
+
+  @override
+  String get musicSetting => 'Background music';
+
+  @override
+  String get effectsSetting => 'Reward and effect sounds';
 }

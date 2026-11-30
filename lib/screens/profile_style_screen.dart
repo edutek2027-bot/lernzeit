@@ -182,6 +182,37 @@ class _ProfileStyleScreenState extends State<ProfileStyleScreen> {
                   ),
                 ),
                 section(
+                  l.soundTitle,
+                  Card(
+                    margin: EdgeInsets.zero,
+                    child: Column(
+                      children: [
+                        SwitchListTile(
+                          key: const Key('soundMusic'),
+                          secondary: const Icon(Icons.music_note_rounded),
+                          title: Text(l.musicSetting),
+                          value: state.sound.music,
+                          onChanged: (v) => state.setSound(state.sound.copyWith(music: v)),
+                        ),
+                        SwitchListTile(
+                          key: const Key('soundEffects'),
+                          secondary: const Icon(Icons.celebration_rounded),
+                          title: Text(l.effectsSetting),
+                          value: state.sound.effects,
+                          onChanged: (v) => state.setSound(state.sound.copyWith(effects: v)),
+                        ),
+                        SwitchListTile(
+                          key: const Key('soundReadAloud'),
+                          secondary: const Icon(Icons.record_voice_over_rounded),
+                          title: Text(l.readAloud),
+                          value: state.sound.readAloud,
+                          onChanged: (v) => state.setSound(state.sound.copyWith(readAloud: v)),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                section(
                   l.textSize,
                   Wrap(
                     spacing: 8,

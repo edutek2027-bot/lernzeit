@@ -1,0 +1,70 @@
+{
+  "id": "de-der-mond-der-nicht-schlafen-konnte",
+  "version": 1,
+  "language": "de",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Der Mond, der nicht schlafen konnte",
+  "cover": {
+    "emoji": "🌙",
+    "color": "#3B4A9C"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hoch oben am Himmel wohnt der Mond."
+    },
+    {
+      "text": "Jede Nacht leuchtet er für alle Kinder auf der Welt."
+    },
+    {
+      "text": "Doch eines Nachts ist der Mond selbst ganz müde."
+    },
+    {
+      "text": "„Wer passt auf die Kinder auf, wenn ich schlafe?“, fragt er sich."
+    },
+    {
+      "text": "Da blinzeln ihm die Sterne zu.",
+      "newParagraph": true
+    },
+    {
+      "text": "„Wir sind doch auch noch da!“"
+    },
+    {
+      "text": "Ein kleiner Stern funkelt über einem Haus, in dem ein Junge schläft."
+    },
+    {
+      "text": "Ein anderer Stern leuchtet über einem Mädchen mit einem Teddybären."
+    },
+    {
+      "text": "Sogar die Eule ruft leise: „Ich wache über den Wald.“"
+    },
+    {
+      "text": "Der Mond lächelt.",
+      "newParagraph": true
+    },
+    {
+      "text": "Er ist nicht allein."
+    },
+    {
+      "text": "Er zieht sich eine flauschige Wolke über die Schultern, wie eine Decke."
+    },
+    {
+      "text": "Dann schließt er langsam die Augen."
+    },
+    {
+      "text": "Und überall auf der Welt schlafen die Kinder tief und fest.",
+      "newParagraph": true
+    },
+    {
+      "text": "Gute Nacht, lieber Mond."
+    },
+    {
+      "text": "Gute Nacht, kleine Sterne."
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:material_ui/material_ui.dart';
 
 import 'core/app_scope.dart';
+import 'core/app_services.dart';
 import 'core/app_state.dart';
 import 'core/theme.dart';
 import 'l10n/app_localizations.dart';
@@ -11,9 +12,12 @@ import 'screens/break_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/parent_area_screen.dart';
 import 'screens/welcome_screen.dart';
-import 'services/speech_service.dart';
 
 final _navigatorKey = GlobalKey<NavigatorState>();
+
+/// Lets screens know when they are covered or revealed (used to play
+/// background music only on the home screen).
+final routeObserver = RouteObserver<ModalRoute<void>>();
 
 /// Opens the PIN-protected parent area from anywhere, including the break
 /// overlay that sits above the navigator.
@@ -29,10 +33,10 @@ Future<void> openParentArea(AppState state) async {
 }
 
 class LernzeitApp extends StatefulWidget {
-  const LernzeitApp({super.key, required this.state, required this.speech});
+  const LernzeitApp({super.key, required this.state, required this.services});
 
   final AppState state;
-  final SpeechService speech;
+  final AppServices services;
 
   @override
   State<LernzeitApp> createState() => _LernzeitAppState();
@@ -46,8 +50,12 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    widget.state.addListener(_onStateChanged);
     _startUsageTimer();
   }
+
+  /// Sound settings may have changed: start or stop background music.
+  void _onStateChanged() => widget.services.audio.refresh();
 
   /// Counts screen time only while the app is in the foreground.
   void _startUsageTimer() {
@@ -61,15 +69,18 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
   void didChangeAppLifecycleState(AppLifecycleState lifecycle) {
     if (lifecycle == AppLifecycleState.resumed) {
       _startUsageTimer();
+      widget.services.audio.resume();
     } else {
       _usageTimer?.cancel();
-      widget.speech.stop();
+      widget.services.speech.stop();
+      widget.services.audio.suspend();
     }
   }
 
   @override
   void dispose() {
     _usageTimer?.cancel();
+    widget.state.removeListener(_onStateChanged);
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -78,7 +89,7 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
   Widget build(BuildContext context) {
     return AppScope(
       state: widget.state,
-      speech: widget.speech,
+      services: widget.services,
       child: ListenableBuilder(
         listenable: widget.state,
         builder: (context, _) {
@@ -93,6 +104,7 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
           );
           return MaterialApp(
             navigatorKey: _navigatorKey,
+            navigatorObservers: [routeObserver],
             onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
             debugShowCheckedModeBanner: false,
             theme: theme(Brightness.light),
@@ -118,14 +130,17 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
               final scale = (media.textScaler.scale(1) * style.textSize.factor).clamp(0.8, 1.6);
               return MediaQuery(
                 data: media.copyWith(textScaler: TextScaler.linear(scale)),
-                child: Stack(
-                  children: [
-                    ?child,
-                    if (widget.state.showBreak)
-                      Positioned.fill(
-                        child: BreakScreen(onParentArea: () => openParentArea(widget.state)),
-                      ),
-                  ],
+                child: Listener(
+                  onPointerDown: (_) => widget.services.audio.userInteracted(),
+                  child: Stack(
+                    children: [
+                      ?child,
+                      if (widget.state.showBreak)
+                        Positioned.fill(
+                          child: BreakScreen(onParentArea: () => openParentArea(widget.state)),
+                        ),
+                    ],
+                  ),
                 ),
               );
             },

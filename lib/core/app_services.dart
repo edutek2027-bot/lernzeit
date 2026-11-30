@@ -1,0 +1,69 @@
+import 'package:http/http.dart' as http;
+
+import '../data/database.dart';
+import '../data/progress_repository.dart';
+import '../data/story_repository.dart';
+import '../services/audio_service.dart';
+import '../services/media_cache.dart';
+import '../services/media_file_store.dart';
+import '../services/speech_service.dart';
+import '../services/story_player.dart';
+import 'app_state.dart';
+import 'platform_storage.dart';
+
+/// All long-lived services, created once at start-up and shared through
+/// [AppScope]. Tests build them with in-memory fakes via [AppServices.new].
+class AppServices {
+  AppServices({
+    required this.database,
+    required this.speech,
+    required this.audio,
+    required this.media,
+    required this.stories,
+    required this.progress,
+    required this.storyEngines,
+  });
+
+  /// Wires the real implementations for the current platform.
+  static Future<AppServices> create(AppState state) async {
+    final (database, store) = await openPlatformStorage();
+    return AppServices.withStorage(
+      state: state,
+      database: database,
+      store: store,
+      speech: SpeechService(),
+      audio: AudioService(settings: () => state.sound),
+      client: http.Client(),
+    );
+  }
+
+  /// Builds the services around an already opened database.
+  factory AppServices.withStorage({
+    required AppState state,
+    required AppDatabase database,
+    required MediaFileStore? store,
+    required SpeechService speech,
+    required AudioService audio,
+    required http.Client client,
+    StoryEngineFactory Function(SpeechService, MediaCache)? engines,
+  }) {
+    final media = MediaCache(database: database, client: client, store: store);
+    return AppServices(
+      database: database,
+      speech: speech,
+      audio: audio,
+      media: media,
+      stories: StoryRepository(database),
+      progress: ProgressRepository(database),
+      storyEngines: (engines ?? (s, m) => StoryEngineFactory(speech: s, media: m))(speech, media),
+    );
+  }
+
+  final AppDatabase database;
+  final SpeechService speech;
+  final AudioService audio;
+  final MediaCache media;
+  final StoryRepository stories;
+  final ProgressRepository progress;
+  final StoryEngineFactory storyEngines;
+}

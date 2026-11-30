@@ -200,5 +200,48 @@
   "textSizeExtraLarge": "Extra large",
   "ageLevel": "School stage",
   "ageLevelPrimary": "Primary school (6–10)",
-  "ageLevelSecondary": "Middle school (11–14)"
+  "ageLevelSecondary": "Middle school (11–14)",
+  "storiesTitle": "Stories",
+  "storiesSubtitle": "Listen and read along",
+  "storyAges": "Ages {min}–{max}",
+  "storyMinutes": "{minutes} min",
+  "storyOnDevice": "On this device",
+  "storyDownload": "Download",
+  "storyDownloaded": "Downloaded",
+  "storyDownloading": "Downloading…",
+  "storyDownloadFailed": "Download failed. Please check the internet connection.",
+  "storyRemoveDownload": "Remove download",
+  "storyCompleted": "Finished",
+  "storyNoneForLanguage": "There are no stories in this language yet.",
+  "playerPlay": "Play",
+  "playerPause": "Pause",
+  "playerBack10": "Back 10 seconds",
+  "playerForward10": "Forward 10 seconds",
+  "playerSpeed": "Speed",
+  "playerShowText": "Show text",
+  "playerHideText": "Hide text",
+  "storyFinishedTitle": "The end!",
+  "storyFinishedText": "You earned a star for this story.",
+  "storyListenAgain": "Listen again",
+  "storyVoiceFallback": "The recording could not be loaded, so the device voice is reading the story.",
+  "soundTitle": "Sounds",
+  "musicSetting": "Background music",
+  "effectsSetting": "Reward and effect sounds",
+  "@storyAges": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "@storyMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  }
 }

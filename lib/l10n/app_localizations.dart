@@ -771,6 +771,162 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Middle school (11–14)'**
   String get ageLevelSecondary;
+
+  /// No description provided for @storiesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories'**
+  String get storiesTitle;
+
+  /// No description provided for @storiesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen and read along'**
+  String get storiesSubtitle;
+
+  /// No description provided for @storyAges.
+  ///
+  /// In en, this message translates to:
+  /// **'Ages {min}–{max}'**
+  String storyAges(int min, int max);
+
+  /// No description provided for @storyMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} min'**
+  String storyMinutes(int minutes);
+
+  /// No description provided for @storyOnDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'On this device'**
+  String get storyOnDevice;
+
+  /// No description provided for @storyDownload.
+  ///
+  /// In en, this message translates to:
+  /// **'Download'**
+  String get storyDownload;
+
+  /// No description provided for @storyDownloaded.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloaded'**
+  String get storyDownloaded;
+
+  /// No description provided for @storyDownloading.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading…'**
+  String get storyDownloading;
+
+  /// No description provided for @storyDownloadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Download failed. Please check the internet connection.'**
+  String get storyDownloadFailed;
+
+  /// No description provided for @storyRemoveDownload.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove download'**
+  String get storyRemoveDownload;
+
+  /// No description provided for @storyCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Finished'**
+  String get storyCompleted;
+
+  /// No description provided for @storyNoneForLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'There are no stories in this language yet.'**
+  String get storyNoneForLanguage;
+
+  /// No description provided for @playerPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Play'**
+  String get playerPlay;
+
+  /// No description provided for @playerPause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get playerPause;
+
+  /// No description provided for @playerBack10.
+  ///
+  /// In en, this message translates to:
+  /// **'Back 10 seconds'**
+  String get playerBack10;
+
+  /// No description provided for @playerForward10.
+  ///
+  /// In en, this message translates to:
+  /// **'Forward 10 seconds'**
+  String get playerForward10;
+
+  /// No description provided for @playerSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed'**
+  String get playerSpeed;
+
+  /// No description provided for @playerShowText.
+  ///
+  /// In en, this message translates to:
+  /// **'Show text'**
+  String get playerShowText;
+
+  /// No description provided for @playerHideText.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide text'**
+  String get playerHideText;
+
+  /// No description provided for @storyFinishedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The end!'**
+  String get storyFinishedTitle;
+
+  /// No description provided for @storyFinishedText.
+  ///
+  /// In en, this message translates to:
+  /// **'You earned a star for this story.'**
+  String get storyFinishedText;
+
+  /// No description provided for @storyListenAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen again'**
+  String get storyListenAgain;
+
+  /// No description provided for @storyVoiceFallback.
+  ///
+  /// In en, this message translates to:
+  /// **'The recording could not be loaded, so the device voice is reading the story.'**
+  String get storyVoiceFallback;
+
+  /// No description provided for @soundTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sounds'**
+  String get soundTitle;
+
+  /// No description provided for @musicSetting.
+  ///
+  /// In en, this message translates to:
+  /// **'Background music'**
+  String get musicSetting;
+
+  /// No description provided for @effectsSetting.
+  ///
+  /// In en, this message translates to:
+  /// **'Reward and effect sounds'**
+  String get effectsSetting;
 }
 
 class _AppLocalizationsDelegate

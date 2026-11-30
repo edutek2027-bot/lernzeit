@@ -1,0 +1,67 @@
+{
+  "id": "de-flo-und-der-dunkle-wald",
+  "version": 1,
+  "language": "de",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Flo und der dunkle Wald",
+  "cover": {
+    "emoji": "🦊",
+    "color": "#F28C38"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Flo ist ein kleiner Fuchs mit einem buschigen roten Schwanz."
+    },
+    {
+      "text": "Er wohnt mit seiner Mama in einer gemütlichen Höhle am Waldrand."
+    },
+    {
+      "text": "Jeden Abend schaut Flo hinüber zum großen, dunklen Wald."
+    },
+    {
+      "text": "„Was wohl dort drinnen ist?“, fragt er sich."
+    },
+    {
+      "text": "Eines Tages nimmt Flo all seinen Mut zusammen.",
+      "newParagraph": true
+    },
+    {
+      "text": "Er läuft los, Schritt für Schritt, zwischen den hohen Bäumen hindurch."
+    },
+    {
+      "text": "Plötzlich hört er ein leises Rascheln."
+    },
+    {
+      "text": "Flo bleibt stehen, und sein Herz klopft ganz schnell."
+    },
+    {
+      "text": "Aus dem Laub schaut ein kleiner Igel heraus.",
+      "newParagraph": true
+    },
+    {
+      "text": "„Hast du auch Angst?“, fragt der Igel mit zitternder Stimme."
+    },
+    {
+      "text": "Flo lacht und sagt: „Ein bisschen. Aber zu zweit ist es nur halb so schlimm.“"
+    },
+    {
+      "text": "Zusammen entdecken sie Pilze, Glühwürmchen und einen glitzernden Bach."
+    },
+    {
+      "text": "Am Abend erzählt Flo seiner Mama von seinem neuen Freund.",
+      "newParagraph": true
+    },
+    {
+      "text": "„Mutig sein heißt nicht, keine Angst zu haben“, sagt Mama."
+    },
+    {
+      "text": "„Mutig sein heißt, trotzdem loszugehen.“"
+    }
+  ]
+}

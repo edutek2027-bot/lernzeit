@@ -1,0 +1,60 @@
+{
+  "id": "en-sams-big-sandwich",
+  "version": 1,
+  "language": "en",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Sam’s Big Sandwich",
+  "cover": {
+    "emoji": "🥪",
+    "color": "#F7B32B"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Sam made the biggest sandwich in the whole world."
+    },
+    {
+      "text": "It had cheese, tomatoes, cucumber and lots of lettuce."
+    },
+    {
+      "text": "He took it to the park for a picnic."
+    },
+    {
+      "text": "On the bench sat his friend Maya.",
+      "newParagraph": true
+    },
+    {
+      "text": "She had forgotten her lunch."
+    },
+    {
+      "text": "Maya’s tummy rumbled very loudly."
+    },
+    {
+      "text": "Sam looked at his sandwich. Then he looked at Maya."
+    },
+    {
+      "text": "He broke the sandwich in two and gave her the bigger half."
+    },
+    {
+      "text": "“Thank you, Sam!” said Maya with a big smile."
+    },
+    {
+      "text": "Then a hungry duck waddled over. Quack, quack!",
+      "newParagraph": true
+    },
+    {
+      "text": "Sam and Maya each gave the duck a few crumbs."
+    },
+    {
+      "text": "The sandwich was smaller now, but the picnic was much more fun."
+    },
+    {
+      "text": "Sam learned that sharing makes everything taste better."
+    }
+  ]
+}

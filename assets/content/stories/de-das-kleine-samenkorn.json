@@ -1,0 +1,70 @@
+{
+  "id": "de-das-kleine-samenkorn",
+  "version": 1,
+  "language": "de",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Das kleine Samenkorn",
+  "cover": {
+    "emoji": "🌱",
+    "color": "#2FA84F"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Mia bekommt von ihrer Oma ein winziges Samenkorn."
+    },
+    {
+      "text": "„Wenn du gut darauf aufpasst, wird daraus eine Sonnenblume“, sagt Oma."
+    },
+    {
+      "text": "Mia legt das Korn in einen Topf mit Erde und gießt es vorsichtig."
+    },
+    {
+      "text": "Am nächsten Morgen rennt sie zum Fenster.",
+      "newParagraph": true
+    },
+    {
+      "text": "Nichts ist zu sehen."
+    },
+    {
+      "text": "Am zweiten Morgen ist auch nichts zu sehen."
+    },
+    {
+      "text": "„Wann wächst es denn endlich?“, fragt Mia ungeduldig."
+    },
+    {
+      "text": "„Gute Dinge brauchen Zeit“, antwortet Oma."
+    },
+    {
+      "text": "„Gib ihm Wasser, Licht und Geduld.“"
+    },
+    {
+      "text": "Also gießt Mia ihr Samenkorn jeden Tag.",
+      "newParagraph": true
+    },
+    {
+      "text": "Sie singt ihm sogar Lieder vor."
+    },
+    {
+      "text": "Nach einer Woche schaut ein kleines grünes Blatt aus der Erde."
+    },
+    {
+      "text": "Mia jubelt und tanzt durch die Küche."
+    },
+    {
+      "text": "Die Pflanze wächst und wächst, bis sie größer ist als Mia.",
+      "newParagraph": true
+    },
+    {
+      "text": "Im Sommer öffnet sich eine riesige gelbe Blüte."
+    },
+    {
+      "text": "Sie sieht aus wie eine kleine Sonne, die Mia zulächelt."
+    }
+  ]
+}

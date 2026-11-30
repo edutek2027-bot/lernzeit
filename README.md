@@ -24,6 +24,14 @@ Lernzeit, 6–10 yaş arası çocuklar için hazırlanmış bir eğitim uygulama
 - 4 yazı boyutu
 - Okul seviyesi (`primary` / `secondary`): Ebeveyn panelinden seçilir. Ortaokul seviyesi şimdilik daha sade bir tema getirir; içerik altyapısı hazırdır.
 
+**Sesli hikâye kütüphanesi** 📖
+- 12 özgün hikâye: 6 Almanca, 3 Türkçe, 3 İngilizce. Varsayılan dil Almanca; diğer diller tek dokunuşla seçilir.
+- Oynatıcıda oynat/duraklat, 10 saniye ileri/geri, 0.75×/1×/1.25× hız ve okunan cümlenin vurgulandığı metin takibi var. Bir cümleye dokununca oradan devam edilir.
+- Hikâyeler cihazın kendi sesiyle okunduğu için internetsiz çalışır. Ses kaydı olan hikâyeler cihaza indirilebilir.
+- Biten her hikâye bir yıldız kazandırır.
+
+**Sesler** 🎵: Arka plan müziği (yalnızca ana sayfada), ödül ve efekt sesleri ve sesli okuma ayrı ayrı açılıp kapatılabilir. Ses dosyaları Lernzeit için sentezlendi, lisans gerektirmez.
+
 **Ebeveyn alanı** 🔒
 - İlk girişte bir yetişkin sorusu (örneğin 7 × 8) sorulur, ardından 4 haneli PIN oluşturulur.
 - PIN düz metin olarak saklanmaz. Rastgele salt ile 10.000 tur SHA-256 özeti alınır. 5 yanlış denemeden sonra giriş 30 saniye kilitlenir.
@@ -92,6 +100,8 @@ flutter build ipa --release
 > iOS derlemesi için macOS ve Xcode gerekir. Yayın öncesinde `com.lernzeit.lernzeit` paket kimliğini, uygulama ikonlarını ve imzalama ayarlarını güncelleyin.
 
 ## Yeni içerik ekleme
+
+- **Hikâye:** `assets/content/stories/` klasörüne bir JSON dosyası ekleyin (biçim için [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#33-hikâye--libmodelsstorydart)) ve dosyayı `assets/content/manifest.json` listesine yazın. Ses kaydı yoksa hikâyeyi cihazın sesi okur. Kayıt eklemek için `audioUrl` alanına bir HTTPS adresi yazın. Adım 4'ten sonra hikâyeler uygulama güncellemesi beklemeden uzaktan da yayınlanabilecek.
 
 - **Kelime:** `lib/content/vocabulary.dart` dosyasındaki ilgili listeye bir `VocabItem` ekleyin.
 - **Din ve Ahlak senaryosu:** `lib/content/values_content.dart` dosyasına bir `ValuesItem` ekleyin. Doğru cevap her zaman ilk seçenektir; seçenekler çalışma anında karıştırılır.

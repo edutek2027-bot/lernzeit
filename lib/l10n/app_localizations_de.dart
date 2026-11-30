@@ -371,4 +371,90 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get ageLevelSecondary => 'Mittelstufe (11–14)';
+
+  @override
+  String get storiesTitle => 'Geschichten';
+
+  @override
+  String get storiesSubtitle => 'Hören und mitlesen';
+
+  @override
+  String storyAges(int min, int max) {
+    return '$min–$max Jahre';
+  }
+
+  @override
+  String storyMinutes(int minutes) {
+    return '$minutes Min.';
+  }
+
+  @override
+  String get storyOnDevice => 'Auf dem Gerät';
+
+  @override
+  String get storyDownload => 'Herunterladen';
+
+  @override
+  String get storyDownloaded => 'Heruntergeladen';
+
+  @override
+  String get storyDownloading => 'Wird geladen…';
+
+  @override
+  String get storyDownloadFailed =>
+      'Download fehlgeschlagen. Bitte die Internetverbindung prüfen.';
+
+  @override
+  String get storyRemoveDownload => 'Download löschen';
+
+  @override
+  String get storyCompleted => 'Fertig gehört';
+
+  @override
+  String get storyNoneForLanguage =>
+      'In dieser Sprache gibt es noch keine Geschichten.';
+
+  @override
+  String get playerPlay => 'Abspielen';
+
+  @override
+  String get playerPause => 'Pause';
+
+  @override
+  String get playerBack10 => '10 Sekunden zurück';
+
+  @override
+  String get playerForward10 => '10 Sekunden vor';
+
+  @override
+  String get playerSpeed => 'Tempo';
+
+  @override
+  String get playerShowText => 'Text zeigen';
+
+  @override
+  String get playerHideText => 'Text ausblenden';
+
+  @override
+  String get storyFinishedTitle => 'Ende!';
+
+  @override
+  String get storyFinishedText =>
+      'Für diese Geschichte bekommst du einen Stern.';
+
+  @override
+  String get storyListenAgain => 'Nochmal hören';
+
+  @override
+  String get storyVoiceFallback =>
+      'Die Aufnahme konnte nicht geladen werden, darum liest die Gerätestimme vor.';
+
+  @override
+  String get soundTitle => 'Töne';
+
+  @override
+  String get musicSetting => 'Hintergrundmusik';
+
+  @override
+  String get effectsSetting => 'Belohnungs- und Effekttöne';
 }

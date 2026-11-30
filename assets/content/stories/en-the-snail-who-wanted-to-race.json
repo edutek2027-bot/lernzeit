@@ -1,0 +1,57 @@
+{
+  "id": "en-the-snail-who-wanted-to-race",
+  "version": 1,
+  "language": "en",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 9,
+  "title": "The Snail Who Wanted to Race",
+  "cover": {
+    "emoji": "🐌",
+    "color": "#B57EDC"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Shelly the snail watched the other animals run a race."
+    },
+    {
+      "text": "“I want to race too!” she said."
+    },
+    {
+      "text": "The rabbit laughed. “But snails are the slowest animals of all.”"
+    },
+    {
+      "text": "Shelly felt sad, but she did not give up."
+    },
+    {
+      "text": "Every day, she practised going a little bit further."
+    },
+    {
+      "text": "On the day of the big race, it rained very hard.",
+      "newParagraph": true
+    },
+    {
+      "text": "The path became muddy and slippery."
+    },
+    {
+      "text": "The rabbit slid, the fox slipped, and the mouse got stuck."
+    },
+    {
+      "text": "But Shelly glided smoothly over the wet ground."
+    },
+    {
+      "text": "Slowly and steadily, she crossed the finish line.",
+      "newParagraph": true
+    },
+    {
+      "text": "Everybody cheered for the brave little snail."
+    },
+    {
+      "text": "“Everyone is good at something,” said Shelly with a smile."
+    }
+  ]
+}

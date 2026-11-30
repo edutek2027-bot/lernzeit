@@ -7,6 +7,7 @@ import '../core/theme.dart';
 import '../l10n/app_localizations.dart';
 import '../models/question.dart';
 import '../models/subject.dart';
+import '../services/audio_service.dart';
 import 'result_screen.dart';
 
 class QuizScreen extends StatefulWidget {
@@ -86,6 +87,8 @@ class _QuizScreenState extends State<QuizScreen> {
     } else {
       HapticFeedback.mediumImpact();
     }
+    AppScope.servicesOf(context).audio
+        .playEffect(correct ? SoundEffect.correct : SoundEffect.tryAgain);
     final q = _question;
     if (q.speakText != null) _speak(q.speakText!, q.speakLanguage ?? 'en-US');
   }
@@ -102,7 +105,9 @@ class _QuizScreenState extends State<QuizScreen> {
     final stars = QuestionBank.starsFor(_correct, total);
     final state = AppScope.read(context);
     final navigator = Navigator.of(context);
+    final audio = AppScope.servicesOf(context).audio;
     await state.recordResult(widget.subject, widget.level, stars);
+    if (stars > 0) audio.playEffect(SoundEffect.reward);
     navigator.pushReplacement(
       MaterialPageRoute<void>(
         builder: (_) => ResultScreen(

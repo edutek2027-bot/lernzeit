@@ -1,0 +1,70 @@
+{
+  "id": "de-lina-und-der-rote-ball",
+  "version": 1,
+  "language": "de",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Lina und der rote Ball",
+  "cover": {
+    "emoji": "⚽",
+    "color": "#4F8EF7"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Lina spielt im Park mit ihrem roten Ball."
+    },
+    {
+      "text": "Sie wirft ihn hoch in die Luft, so hoch sie nur kann."
+    },
+    {
+      "text": "Der Ball fliegt über die Hecke und rollt in den Garten von Herrn Becker."
+    },
+    {
+      "text": "Oh nein! Dort ist Herrn Beckers schönes Blumenbeet."
+    },
+    {
+      "text": "Lina schaut durch die Hecke.",
+      "newParagraph": true
+    },
+    {
+      "text": "Eine Tulpe ist umgeknickt."
+    },
+    {
+      "text": "Niemand hat es gesehen."
+    },
+    {
+      "text": "Lina könnte einfach nach Hause gehen."
+    },
+    {
+      "text": "Aber Lina klingelt an der Tür.",
+      "newParagraph": true
+    },
+    {
+      "text": "„Entschuldigung, Herr Becker“, sagt sie leise."
+    },
+    {
+      "text": "„Mein Ball hat Ihre Tulpe umgeknickt.“"
+    },
+    {
+      "text": "Herr Becker lächelt freundlich."
+    },
+    {
+      "text": "„Danke, dass du es mir sagst. Das war sehr ehrlich von dir.“"
+    },
+    {
+      "text": "Zusammen binden sie die Tulpe an einen kleinen Stock.",
+      "newParagraph": true
+    },
+    {
+      "text": "Dann gibt Herr Becker Lina ihren Ball zurück, und dazu einen Apfel aus seinem Garten."
+    },
+    {
+      "text": "Auf dem Heimweg fühlt sich Lina ganz leicht und froh."
+    }
+  ]
+}
