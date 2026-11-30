@@ -1,0 +1,91 @@
+# Lernzeit 📚✨
+
+Lernzeit, 6–10 yaş arası çocuklar için hazırlanmış bir eğitim uygulamasıdır. Hem **iOS** hem **Android**'de çalışır, Flutter ile geliştirilmiştir. Çevrimdışı çalışır, reklam ve takip içermez, çocuk dostudur.
+
+## Özellikler
+
+| Alan | İçerik |
+|---|---|
+| 🔢 **Matematik** | 6 seviye: elmalarla 10'a kadar toplama, çıkarma, 20 ve 100'e kadar işlemler, çarpım tablosu, bölme. Sorular her turda yeniden üretilir. |
+| 🇩🇪 **Almanca** | 5 kategori (hayvanlar, yiyecekler, renkler, sayılar, okul ve aile). Resimden kelimeye ve kelimeden resme sorular sorulur. İsimler artikelleriyle (der/die/das) öğretilir. |
+| 🇬🇧 **İngilizce** | Almanca ile aynı 5 kategori. |
+| 🤲 **Din ve Ahlak** | 5 seviye: dürüstlük, yardımlaşma, saygı, şükür ve sabır, dinler ve bayramlar. Konular günlük hayattan senaryolarla işlenir ve her cevaptan sonra kısa bir ders verilir. |
+
+**Çocuk dostu tasarım**
+- Büyük dokunma alanları, emoji görseller, canlı renkler
+- Yıldız sistemi (her seviyede en fazla 3 yıldız). Bir seviyede yıldız kazanılınca sonraki seviye açılır.
+- Sesli okuma: Sorular ve kelimeler cihazın kendi metin-okuma (TTS) motoruyla, doğru telaffuzla okunur. Bu sayede henüz okuma bilmeyen çocuklar da uygulamayı kullanabilir.
+- Arayüz dili: 🇹🇷 Türkçe, 🇩🇪 Deutsch, 🇬🇧 English
+
+**Ebeveyn alanı** 🔒
+- İlk girişte bir yetişkin sorusu (örneğin 7 × 8) sorulur, ardından 4 haneli PIN oluşturulur.
+- PIN düz metin olarak saklanmaz. Rastgele salt ile 10.000 tur SHA-256 özeti alınır. 5 yanlış denemeden sonra giriş 30 saniye kilitlenir.
+- Ders bazında ilerleme takibi
+- **Günlük ekran süresi sınırı** (15–90 dk). Süre dolunca uygulamanın üzerine "Mola zamanı" ekranı gelir. Ebeveynler bu ekrandan da panele girebilir.
+- Sesli okumayı açıp kapatma, dil değiştirme, ilerlemeyi sıfırlama, tüm verileri silme
+
+**Gizlilik ve güvenlik**
+- Hesap, sunucu, reklam, analitik ve uygulama içi satın alma yoktur.
+- Uygulamada `INTERNET` izni yoktur (Android release build).
+- Çocuktan yalnızca bir ad/takma ad ve emoji avatar alınır. Veriler sadece cihazda (`shared_preferences`) tutulur.
+- Android'de yedekleme kapalıdır (`allowBackup=false`).
+
+## Mimari
+
+```
+lib/
+├── main.dart                 # Başlangıç, dikey ekran kilidi
+├── app.dart                  # MaterialApp, dil, ekran süresi sayacı, mola katmanı
+├── core/
+│   ├── app_state.dart        # Tüm durum + kalıcı depolama (ChangeNotifier)
+│   ├── app_scope.dart        # InheritedNotifier ile durum paylaşımı
+│   └── theme.dart
+├── content/                  # Ders içerikleri
+│   ├── math_generator.dart
+│   ├── vocabulary.dart
+│   ├── values_content.dart   # Din ve Ahlak (TR/DE/EN)
+│   └── question_bank.dart    # Seviyeye göre soru turu üretir
+├── models/                   # Question, Subject, Profile
+├── services/                 # PIN hash, sesli okuma (TTS)
+├── screens/                  # Karşılama, Ana sayfa, Seviyeler, Quiz, Sonuç, Ebeveyn, Mola
+├── widgets/
+└── l10n/                     # app_tr.arb, app_de.arb, app_en.arb
+```
+
+- **Flutter 3.50 / Dart 3.14.** Material bileşenleri yeni `material_ui` paketinden gelir.
+- Durum yönetimi için harici bir kütüphane kullanılmaz (`ChangeNotifier` + `InheritedNotifier`).
+- Bağımlılıklar: `shared_preferences`, `flutter_tts`, `crypto`, `intl`
+
+## Çalıştırma
+
+```bash
+flutter pub get
+```
+
+```bash
+flutter run
+```
+
+```bash
+flutter test
+```
+
+Mağaza derlemeleri:
+
+```bash
+flutter build appbundle --release
+```
+
+```bash
+flutter build ipa --release
+```
+
+> iOS derlemesi için macOS ve Xcode gerekir. Yayın öncesinde `com.lernzeit.lernzeit` paket kimliğini, uygulama ikonlarını ve imzalama ayarlarını güncelleyin.
+
+## Yeni içerik ekleme
+
+- **Kelime:** `lib/content/vocabulary.dart` dosyasındaki ilgili listeye bir `VocabItem` ekleyin.
+- **Din ve Ahlak senaryosu:** `lib/content/values_content.dart` dosyasına bir `ValuesItem` ekleyin. Doğru cevap her zaman ilk seçenektir; seçenekler çalışma anında karıştırılır.
+- **Arayüz metni:** Metni üç `.arb` dosyasının hepsine ekleyin.
+
+Testler, her içeriğin üç dilde de eksiksiz olduğunu ve şıkların tekrarlanmadığını otomatik olarak kontrol eder.

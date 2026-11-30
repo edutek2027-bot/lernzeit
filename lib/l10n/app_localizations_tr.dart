@@ -1,0 +1,296 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Turkish (`tr`).
+class AppLocalizationsTr extends AppLocalizations {
+  AppLocalizationsTr([String locale = 'tr']) : super(locale);
+
+  @override
+  String get appTitle => 'Lernzeit';
+
+  @override
+  String get welcomeTitle => 'Hoş geldin!';
+
+  @override
+  String get welcomeSubtitle => 'Öğrenmeye ve oynamaya hazır mısın?';
+
+  @override
+  String get whatIsYourName => 'Adın ne?';
+
+  @override
+  String get nameHint => 'Adını yaz';
+
+  @override
+  String get chooseAvatar => 'Bir arkadaş seç';
+
+  @override
+  String get language => 'Dil';
+
+  @override
+  String get startButton => 'Haydi başlayalım!';
+
+  @override
+  String helloName(String name) {
+    return 'Merhaba, $name!';
+  }
+
+  @override
+  String starCount(int count) {
+    return '$count yıldız';
+  }
+
+  @override
+  String get whatToLearn => 'Bugün ne öğrenmek istersin?';
+
+  @override
+  String get subjectMath => 'Matematik';
+
+  @override
+  String get subjectGerman => 'Almanca';
+
+  @override
+  String get subjectEnglish => 'İngilizce';
+
+  @override
+  String get subjectValues => 'Din ve Ahlak';
+
+  @override
+  String levelNumber(int number) {
+    return 'Seviye $number';
+  }
+
+  @override
+  String get lockedHint => 'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
+
+  @override
+  String get levelMath1 => '10\'a kadar sayma ve toplama';
+
+  @override
+  String get levelMath2 => '10\'a kadar çıkarma';
+
+  @override
+  String get levelMath3 => '20\'ye kadar toplama ve çıkarma';
+
+  @override
+  String get levelMath4 => '100\'e kadar toplama ve çıkarma';
+
+  @override
+  String get levelMath5 => 'Çarpım tablosu';
+
+  @override
+  String get levelMath6 => 'Bölme';
+
+  @override
+  String get levelVocab1 => 'Hayvanlar';
+
+  @override
+  String get levelVocab2 => 'Meyve ve yiyecekler';
+
+  @override
+  String get levelVocab3 => 'Renkler';
+
+  @override
+  String get levelVocab4 => 'Sayılar';
+
+  @override
+  String get levelVocab5 => 'Okul ve aile';
+
+  @override
+  String get levelValues1 => 'Dürüstlük';
+
+  @override
+  String get levelValues2 => 'Yardımlaşma ve paylaşma';
+
+  @override
+  String get levelValues3 => 'Saygı ve nezaket';
+
+  @override
+  String get levelValues4 => 'Şükür ve sabır';
+
+  @override
+  String get levelValues5 => 'Dinler ve bayramlar';
+
+  @override
+  String questionProgress(int current, int total) {
+    return 'Soru $current / $total';
+  }
+
+  @override
+  String get promptCalculate => 'Sonuç kaç?';
+
+  @override
+  String get promptWhatIsThis => 'Bunun adı ne?';
+
+  @override
+  String get promptWhichPicture => 'Hangi resim doğru?';
+
+  @override
+  String get promptWhatWouldYouDo => 'Doğru olan hangisi?';
+
+  @override
+  String get feedbackCorrect => 'Aferin sana!';
+
+  @override
+  String feedbackWrong(String answer) {
+    return 'Az kaldı! Doğru cevap: $answer';
+  }
+
+  @override
+  String get next => 'Devam';
+
+  @override
+  String get finish => 'Bitir';
+
+  @override
+  String get listen => 'Dinle';
+
+  @override
+  String get resultGreat => 'Muhteşem!';
+
+  @override
+  String get resultGood => 'Çok güzel!';
+
+  @override
+  String get resultTryAgain => 'Pratik yapmaya devam!';
+
+  @override
+  String resultScore(int correct, int total) {
+    return '$total sorudan $correct doğru';
+  }
+
+  @override
+  String get playAgain => 'Tekrar oyna';
+
+  @override
+  String get backToLevels => 'Seviyelere dön';
+
+  @override
+  String get quitQuizTitle => 'Çıkmak istiyor musun?';
+
+  @override
+  String get quitQuizText => 'Bu turdaki cevapların kaydedilmeyecek.';
+
+  @override
+  String get stay => 'Oynamaya devam';
+
+  @override
+  String get quit => 'Çık';
+
+  @override
+  String get parentArea => 'Ebeveyn alanı';
+
+  @override
+  String get parentGateTitle => 'Sadece yetişkinler için';
+
+  @override
+  String parentGateQuestion(int a, int b) {
+    return 'Lütfen çözün: $a × $b = ?';
+  }
+
+  @override
+  String get parentGateWrong => 'Bu doğru değil. Lütfen tekrar deneyin.';
+
+  @override
+  String get check => 'Kontrol et';
+
+  @override
+  String get createPin => '4 haneli bir ebeveyn PIN\'i belirleyin';
+
+  @override
+  String get confirmPin => 'PIN\'i tekrar girin';
+
+  @override
+  String get enterPin => 'Ebeveyn PIN\'ini girin';
+
+  @override
+  String get pinMismatch => 'PIN\'ler eşleşmiyor. Lütfen baştan başlayın.';
+
+  @override
+  String get wrongPin => 'Yanlış PIN.';
+
+  @override
+  String pinLocked(int seconds) {
+    return 'Çok fazla deneme. Lütfen $seconds saniye bekleyin.';
+  }
+
+  @override
+  String get dashboardTitle => 'Ebeveyn paneli';
+
+  @override
+  String get progressTitle => 'Öğrenme ilerlemesi';
+
+  @override
+  String starsOfMax(int stars, int max) {
+    return '$stars / $max yıldız';
+  }
+
+  @override
+  String get screenTime => 'Ekran süresi';
+
+  @override
+  String get dailyLimit => 'Günlük sınır';
+
+  @override
+  String minutesShort(int count) {
+    return '$count dk';
+  }
+
+  @override
+  String get unlimited => 'Sınırsız';
+
+  @override
+  String usedToday(int minutes) {
+    return 'Bugün kullanılan: $minutes dk';
+  }
+
+  @override
+  String get settings => 'Ayarlar';
+
+  @override
+  String get readAloud => 'Soruları sesli oku';
+
+  @override
+  String get changePin => 'PIN\'i değiştir';
+
+  @override
+  String get resetProgress => 'İlerlemeyi sıfırla';
+
+  @override
+  String get resetProgressConfirm => 'Tüm yıldızlar silinecek. Devam edilsin mi?';
+
+  @override
+  String get deleteAllData => 'Tüm verileri sil';
+
+  @override
+  String get deleteAllDataConfirm =>
+      'Profil, ilerleme ve ayarlar bu cihazdan silinecek. Devam edilsin mi?';
+
+  @override
+  String get cancel => 'Vazgeç';
+
+  @override
+  String get confirm => 'Evet, devam et';
+
+  @override
+  String get done => 'Tamam';
+
+  @override
+  String get privacyTitle => 'Gizlilik';
+
+  @override
+  String get privacyNote =>
+      'Lernzeit tamamen çevrimdışı çalışır. Reklam, uygulama içi satın alma, takip ve hesap yoktur. Tüm veriler yalnızca bu cihazda kalır.';
+
+  @override
+  String get breakTitle => 'Mola zamanı!';
+
+  @override
+  String get breakText => 'Bugün çok şey öğrendin. Yarın görüşürüz!';
+
+  @override
+  String get exitParentArea => 'Ebeveyn alanından çık';
+}

@@ -1,0 +1,652 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations_de.dart';
+import 'app_localizations_en.dart';
+import 'app_localizations_tr.dart';
+
+// ignore_for_file: type=lint
+
+/// Callers can lookup localized strings with an instance of AppLocalizations
+/// returned by `AppLocalizations.of(context)`.
+///
+/// Applications need to include `AppLocalizations.delegate()` in their app's
+/// `localizationDelegates` list, and the locales they support in the app's
+/// `supportedLocales` list. For example:
+///
+/// ```dart
+/// import 'l10n/app_localizations.dart';
+///
+/// return MaterialApp(
+///   localizationsDelegates: AppLocalizations.localizationsDelegates,
+///   supportedLocales: AppLocalizations.supportedLocales,
+///   home: MyApplicationHome(),
+/// );
+/// ```
+///
+/// ## Update pubspec.yaml
+///
+/// Please make sure to update your pubspec.yaml to include the following
+/// packages:
+///
+/// ```yaml
+/// dependencies:
+///   # Internationalization support.
+///   flutter_localizations:
+///     sdk: flutter
+///   intl: any # Use the pinned version from flutter_localizations
+///
+///   # Rest of dependencies
+/// ```
+///
+/// ## iOS Applications
+///
+/// iOS applications define key application metadata, including supported
+/// locales, in an Info.plist file that is built into the application bundle.
+/// To configure the locales supported by your app, you’ll need to edit this
+/// file.
+///
+/// First, open your project’s ios/Runner.xcworkspace Xcode workspace file.
+/// Then, in the Project Navigator, open the Info.plist file under the Runner
+/// project’s Runner folder.
+///
+/// Next, select the Information Property List item, select Add Item from the
+/// Editor menu, then select Localizations from the pop-up menu.
+///
+/// Select and expand the newly-created Localizations item then, for each
+/// locale your application supports, add a new item and select the locale
+/// you wish to add from the pop-up menu in the Value field. This list should
+/// be consistent with the languages listed in the AppLocalizations.supportedLocales
+/// property.
+abstract class AppLocalizations {
+  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+
+  final String localeName;
+
+  static AppLocalizations of(BuildContext context) {
+    return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
+  }
+
+  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
+
+  /// A list of this localizations delegate along with the default localizations
+  /// delegates.
+  ///
+  /// Returns a list of localizations delegates containing this delegate along with
+  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
+  /// and GlobalWidgetsLocalizations.delegate.
+  ///
+  /// Additional delegates can be added by appending to this list in
+  /// MaterialApp. This list does not have to be used at all if a custom list
+  /// of delegates is preferred or required.
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+      <LocalizationsDelegate<dynamic>>[
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
+
+  /// A list of this localizations delegate's supported locales.
+  static const List<Locale> supportedLocales = <Locale>[Locale('de'), Locale('en'), Locale('tr')];
+
+  /// No description provided for @appTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Lernzeit'**
+  String get appTitle;
+
+  /// No description provided for @welcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome!'**
+  String get welcomeTitle;
+
+  /// No description provided for @welcomeSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to learn and play?'**
+  String get welcomeSubtitle;
+
+  /// No description provided for @whatIsYourName.
+  ///
+  /// In en, this message translates to:
+  /// **'What is your name?'**
+  String get whatIsYourName;
+
+  /// No description provided for @nameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Type your name'**
+  String get nameHint;
+
+  /// No description provided for @chooseAvatar.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick your buddy'**
+  String get chooseAvatar;
+
+  /// No description provided for @language.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get language;
+
+  /// No description provided for @startButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s go!'**
+  String get startButton;
+
+  /// No description provided for @helloName.
+  ///
+  /// In en, this message translates to:
+  /// **'Hello, {name}!'**
+  String helloName(String name);
+
+  /// No description provided for @starCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} stars'**
+  String starCount(int count);
+
+  /// No description provided for @whatToLearn.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you want to learn today?'**
+  String get whatToLearn;
+
+  /// No description provided for @subjectMath.
+  ///
+  /// In en, this message translates to:
+  /// **'Math'**
+  String get subjectMath;
+
+  /// No description provided for @subjectGerman.
+  ///
+  /// In en, this message translates to:
+  /// **'German'**
+  String get subjectGerman;
+
+  /// No description provided for @subjectEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get subjectEnglish;
+
+  /// No description provided for @subjectValues.
+  ///
+  /// In en, this message translates to:
+  /// **'Religion & Values'**
+  String get subjectValues;
+
+  /// No description provided for @levelNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Level {number}'**
+  String levelNumber(int number);
+
+  /// No description provided for @lockedHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn at least 1 star in the level before to unlock this one.'**
+  String get lockedHint;
+
+  /// No description provided for @levelMath1.
+  ///
+  /// In en, this message translates to:
+  /// **'Counting & adding up to 10'**
+  String get levelMath1;
+
+  /// No description provided for @levelMath2.
+  ///
+  /// In en, this message translates to:
+  /// **'Taking away up to 10'**
+  String get levelMath2;
+
+  /// No description provided for @levelMath3.
+  ///
+  /// In en, this message translates to:
+  /// **'Plus & minus up to 20'**
+  String get levelMath3;
+
+  /// No description provided for @levelMath4.
+  ///
+  /// In en, this message translates to:
+  /// **'Plus & minus up to 100'**
+  String get levelMath4;
+
+  /// No description provided for @levelMath5.
+  ///
+  /// In en, this message translates to:
+  /// **'Times tables'**
+  String get levelMath5;
+
+  /// No description provided for @levelMath6.
+  ///
+  /// In en, this message translates to:
+  /// **'Dividing'**
+  String get levelMath6;
+
+  /// No description provided for @levelVocab1.
+  ///
+  /// In en, this message translates to:
+  /// **'Animals'**
+  String get levelVocab1;
+
+  /// No description provided for @levelVocab2.
+  ///
+  /// In en, this message translates to:
+  /// **'Fruit & food'**
+  String get levelVocab2;
+
+  /// No description provided for @levelVocab3.
+  ///
+  /// In en, this message translates to:
+  /// **'Colours'**
+  String get levelVocab3;
+
+  /// No description provided for @levelVocab4.
+  ///
+  /// In en, this message translates to:
+  /// **'Numbers'**
+  String get levelVocab4;
+
+  /// No description provided for @levelVocab5.
+  ///
+  /// In en, this message translates to:
+  /// **'School & family'**
+  String get levelVocab5;
+
+  /// No description provided for @levelValues1.
+  ///
+  /// In en, this message translates to:
+  /// **'Honesty'**
+  String get levelValues1;
+
+  /// No description provided for @levelValues2.
+  ///
+  /// In en, this message translates to:
+  /// **'Helping & sharing'**
+  String get levelValues2;
+
+  /// No description provided for @levelValues3.
+  ///
+  /// In en, this message translates to:
+  /// **'Respect & kindness'**
+  String get levelValues3;
+
+  /// No description provided for @levelValues4.
+  ///
+  /// In en, this message translates to:
+  /// **'Thankfulness & patience'**
+  String get levelValues4;
+
+  /// No description provided for @levelValues5.
+  ///
+  /// In en, this message translates to:
+  /// **'Religions & festivals'**
+  String get levelValues5;
+
+  /// No description provided for @questionProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Question {current} of {total}'**
+  String questionProgress(int current, int total);
+
+  /// No description provided for @promptCalculate.
+  ///
+  /// In en, this message translates to:
+  /// **'What is the answer?'**
+  String get promptCalculate;
+
+  /// No description provided for @promptWhatIsThis.
+  ///
+  /// In en, this message translates to:
+  /// **'What is this called?'**
+  String get promptWhatIsThis;
+
+  /// No description provided for @promptWhichPicture.
+  ///
+  /// In en, this message translates to:
+  /// **'Which picture matches?'**
+  String get promptWhichPicture;
+
+  /// No description provided for @promptWhatWouldYouDo.
+  ///
+  /// In en, this message translates to:
+  /// **'What is the right thing to do?'**
+  String get promptWhatWouldYouDo;
+
+  /// No description provided for @feedbackCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Great job!'**
+  String get feedbackCorrect;
+
+  /// No description provided for @feedbackWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Not quite. The answer is: {answer}'**
+  String feedbackWrong(String answer);
+
+  /// No description provided for @next.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get next;
+
+  /// No description provided for @finish.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish'**
+  String get finish;
+
+  /// No description provided for @listen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get listen;
+
+  /// No description provided for @resultGreat.
+  ///
+  /// In en, this message translates to:
+  /// **'Amazing!'**
+  String get resultGreat;
+
+  /// No description provided for @resultGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Well done!'**
+  String get resultGood;
+
+  /// No description provided for @resultTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep practising!'**
+  String get resultTryAgain;
+
+  /// No description provided for @resultScore.
+  ///
+  /// In en, this message translates to:
+  /// **'{correct} of {total} correct'**
+  String resultScore(int correct, int total);
+
+  /// No description provided for @playAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Play again'**
+  String get playAgain;
+
+  /// No description provided for @backToLevels.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to levels'**
+  String get backToLevels;
+
+  /// No description provided for @quitQuizTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop playing?'**
+  String get quitQuizTitle;
+
+  /// No description provided for @quitQuizText.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answers in this round will not be saved.'**
+  String get quitQuizText;
+
+  /// No description provided for @stay.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep playing'**
+  String get stay;
+
+  /// No description provided for @quit.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop'**
+  String get quit;
+
+  /// No description provided for @parentArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent area'**
+  String get parentArea;
+
+  /// No description provided for @parentGateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'For grown-ups only'**
+  String get parentGateTitle;
+
+  /// No description provided for @parentGateQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Please solve: {a} × {b} = ?'**
+  String parentGateQuestion(int a, int b);
+
+  /// No description provided for @parentGateWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'That is not right. Please try again.'**
+  String get parentGateWrong;
+
+  /// No description provided for @check.
+  ///
+  /// In en, this message translates to:
+  /// **'Check'**
+  String get check;
+
+  /// No description provided for @createPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a 4-digit parent PIN'**
+  String get createPin;
+
+  /// No description provided for @confirmPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the PIN again'**
+  String get confirmPin;
+
+  /// No description provided for @enterPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter parent PIN'**
+  String get enterPin;
+
+  /// No description provided for @pinMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The PINs do not match. Please start again.'**
+  String get pinMismatch;
+
+  /// No description provided for @wrongPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong PIN.'**
+  String get wrongPin;
+
+  /// No description provided for @pinLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many attempts. Please wait {seconds} seconds.'**
+  String pinLocked(int seconds);
+
+  /// No description provided for @dashboardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent dashboard'**
+  String get dashboardTitle;
+
+  /// No description provided for @progressTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning progress'**
+  String get progressTitle;
+
+  /// No description provided for @starsOfMax.
+  ///
+  /// In en, this message translates to:
+  /// **'{stars} / {max} stars'**
+  String starsOfMax(int stars, int max);
+
+  /// No description provided for @screenTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Screen time'**
+  String get screenTime;
+
+  /// No description provided for @dailyLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily limit'**
+  String get dailyLimit;
+
+  /// No description provided for @minutesShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} min'**
+  String minutesShort(int count);
+
+  /// No description provided for @unlimited.
+  ///
+  /// In en, this message translates to:
+  /// **'No limit'**
+  String get unlimited;
+
+  /// No description provided for @usedToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Used today: {minutes} min'**
+  String usedToday(int minutes);
+
+  /// No description provided for @settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settings;
+
+  /// No description provided for @readAloud.
+  ///
+  /// In en, this message translates to:
+  /// **'Read questions aloud'**
+  String get readAloud;
+
+  /// No description provided for @changePin.
+  ///
+  /// In en, this message translates to:
+  /// **'Change PIN'**
+  String get changePin;
+
+  /// No description provided for @resetProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset learning progress'**
+  String get resetProgress;
+
+  /// No description provided for @resetProgressConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'All stars will be deleted. Continue?'**
+  String get resetProgressConfirm;
+
+  /// No description provided for @deleteAllData.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete all data'**
+  String get deleteAllData;
+
+  /// No description provided for @deleteAllDataConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'The profile, progress and settings will be deleted from this device. Continue?'**
+  String get deleteAllDataConfirm;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @confirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes, continue'**
+  String get confirm;
+
+  /// No description provided for @done.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get done;
+
+  /// No description provided for @privacyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy'**
+  String get privacyTitle;
+
+  /// No description provided for @privacyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Lernzeit works completely offline. It has no ads, no in-app purchases, no tracking and no accounts. All data stays only on this device.'**
+  String get privacyNote;
+
+  /// No description provided for @breakTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Time for a break!'**
+  String get breakTitle;
+
+  /// No description provided for @breakText.
+  ///
+  /// In en, this message translates to:
+  /// **'You learned a lot today. See you tomorrow!'**
+  String get breakText;
+
+  /// No description provided for @exitParentArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave parent area'**
+  String get exitParentArea;
+}
+
+class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
+  const _AppLocalizationsDelegate();
+
+  @override
+  Future<AppLocalizations> load(Locale locale) {
+    return SynchronousFuture<AppLocalizations>(lookupAppLocalizations(locale));
+  }
+
+  @override
+  bool isSupported(Locale locale) => <String>['de', 'en', 'tr'].contains(locale.languageCode);
+
+  @override
+  bool shouldReload(_AppLocalizationsDelegate old) => false;
+}
+
+AppLocalizations lookupAppLocalizations(Locale locale) {
+  // Lookup logic when only language code is specified.
+  switch (locale.languageCode) {
+    case 'de':
+      return AppLocalizationsDe();
+    case 'en':
+      return AppLocalizationsEn();
+    case 'tr':
+      return AppLocalizationsTr();
+  }
+
+  throw FlutterError(
+    'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+    'an issue with the localizations generation tool. Please file an issue '
+    'on GitHub with a reproducible sample app and the gen-l10n configuration '
+    'that was used.',
+  );
+}

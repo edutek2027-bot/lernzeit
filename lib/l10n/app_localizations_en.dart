@@ -1,0 +1,296 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appTitle => 'Lernzeit';
+
+  @override
+  String get welcomeTitle => 'Welcome!';
+
+  @override
+  String get welcomeSubtitle => 'Ready to learn and play?';
+
+  @override
+  String get whatIsYourName => 'What is your name?';
+
+  @override
+  String get nameHint => 'Type your name';
+
+  @override
+  String get chooseAvatar => 'Pick your buddy';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get startButton => 'Let\'s go!';
+
+  @override
+  String helloName(String name) {
+    return 'Hello, $name!';
+  }
+
+  @override
+  String starCount(int count) {
+    return '$count stars';
+  }
+
+  @override
+  String get whatToLearn => 'What do you want to learn today?';
+
+  @override
+  String get subjectMath => 'Math';
+
+  @override
+  String get subjectGerman => 'German';
+
+  @override
+  String get subjectEnglish => 'English';
+
+  @override
+  String get subjectValues => 'Religion & Values';
+
+  @override
+  String levelNumber(int number) {
+    return 'Level $number';
+  }
+
+  @override
+  String get lockedHint => 'Earn at least 1 star in the level before to unlock this one.';
+
+  @override
+  String get levelMath1 => 'Counting & adding up to 10';
+
+  @override
+  String get levelMath2 => 'Taking away up to 10';
+
+  @override
+  String get levelMath3 => 'Plus & minus up to 20';
+
+  @override
+  String get levelMath4 => 'Plus & minus up to 100';
+
+  @override
+  String get levelMath5 => 'Times tables';
+
+  @override
+  String get levelMath6 => 'Dividing';
+
+  @override
+  String get levelVocab1 => 'Animals';
+
+  @override
+  String get levelVocab2 => 'Fruit & food';
+
+  @override
+  String get levelVocab3 => 'Colours';
+
+  @override
+  String get levelVocab4 => 'Numbers';
+
+  @override
+  String get levelVocab5 => 'School & family';
+
+  @override
+  String get levelValues1 => 'Honesty';
+
+  @override
+  String get levelValues2 => 'Helping & sharing';
+
+  @override
+  String get levelValues3 => 'Respect & kindness';
+
+  @override
+  String get levelValues4 => 'Thankfulness & patience';
+
+  @override
+  String get levelValues5 => 'Religions & festivals';
+
+  @override
+  String questionProgress(int current, int total) {
+    return 'Question $current of $total';
+  }
+
+  @override
+  String get promptCalculate => 'What is the answer?';
+
+  @override
+  String get promptWhatIsThis => 'What is this called?';
+
+  @override
+  String get promptWhichPicture => 'Which picture matches?';
+
+  @override
+  String get promptWhatWouldYouDo => 'What is the right thing to do?';
+
+  @override
+  String get feedbackCorrect => 'Great job!';
+
+  @override
+  String feedbackWrong(String answer) {
+    return 'Not quite. The answer is: $answer';
+  }
+
+  @override
+  String get next => 'Next';
+
+  @override
+  String get finish => 'Finish';
+
+  @override
+  String get listen => 'Listen';
+
+  @override
+  String get resultGreat => 'Amazing!';
+
+  @override
+  String get resultGood => 'Well done!';
+
+  @override
+  String get resultTryAgain => 'Keep practising!';
+
+  @override
+  String resultScore(int correct, int total) {
+    return '$correct of $total correct';
+  }
+
+  @override
+  String get playAgain => 'Play again';
+
+  @override
+  String get backToLevels => 'Back to levels';
+
+  @override
+  String get quitQuizTitle => 'Stop playing?';
+
+  @override
+  String get quitQuizText => 'Your answers in this round will not be saved.';
+
+  @override
+  String get stay => 'Keep playing';
+
+  @override
+  String get quit => 'Stop';
+
+  @override
+  String get parentArea => 'Parent area';
+
+  @override
+  String get parentGateTitle => 'For grown-ups only';
+
+  @override
+  String parentGateQuestion(int a, int b) {
+    return 'Please solve: $a × $b = ?';
+  }
+
+  @override
+  String get parentGateWrong => 'That is not right. Please try again.';
+
+  @override
+  String get check => 'Check';
+
+  @override
+  String get createPin => 'Create a 4-digit parent PIN';
+
+  @override
+  String get confirmPin => 'Enter the PIN again';
+
+  @override
+  String get enterPin => 'Enter parent PIN';
+
+  @override
+  String get pinMismatch => 'The PINs do not match. Please start again.';
+
+  @override
+  String get wrongPin => 'Wrong PIN.';
+
+  @override
+  String pinLocked(int seconds) {
+    return 'Too many attempts. Please wait $seconds seconds.';
+  }
+
+  @override
+  String get dashboardTitle => 'Parent dashboard';
+
+  @override
+  String get progressTitle => 'Learning progress';
+
+  @override
+  String starsOfMax(int stars, int max) {
+    return '$stars / $max stars';
+  }
+
+  @override
+  String get screenTime => 'Screen time';
+
+  @override
+  String get dailyLimit => 'Daily limit';
+
+  @override
+  String minutesShort(int count) {
+    return '$count min';
+  }
+
+  @override
+  String get unlimited => 'No limit';
+
+  @override
+  String usedToday(int minutes) {
+    return 'Used today: $minutes min';
+  }
+
+  @override
+  String get settings => 'Settings';
+
+  @override
+  String get readAloud => 'Read questions aloud';
+
+  @override
+  String get changePin => 'Change PIN';
+
+  @override
+  String get resetProgress => 'Reset learning progress';
+
+  @override
+  String get resetProgressConfirm => 'All stars will be deleted. Continue?';
+
+  @override
+  String get deleteAllData => 'Delete all data';
+
+  @override
+  String get deleteAllDataConfirm =>
+      'The profile, progress and settings will be deleted from this device. Continue?';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get confirm => 'Yes, continue';
+
+  @override
+  String get done => 'Done';
+
+  @override
+  String get privacyTitle => 'Privacy';
+
+  @override
+  String get privacyNote =>
+      'Lernzeit works completely offline. It has no ads, no in-app purchases, no tracking and no accounts. All data stays only on this device.';
+
+  @override
+  String get breakTitle => 'Time for a break!';
+
+  @override
+  String get breakText => 'You learned a lot today. See you tomorrow!';
+
+  @override
+  String get exitParentArea => 'Leave parent area';
+}

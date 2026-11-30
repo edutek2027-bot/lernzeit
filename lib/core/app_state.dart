@@ -1,0 +1,244 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../models/profile.dart';
+import '../models/subject.dart';
+import '../services/pin_service.dart';
+
+/// Central, persisted app state. Everything is stored locally on the device
+/// with [SharedPreferences]; nothing leaves the device.
+class AppState extends ChangeNotifier {
+  AppState._(this._prefs, this._clock);
+
+  static const supportedLanguages = ['tr', 'de', 'en'];
+  static const dailyLimitOptions = [0, 15, 30, 45, 60, 90];
+  static const maxPinAttempts = 5;
+  static const pinLockDuration = Duration(seconds: 30);
+
+  static const _kProfile = 'profile';
+  static const _kLanguage = 'language';
+  static const _kSound = 'sound';
+  static const _kDailyLimit = 'daily_limit_minutes';
+  static const _kUsageDate = 'usage_date';
+  static const _kUsageSeconds = 'usage_seconds';
+  static const _kStars = 'stars';
+  static const _kPinSalt = 'pin_salt';
+  static const _kPinHash = 'pin_hash';
+
+  final SharedPreferences _prefs;
+  final DateTime Function() _clock;
+
+  Profile? _profile;
+  String? _language;
+  bool _soundEnabled = true;
+  int _dailyLimitMinutes = 0;
+  String _usageDate = '';
+  int _usageSeconds = 0;
+  final Map<String, int> _stars = {};
+  bool _parentSessionActive = false;
+  int _failedPinAttempts = 0;
+  DateTime? _pinLockedUntil;
+
+  static Future<AppState> load(SharedPreferences prefs, {DateTime Function()? clock}) async {
+    final state = AppState._(prefs, clock ?? DateTime.now);
+    state._read();
+    return state;
+  }
+
+  void _read() {
+    try {
+      final raw = _prefs.getString(_kProfile);
+      _profile = raw == null ? null : Profile.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+    } catch (_) {
+      _profile = null;
+    }
+    final lang = _prefs.getString(_kLanguage);
+    _language = supportedLanguages.contains(lang) ? lang : null;
+    _soundEnabled = _prefs.getBool(_kSound) ?? true;
+    final limit = _prefs.getInt(_kDailyLimit) ?? 0;
+    _dailyLimitMinutes = dailyLimitOptions.contains(limit) ? limit : 0;
+    _usageDate = _prefs.getString(_kUsageDate) ?? '';
+    _usageSeconds = _prefs.getInt(_kUsageSeconds) ?? 0;
+    _stars.clear();
+    try {
+      final raw = _prefs.getString(_kStars);
+      if (raw != null) {
+        (jsonDecode(raw) as Map<String, dynamic>).forEach((k, v) {
+          if (v is int) _stars[k] = v.clamp(0, 3);
+        });
+      }
+    } catch (_) {}
+    _rollUsageDay();
+  }
+
+  // ---------------------------------------------------------------- profile
+
+  Profile? get profile => _profile;
+  bool get hasProfile => _profile != null;
+
+  Future<void> saveProfile(Profile profile) async {
+    _profile = profile;
+    await _prefs.setString(_kProfile, jsonEncode(profile.toJson()));
+    notifyListeners();
+  }
+
+  // --------------------------------------------------------------- settings
+
+  /// The chosen UI language code, or null to follow the device language.
+  String? get language => _language;
+
+  Future<void> setLanguage(String code) async {
+    if (!supportedLanguages.contains(code)) return;
+    _language = code;
+    await _prefs.setString(_kLanguage, code);
+    notifyListeners();
+  }
+
+  bool get soundEnabled => _soundEnabled;
+
+  Future<void> setSoundEnabled(bool value) async {
+    _soundEnabled = value;
+    await _prefs.setBool(_kSound, value);
+    notifyListeners();
+  }
+
+  // ------------------------------------------------------------ screen time
+
+  int get dailyLimitMinutes => _dailyLimitMinutes;
+
+  Future<void> setDailyLimit(int minutes) async {
+    if (!dailyLimitOptions.contains(minutes)) return;
+    _dailyLimitMinutes = minutes;
+    await _prefs.setInt(_kDailyLimit, minutes);
+    notifyListeners();
+  }
+
+  int get usedMinutesToday {
+    _rollUsageDay();
+    return _usageSeconds ~/ 60;
+  }
+
+  bool get isTimeUp {
+    _rollUsageDay();
+    return _dailyLimitMinutes > 0 && _usageSeconds >= _dailyLimitMinutes * 60;
+  }
+
+  /// Whether the break screen should cover the app right now.
+  bool get showBreak => hasProfile && isTimeUp && !_parentSessionActive;
+
+  String _today() {
+    final d = _clock();
+    String two(int n) => n.toString().padLeft(2, '0');
+    return '${d.year}-${two(d.month)}-${two(d.day)}';
+  }
+
+  void _rollUsageDay() {
+    final today = _today();
+    if (_usageDate != today) {
+      _usageDate = today;
+      _usageSeconds = 0;
+    }
+  }
+
+  Future<void> addUsage(int seconds) async {
+    if (seconds <= 0 || _parentSessionActive) return;
+    final wasTimeUp = isTimeUp;
+    _usageSeconds += seconds;
+    await _prefs.setString(_kUsageDate, _usageDate);
+    await _prefs.setInt(_kUsageSeconds, _usageSeconds);
+    if (wasTimeUp != isTimeUp) notifyListeners();
+  }
+
+  // --------------------------------------------------------------- progress
+
+  static String _key(Subject s, int level) => '${s.name}:$level';
+
+  int starsFor(Subject subject, int level) => _stars[_key(subject, level)] ?? 0;
+
+  int subjectStars(Subject subject) =>
+      [for (var l = 1; l <= subject.levelCount; l++) starsFor(subject, l)].fold(0, (a, b) => a + b);
+
+  int get totalStars => Subject.values.fold(0, (sum, s) => sum + subjectStars(s));
+
+  bool isUnlocked(Subject subject, int level) => level == 1 || starsFor(subject, level - 1) > 0;
+
+  /// Saves the result, keeping the best star count per level.
+  Future<void> recordResult(Subject subject, int level, int stars) async {
+    final key = _key(subject, level);
+    if (stars <= (_stars[key] ?? 0)) return;
+    _stars[key] = stars.clamp(0, 3);
+    await _prefs.setString(_kStars, jsonEncode(_stars));
+    notifyListeners();
+  }
+
+  Future<void> resetProgress() async {
+    _stars.clear();
+    await _prefs.remove(_kStars);
+    notifyListeners();
+  }
+
+  /// Removes every piece of data Lernzeit has stored on the device.
+  Future<void> deleteAllData() async {
+    await _prefs.clear();
+    _profile = null;
+    _language = null;
+    _soundEnabled = true;
+    _dailyLimitMinutes = 0;
+    _usageSeconds = 0;
+    _stars.clear();
+    _parentSessionActive = false;
+    _failedPinAttempts = 0;
+    _pinLockedUntil = null;
+    notifyListeners();
+  }
+
+  // ------------------------------------------------------------ parent area
+
+  bool get hasPin => _prefs.getString(_kPinHash) != null && _prefs.getString(_kPinSalt) != null;
+
+  bool get parentSessionActive => _parentSessionActive;
+
+  set parentSessionActive(bool value) {
+    if (_parentSessionActive == value) return;
+    _parentSessionActive = value;
+    notifyListeners();
+  }
+
+  Future<void> setPin(String pin) async {
+    if (!PinService.isValidPin(pin)) throw ArgumentError('PIN must be 4 digits');
+    final salt = PinService.newSalt();
+    await _prefs.setString(_kPinSalt, salt);
+    await _prefs.setString(_kPinHash, PinService.hash(pin, salt));
+    _failedPinAttempts = 0;
+    _pinLockedUntil = null;
+  }
+
+  /// Remaining lock time after too many wrong PIN entries, or null.
+  Duration? get pinLockRemaining {
+    final until = _pinLockedUntil;
+    if (until == null) return null;
+    final remaining = until.difference(_clock());
+    if (remaining <= Duration.zero) {
+      _pinLockedUntil = null;
+      return null;
+    }
+    return remaining;
+  }
+
+  bool verifyPin(String pin) {
+    if (pinLockRemaining != null) return false;
+    final salt = _prefs.getString(_kPinSalt);
+    final hash = _prefs.getString(_kPinHash);
+    if (salt == null || hash == null) return false;
+    final ok = PinService.verify(pin, salt: salt, hash: hash);
+    if (ok) {
+      _failedPinAttempts = 0;
+    } else if (++_failedPinAttempts >= maxPinAttempts) {
+      _failedPinAttempts = 0;
+      _pinLockedUntil = _clock().add(pinLockDuration);
+    }
+    return ok;
+  }
+}
