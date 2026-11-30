@@ -1,0 +1,145 @@
+{
+  "id": "school",
+  "version": 1,
+  "category": "school",
+  "levels": [
+    "primary"
+  ],
+  "title": {
+    "tr": "Okul eşyaları",
+    "de": "In der Schule",
+    "en": "School things"
+  },
+  "icon": {
+    "emoji": "🎒",
+    "color": "#4F8EF7"
+  },
+  "words": [
+    {
+      "id": "school-book",
+      "emoji": "📚",
+      "text": {
+        "de": "das Buch",
+        "tr": "kitap",
+        "en": "book"
+      }
+    },
+    {
+      "id": "school-pencil",
+      "emoji": "✏️",
+      "text": {
+        "de": "der Bleistift",
+        "tr": "kurşun kalem",
+        "en": "pencil"
+      }
+    },
+    {
+      "id": "school-school-bag",
+      "emoji": "🎒",
+      "text": {
+        "de": "der Schulranzen",
+        "tr": "okul çantası",
+        "en": "school bag"
+      }
+    },
+    {
+      "id": "school-scissors",
+      "emoji": "✂️",
+      "text": {
+        "de": "die Schere",
+        "tr": "makas",
+        "en": "scissors"
+      }
+    },
+    {
+      "id": "school-ruler",
+      "emoji": "📏",
+      "text": {
+        "de": "das Lineal",
+        "tr": "cetvel",
+        "en": "ruler"
+      }
+    },
+    {
+      "id": "school-crayon",
+      "emoji": "🖍️",
+      "text": {
+        "de": "der Buntstift",
+        "tr": "boya kalemi",
+        "en": "crayon"
+      }
+    },
+    {
+      "id": "school-notebook",
+      "emoji": "📓",
+      "text": {
+        "de": "das Heft",
+        "tr": "defter",
+        "en": "notebook"
+      }
+    },
+    {
+      "id": "school-teacher",
+      "emoji": "🧑‍🏫",
+      "text": {
+        "de": "die Lehrerin",
+        "tr": "öğretmen",
+        "en": "teacher"
+      }
+    },
+    {
+      "id": "school-school",
+      "emoji": "🏫",
+      "text": {
+        "de": "die Schule",
+        "tr": "okul",
+        "en": "school"
+      }
+    },
+    {
+      "id": "school-computer",
+      "emoji": "💻",
+      "text": {
+        "de": "der Computer",
+        "tr": "bilgisayar",
+        "en": "computer"
+      }
+    },
+    {
+      "id": "school-paintbrush",
+      "emoji": "🖌️",
+      "text": {
+        "de": "der Pinsel",
+        "tr": "fırça",
+        "en": "paintbrush"
+      }
+    },
+    {
+      "id": "school-globe",
+      "emoji": "🌍",
+      "text": {
+        "de": "der Globus",
+        "tr": "dünya küresi",
+        "en": "globe"
+      }
+    },
+    {
+      "id": "school-pen",
+      "emoji": "🖊️",
+      "text": {
+        "de": "der Kuli",
+        "tr": "tükenmez kalem",
+        "en": "pen"
+      }
+    },
+    {
+      "id": "school-paper",
+      "emoji": "📄",
+      "text": {
+        "de": "das Papier",
+        "tr": "kâğıt",
+        "en": "paper"
+      }
+    }
+  ]
+}

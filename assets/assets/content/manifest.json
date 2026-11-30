@@ -64,6 +64,27 @@
       "url": "stories/en-the-snail-who-wanted-to-race.json"
     }
   ],
-  "wordPacks": [],
+  "wordPacks": [
+    {
+      "id": "animals",
+      "version": 1,
+      "url": "word_packs/animals.json"
+    },
+    {
+      "id": "school",
+      "version": 1,
+      "url": "word_packs/school.json"
+    },
+    {
+      "id": "verbs",
+      "version": 1,
+      "url": "word_packs/verbs.json"
+    },
+    {
+      "id": "daily-life",
+      "version": 1,
+      "url": "word_packs/daily-life.json"
+    }
+  ],
   "removed": []
 }

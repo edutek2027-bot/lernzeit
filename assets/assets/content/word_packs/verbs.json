@@ -1,0 +1,154 @@
+{
+  "id": "verbs",
+  "version": 1,
+  "category": "verbs",
+  "levels": [
+    "primary"
+  ],
+  "title": {
+    "tr": "Fiiller",
+    "de": "Tunwörter",
+    "en": "Action words"
+  },
+  "icon": {
+    "emoji": "🏃",
+    "color": "#2EC4B6"
+  },
+  "words": [
+    {
+      "id": "verbs-to-run",
+      "emoji": "🏃",
+      "text": {
+        "de": "laufen",
+        "tr": "koşmak",
+        "en": "to run"
+      }
+    },
+    {
+      "id": "verbs-to-swim",
+      "emoji": "🏊",
+      "text": {
+        "de": "schwimmen",
+        "tr": "yüzmek",
+        "en": "to swim"
+      }
+    },
+    {
+      "id": "verbs-to-eat",
+      "emoji": "🍽️",
+      "text": {
+        "de": "essen",
+        "tr": "yemek yemek",
+        "en": "to eat"
+      }
+    },
+    {
+      "id": "verbs-to-drink",
+      "emoji": "🥤",
+      "text": {
+        "de": "trinken",
+        "tr": "içmek",
+        "en": "to drink"
+      }
+    },
+    {
+      "id": "verbs-to-sleep",
+      "emoji": "😴",
+      "text": {
+        "de": "schlafen",
+        "tr": "uyumak",
+        "en": "to sleep"
+      }
+    },
+    {
+      "id": "verbs-to-read",
+      "emoji": "📖",
+      "text": {
+        "de": "lesen",
+        "tr": "okumak",
+        "en": "to read"
+      }
+    },
+    {
+      "id": "verbs-to-write",
+      "emoji": "✍️",
+      "text": {
+        "de": "schreiben",
+        "tr": "yazmak",
+        "en": "to write"
+      }
+    },
+    {
+      "id": "verbs-to-sing",
+      "emoji": "🎤",
+      "text": {
+        "de": "singen",
+        "tr": "şarkı söylemek",
+        "en": "to sing"
+      }
+    },
+    {
+      "id": "verbs-to-dance",
+      "emoji": "💃",
+      "text": {
+        "de": "tanzen",
+        "tr": "dans etmek",
+        "en": "to dance"
+      }
+    },
+    {
+      "id": "verbs-to-laugh",
+      "emoji": "😂",
+      "text": {
+        "de": "lachen",
+        "tr": "gülmek",
+        "en": "to laugh"
+      }
+    },
+    {
+      "id": "verbs-to-cry",
+      "emoji": "😢",
+      "text": {
+        "de": "weinen",
+        "tr": "ağlamak",
+        "en": "to cry"
+      }
+    },
+    {
+      "id": "verbs-to-paint",
+      "emoji": "🎨",
+      "text": {
+        "de": "malen",
+        "tr": "resim yapmak",
+        "en": "to paint"
+      }
+    },
+    {
+      "id": "verbs-to-cook",
+      "emoji": "🍳",
+      "text": {
+        "de": "kochen",
+        "tr": "yemek pişirmek",
+        "en": "to cook"
+      }
+    },
+    {
+      "id": "verbs-to-climb",
+      "emoji": "🧗",
+      "text": {
+        "de": "klettern",
+        "tr": "tırmanmak",
+        "en": "to climb"
+      }
+    },
+    {
+      "id": "verbs-to-ride-a-bike",
+      "emoji": "🚴",
+      "text": {
+        "de": "Fahrrad fahren",
+        "tr": "bisiklet sürmek",
+        "en": "to ride a bike"
+      }
+    }
+  ]
+}

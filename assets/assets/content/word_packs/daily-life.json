@@ -1,0 +1,163 @@
+{
+  "id": "daily-life",
+  "version": 1,
+  "category": "daily_life",
+  "levels": [
+    "primary"
+  ],
+  "title": {
+    "tr": "Günlük hayat",
+    "de": "Alltag",
+    "en": "Everyday life"
+  },
+  "icon": {
+    "emoji": "🏠",
+    "color": "#B57EDC"
+  },
+  "words": [
+    {
+      "id": "daily-life-house",
+      "emoji": "🏠",
+      "text": {
+        "de": "das Haus",
+        "tr": "ev",
+        "en": "house"
+      }
+    },
+    {
+      "id": "daily-life-bed",
+      "emoji": "🛏️",
+      "text": {
+        "de": "das Bett",
+        "tr": "yatak",
+        "en": "bed"
+      }
+    },
+    {
+      "id": "daily-life-door",
+      "emoji": "🚪",
+      "text": {
+        "de": "die Tür",
+        "tr": "kapı",
+        "en": "door"
+      }
+    },
+    {
+      "id": "daily-life-toothbrush",
+      "emoji": "🪥",
+      "text": {
+        "de": "die Zahnbürste",
+        "tr": "diş fırçası",
+        "en": "toothbrush"
+      }
+    },
+    {
+      "id": "daily-life-alarm-clock",
+      "emoji": "⏰",
+      "text": {
+        "de": "der Wecker",
+        "tr": "çalar saat",
+        "en": "alarm clock"
+      }
+    },
+    {
+      "id": "daily-life-shoe",
+      "emoji": "👟",
+      "text": {
+        "de": "der Schuh",
+        "tr": "ayakkabı",
+        "en": "shoe"
+      }
+    },
+    {
+      "id": "daily-life-jacket",
+      "emoji": "🧥",
+      "text": {
+        "de": "die Jacke",
+        "tr": "ceket",
+        "en": "jacket"
+      }
+    },
+    {
+      "id": "daily-life-car",
+      "emoji": "🚗",
+      "text": {
+        "de": "das Auto",
+        "tr": "araba",
+        "en": "car"
+      }
+    },
+    {
+      "id": "daily-life-bus",
+      "emoji": "🚌",
+      "text": {
+        "de": "der Bus",
+        "tr": "otobüs",
+        "en": "bus"
+      }
+    },
+    {
+      "id": "daily-life-sun",
+      "emoji": "☀️",
+      "text": {
+        "de": "die Sonne",
+        "tr": "güneş",
+        "en": "sun"
+      }
+    },
+    {
+      "id": "daily-life-rain",
+      "emoji": "🌧️",
+      "text": {
+        "de": "der Regen",
+        "tr": "yağmur",
+        "en": "rain"
+      }
+    },
+    {
+      "id": "daily-life-key",
+      "emoji": "🔑",
+      "text": {
+        "de": "der Schlüssel",
+        "tr": "anahtar",
+        "en": "key"
+      }
+    },
+    {
+      "id": "daily-life-cup",
+      "emoji": "☕",
+      "text": {
+        "de": "die Tasse",
+        "tr": "fincan",
+        "en": "cup"
+      }
+    },
+    {
+      "id": "daily-life-mobile-phone",
+      "emoji": "📱",
+      "text": {
+        "de": "das Handy",
+        "tr": "cep telefonu",
+        "en": "mobile phone"
+      }
+    },
+    {
+      "id": "daily-life-shower",
+      "emoji": "🚿",
+      "text": {
+        "de": "die Dusche",
+        "tr": "duş",
+        "en": "shower"
+      }
+    },
+    {
+      "id": "daily-life-soap",
+      "emoji": "🧼",
+      "text": {
+        "de": "die Seife",
+        "tr": "sabun",
+        "en": "soap"
+      }
+    }
+  ]
+}
