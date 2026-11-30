@@ -64,7 +64,8 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get lockedHint => 'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
+  String get lockedHint =>
+      'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
 
   @override
   String get levelMath1 => '10\'a kadar sayma ve toplama';
@@ -260,7 +261,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get resetProgress => 'İlerlemeyi sıfırla';
 
   @override
-  String get resetProgressConfirm => 'Tüm yıldızlar silinecek. Devam edilsin mi?';
+  String get resetProgressConfirm =>
+      'Tüm yıldızlar silinecek. Devam edilsin mi?';
 
   @override
   String get deleteAllData => 'Tüm verileri sil';

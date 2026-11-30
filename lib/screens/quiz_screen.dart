@@ -212,7 +212,23 @@ class _Visual extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final long = text.length > 40;
+    Widget line(String value) {
+      // Counting pictures must never wrap, otherwise "2 + 7" apples look like
+      // "2 + 2" plus a second row. Shrink them to fit on one line instead.
+      if (value.contains('🍎')) {
+        return FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(value, maxLines: 1, style: const TextStyle(fontSize: 40, height: 1.3)),
+        );
+      }
+      final long = value.length > 40;
+      return Text(
+        value,
+        textAlign: TextAlign.center,
+        style: TextStyle(fontSize: long ? 22 : 44, fontWeight: FontWeight.w700, height: 1.3),
+      );
+    }
+
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
       decoration: BoxDecoration(
@@ -220,10 +236,9 @@ class _Visual extends StatelessWidget {
         borderRadius: BorderRadius.circular(28),
         border: Border.all(color: color.withValues(alpha: 0.5), width: 3),
       ),
-      child: Text(
-        text,
-        textAlign: TextAlign.center,
-        style: TextStyle(fontSize: long ? 22 : 44, fontWeight: FontWeight.w700, height: 1.3),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [for (final l in text.split('\n')) line(l)],
       ),
     );
   }

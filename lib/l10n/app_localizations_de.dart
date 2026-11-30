@@ -173,7 +173,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get quitQuizTitle => 'Aufhören?';
 
   @override
-  String get quitQuizText => 'Die Antworten dieser Runde werden nicht gespeichert.';
+  String get quitQuizText =>
+      'Die Antworten dieser Runde werden nicht gespeichert.';
 
   @override
   String get stay => 'Weiterspielen';
@@ -208,7 +209,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get enterPin => 'Eltern-PIN eingeben';
 
   @override
-  String get pinMismatch => 'Die PINs stimmen nicht überein. Bitte neu beginnen.';
+  String get pinMismatch =>
+      'Die PINs stimmen nicht überein. Bitte neu beginnen.';
 
   @override
   String get wrongPin => 'Falsche PIN.';

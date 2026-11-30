@@ -64,7 +64,8 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get lockedHint => 'Earn at least 1 star in the level before to unlock this one.';
+  String get lockedHint =>
+      'Earn at least 1 star in the level before to unlock this one.';
 
   @override
   String get levelMath1 => 'Counting & adding up to 10';
