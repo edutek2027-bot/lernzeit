@@ -64,7 +64,8 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get lockedHint => 'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
+  String get lockedHint =>
+      'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
 
   @override
   String get levelMath1 => '10\'a kadar sayma ve toplama';
@@ -260,7 +261,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get resetProgress => 'İlerlemeyi sıfırla';
 
   @override
-  String get resetProgressConfirm => 'Tüm yıldızlar silinecek. Devam edilsin mi?';
+  String get resetProgressConfirm =>
+      'Tüm yıldızlar silinecek. Devam edilsin mi?';
 
   @override
   String get deleteAllData => 'Tüm verileri sil';
@@ -398,7 +400,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get storyDownloading => 'İndiriliyor…';
 
   @override
-  String get storyDownloadFailed => 'İndirme başarısız. Lütfen internet bağlantısını kontrol edin.';
+  String get storyDownloadFailed =>
+      'İndirme başarısız. Lütfen internet bağlantısını kontrol edin.';
 
   @override
   String get storyRemoveDownload => 'İndirmeyi sil';
@@ -440,7 +443,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get storyListenAgain => 'Tekrar dinle';
 
   @override
-  String get storyVoiceFallback => 'Ses kaydı yüklenemedi, hikâyeyi cihazın sesi okuyor.';
+  String get storyVoiceFallback =>
+      'Ses kaydı yüklenemedi, hikâyeyi cihazın sesi okuyor.';
 
   @override
   String get soundTitle => 'Sesler';
@@ -546,10 +550,12 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get contentOffline => 'İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.';
+  String get contentOffline =>
+      'İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.';
 
   @override
-  String get contentFailed => 'Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.';
+  String get contentFailed =>
+      'Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.';
 
   @override
   String get contentNeedsAppUpdate =>
