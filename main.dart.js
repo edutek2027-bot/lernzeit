@@ -28999,7 +28999,7 @@ $iN2:1}
 A.ay9.prototype={
 $1(a){var s=A.cQ().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/4d35714800b9266b6693a58e1225ecd7e9e45ed7/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:46}
 A.IH.prototype={
 l(){if(this.b)return
