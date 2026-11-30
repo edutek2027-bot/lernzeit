@@ -44,81 +44,109 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
+    final primary = Theme.of(context).colorScheme.primary;
     return Scaffold(
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 520),
-            child: ListView(
-              padding: const EdgeInsets.all(24),
+            child: Column(
               children: [
-                const Text('📚✨', textAlign: TextAlign.center, style: TextStyle(fontSize: 64)),
-                Text(
-                  l.welcomeTitle,
-                  textAlign: TextAlign.center,
-                  style: text.displaySmall?.copyWith(fontWeight: FontWeight.w800),
-                ),
-                const SizedBox(height: 4),
-                Text(l.welcomeSubtitle, textAlign: TextAlign.center, style: text.titleMedium),
-                const SizedBox(height: 28),
-                Text(l.whatIsYourName, style: text.titleLarge),
-                const SizedBox(height: 8),
-                TextField(
-                  key: const Key('nameField'),
-                  controller: _name,
-                  maxLength: Profile.maxNameLength,
-                  textCapitalization: TextCapitalization.words,
-                  autocorrect: false,
-                  enableSuggestions: false,
-                  style: const TextStyle(fontSize: 22),
-                  decoration: InputDecoration(hintText: l.nameHint, counterText: ''),
-                  onSubmitted: (_) => _start(),
-                ),
-                const SizedBox(height: 20),
-                Text(l.chooseAvatar, style: text.titleLarge),
-                const SizedBox(height: 8),
-                Wrap(
-                  spacing: 10,
-                  runSpacing: 10,
-                  alignment: WrapAlignment.center,
-                  children: [
-                    for (final a in Profile.avatars)
-                      Semantics(
-                        button: true,
-                        selected: a == _avatar,
-                        child: InkWell(
-                          borderRadius: BorderRadius.circular(40),
-                          onTap: () => setState(() => _avatar = a),
-                          child: AnimatedContainer(
-                            duration: const Duration(milliseconds: 200),
-                            width: 68,
-                            height: 68,
-                            alignment: Alignment.center,
-                            decoration: BoxDecoration(
-                              color: Colors.white,
-                              shape: BoxShape.circle,
-                              border: Border.all(
-                                color: a == _avatar
-                                    ? Theme.of(context).colorScheme.primary
-                                    : Colors.transparent,
-                                width: 4,
-                              ),
-                            ),
-                            child: Text(a, style: const TextStyle(fontSize: 36)),
-                          ),
-                        ),
+                // The form is compact enough to fit a phone screen; it only
+                // scrolls on very small screens or while the keyboard is open.
+                Expanded(
+                  child: ListView(
+                    padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
+                    children: [
+                      const Text(
+                        '📚✨',
+                        textAlign: TextAlign.center,
+                        style: TextStyle(fontSize: 44),
                       ),
-                  ],
+                      Text(
+                        l.welcomeTitle,
+                        textAlign: TextAlign.center,
+                        style: text.headlineMedium?.copyWith(fontWeight: FontWeight.w800),
+                      ),
+                      Text(l.welcomeSubtitle, textAlign: TextAlign.center, style: text.titleSmall),
+                      const SizedBox(height: 16),
+                      Text(l.whatIsYourName, style: text.titleMedium),
+                      const SizedBox(height: 6),
+                      TextField(
+                        key: const Key('nameField'),
+                        controller: _name,
+                        maxLength: Profile.maxNameLength,
+                        textCapitalization: TextCapitalization.words,
+                        autocorrect: false,
+                        enableSuggestions: false,
+                        style: const TextStyle(fontSize: 20),
+                        decoration: InputDecoration(
+                          hintText: l.nameHint,
+                          counterText: '',
+                          isDense: true,
+                          contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+                        ),
+                        onSubmitted: (_) => _start(),
+                      ),
+                      const SizedBox(height: 14),
+                      Text(l.chooseAvatar, style: text.titleMedium),
+                      const SizedBox(height: 6),
+                      // Five buddies per row on every phone width.
+                      LayoutBuilder(
+                        builder: (context, box) {
+                          final size = ((box.maxWidth - 4 * 8) / 5).clamp(40.0, 56.0);
+                          return Wrap(
+                            spacing: 8,
+                            runSpacing: 8,
+                            alignment: WrapAlignment.center,
+                            children: [
+                              for (final a in Profile.avatars)
+                                Semantics(
+                                  button: true,
+                                  selected: a == _avatar,
+                                  child: InkWell(
+                                    key: Key('avatar_$a'),
+                                    borderRadius: BorderRadius.circular(32),
+                                    onTap: () => setState(() => _avatar = a),
+                                    child: AnimatedContainer(
+                                      duration: const Duration(milliseconds: 200),
+                                      width: size,
+                                      height: size,
+                                      alignment: Alignment.center,
+                                      decoration: BoxDecoration(
+                                        color: Colors.white,
+                                        shape: BoxShape.circle,
+                                        border: Border.all(
+                                          color: a == _avatar ? primary : Colors.transparent,
+                                          width: 3,
+                                        ),
+                                      ),
+                                      child: Text(a, style: TextStyle(fontSize: size * 0.54)),
+                                    ),
+                                  ),
+                                ),
+                            ],
+                          );
+                        },
+                      ),
+                      const SizedBox(height: 14),
+                      Text(l.language, style: text.titleMedium),
+                      const SizedBox(height: 6),
+                      const LanguagePicker(),
+                    ],
+                  ),
                 ),
-                const SizedBox(height: 20),
-                Text(l.language, style: text.titleLarge),
-                const SizedBox(height: 8),
-                const LanguagePicker(),
-                const SizedBox(height: 32),
-                FilledButton(
-                  key: const Key('startButton'),
-                  onPressed: _name.text.trim().isEmpty ? null : _start,
-                  child: Text(l.startButton),
+                // Always visible: the start button never needs scrolling.
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
+                  child: SizedBox(
+                    width: double.infinity,
+                    child: FilledButton(
+                      key: const Key('startButton'),
+                      onPressed: _name.text.trim().isEmpty ? null : _start,
+                      child: Text(l.startButton),
+                    ),
+                  ),
                 ),
               ],
             ),

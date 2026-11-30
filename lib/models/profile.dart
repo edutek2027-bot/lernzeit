@@ -6,7 +6,7 @@ class Profile {
   final String name;
   final String avatar;
 
-  static const avatars = ['🦊', '🐼', '🐯', '🦁', '🐸', '🐵', '🐧', '🦄'];
+  static const avatars = ['🦊', '🐼', '🐨', '🐯', '🦁', '🐸', '🦎', '🐵', '🐧', '🦄'];
 
   /// Maximum length of the name to keep the UI tidy.
   static const maxNameLength = 20;
