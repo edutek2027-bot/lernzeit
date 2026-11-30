@@ -1,0 +1,60 @@
+{
+  "id": "de-die-igel-familie-im-herbst",
+  "version": 1,
+  "language": "de",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Die Igel-Familie im Herbst",
+  "cover": {
+    "emoji": "🦔",
+    "color": "#B5651D"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Im Herbst werden die Blätter gelb, rot und braun."
+    },
+    {
+      "text": "Familie Igel hat jetzt viel zu tun."
+    },
+    {
+      "text": "Papa Igel sammelt Blätter für ein warmes Nest."
+    },
+    {
+      "text": "Mama Igel sucht Käfer und Würmer, damit alle satt werden."
+    },
+    {
+      "text": "Die kleine Ida will lieber im Laub spielen.",
+      "newParagraph": true
+    },
+    {
+      "text": "Sie springt in einen großen Blätterhaufen. Raschel, raschel!"
+    },
+    {
+      "text": "„Ida, hilf uns bitte“, ruft Mama. „Bald kommt der Winter.“"
+    },
+    {
+      "text": "Ida überlegt kurz."
+    },
+    {
+      "text": "Dann trägt sie die schönsten Blätter zum Nest."
+    },
+    {
+      "text": "Zusammen geht die Arbeit viel schneller.",
+      "newParagraph": true
+    },
+    {
+      "text": "Als es kalt wird, kuscheln sich alle in ihr weiches Nest."
+    },
+    {
+      "text": "Draußen fallen die ersten Schneeflocken."
+    },
+    {
+      "text": "Die Igel-Familie schläft ein und träumt vom Frühling."
+    }
+  ]
+}

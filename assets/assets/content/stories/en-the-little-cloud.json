@@ -1,0 +1,57 @@
+{
+  "id": "en-the-little-cloud",
+  "version": 1,
+  "language": "en",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "The Little Cloud",
+  "cover": {
+    "emoji": "☁️",
+    "color": "#4F8EF7"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "High in the sky lived a little white cloud called Puff."
+    },
+    {
+      "text": "Puff loved floating over fields, rivers and towns."
+    },
+    {
+      "text": "One day, Puff saw that the flowers in a garden were drooping."
+    },
+    {
+      "text": "The ground was dry, and the flowers were thirsty."
+    },
+    {
+      "text": "“I wish I could help,” said Puff.",
+      "newParagraph": true
+    },
+    {
+      "text": "So Puff took a deep breath and grew bigger and bigger."
+    },
+    {
+      "text": "Puff turned grey and heavy, full of tiny drops of water."
+    },
+    {
+      "text": "Then, pitter, patter, the rain began to fall."
+    },
+    {
+      "text": "The flowers lifted their heads and opened their petals.",
+      "newParagraph": true
+    },
+    {
+      "text": "A little girl ran outside with her yellow umbrella and laughed."
+    },
+    {
+      "text": "When the rain was over, a rainbow shone across the sky."
+    },
+    {
+      "text": "Puff was small and white again, but very, very happy."
+    }
+  ]
+}

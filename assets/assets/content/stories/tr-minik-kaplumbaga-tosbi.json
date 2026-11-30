@@ -1,0 +1,57 @@
+{
+  "id": "tr-minik-kaplumbaga-tosbi",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Minik Kaplumbağa Tosbi",
+  "cover": {
+    "emoji": "🐢",
+    "color": "#2FA84F"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Tosbi küçük, yeşil kabuklu bir kaplumbağadır."
+    },
+    {
+      "text": "Ormandaki bütün hayvanlar ondan daha hızlıdır."
+    },
+    {
+      "text": "Tavşan zıplar, sincap koşar, kuşlar uçar."
+    },
+    {
+      "text": "Tosbi ise yavaş yavaş yürür."
+    },
+    {
+      "text": "Bir gün orman şenliği için herkes tepeye gitmeye karar verir.",
+      "newParagraph": true
+    },
+    {
+      "text": "Tavşan hızla koşar ama yolda bir çiçek tarlası görüp durur."
+    },
+    {
+      "text": "Sincap fındık toplamaya dalar ve yolu unutur."
+    },
+    {
+      "text": "Tosbi ise hiç durmadan, adım adım yürür."
+    },
+    {
+      "text": "Güneş batarken tepeye ilk varan Tosbi olur.",
+      "newParagraph": true
+    },
+    {
+      "text": "Arkadaşları onu alkışlarla karşılar."
+    },
+    {
+      "text": "“Yavaş ama kararlı olmak da bir güçtür,” der bilge baykuş."
+    },
+    {
+      "text": "O günden sonra Tosbi kendini hiç küçük hissetmez."
+    }
+  ]
+}
