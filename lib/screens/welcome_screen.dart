@@ -114,7 +114,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                                       height: size,
                                       alignment: Alignment.center,
                                       decoration: BoxDecoration(
-                                        color: Colors.white,
+                                        color: Theme.of(context).colorScheme.surface,
                                         shape: BoxShape.circle,
                                         border: Border.all(
                                           color: a == _avatar ? primary : Colors.transparent,

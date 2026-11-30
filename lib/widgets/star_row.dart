@@ -21,7 +21,7 @@ class StarRow extends StatelessWidget {
           for (var i = 0; i < total; i++)
             Icon(
               i < filled ? Icons.star_rounded : Icons.star_outline_rounded,
-              color: i < filled ? LernzeitTheme.star : Colors.black26,
+              color: i < filled ? LernzeitTheme.star : Theme.of(context).colorScheme.outlineVariant,
               size: size,
             ),
         ],

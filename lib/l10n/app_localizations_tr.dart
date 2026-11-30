@@ -295,4 +295,79 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get exitParentArea => 'Ebeveyn alanından çık';
+
+  @override
+  String get myProfile => 'Profilim';
+
+  @override
+  String get editProfile => 'Profilimi düzenle';
+
+  @override
+  String get styleTheme => 'Renk teması';
+
+  @override
+  String get appearance => 'Görünüm';
+
+  @override
+  String get appearanceSystem => 'Otomatik';
+
+  @override
+  String get appearanceLight => 'Açık';
+
+  @override
+  String get appearanceDark => 'Koyu';
+
+  @override
+  String get paletteClassic => 'Gökkuşağı';
+
+  @override
+  String get paletteForest => 'Orman';
+
+  @override
+  String get paletteSpace => 'Uzay';
+
+  @override
+  String get paletteOcean => 'Okyanus';
+
+  @override
+  String get palettePastel => 'Pastel';
+
+  @override
+  String get fontTitle => 'Yazı tipi';
+
+  @override
+  String get fontStandard => 'Standart';
+
+  @override
+  String get fontSchool => 'Okul yazısı';
+
+  @override
+  String get fontDyslexic => 'Disleksi dostu';
+
+  @override
+  String get fontSample => 'Kedi kırmızı topla oynuyor.';
+
+  @override
+  String get textSize => 'Yazı boyutu';
+
+  @override
+  String get textSizeSmall => 'Küçük';
+
+  @override
+  String get textSizeNormal => 'Normal';
+
+  @override
+  String get textSizeLarge => 'Büyük';
+
+  @override
+  String get textSizeExtraLarge => 'Çok büyük';
+
+  @override
+  String get ageLevel => 'Okul seviyesi';
+
+  @override
+  String get ageLevelPrimary => 'İlkokul (6–10)';
+
+  @override
+  String get ageLevelSecondary => 'Ortaokul (11–14)';
 }

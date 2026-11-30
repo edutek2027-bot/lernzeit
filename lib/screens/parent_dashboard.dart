@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/app_scope.dart';
 import '../core/app_state.dart';
 import '../l10n/app_localizations.dart';
+import '../models/profile.dart';
 import '../models/subject.dart';
 import '../widgets/language_picker.dart';
 
@@ -140,6 +141,23 @@ class ParentDashboard extends StatelessWidget {
                   ),
                 ]),
                 section(l.settings, [
+                  if (profile != null) ...[
+                    Text(l.ageLevel),
+                    const SizedBox(height: 8),
+                    // Primary/secondary switches theme density today and the
+                    // content set once middle-school content is published.
+                    SegmentedButton<AgeLevel>(
+                      showSelectedIcon: false,
+                      segments: [
+                        ButtonSegment(value: AgeLevel.primary, label: Text(l.ageLevelPrimary)),
+                        ButtonSegment(value: AgeLevel.secondary, label: Text(l.ageLevelSecondary)),
+                      ],
+                      selected: {profile.level},
+                      onSelectionChanged: (s) =>
+                          state.saveProfile(profile.copyWith(level: s.first)),
+                    ),
+                    const SizedBox(height: 8),
+                  ],
                   SwitchListTile(
                     contentPadding: EdgeInsets.zero,
                     title: Text(l.readAloud),

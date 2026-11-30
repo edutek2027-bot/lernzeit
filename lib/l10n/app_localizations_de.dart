@@ -296,4 +296,79 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get exitParentArea => 'Elternbereich verlassen';
+
+  @override
+  String get myProfile => 'Mein Profil';
+
+  @override
+  String get editProfile => 'Mein Profil bearbeiten';
+
+  @override
+  String get styleTheme => 'Farbthema';
+
+  @override
+  String get appearance => 'Helligkeit';
+
+  @override
+  String get appearanceSystem => 'Automatisch';
+
+  @override
+  String get appearanceLight => 'Hell';
+
+  @override
+  String get appearanceDark => 'Dunkel';
+
+  @override
+  String get paletteClassic => 'Regenbogen';
+
+  @override
+  String get paletteForest => 'Wald';
+
+  @override
+  String get paletteSpace => 'Weltall';
+
+  @override
+  String get paletteOcean => 'Ozean';
+
+  @override
+  String get palettePastel => 'Pastell';
+
+  @override
+  String get fontTitle => 'Schrift';
+
+  @override
+  String get fontStandard => 'Standard';
+
+  @override
+  String get fontSchool => 'Grundschrift';
+
+  @override
+  String get fontDyslexic => 'Legasthenie-freundlich';
+
+  @override
+  String get fontSample => 'Die Katze spielt mit einem roten Ball.';
+
+  @override
+  String get textSize => 'Schriftgröße';
+
+  @override
+  String get textSizeSmall => 'Klein';
+
+  @override
+  String get textSizeNormal => 'Normal';
+
+  @override
+  String get textSizeLarge => 'Groß';
+
+  @override
+  String get textSizeExtraLarge => 'Sehr groß';
+
+  @override
+  String get ageLevel => 'Schulstufe';
+
+  @override
+  String get ageLevelPrimary => 'Grundschule (6–10)';
+
+  @override
+  String get ageLevelSecondary => 'Mittelstufe (11–14)';
 }

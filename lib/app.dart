@@ -6,6 +6,7 @@ import 'core/app_scope.dart';
 import 'core/app_state.dart';
 import 'core/theme.dart';
 import 'l10n/app_localizations.dart';
+import 'models/profile.dart';
 import 'screens/break_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/parent_area_screen.dart';
@@ -82,11 +83,21 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
         listenable: widget.state,
         builder: (context, _) {
           final lang = widget.state.language;
+          final style = widget.state.style;
+          final level = widget.state.profile?.level ?? AgeLevel.primary;
+          ThemeData theme(Brightness b) => LernzeitTheme.build(
+            palette: style.palette,
+            brightness: b,
+            font: style.font,
+            level: level,
+          );
           return MaterialApp(
             navigatorKey: _navigatorKey,
             onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
             debugShowCheckedModeBanner: false,
-            theme: LernzeitTheme.light(),
+            theme: theme(Brightness.light),
+            darkTheme: theme(Brightness.dark),
+            themeMode: style.appearance.themeMode,
             locale: lang == null ? null : Locale(lang),
             supportedLocales: AppLocalizations.supportedLocales,
             localizationsDelegates: const [
@@ -100,15 +111,24 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
               return const Locale('en');
             },
             home: const _Root(),
-            builder: (context, child) => Stack(
-              children: [
-                ?child,
-                if (widget.state.showBreak)
-                  Positioned.fill(
-                    child: BreakScreen(onParentArea: () => openParentArea(widget.state)),
-                  ),
-              ],
-            ),
+            builder: (context, child) {
+              // The child's text size multiplies the device accessibility
+              // setting; capped so layouts stay usable.
+              final media = MediaQuery.of(context);
+              final scale = (media.textScaler.scale(1) * style.textSize.factor).clamp(0.8, 1.6);
+              return MediaQuery(
+                data: media.copyWith(textScaler: TextScaler.linear(scale)),
+                child: Stack(
+                  children: [
+                    ?child,
+                    if (widget.state.showBreak)
+                      Positioned.fill(
+                        child: BreakScreen(onParentArea: () => openParentArea(widget.state)),
+                      ),
+                  ],
+                ),
+              );
+            },
           );
         },
       ),

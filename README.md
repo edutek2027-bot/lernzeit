@@ -17,6 +17,13 @@ Lernzeit, 6–10 yaş arası çocuklar için hazırlanmış bir eğitim uygulama
 - Sesli okuma: Sorular ve kelimeler cihazın kendi metin-okuma (TTS) motoruyla, doğru telaffuzla okunur. Bu sayede henüz okuma bilmeyen çocuklar da uygulamayı kullanabilir.
 - Arayüz dili: 🇹🇷 Türkçe, 🇩🇪 Deutsch, 🇬🇧 English
 
+**Kişiselleştirme** (ana sayfada avatara dokununca "Profilim")
+- 5 renk teması: Gökkuşağı, Orman, Uzay, Okyanus, Pastel. Her biri açık, koyu veya otomatik modda kullanılabilir.
+- Avatar ve ad değiştirme
+- Yazı tipi: Standart, **Okul yazısı** (Andika, okumayı yeni öğrenenler için) ve **Disleksi dostu** (OpenDyslexic). Yazı tipleri uygulamayla birlikte gelir, internet gerektirmez.
+- 4 yazı boyutu
+- Okul seviyesi (`primary` / `secondary`): Ebeveyn panelinden seçilir. Ortaokul seviyesi şimdilik daha sade bir tema getirir; içerik altyapısı hazırdır.
+
 **Ebeveyn alanı** 🔒
 - İlk girişte bir yetişkin sorusu (örneğin 7 × 8) sorulur, ardından 4 haneli PIN oluşturulur.
 - PIN düz metin olarak saklanmaz. Rastgele salt ile 10.000 tur SHA-256 özeti alınır. 5 yanlış denemeden sonra giriş 30 saniye kilitlenir.
@@ -31,6 +38,8 @@ Lernzeit, 6–10 yaş arası çocuklar için hazırlanmış bir eğitim uygulama
 - Android'de yedekleme kapalıdır (`allowBackup=false`).
 
 ## Mimari
+
+Ayrıntılı mimari, veri modelleri, SQLite şeması ve içerik senkronizasyonu tasarımı için: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 ```
 lib/

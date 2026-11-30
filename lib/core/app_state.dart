@@ -4,7 +4,9 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/profile.dart';
+import '../models/sound_settings.dart';
 import '../models/subject.dart';
+import '../models/user_style.dart';
 import '../services/pin_service.dart';
 
 /// Central, persisted app state. Everything is stored locally on the device
@@ -19,7 +21,9 @@ class AppState extends ChangeNotifier {
 
   static const _kProfile = 'profile';
   static const _kLanguage = 'language';
-  static const _kSound = 'sound';
+  static const _kLegacySound = 'sound'; // bool, before SoundSettings existed
+  static const _kSoundSettings = 'sound_settings';
+  static const _kStyle = 'style';
   static const _kDailyLimit = 'daily_limit_minutes';
   static const _kUsageDate = 'usage_date';
   static const _kUsageSeconds = 'usage_seconds';
@@ -32,7 +36,8 @@ class AppState extends ChangeNotifier {
 
   Profile? _profile;
   String? _language;
-  bool _soundEnabled = true;
+  SoundSettings _sound = const SoundSettings();
+  UserStyle _style = const UserStyle();
   int _dailyLimitMinutes = 0;
   String _usageDate = '';
   int _usageSeconds = 0;
@@ -56,7 +61,12 @@ class AppState extends ChangeNotifier {
     }
     final lang = _prefs.getString(_kLanguage);
     _language = supportedLanguages.contains(lang) ? lang : null;
-    _soundEnabled = _prefs.getBool(_kSound) ?? true;
+    _sound = SoundSettings.fromJson(_decode(_kSoundSettings));
+    final legacySound = _prefs.getBool(_kLegacySound);
+    if (_prefs.getString(_kSoundSettings) == null && legacySound != null) {
+      _sound = _sound.copyWith(readAloud: legacySound);
+    }
+    _style = UserStyle.fromJson(_decode(_kStyle));
     final limit = _prefs.getInt(_kDailyLimit) ?? 0;
     _dailyLimitMinutes = dailyLimitOptions.contains(limit) ? limit : 0;
     _usageDate = _prefs.getString(_kUsageDate) ?? '';
@@ -71,6 +81,16 @@ class AppState extends ChangeNotifier {
       }
     } catch (_) {}
     _rollUsageDay();
+  }
+
+  /// Reads a JSON object from preferences; corrupt data yields null.
+  Map<String, dynamic>? _decode(String key) {
+    try {
+      final raw = _prefs.getString(key);
+      return raw == null ? null : jsonDecode(raw) as Map<String, dynamic>;
+    } catch (_) {
+      return null;
+    }
   }
 
   // ---------------------------------------------------------------- profile
@@ -96,11 +116,29 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  bool get soundEnabled => _soundEnabled;
+  SoundSettings get sound => _sound;
 
-  Future<void> setSoundEnabled(bool value) async {
-    _soundEnabled = value;
-    await _prefs.setBool(_kSound, value);
+  /// Whether questions and words are read aloud (text-to-speech).
+  bool get soundEnabled => _sound.readAloud;
+
+  Future<void> setSoundEnabled(bool value) => setSound(_sound.copyWith(readAloud: value));
+
+  Future<void> setSound(SoundSettings value) async {
+    _sound = value;
+    await _prefs.setString(_kSoundSettings, jsonEncode(value.toJson()));
+    await _prefs.remove(_kLegacySound);
+    notifyListeners();
+  }
+
+  // ------------------------------------------------------------------ style
+
+  /// The child's personal look: colour theme, light/dark, font, text size.
+  UserStyle get style => _style;
+
+  Future<void> setStyle(UserStyle value) async {
+    if (value == _style) return;
+    _style = value;
+    await _prefs.setString(_kStyle, jsonEncode(value.toJson()));
     notifyListeners();
   }
 
@@ -184,7 +222,8 @@ class AppState extends ChangeNotifier {
     await _prefs.clear();
     _profile = null;
     _language = null;
-    _soundEnabled = true;
+    _sound = const SoundSettings();
+    _style = const UserStyle();
     _dailyLimitMinutes = 0;
     _usageSeconds = 0;
     _stars.clear();

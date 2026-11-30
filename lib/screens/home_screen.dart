@@ -6,6 +6,7 @@ import '../core/theme.dart';
 import '../l10n/app_localizations.dart';
 import '../models/subject.dart';
 import 'level_screen.dart';
+import 'profile_style_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -29,10 +30,39 @@ class HomeScreen extends StatelessWidget {
                   sliver: SliverToBoxAdapter(
                     child: Row(
                       children: [
-                        CircleAvatar(
-                          radius: 32,
-                          backgroundColor: Colors.white,
-                          child: Text(profile.avatar, style: const TextStyle(fontSize: 36)),
+                        // Tapping the avatar opens "My profile" (style settings).
+                        Tooltip(
+                          message: l.editProfile,
+                          child: InkWell(
+                            key: const Key('profileButton'),
+                            customBorder: const CircleBorder(),
+                            onTap: () => Navigator.of(context).push(
+                              MaterialPageRoute<void>(builder: (_) => const ProfileStyleScreen()),
+                            ),
+                            child: Stack(
+                              clipBehavior: Clip.none,
+                              children: [
+                                CircleAvatar(
+                                  radius: 32,
+                                  backgroundColor: Theme.of(context).colorScheme.surface,
+                                  child: Text(profile.avatar, style: const TextStyle(fontSize: 36)),
+                                ),
+                                Positioned(
+                                  right: -2,
+                                  bottom: -2,
+                                  child: CircleAvatar(
+                                    radius: 12,
+                                    backgroundColor: Theme.of(context).colorScheme.primary,
+                                    child: Icon(
+                                      Icons.brush_rounded,
+                                      size: 14,
+                                      color: Theme.of(context).colorScheme.onPrimary,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
                         ),
                         const SizedBox(width: 14),
                         Expanded(

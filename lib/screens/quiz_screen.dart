@@ -232,7 +232,7 @@ class _Visual extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: Theme.of(context).colorScheme.surface,
         borderRadius: BorderRadius.circular(28),
         border: Border.all(color: color.withValues(alpha: 0.5), width: 3),
       ),
@@ -260,14 +260,15 @@ class _Options extends StatelessWidget {
 
   Widget _button(BuildContext context, int i, {required double fontSize}) {
     final bg = _background(i);
+    final scheme = Theme.of(context).colorScheme;
     return FilledButton(
       key: Key('option_$i'),
       onPressed: () => onTap(i),
       style: FilledButton.styleFrom(
-        backgroundColor: bg ?? Colors.white,
-        foregroundColor: bg == null ? const Color(0xFF2B2B3C) : Colors.white,
+        backgroundColor: bg ?? scheme.surface,
+        foregroundColor: bg == null ? scheme.onSurface : Colors.white,
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-        side: BorderSide(color: bg ?? Colors.black12, width: 2),
+        side: BorderSide(color: bg ?? scheme.outlineVariant, width: 2),
       ),
       child: Text(
         question.options[i],

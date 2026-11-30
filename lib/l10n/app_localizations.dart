@@ -621,6 +621,156 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Leave parent area'**
   String get exitParentArea;
+
+  /// No description provided for @myProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'My profile'**
+  String get myProfile;
+
+  /// No description provided for @editProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit my profile'**
+  String get editProfile;
+
+  /// No description provided for @styleTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Colour theme'**
+  String get styleTheme;
+
+  /// No description provided for @appearance.
+  ///
+  /// In en, this message translates to:
+  /// **'Brightness'**
+  String get appearance;
+
+  /// No description provided for @appearanceSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic'**
+  String get appearanceSystem;
+
+  /// No description provided for @appearanceLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get appearanceLight;
+
+  /// No description provided for @appearanceDark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get appearanceDark;
+
+  /// No description provided for @paletteClassic.
+  ///
+  /// In en, this message translates to:
+  /// **'Rainbow'**
+  String get paletteClassic;
+
+  /// No description provided for @paletteForest.
+  ///
+  /// In en, this message translates to:
+  /// **'Forest'**
+  String get paletteForest;
+
+  /// No description provided for @paletteSpace.
+  ///
+  /// In en, this message translates to:
+  /// **'Space'**
+  String get paletteSpace;
+
+  /// No description provided for @paletteOcean.
+  ///
+  /// In en, this message translates to:
+  /// **'Ocean'**
+  String get paletteOcean;
+
+  /// No description provided for @palettePastel.
+  ///
+  /// In en, this message translates to:
+  /// **'Pastel'**
+  String get palettePastel;
+
+  /// No description provided for @fontTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Font'**
+  String get fontTitle;
+
+  /// No description provided for @fontStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard'**
+  String get fontStandard;
+
+  /// No description provided for @fontSchool.
+  ///
+  /// In en, this message translates to:
+  /// **'School print'**
+  String get fontSchool;
+
+  /// No description provided for @fontDyslexic.
+  ///
+  /// In en, this message translates to:
+  /// **'Dyslexia-friendly'**
+  String get fontDyslexic;
+
+  /// No description provided for @fontSample.
+  ///
+  /// In en, this message translates to:
+  /// **'The cat plays with a red ball.'**
+  String get fontSample;
+
+  /// No description provided for @textSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Text size'**
+  String get textSize;
+
+  /// No description provided for @textSizeSmall.
+  ///
+  /// In en, this message translates to:
+  /// **'Small'**
+  String get textSizeSmall;
+
+  /// No description provided for @textSizeNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal'**
+  String get textSizeNormal;
+
+  /// No description provided for @textSizeLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'Large'**
+  String get textSizeLarge;
+
+  /// No description provided for @textSizeExtraLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra large'**
+  String get textSizeExtraLarge;
+
+  /// No description provided for @ageLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'School stage'**
+  String get ageLevel;
+
+  /// No description provided for @ageLevelPrimary.
+  ///
+  /// In en, this message translates to:
+  /// **'Primary school (6–10)'**
+  String get ageLevelPrimary;
+
+  /// No description provided for @ageLevelSecondary.
+  ///
+  /// In en, this message translates to:
+  /// **'Middle school (11–14)'**
+  String get ageLevelSecondary;
 }
 
 class _AppLocalizationsDelegate

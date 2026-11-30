@@ -9,16 +9,34 @@
   "language": "Language",
   "startButton": "Let's go!",
   "helloName": "Hello, {name}!",
-  "@helloName": { "placeholders": { "name": { "type": "String" } } },
+  "@helloName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "starCount": "{count} stars",
-  "@starCount": { "placeholders": { "count": { "type": "int" } } },
+  "@starCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "whatToLearn": "What do you want to learn today?",
   "subjectMath": "Math",
   "subjectGerman": "German",
   "subjectEnglish": "English",
   "subjectValues": "Religion & Values",
   "levelNumber": "Level {number}",
-  "@levelNumber": { "placeholders": { "number": { "type": "int" } } },
+  "@levelNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "lockedHint": "Earn at least 1 star in the level before to unlock this one.",
   "levelMath1": "Counting & adding up to 10",
   "levelMath2": "Taking away up to 10",
@@ -37,14 +55,29 @@
   "levelValues4": "Thankfulness & patience",
   "levelValues5": "Religions & festivals",
   "questionProgress": "Question {current} of {total}",
-  "@questionProgress": { "placeholders": { "current": { "type": "int" }, "total": { "type": "int" } } },
+  "@questionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "promptCalculate": "What is the answer?",
   "promptWhatIsThis": "What is this called?",
   "promptWhichPicture": "Which picture matches?",
   "promptWhatWouldYouDo": "What is the right thing to do?",
   "feedbackCorrect": "Great job!",
   "feedbackWrong": "Not quite. The answer is: {answer}",
-  "@feedbackWrong": { "placeholders": { "answer": { "type": "String" } } },
+  "@feedbackWrong": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
   "next": "Next",
   "finish": "Finish",
   "listen": "Listen",
@@ -52,7 +85,16 @@
   "resultGood": "Well done!",
   "resultTryAgain": "Keep practising!",
   "resultScore": "{correct} of {total} correct",
-  "@resultScore": { "placeholders": { "correct": { "type": "int" }, "total": { "type": "int" } } },
+  "@resultScore": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "playAgain": "Play again",
   "backToLevels": "Back to levels",
   "quitQuizTitle": "Stop playing?",
@@ -62,7 +104,16 @@
   "parentArea": "Parent area",
   "parentGateTitle": "For grown-ups only",
   "parentGateQuestion": "Please solve: {a} × {b} = ?",
-  "@parentGateQuestion": { "placeholders": { "a": { "type": "int" }, "b": { "type": "int" } } },
+  "@parentGateQuestion": {
+    "placeholders": {
+      "a": {
+        "type": "int"
+      },
+      "b": {
+        "type": "int"
+      }
+    }
+  },
   "parentGateWrong": "That is not right. Please try again.",
   "check": "Check",
   "createPin": "Create a 4-digit parent PIN",
@@ -71,18 +122,45 @@
   "pinMismatch": "The PINs do not match. Please start again.",
   "wrongPin": "Wrong PIN.",
   "pinLocked": "Too many attempts. Please wait {seconds} seconds.",
-  "@pinLocked": { "placeholders": { "seconds": { "type": "int" } } },
+  "@pinLocked": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
   "dashboardTitle": "Parent dashboard",
   "progressTitle": "Learning progress",
   "starsOfMax": "{stars} / {max} stars",
-  "@starsOfMax": { "placeholders": { "stars": { "type": "int" }, "max": { "type": "int" } } },
+  "@starsOfMax": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
   "screenTime": "Screen time",
   "dailyLimit": "Daily limit",
   "minutesShort": "{count} min",
-  "@minutesShort": { "placeholders": { "count": { "type": "int" } } },
+  "@minutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "unlimited": "No limit",
   "usedToday": "Used today: {minutes} min",
-  "@usedToday": { "placeholders": { "minutes": { "type": "int" } } },
+  "@usedToday": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "settings": "Settings",
   "readAloud": "Read questions aloud",
   "changePin": "Change PIN",
@@ -97,5 +175,30 @@
   "privacyNote": "Lernzeit works completely offline. It has no ads, no in-app purchases, no tracking and no accounts. All data stays only on this device.",
   "breakTitle": "Time for a break!",
   "breakText": "You learned a lot today. See you tomorrow!",
-  "exitParentArea": "Leave parent area"
+  "exitParentArea": "Leave parent area",
+  "myProfile": "My profile",
+  "editProfile": "Edit my profile",
+  "styleTheme": "Colour theme",
+  "appearance": "Brightness",
+  "appearanceSystem": "Automatic",
+  "appearanceLight": "Light",
+  "appearanceDark": "Dark",
+  "paletteClassic": "Rainbow",
+  "paletteForest": "Forest",
+  "paletteSpace": "Space",
+  "paletteOcean": "Ocean",
+  "palettePastel": "Pastel",
+  "fontTitle": "Font",
+  "fontStandard": "Standard",
+  "fontSchool": "School print",
+  "fontDyslexic": "Dyslexia-friendly",
+  "fontSample": "The cat plays with a red ball.",
+  "textSize": "Text size",
+  "textSizeSmall": "Small",
+  "textSizeNormal": "Normal",
+  "textSizeLarge": "Large",
+  "textSizeExtraLarge": "Extra large",
+  "ageLevel": "School stage",
+  "ageLevelPrimary": "Primary school (6–10)",
+  "ageLevelSecondary": "Middle school (11–14)"
 }
