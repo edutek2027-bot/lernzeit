@@ -927,6 +927,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Reward and effect sounds'**
   String get effectsSetting;
+
+  /// No description provided for @memoryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Memory game'**
+  String get memoryTitle;
+
+  /// No description provided for @memorySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Match pictures and words'**
+  String get memorySubtitle;
+
+  /// No description provided for @memoryLearnLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Which language do you want to learn?'**
+  String get memoryLearnLanguage;
+
+  /// No description provided for @memoryChooseBoard.
+  ///
+  /// In en, this message translates to:
+  /// **'How many cards?'**
+  String get memoryChooseBoard;
+
+  /// No description provided for @memoryBoardEasy.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy'**
+  String get memoryBoardEasy;
+
+  /// No description provided for @memoryBoardMedium.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium'**
+  String get memoryBoardMedium;
+
+  /// No description provided for @memoryBoardHard.
+  ///
+  /// In en, this message translates to:
+  /// **'Hard'**
+  String get memoryBoardHard;
+
+  /// No description provided for @memoryCards.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} cards'**
+  String memoryCards(int count);
+
+  /// No description provided for @memoryMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'Moves: {count}'**
+  String memoryMoves(int count);
+
+  /// No description provided for @memoryPairs.
+  ///
+  /// In en, this message translates to:
+  /// **'Pairs: {found}/{total}'**
+  String memoryPairs(int found, int total);
+
+  /// No description provided for @memoryHowTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Find each picture and its word!'**
+  String get memoryHowTo;
+
+  /// No description provided for @memoryWellDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Great! You found all the pairs!'**
+  String get memoryWellDone;
+
+  /// No description provided for @memoryResult.
+  ///
+  /// In en, this message translates to:
+  /// **'{moves} moves · {seconds} seconds'**
+  String memoryResult(int moves, int seconds);
+
+  /// No description provided for @memoryBackToPacks.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to word packs'**
+  String get memoryBackToPacks;
+
+  /// No description provided for @badgesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My badges'**
+  String get badgesTitle;
+
+  /// No description provided for @badgeNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New badge!'**
+  String get badgeNew;
+
+  /// No description provided for @badgeLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Not earned yet'**
+  String get badgeLocked;
+
+  /// No description provided for @badgeProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} / {threshold}'**
+  String badgeProgress(int value, int threshold);
+
+  /// No description provided for @storiesAndGames.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories & games'**
+  String get storiesAndGames;
+
+  /// No description provided for @memoryGamesDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Memory games: {count}'**
+  String memoryGamesDone(int count);
+
+  /// No description provided for @storiesDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories finished: {count}'**
+  String storiesDone(int count);
 }
 
 class _AppLocalizationsDelegate

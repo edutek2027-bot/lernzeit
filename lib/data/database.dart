@@ -51,6 +51,23 @@ class AppDatabase {
         PRIMARY KEY (item_type, item_id)
       )''',
     ],
+    // Version 2 – memory game word packs and badges.
+    [
+      '''
+      CREATE TABLE word_packs (
+        id         TEXT PRIMARY KEY,
+        version    INTEGER NOT NULL,
+        json       TEXT NOT NULL,
+        source     TEXT NOT NULL,
+        deleted    INTEGER NOT NULL DEFAULT 0,
+        updated_at INTEGER NOT NULL
+      )''',
+      '''
+      CREATE TABLE earned_badges (
+        badge_id  TEXT PRIMARY KEY,
+        earned_at INTEGER NOT NULL
+      )''',
+    ],
   ];
 
   static int get schemaVersion => _migrations.length;
@@ -59,11 +76,13 @@ class AppDatabase {
   ///
   /// [factory] is platform specific: sqflite on Android/iOS, the WebAssembly
   /// build on web, and the FFI build in tests ([inMemoryDatabasePath]).
-  static Future<AppDatabase> open(DatabaseFactory factory, String path) async {
+  ///
+  /// [version] is only for tests that check upgrades from older schemas.
+  static Future<AppDatabase> open(DatabaseFactory factory, String path, {int? version}) async {
     final db = await factory.openDatabase(
       path,
       options: OpenDatabaseOptions(
-        version: schemaVersion,
+        version: version ?? schemaVersion,
         onConfigure: (db) => db.execute('PRAGMA foreign_keys = ON'),
         onCreate: (db, version) => _migrate(db, 0, version),
         onUpgrade: _migrate,

@@ -8,6 +8,7 @@ import '../../l10n/app_localizations.dart';
 import '../../models/story.dart';
 import '../../services/audio_service.dart';
 import '../../services/story_player.dart';
+import '../../widgets/new_badges_dialog.dart';
 import 'story_library_screen.dart';
 
 /// Plays a story: play/pause, ±10 seconds, speed 0.75×/1×/1.25× and
@@ -75,8 +76,10 @@ class _StoryPlayerScreenState extends State<StoryPlayerScreen> {
     if (engine.completed && !_finishedHandled) {
       _finishedHandled = true;
       final services = AppScope.servicesOf(context);
-      services.progress.recordCompletion(ProgressType.story, widget.story.id, stars: 1);
       services.audio.playEffect(SoundEffect.reward);
+      services.progress.recordCompletion(ProgressType.story, widget.story.id, stars: 1).then((_) {
+        if (mounted) checkAndCelebrateBadges(context);
+      });
     } else if (!engine.completed) {
       _finishedHandled = false;
     }

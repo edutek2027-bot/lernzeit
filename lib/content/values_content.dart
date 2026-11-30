@@ -1,19 +1,6 @@
-/// Text available in all supported UI languages.
-class LocalizedText {
-  const LocalizedText({required this.tr, required this.de, required this.en});
+import '../models/localized_text.dart';
 
-  final String tr;
-  final String de;
-  final String en;
-
-  String resolve(String languageCode) => switch (languageCode) {
-    'tr' => tr,
-    'de' => de,
-    _ => en,
-  };
-
-  Iterable<String> get all => [tr, de, en];
-}
+export '../models/localized_text.dart';
 
 /// A short everyday scenario with one right answer and a gentle explanation.
 /// The correct answer is always the first option; options are shuffled at

@@ -66,21 +66,21 @@ void main() {
       Map<String, Object?> base() => sampleStory().toJson();
       expect(
         () => Story.fromJson({...base(), 'id': 'Bad Id'}),
-        throwsA(isA<StoryFormatException>()),
+        throwsA(isA<ContentFormatException>()),
       );
       expect(
         () => Story.fromJson({...base(), 'language': 'fr'}),
-        throwsA(isA<StoryFormatException>()),
+        throwsA(isA<ContentFormatException>()),
       );
       expect(
         () => Story.fromJson({...base(), 'segments': []}),
-        throwsA(isA<StoryFormatException>()),
+        throwsA(isA<ContentFormatException>()),
       );
       expect(
         () => Story.fromJson({...base(), 'audioUrl': 'http://example.com/a.mp3'}),
-        throwsA(isA<StoryFormatException>()),
+        throwsA(isA<ContentFormatException>()),
       );
-      expect(() => Story.fromJson('nope'), throwsA(isA<StoryFormatException>()));
+      expect(() => Story.fromJson('nope'), throwsA(isA<ContentFormatException>()));
     });
 
     test('estimates a reading duration without a recording', () {
@@ -104,7 +104,7 @@ void main() {
       final repo = StoryRepository(db);
       final bundled = (await repo.stories(language: 'de')).first;
 
-      await StoryRepository.upsertRemote(db.db, sampleStory(id: 'brand-new'));
+      await repo.upsertRemote(db.db, sampleStory(id: 'brand-new'));
       expect((await repo.byId('brand-new'))?.source, StorySource.remote);
 
       // A newer remote version of a bundled story replaces it.
@@ -113,11 +113,11 @@ void main() {
         'version': bundled.version + 1,
         'title': 'Neuer Titel',
       });
-      await StoryRepository.upsertRemote(db.db, upgraded);
+      await repo.upsertRemote(db.db, upgraded);
       expect((await repo.byId(bundled.id))?.title, 'Neuer Titel');
       expect((await repo.knownVersions())[bundled.id], bundled.version + 1);
 
-      await StoryRepository.markRemoved(db.db, bundled.id);
+      await repo.markRemoved(db.db, bundled.id);
       expect(await repo.byId(bundled.id), isNull);
     });
   });

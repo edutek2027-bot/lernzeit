@@ -121,6 +121,29 @@ class ParentDashboard extends StatelessWidget {
                       ),
                     ),
                 ]),
+                section(l.storiesAndGames, [
+                  FutureBuilder(
+                    future: AppScope.servicesOf(context).badges.stats(),
+                    builder: (context, snapshot) {
+                      final stats = snapshot.data;
+                      if (stats == null) return const SizedBox(height: 48);
+                      return Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            '📖  ${l.storiesDone(stats.storiesCompleted)}',
+                            style: text.titleMedium,
+                          ),
+                          const SizedBox(height: 6),
+                          Text(
+                            '🃏  ${l.memoryGamesDone(stats.memoryGames)}',
+                            style: text.titleMedium,
+                          ),
+                        ],
+                      );
+                    },
+                  ),
+                ]),
                 section(l.screenTime, [
                   Text(l.usedToday(state.usedMinutesToday), style: text.titleMedium),
                   const SizedBox(height: 12),
@@ -183,6 +206,7 @@ class ParentDashboard extends StatelessWidget {
                       if (await _confirm(context, l.resetProgressConfirm)) {
                         await state.resetProgress();
                         await services.progress.clear();
+                        await services.badges.clear();
                       }
                     },
                   ),
@@ -199,6 +223,7 @@ class ParentDashboard extends StatelessWidget {
                       if (await _confirm(context, l.deleteAllDataConfirm)) {
                         await state.deleteAllData();
                         await services.progress.clear();
+                        await services.badges.clear();
                         await services.media.clear();
                         navigator.popUntil((route) => route.isFirst);
                       }

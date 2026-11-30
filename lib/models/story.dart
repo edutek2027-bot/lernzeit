@@ -2,12 +2,12 @@ import 'package:material_ui/material_ui.dart';
 
 import 'profile.dart';
 
-/// Thrown when story JSON (bundled or downloaded) is invalid.
-class StoryFormatException implements Exception {
-  StoryFormatException(this.message);
+/// Thrown when content JSON (stories, word packs; bundled or downloaded) is invalid.
+class ContentFormatException implements Exception {
+  ContentFormatException(this.message);
   final String message;
   @override
-  String toString() => 'StoryFormatException: $message';
+  String toString() => 'ContentFormatException: $message';
 }
 
 /// Languages stories can be written in. German comes first: it is the main
@@ -35,10 +35,10 @@ class StorySegment {
   };
 
   factory StorySegment.fromJson(Object? json) {
-    if (json is! Map) throw StoryFormatException('segment must be an object');
+    if (json is! Map) throw ContentFormatException('segment must be an object');
     final text = json['text'];
     if (text is! String || text.trim().isEmpty) {
-      throw StoryFormatException('segment text missing');
+      throw ContentFormatException('segment text missing');
     }
     int? ms(Object? v) => v is int && v >= 0 ? v : null;
     return StorySegment(
@@ -142,13 +142,13 @@ class Story {
 
   /// Parses and validates story JSON. Anything that could break the UI
   /// (missing text, unknown language, huge payloads, non-HTTPS media) is
-  /// rejected with a [StoryFormatException].
+  /// rejected with a [ContentFormatException].
   factory Story.fromJson(Object? json, {StorySource source = StorySource.bundled}) {
-    if (json is! Map) throw StoryFormatException('story must be an object');
+    if (json is! Map) throw ContentFormatException('story must be an object');
     String str(String key, {int max = 120}) {
       final v = json[key];
       if (v is! String || v.trim().isEmpty || v.length > max) {
-        throw StoryFormatException('"$key" must be a non-empty string');
+        throw ContentFormatException('"$key" must be a non-empty string');
       }
       return v.trim();
     }
@@ -157,19 +157,19 @@ class Story {
 
     final id = str('id', max: 80);
     if (!RegExp(r'^[a-z0-9-]+$').hasMatch(id)) {
-      throw StoryFormatException('id "$id" may only use a-z, 0-9 and -');
+      throw ContentFormatException('id "$id" may only use a-z, 0-9 and -');
     }
     final language = str('language', max: 5);
     if (!storyLanguages.contains(language)) {
-      throw StoryFormatException('unsupported language "$language"');
+      throw ContentFormatException('unsupported language "$language"');
     }
     final rawSegments = json['segments'];
     if (rawSegments is! List || rawSegments.isEmpty || rawSegments.length > maxSegments) {
-      throw StoryFormatException('segments must be a non-empty list');
+      throw ContentFormatException('segments must be a non-empty list');
     }
     final segments = [for (final s in rawSegments) StorySegment.fromJson(s)];
     if (segments.any((s) => s.text.length > maxTextLength)) {
-      throw StoryFormatException('segment text too long');
+      throw ContentFormatException('segment text too long');
     }
     final levels = [
       for (final l in (json['levels'] is List ? json['levels'] as List : const ['primary']))
@@ -198,7 +198,7 @@ class Story {
     if (v is! String || v.isEmpty) return null;
     final uri = Uri.tryParse(v);
     if (uri == null || uri.scheme != 'https' || uri.host.isEmpty) {
-      throw StoryFormatException('media URLs must use https: $v');
+      throw ContentFormatException('media URLs must use https: $v');
     }
     return v;
   }

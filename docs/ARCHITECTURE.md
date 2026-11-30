@@ -36,7 +36,7 @@ lernzeit/
 │   └── content/                  # ✅ Paketle gelen başlangıç içeriği
 │       ├── manifest.json
 │       ├── stories/              # ✅ 12 hikâye
-│       └── word_packs/           # 🔜 Adım 3
+│       └── word_packs/           # ✅ 4 paket: hayvanlar, okul, fiiller, günlük hayat
 ├── content/                      # 🔜 Kurucunun yayınladığı uzak içerik (GitHub Pages'te)
 │   ├── manifest.json
 │   └── ...                       # Hikâye / kelime paketleri ve medya
@@ -57,12 +57,16 @@ lernzeit/
 │   │   ├── subject.dart          # ✅ Mevcut dersler
 │   │   ├── question.dart         # ✅ Çoktan seçmeli soru
 │   │   ├── story.dart            # ✅ Hikâye + cümleler
-│   │   ├── word_pack.dart        # 🔜 Adım 3
-│   │   └── badge.dart            # 🔜 Adım 3
+│   │   ├── word_pack.dart        # ✅ Kelime paketi + kart
+│   │   ├── memory_game.dart      # ✅ Hafıza oyunu kuralları
+│   │   ├── localized_text.dart   # ✅ Üç dilli metin
+│   │   └── badge.dart            # ✅ Rozet tanımları
 │   ├── data/
 │   │   ├── database.dart         # ✅ sqflite bağlantısı + sürümlü göçler (migrations)
 │   │   ├── story_repository.dart # ✅ Paketle gelen + uzaktan gelen hikâyeler
-│   │   ├── word_repository.dart  # 🔜 Adım 3
+│   │   ├── content_repository.dart # ✅ Paketle gelen + yayınlanan içerik (ortak)
+│   │   ├── content_bundle.dart   # ✅ assets/content manifest okuyucu
+│   │   ├── word_pack_repository.dart # ✅
 │   │   └── progress_repository.dart # ✅ Yıldız, tamamlama, en iyi süre
 │   ├── services/
 │   │   ├── pin_service.dart      # ✅
@@ -71,11 +75,14 @@ lernzeit/
 │   │   ├── story_player.dart     # ✅ Cihaz sesi + ses dosyası motorları
 │   │   ├── media_file_store*.dart # ✅ Dosya saklama (mobil)
 │   │   ├── media_cache.dart      # ✅ İndirilen ses/görsel dosyaları
+│   │   ├── badge_service.dart    # ✅ Rozet kazanma
+│   │   ├── pronunciation_service.dart # ✅ Kelime telaffuzu (kayıt veya TTS)
 │   │   └── content_sync.dart     # 🔜 Adım 4: uzak içerik senkronizasyonu
 │   ├── content/                  # ✅ Mevcut ders içerikleri (matematik, kelime, din ve ahlak)
 │   ├── screens/                  # ✅ Karşılama, ana sayfa, profil/stil, quiz, ebeveyn …
 │   │   ├── stories/              # ✅ Kütüphane + oynatıcı
-│   │   └── memory/               # 🔜 Adım 3: hafıza kartı oyunu
+│   │   ├── memory/               # ✅ Paket/dil seçimi + oyun tahtası
+│   │   └── badges/               # ✅ Rozetlerim
 │   ├── widgets/                  # ✅ Ortak bileşenler
 │   └── l10n/                     # ✅ app_tr.arb, app_de.arb, app_en.arb
 ├── test/                         # ✅ Birim ve arayüz testleri
@@ -163,39 +170,46 @@ Hikâye JSON örneği (paketle gelen ve uzaktan gelen hikâyeler aynı biçimi k
 **Oynatma:** `audioUrl` yoksa hikâyeyi cihazın metin okuma motoru cümle cümle okur; bu her zaman internetsiz çalışır. `audioUrl` varsa ses kaydı çalınır. Kayıt cihaza indirildiyse oradan, indirilmediyse internetten açılır. Kayıt hiç yüklenemezse (ör. internet yoksa) cihaz sesine geçilir. Cümlelerde `startMs`/`endMs` varsa metin kayıtla birlikte ilerler; yoksa konum kelime sayısına göre tahmin edilir.
 ```
 
-### 3.4 Kelime paketi ve kart 🔜 (Adım 3)
+### 3.4 Kelime paketi ve kart ✅ (`lib/models/word_pack.dart`)
+
+Her kelime üç dilde yazılır. Böylece aynı paket Almanca (varsayılan), Türkçe veya İngilizce öğrenmek için oynanabilir; çocuğun arayüz dilindeki karşılık, eşleşen kartın altında gösterilir.
 
 ```dart
 class WordPack {
-  final String id;                 // "animals-1"
+  final String id;                 // "animals"
   final int version;
-  final Map<String, String> title;
   final String category;           // animals | school | verbs | daily_life …
-  final String language;           // Öğretilen dil: "de"
+  final LocalizedText title;       // {"tr": "Hayvanlar", "de": "Tiere", "en": "Animals"}
   final List<AgeLevel> levels;
-  final List<WordCard> words;
+  final String iconEmoji; final Color color;
+  final List<WordCard> words;      // en az 8 (4×4 tahta için)
 }
 
 class WordCard {
-  final String id;
-  final String text;               // "der Hund"
-  final Map<String, String> translations; // {"tr": "köpek", "en": "dog"}
-  final String? emoji;             // "🐶"  (görsel yoksa)
-  final String? imageUrl;          // Uzak görsel (opsiyonel)
-  final String? audioUrl;          // Kayıtlı telaffuz (opsiyonel, yoksa TTS)
+  final String id;                 // "animals-dog"
+  final LocalizedText text;        // {"de": "der Hund", "tr": "köpek", "en": "dog"}
+  final String? emoji;             // "🐶" (görsel yoksa)
+  final String? imageUrl;          // Opsiyonel uzak görsel (https)
+  final Map<String, String> audioUrls; // Opsiyonel kayıtlı telaffuz, dile göre
 }
 ```
 
-### 3.5 Rozet 🔜 (Adım 3)
+Kart çevrilince kelime öğrenilen dilde okunur. Kayıtlı telaffuz varsa o çalar; yoksa cihazın metin okuma motoru kullanılır, bu her zaman internetsiz çalışır.
+
+**Hafıza oyunu** (`lib/models/memory_game.dart`): Her çift bir resim kartı ve bir kelime kartından oluşur. Tahta boyutları 4×2 (8 kart), 4×3 (12 kart) ve 4×4 (16 kart). Bir hamle iki kart çevirmektir. Yıldızlar şöyle verilir: hamle sayısı çiftlerin 1,5 katını geçmezse 3, 2 katı + 2'yi geçmezse 2, aksi halde 1 yıldız. Sonuç `progress` tablosuna `wordPack` / `"<paket>:<tahta>"` olarak kaydedilir.
+
+### 3.5 Rozet ✅ (`lib/models/badge.dart`, `lib/services/badge_service.dart`)
 
 ```dart
-class BadgeDefinition { String id; String emoji; Map<String,String> title; String rule; int threshold; }
-// rule: "stories_completed" | "word_packs_completed" | "stars_total" | "streak_days"
+class BadgeDefinition { String id; String emoji; LocalizedText title; LocalizedText description; BadgeRule rule; int threshold; }
+enum BadgeRule { storiesCompleted, memoryGames, memoryThreeStars, packsCompleted, quizLevels, totalStars }
 ```
+
+Rozetler uygulamayla birlikte tanımlıdır (9 rozet). `BadgeService.evaluate()` her etkinlik bittiğinde (hikâye, hafıza oyunu, quiz turu) çağrılır. Koşulu yeni sağlanan rozetler `earned_badges` tablosuna yazılır ve kutlama penceresiyle gösterilir.
 
 ## 4. Yerel veritabanı şeması (SQLite, `sqflite`)
 
-✅ Şema sürüm 1 (`content_meta`, `stories`, `media_files`, `progress`) `lib/data/database.dart` içinde. 🔜 `word_packs`, `words` ve `earned_badges` Adım 3'te sürüm 2 göçüyle eklenecek.
+✅ Şema `lib/data/database.dart` içinde. Sürüm 1: `content_meta`, `stories`, `media_files`, `progress`. Sürüm 2: `word_packs`, `earned_badges`. Eski bir veritabanı açıldığında eksik göçler sırayla uygulanır ve mevcut ilerleme korunur (testle doğrulandı).
 
 Ayarlar ve küçük durumlar `shared_preferences`'ta kalır. İçerik ve ilerleme kayıtları sorgulanabilir ve büyüyebilir olduğu için SQLite'a taşınır. Şema sürüm numarasıyla yönetilir: her değişiklik `onUpgrade` içinde sıralı bir göç (migration) olarak eklenir.
 
@@ -228,29 +242,15 @@ CREATE TABLE media_files (
   downloaded_at INTEGER NOT NULL
 );
 
--- Kelime paketleri ve kartlar
+-- Kurucunun yayınladığı kelime paketleri (sürüm 2). Kelimeler paket JSON'unun içindedir.
 CREATE TABLE word_packs (
   id         TEXT PRIMARY KEY,
   version    INTEGER NOT NULL,
-  title_json TEXT NOT NULL,
-  category   TEXT NOT NULL,
-  language   TEXT NOT NULL,
-  levels     TEXT NOT NULL,
+  json       TEXT NOT NULL,        -- WordPack.toJson()
   source     TEXT NOT NULL,
-  deleted    INTEGER NOT NULL DEFAULT 0
+  deleted    INTEGER NOT NULL DEFAULT 0,
+  updated_at INTEGER NOT NULL
 );
-
-CREATE TABLE words (
-  id                TEXT PRIMARY KEY,
-  pack_id           TEXT NOT NULL REFERENCES word_packs(id) ON DELETE CASCADE,
-  position          INTEGER NOT NULL,
-  text              TEXT NOT NULL,
-  translations_json TEXT NOT NULL,
-  emoji             TEXT,
-  image_url         TEXT,
-  audio_url         TEXT
-);
-CREATE INDEX idx_words_pack ON words(pack_id, position);
 
 -- Öğrenme ilerlemesi (her etkinlik için en iyi sonuç)
 CREATE TABLE progress (
@@ -263,14 +263,14 @@ CREATE TABLE progress (
   PRIMARY KEY (item_type, item_id)
 );
 
--- Kazanılan rozetler
+-- Kazanılan rozetler (sürüm 2)
 CREATE TABLE earned_badges (
   badge_id  TEXT PRIMARY KEY,
   earned_at INTEGER NOT NULL
 );
 ```
 
-Mevcut sürümdeki yıldızlar şu an `shared_preferences` içinde. Adım 3'te bunlar bir defalığına `progress` tablosuna aktarılacak, kullanıcıların ilerlemesi kaybolmayacak.
+Quiz yıldızları (matematik, kelime, din ve ahlak) `shared_preferences` içinde kalır. Hikâye ve hafıza oyunu sonuçları `progress` tablosundadır. Toplam yıldız ve rozetler ikisini birlikte sayar.
 
 ## 5. İçerik güncelleme (senkronizasyon) tasarımı 🔜 (Adım 4)
 
@@ -347,5 +347,5 @@ flutter build ipa --release
 | 0 | İlk sürüm: matematik, kelime, din ve ahlak dersleri, ebeveyn alanı, ekran süresi | ✅ |
 | 1 | Kişisel stil: 5 renk teması, açık/koyu mod, avatar, 3 yazı tipi, 4 yazı boyutu, seviye altyapısı | ✅ |
 | 2 | Sesli hikâye kütüphanesi: 12 hikâye (6 DE, 3 TR, 3 EN), oynatıcı (oynat/duraklat, ±10 sn, 0.75×/1×/1.25×), metin takibi, çevrimdışı indirme, SQLite, müzik ve efekt sesleri | ✅ |
-| 3 | Hafıza kartı oyunu (4×2, 4×3, 4×4), sesli telaffuz, kelime paketleri, yıldız ve rozetler | 🔜 |
+| 3 | Hafıza kartı oyunu (4×2, 4×3, 4×4) ve animasyonlu kartlar, sesli telaffuz, 4 üç dilli kelime paketi (61 kelime), 9 rozet | ✅ |
 | 4 | Kurucu içerik senkronizasyonu (`content/manifest.json`), ebeveyn panelinde "İçeriği güncelle" | 🔜 |

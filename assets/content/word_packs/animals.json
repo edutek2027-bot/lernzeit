@@ -1,0 +1,163 @@
+{
+  "id": "animals",
+  "version": 1,
+  "category": "animals",
+  "levels": [
+    "primary"
+  ],
+  "title": {
+    "tr": "Hayvanlar",
+    "de": "Tiere",
+    "en": "Animals"
+  },
+  "icon": {
+    "emoji": "🐾",
+    "color": "#F7B32B"
+  },
+  "words": [
+    {
+      "id": "animals-dog",
+      "emoji": "🐶",
+      "text": {
+        "de": "der Hund",
+        "tr": "köpek",
+        "en": "dog"
+      }
+    },
+    {
+      "id": "animals-cat",
+      "emoji": "🐱",
+      "text": {
+        "de": "die Katze",
+        "tr": "kedi",
+        "en": "cat"
+      }
+    },
+    {
+      "id": "animals-bird",
+      "emoji": "🐦",
+      "text": {
+        "de": "der Vogel",
+        "tr": "kuş",
+        "en": "bird"
+      }
+    },
+    {
+      "id": "animals-fish",
+      "emoji": "🐟",
+      "text": {
+        "de": "der Fisch",
+        "tr": "balık",
+        "en": "fish"
+      }
+    },
+    {
+      "id": "animals-horse",
+      "emoji": "🐴",
+      "text": {
+        "de": "das Pferd",
+        "tr": "at",
+        "en": "horse"
+      }
+    },
+    {
+      "id": "animals-cow",
+      "emoji": "🐮",
+      "text": {
+        "de": "die Kuh",
+        "tr": "inek",
+        "en": "cow"
+      }
+    },
+    {
+      "id": "animals-mouse",
+      "emoji": "🐭",
+      "text": {
+        "de": "die Maus",
+        "tr": "fare",
+        "en": "mouse"
+      }
+    },
+    {
+      "id": "animals-bear",
+      "emoji": "🐻",
+      "text": {
+        "de": "der Bär",
+        "tr": "ayı",
+        "en": "bear"
+      }
+    },
+    {
+      "id": "animals-rabbit",
+      "emoji": "🐰",
+      "text": {
+        "de": "der Hase",
+        "tr": "tavşan",
+        "en": "rabbit"
+      }
+    },
+    {
+      "id": "animals-lion",
+      "emoji": "🦁",
+      "text": {
+        "de": "der Löwe",
+        "tr": "aslan",
+        "en": "lion"
+      }
+    },
+    {
+      "id": "animals-elephant",
+      "emoji": "🐘",
+      "text": {
+        "de": "der Elefant",
+        "tr": "fil",
+        "en": "elephant"
+      }
+    },
+    {
+      "id": "animals-monkey",
+      "emoji": "🐒",
+      "text": {
+        "de": "der Affe",
+        "tr": "maymun",
+        "en": "monkey"
+      }
+    },
+    {
+      "id": "animals-duck",
+      "emoji": "🦆",
+      "text": {
+        "de": "die Ente",
+        "tr": "ördek",
+        "en": "duck"
+      }
+    },
+    {
+      "id": "animals-frog",
+      "emoji": "🐸",
+      "text": {
+        "de": "der Frosch",
+        "tr": "kurbağa",
+        "en": "frog"
+      }
+    },
+    {
+      "id": "animals-sheep",
+      "emoji": "🐑",
+      "text": {
+        "de": "das Schaf",
+        "tr": "koyun",
+        "en": "sheep"
+      }
+    },
+    {
+      "id": "animals-turtle",
+      "emoji": "🐢",
+      "text": {
+        "de": "die Schildkröte",
+        "tr": "kaplumbağa",
+        "en": "turtle"
+      }
+    }
+  ]
+}

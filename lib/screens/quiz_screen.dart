@@ -105,9 +105,10 @@ class _QuizScreenState extends State<QuizScreen> {
     final stars = QuestionBank.starsFor(_correct, total);
     final state = AppScope.read(context);
     final navigator = Navigator.of(context);
-    final audio = AppScope.servicesOf(context).audio;
+    final services = AppScope.servicesOf(context);
     await state.recordResult(widget.subject, widget.level, stars);
-    if (stars > 0) audio.playEffect(SoundEffect.reward);
+    if (stars > 0) services.audio.playEffect(SoundEffect.reward);
+    final newBadges = await services.badges.evaluate();
     navigator.pushReplacement(
       MaterialPageRoute<void>(
         builder: (_) => ResultScreen(
@@ -116,6 +117,7 @@ class _QuizScreenState extends State<QuizScreen> {
           correct: _correct,
           total: total,
           stars: stars,
+          newBadges: newBadges,
         ),
       ),
     );

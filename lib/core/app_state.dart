@@ -26,6 +26,7 @@ class AppState extends ChangeNotifier {
   static const _kSoundSettings = 'sound_settings';
   static const _kStyle = 'style';
   static const _kStoryLanguage = 'story_language';
+  static const _kWordLanguage = 'word_language';
   static const _kDailyLimit = 'daily_limit_minutes';
   static const _kUsageDate = 'usage_date';
   static const _kUsageSeconds = 'usage_seconds';
@@ -41,6 +42,7 @@ class AppState extends ChangeNotifier {
   SoundSettings _sound = const SoundSettings();
   UserStyle _style = const UserStyle();
   String _storyLanguage = 'de';
+  String _wordLanguage = 'de';
   int _dailyLimitMinutes = 0;
   String _usageDate = '';
   int _usageSeconds = 0;
@@ -72,6 +74,8 @@ class AppState extends ChangeNotifier {
     _style = UserStyle.fromJson(_decode(_kStyle));
     final storyLanguage = _prefs.getString(_kStoryLanguage);
     _storyLanguage = storyLanguages.contains(storyLanguage) ? storyLanguage! : 'de';
+    final wordLanguage = _prefs.getString(_kWordLanguage);
+    _wordLanguage = storyLanguages.contains(wordLanguage) ? wordLanguage! : 'de';
     final limit = _prefs.getInt(_kDailyLimit) ?? 0;
     _dailyLimitMinutes = dailyLimitOptions.contains(limit) ? limit : 0;
     _usageDate = _prefs.getString(_kUsageDate) ?? '';
@@ -148,6 +152,16 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Language the child learns in the memory game (German by default).
+  String get wordLanguage => _wordLanguage;
+
+  Future<void> setWordLanguage(String code) async {
+    if (!storyLanguages.contains(code) || code == _wordLanguage) return;
+    _wordLanguage = code;
+    await _prefs.setString(_kWordLanguage, code);
+    notifyListeners();
+  }
+
   // ------------------------------------------------------------------ style
 
   /// The child's personal look: colour theme, light/dark, font, text size.
@@ -218,6 +232,9 @@ class AppState extends ChangeNotifier {
 
   int get totalStars => Subject.values.fold(0, (sum, s) => sum + subjectStars(s));
 
+  /// Number of quiz levels with at least one star (for badges).
+  int get quizLevelsWithStars => _stars.values.where((s) => s > 0).length;
+
   bool isUnlocked(Subject subject, int level) => level == 1 || starsFor(subject, level - 1) > 0;
 
   /// Saves the result, keeping the best star count per level.
@@ -243,6 +260,7 @@ class AppState extends ChangeNotifier {
     _sound = const SoundSettings();
     _style = const UserStyle();
     _storyLanguage = 'de';
+    _wordLanguage = 'de';
     _dailyLimitMinutes = 0;
     _usageSeconds = 0;
     _stars.clear();

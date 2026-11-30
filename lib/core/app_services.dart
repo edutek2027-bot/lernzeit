@@ -1,11 +1,15 @@
 import 'package:http/http.dart' as http;
 
+import '../data/content_bundle.dart';
 import '../data/database.dart';
 import '../data/progress_repository.dart';
 import '../data/story_repository.dart';
+import '../data/word_pack_repository.dart';
 import '../services/audio_service.dart';
+import '../services/badge_service.dart';
 import '../services/media_cache.dart';
 import '../services/media_file_store.dart';
+import '../services/pronunciation_service.dart';
 import '../services/speech_service.dart';
 import '../services/story_player.dart';
 import 'app_state.dart';
@@ -20,14 +24,17 @@ class AppServices {
     required this.audio,
     required this.media,
     required this.stories,
+    required this.wordPacks,
     required this.progress,
+    required this.badges,
+    required this.pronunciation,
     required this.storyEngines,
   });
 
   /// Wires the real implementations for the current platform.
   static Future<AppServices> create(AppState state) async {
     final (database, store) = await openPlatformStorage();
-    return AppServices.withStorage(
+    final services = AppServices.withStorage(
       state: state,
       database: database,
       store: store,
@@ -35,6 +42,8 @@ class AppServices {
       audio: AudioService(settings: () => state.sound),
       client: http.Client(),
     );
+    await services.progress.refresh();
+    return services;
   }
 
   /// Builds the services around an already opened database.
@@ -48,13 +57,18 @@ class AppServices {
     StoryEngineFactory Function(SpeechService, MediaCache)? engines,
   }) {
     final media = MediaCache(database: database, client: client, store: store);
+    final bundle = ContentBundle();
+    final progress = ProgressRepository(database);
     return AppServices(
       database: database,
       speech: speech,
       audio: audio,
       media: media,
-      stories: StoryRepository(database),
-      progress: ProgressRepository(database),
+      stories: StoryRepository(database, bundle: bundle),
+      wordPacks: WordPackRepository(database, bundle: bundle),
+      progress: progress,
+      badges: BadgeService(database: database, progress: progress, state: () => state),
+      pronunciation: PronunciationService(speech: speech, media: media),
       storyEngines: (engines ?? (s, m) => StoryEngineFactory(speech: s, media: m))(speech, media),
     );
   }
@@ -64,6 +78,9 @@ class AppServices {
   final AudioService audio;
   final MediaCache media;
   final StoryRepository stories;
+  final WordPackRepository wordPacks;
   final ProgressRepository progress;
+  final BadgeService badges;
+  final PronunciationService pronunciation;
   final StoryEngineFactory storyEngines;
 }

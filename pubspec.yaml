@@ -90,6 +90,7 @@ flutter:
   assets:
     - assets/content/
     - assets/content/stories/
+    - assets/content/word_packs/
     - assets/audio/
 
   # To add assets to your application, add an assets section, like this:

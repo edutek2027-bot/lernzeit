@@ -457,4 +457,81 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get effectsSetting => 'Belohnungs- und Effekttöne';
+
+  @override
+  String get memoryTitle => 'Memory';
+
+  @override
+  String get memorySubtitle => 'Finde Bild und Wort';
+
+  @override
+  String get memoryLearnLanguage => 'Welche Sprache möchtest du lernen?';
+
+  @override
+  String get memoryChooseBoard => 'Wie viele Karten?';
+
+  @override
+  String get memoryBoardEasy => 'Leicht';
+
+  @override
+  String get memoryBoardMedium => 'Mittel';
+
+  @override
+  String get memoryBoardHard => 'Schwer';
+
+  @override
+  String memoryCards(int count) {
+    return '$count Karten';
+  }
+
+  @override
+  String memoryMoves(int count) {
+    return 'Züge: $count';
+  }
+
+  @override
+  String memoryPairs(int found, int total) {
+    return 'Paare: $found/$total';
+  }
+
+  @override
+  String get memoryHowTo => 'Finde zu jedem Bild das passende Wort!';
+
+  @override
+  String get memoryWellDone => 'Super! Du hast alle Paare gefunden!';
+
+  @override
+  String memoryResult(int moves, int seconds) {
+    return '$moves Züge · $seconds Sekunden';
+  }
+
+  @override
+  String get memoryBackToPacks => 'Zurück zu den Wortpaketen';
+
+  @override
+  String get badgesTitle => 'Meine Abzeichen';
+
+  @override
+  String get badgeNew => 'Neues Abzeichen!';
+
+  @override
+  String get badgeLocked => 'Noch nicht verdient';
+
+  @override
+  String badgeProgress(int value, int threshold) {
+    return '$value / $threshold';
+  }
+
+  @override
+  String get storiesAndGames => 'Geschichten & Spiele';
+
+  @override
+  String memoryGamesDone(int count) {
+    return 'Memory-Spiele: $count';
+  }
+
+  @override
+  String storiesDone(int count) {
+    return 'Gehörte Geschichten: $count';
+  }
 }

@@ -454,4 +454,81 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get effectsSetting => 'Ödül ve efekt sesleri';
+
+  @override
+  String get memoryTitle => 'Hafıza Oyunu';
+
+  @override
+  String get memorySubtitle => 'Resimleri ve kelimeleri eşleştir';
+
+  @override
+  String get memoryLearnLanguage => 'Hangi dili öğrenmek istiyorsun?';
+
+  @override
+  String get memoryChooseBoard => 'Kaç kartla oynamak istersin?';
+
+  @override
+  String get memoryBoardEasy => 'Kolay';
+
+  @override
+  String get memoryBoardMedium => 'Orta';
+
+  @override
+  String get memoryBoardHard => 'Zor';
+
+  @override
+  String memoryCards(int count) {
+    return '$count kart';
+  }
+
+  @override
+  String memoryMoves(int count) {
+    return 'Hamle: $count';
+  }
+
+  @override
+  String memoryPairs(int found, int total) {
+    return 'Çift: $found/$total';
+  }
+
+  @override
+  String get memoryHowTo => 'Her resmin kelimesini bul!';
+
+  @override
+  String get memoryWellDone => 'Harika! Bütün çiftleri buldun!';
+
+  @override
+  String memoryResult(int moves, int seconds) {
+    return '$moves hamle · $seconds saniye';
+  }
+
+  @override
+  String get memoryBackToPacks => 'Kelime paketlerine dön';
+
+  @override
+  String get badgesTitle => 'Rozetlerim';
+
+  @override
+  String get badgeNew => 'Yeni rozet!';
+
+  @override
+  String get badgeLocked => 'Henüz kazanılmadı';
+
+  @override
+  String badgeProgress(int value, int threshold) {
+    return '$value / $threshold';
+  }
+
+  @override
+  String get storiesAndGames => 'Hikâyeler ve oyunlar';
+
+  @override
+  String memoryGamesDone(int count) {
+    return 'Hafıza oyunları: $count';
+  }
+
+  @override
+  String storiesDone(int count) {
+    return 'Dinlenen hikâyeler: $count';
+  }
 }

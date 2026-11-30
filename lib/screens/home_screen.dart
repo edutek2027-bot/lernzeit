@@ -7,6 +7,8 @@ import '../l10n/app_localizations.dart';
 import '../models/subject.dart';
 import 'level_screen.dart';
 import 'profile_style_screen.dart';
+import 'badges/badges_screen.dart';
+import 'memory/memory_pack_screen.dart';
 import 'stories/story_library_screen.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -83,11 +85,32 @@ class HomeScreen extends StatelessWidget {
                                   children: [
                                     const Icon(Icons.star_rounded, color: LernzeitTheme.star),
                                     const SizedBox(width: 4),
-                                    Text(l.starCount(state.totalStars), style: text.titleMedium),
+                                    // Quiz stars + stars from stories and memory games.
+                                    ListenableBuilder(
+                                      listenable: AppScope.servicesOf(context).progress,
+                                      builder: (context, _) => Text(
+                                        l.starCount(
+                                          state.totalStars +
+                                              AppScope.servicesOf(context)
+                                                  .progress
+                                                  .cachedTotalStars,
+                                        ),
+                                        style: text.titleMedium,
+                                      ),
+                                    ),
                                   ],
                                 ),
                               ],
                             ),
+                          ),
+                          IconButton(
+                            key: const Key('badgesButton'),
+                            tooltip: l.badgesTitle,
+                            iconSize: 28,
+                            icon: const Text('🏅', style: TextStyle(fontSize: 26)),
+                            onPressed: () => Navigator.of(
+                              context,
+                            ).push(MaterialPageRoute<void>(builder: (_) => const BadgesScreen())),
                           ),
                           IconButton(
                             key: const Key('parentButton'),
@@ -102,7 +125,36 @@ class HomeScreen extends StatelessWidget {
                   ),
                   SliverPadding(
                     padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
-                    sliver: SliverToBoxAdapter(child: _StoriesBanner()),
+                    sliver: SliverToBoxAdapter(
+                      child: IntrinsicHeight(
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Expanded(
+                              child: _FeatureCard(
+                                key: const Key('storiesButton'),
+                                emoji: '📖',
+                                title: l.storiesTitle,
+                                subtitle: l.storiesSubtitle,
+                                color: const Color(0xFFFF7A50),
+                                open: () => const StoryLibraryScreen(),
+                              ),
+                            ),
+                            const SizedBox(width: 12),
+                            Expanded(
+                              child: _FeatureCard(
+                                key: const Key('memoryButton'),
+                                emoji: '🃏',
+                                title: l.memoryTitle,
+                                subtitle: l.memorySubtitle,
+                                color: const Color(0xFF3FA796),
+                                open: () => const MemoryPackScreen(),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
                   ),
                   SliverPadding(
                     padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
@@ -128,50 +180,53 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-/// Wide entry card for the audio story library.
-class _StoriesBanner extends StatelessWidget {
+/// Entry card for a learning module (stories, memory game).
+class _FeatureCard extends StatelessWidget {
+  const _FeatureCard({
+    super.key,
+    required this.emoji,
+    required this.title,
+    required this.subtitle,
+    required this.color,
+    required this.open,
+  });
+
+  final String emoji;
+  final String title;
+  final String subtitle;
+  final Color color;
+  final Widget Function() open;
+
   @override
   Widget build(BuildContext context) {
-    final l = AppLocalizations.of(context);
-    final scheme = Theme.of(context).colorScheme;
     return Material(
-      color: const Color(0xFFFF7A50),
+      color: color,
       borderRadius: BorderRadius.circular(28),
       child: InkWell(
-        key: const Key('storiesButton'),
         borderRadius: BorderRadius.circular(28),
-        onTap: () =>
-            Navigator.of(context)
-                .push(MaterialPageRoute<void>(builder: (_) => const StoryLibraryScreen())),
+        onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => open())),
         child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
-          child: Row(
+          padding: const EdgeInsets.all(14),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Text('📖', style: TextStyle(fontSize: 44)),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      l.storiesTitle,
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 22,
-                        fontWeight: FontWeight.w800,
-                      ),
-                    ),
-                    Text(
-                      l.storiesSubtitle,
-                      style: const TextStyle(color: Colors.white, fontSize: 15),
-                    ),
-                  ],
+              Text(emoji, style: const TextStyle(fontSize: 40)),
+              const SizedBox(height: 6),
+              Text(
+                title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontSize: 19,
+                  fontWeight: FontWeight.w800,
                 ),
               ),
-              CircleAvatar(
-                radius: 22,
-                backgroundColor: Colors.white,
-                child: Icon(Icons.headphones_rounded, color: scheme.primary),
+              Text(
+                subtitle,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(color: Colors.white, fontSize: 13.5),
               ),
             ],
           ),

@@ -243,5 +243,84 @@
         "type": "int"
       }
     }
+  },
+  "memoryTitle": "Memory game",
+  "memorySubtitle": "Match pictures and words",
+  "memoryLearnLanguage": "Which language do you want to learn?",
+  "memoryChooseBoard": "How many cards?",
+  "memoryBoardEasy": "Easy",
+  "memoryBoardMedium": "Medium",
+  "memoryBoardHard": "Hard",
+  "memoryCards": "{count} cards",
+  "memoryMoves": "Moves: {count}",
+  "memoryPairs": "Pairs: {found}/{total}",
+  "memoryHowTo": "Find each picture and its word!",
+  "memoryWellDone": "Great! You found all the pairs!",
+  "memoryResult": "{moves} moves · {seconds} seconds",
+  "memoryBackToPacks": "Back to word packs",
+  "badgesTitle": "My badges",
+  "badgeNew": "New badge!",
+  "badgeLocked": "Not earned yet",
+  "badgeProgress": "{value} / {threshold}",
+  "storiesAndGames": "Stories & games",
+  "memoryGamesDone": "Memory games: {count}",
+  "storiesDone": "Stories finished: {count}",
+  "@memoryCards": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@memoryMoves": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@memoryPairs": {
+    "placeholders": {
+      "found": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@memoryResult": {
+    "placeholders": {
+      "moves": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@badgeProgress": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      },
+      "threshold": {
+        "type": "int"
+      }
+    }
+  },
+  "@memoryGamesDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@storiesDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

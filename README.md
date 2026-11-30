@@ -30,6 +30,13 @@ Lernzeit, 6–10 yaş arası çocuklar için hazırlanmış bir eğitim uygulama
 - Hikâyeler cihazın kendi sesiyle okunduğu için internetsiz çalışır. Ses kaydı olan hikâyeler cihaza indirilebilir.
 - Biten her hikâye bir yıldız kazandırır.
 
+**Hafıza oyunu** 🃏
+- Resim kartı ile kelime kartını eşleştirme. Kartlar dönerek açılıyor, açılan kartın kelimesi sesli okunuyor.
+- 4 kelime paketi (Hayvanlar, Okul eşyaları, Fiiller, Günlük hayat; toplam 61 kelime). Öğrenilen dil Almanca (varsayılan), Türkçe veya İngilizce olabilir. Almanca isimler artikelleriyle birlikte veriliyor.
+- 3 zorluk seviyesi: 4×2, 4×3, 4×4. Hamle sayısına göre 1–3 yıldız kazanılıyor; en iyi süre kaydediliyor.
+
+**Rozetler** 🏅: Hikâye, hafıza oyunu ve quiz başarıları için 9 rozet var. Yeni bir rozet kazanılınca kutlama penceresi açılıyor; "Rozetlerim" ekranında kilitli rozetlerin ilerlemesi görülebiliyor.
+
 **Sesler** 🎵: Arka plan müziği (yalnızca ana sayfada), ödül ve efekt sesleri ve sesli okuma ayrı ayrı açılıp kapatılabilir. Ses dosyaları Lernzeit için sentezlendi, lisans gerektirmez.
 
 **Ebeveyn alanı** 🔒
@@ -101,6 +108,7 @@ flutter build ipa --release
 
 ## Yeni içerik ekleme
 
+- **Kelime paketi:** `assets/content/word_packs/` klasörüne bir JSON dosyası ekleyin (her kelime `de`, `tr` ve `en` yazılışıyla, en az 8 kelime) ve dosyayı `assets/content/manifest.json` içindeki `wordPacks` listesine yazın.
 - **Hikâye:** `assets/content/stories/` klasörüne bir JSON dosyası ekleyin (biçim için [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#33-hikâye--libmodelsstorydart)) ve dosyayı `assets/content/manifest.json` listesine yazın. Ses kaydı yoksa hikâyeyi cihazın sesi okur. Kayıt eklemek için `audioUrl` alanına bir HTTPS adresi yazın. Adım 4'ten sonra hikâyeler uygulama güncellemesi beklemeden uzaktan da yayınlanabilecek.
 
 - **Kelime:** `lib/content/vocabulary.dart` dosyasındaki ilgili listeye bir `VocabItem` ekleyin.

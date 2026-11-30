@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:sqflite/sqflite.dart';
 
 import 'database.dart';
@@ -27,11 +28,25 @@ class ProgressEntry {
 }
 
 /// Reads and writes learning progress (stars, completions, best times).
-class ProgressRepository {
+///
+/// Notifies listeners after every change, and keeps [cachedTotalStars] up to
+/// date so screens can show it without waiting for the database.
+class ProgressRepository extends ChangeNotifier {
   ProgressRepository(this._database);
 
   final AppDatabase _database;
   Database get _db => _database.db;
+
+  int _cachedTotalStars = 0;
+
+  /// Stars from stories and memory games (quiz stars live in AppState).
+  int get cachedTotalStars => _cachedTotalStars;
+
+  /// Reloads [cachedTotalStars]; call once at start-up.
+  Future<void> refresh() async {
+    _cachedTotalStars = await totalStars();
+    notifyListeners();
+  }
 
   Future<ProgressEntry?> get(ProgressType type, String itemId) async {
     final rows = await _db.query(
@@ -56,36 +71,38 @@ class ProgressRepository {
     int? timeMs,
     DateTime? at,
   }) async {
-    return _db.transaction((txn) async {
-      final rows = await txn.query(
-        'progress',
-        where: 'item_type = ? AND item_id = ?',
-        whereArgs: [type.name, itemId],
-        limit: 1,
-      );
-      final old = rows.isEmpty ? null : _fromRow(rows.first);
-      final bestTime = switch ((old?.bestTimeMs, timeMs)) {
-        (final a?, final b?) => a < b ? a : b,
-        (final a, final b) => a ?? b,
-      };
-      final entry = ProgressEntry(
-        type: type,
-        itemId: itemId,
-        stars: (old?.stars ?? 0) > stars ? old!.stars : stars.clamp(0, 3),
-        attempts: (old?.attempts ?? 0) + 1,
-        completedAt: old?.completedAt ?? (at ?? DateTime.now()),
-        bestTimeMs: bestTime,
-      );
-      await txn.insert('progress', {
-        'item_type': type.name,
-        'item_id': itemId,
-        'stars': entry.stars,
-        'attempts': entry.attempts,
-        'completed_at': entry.completedAt!.millisecondsSinceEpoch,
-        'best_time_ms': entry.bestTimeMs,
-      }, conflictAlgorithm: ConflictAlgorithm.replace);
-      return entry;
-    });
+    return _db
+        .transaction((txn) async {
+          final rows = await txn.query(
+            'progress',
+            where: 'item_type = ? AND item_id = ?',
+            whereArgs: [type.name, itemId],
+            limit: 1,
+          );
+          final old = rows.isEmpty ? null : _fromRow(rows.first);
+          final bestTime = switch ((old?.bestTimeMs, timeMs)) {
+            (final a?, final b?) => a < b ? a : b,
+            (final a, final b) => a ?? b,
+          };
+          final entry = ProgressEntry(
+            type: type,
+            itemId: itemId,
+            stars: (old?.stars ?? 0) > stars ? old!.stars : stars.clamp(0, 3),
+            attempts: (old?.attempts ?? 0) + 1,
+            completedAt: old?.completedAt ?? (at ?? DateTime.now()),
+            bestTimeMs: bestTime,
+          );
+          await txn.insert('progress', {
+            'item_type': type.name,
+            'item_id': itemId,
+            'stars': entry.stars,
+            'attempts': entry.attempts,
+            'completed_at': entry.completedAt!.millisecondsSinceEpoch,
+            'best_time_ms': entry.bestTimeMs,
+          }, conflictAlgorithm: ConflictAlgorithm.replace);
+          return entry;
+        })
+        .whenComplete(refresh);
   }
 
   Future<int> totalStars() async {
@@ -93,7 +110,10 @@ class ProgressRepository {
     return (rows.first['s'] as num).toInt();
   }
 
-  Future<void> clear() => _db.delete('progress');
+  Future<void> clear() async {
+    await _db.delete('progress');
+    await refresh();
+  }
 
   static ProgressEntry _fromRow(Map<String, Object?> r) => ProgressEntry(
     type: ProgressType.values.byName(r['item_type'] as String),
