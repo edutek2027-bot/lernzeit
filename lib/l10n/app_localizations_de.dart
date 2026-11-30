@@ -173,8 +173,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get quitQuizTitle => 'Aufhören?';
 
   @override
-  String get quitQuizText =>
-      'Die Antworten dieser Runde werden nicht gespeichert.';
+  String get quitQuizText => 'Die Antworten dieser Runde werden nicht gespeichert.';
 
   @override
   String get stay => 'Weiterspielen';
@@ -209,8 +208,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get enterPin => 'Eltern-PIN eingeben';
 
   @override
-  String get pinMismatch =>
-      'Die PINs stimmen nicht überein. Bitte neu beginnen.';
+  String get pinMismatch => 'Die PINs stimmen nicht überein. Bitte neu beginnen.';
 
   @override
   String get wrongPin => 'Falsche PIN.';
@@ -401,8 +399,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyDownloading => 'Wird geladen…';
 
   @override
-  String get storyDownloadFailed =>
-      'Download fehlgeschlagen. Bitte die Internetverbindung prüfen.';
+  String get storyDownloadFailed => 'Download fehlgeschlagen. Bitte die Internetverbindung prüfen.';
 
   @override
   String get storyRemoveDownload => 'Download löschen';
@@ -411,8 +408,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyCompleted => 'Fertig gehört';
 
   @override
-  String get storyNoneForLanguage =>
-      'In dieser Sprache gibt es noch keine Geschichten.';
+  String get storyNoneForLanguage => 'In dieser Sprache gibt es noch keine Geschichten.';
 
   @override
   String get playerPlay => 'Abspielen';
@@ -439,8 +435,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyFinishedTitle => 'Ende!';
 
   @override
-  String get storyFinishedText =>
-      'Für diese Geschichte bekommst du einen Stern.';
+  String get storyFinishedText => 'Für diese Geschichte bekommst du einen Stern.';
 
   @override
   String get storyListenAgain => 'Nochmal hören';
@@ -534,4 +529,45 @@ class AppLocalizationsDe extends AppLocalizations {
   String storiesDone(int count) {
     return 'Gehörte Geschichten: $count';
   }
+
+  @override
+  String get contentUpdateTitle => 'Neue Inhalte';
+
+  @override
+  String get contentUpdateButton => 'Nach neuen Inhalten suchen';
+
+  @override
+  String get contentChecking => 'Suche nach neuen Inhalten…';
+
+  @override
+  String get contentUpToDate => 'Alles ist aktuell.';
+
+  @override
+  String contentUpdated(int stories, int packs) {
+    return 'Neu: $stories Geschichten, $packs Wortpakete.';
+  }
+
+  @override
+  String get contentOffline =>
+      'Keine Internetverbindung. Die vorhandenen Inhalte funktionieren weiter.';
+
+  @override
+  String get contentFailed =>
+      'Die Aktualisierung hat gerade nicht geklappt. Die vorhandenen Inhalte funktionieren weiter.';
+
+  @override
+  String get contentNeedsAppUpdate =>
+      'Für die neuen Inhalte wird eine neuere App-Version benötigt.';
+
+  @override
+  String contentLastChecked(String date) {
+    return 'Zuletzt geprüft: $date';
+  }
+
+  @override
+  String get contentNeverChecked => 'Noch nicht geprüft.';
+
+  @override
+  String get contentAutoNote =>
+      'Mit Internet sucht die App einmal am Tag nach neuen Geschichten und Wortpaketen.';
 }

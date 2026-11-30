@@ -5,6 +5,7 @@ import '../core/app_state.dart';
 import '../l10n/app_localizations.dart';
 import '../models/profile.dart';
 import '../models/subject.dart';
+import '../widgets/content_update_panel.dart';
 import '../widgets/language_picker.dart';
 
 /// Overview and settings for parents.
@@ -230,6 +231,7 @@ class ParentDashboard extends StatelessWidget {
                     },
                   ),
                 ]),
+                section(l.contentUpdateTitle, [const ContentUpdatePanel()]),
                 section(l.privacyTitle, [
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,

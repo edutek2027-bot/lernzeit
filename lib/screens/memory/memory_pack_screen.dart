@@ -5,6 +5,7 @@ import '../../data/progress_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/memory_game.dart';
 import '../../models/word_pack.dart';
+import '../../services/content_sync.dart';
 import '../../widgets/star_row.dart';
 import 'memory_game_screen.dart';
 
@@ -24,10 +25,29 @@ class _MemoryPackScreenState extends State<MemoryPackScreen> {
 
   Future<(List<WordPack>, Map<String, ProgressEntry>)>? _data;
 
+  ContentSyncService? _sync;
+
+  /// New word packs arrived while this screen is open: show them.
+  void _onSync() {
+    final result = _sync?.lastResult;
+    if (mounted && !(_sync?.isRunning ?? true) && (result?.changed ?? false)) {
+      setState(() {
+        _data = _load();
+      });
+    }
+  }
+
+  @override
+  void dispose() {
+    _sync?.removeListener(_onSync);
+    super.dispose();
+  }
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     _data ??= _load();
+    _sync ??= AppScope.servicesOf(context).contentSync..addListener(_onSync);
   }
 
   Future<(List<WordPack>, Map<String, ProgressEntry>)> _load() async {

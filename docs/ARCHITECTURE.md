@@ -1,6 +1,6 @@
 # Lernzeit – Mimari
 
-Bu belge Lernzeit'in teknik mimarisini, veri modellerini, yerel veritabanı şemasını ve içerik güncelleme (senkronizasyon) tasarımını anlatır. ✅ işaretli bölümler kodda mevcuttur, 🔜 işaretliler sıradaki adımlarda yazılacaktır.
+Bu belge Lernzeit'in teknik mimarisini, veri modellerini, yerel veritabanı şemasını ve içerik güncelleme (senkronizasyon) tasarımını anlatır. Şartnamedeki dört adımın hepsi kodda mevcuttur (✅).
 
 ## 1. Mimari karar
 
@@ -37,9 +37,11 @@ lernzeit/
 │       ├── manifest.json
 │       ├── stories/              # ✅ 12 hikâye
 │       └── word_packs/           # ✅ 4 paket: hayvanlar, okul, fiiller, günlük hayat
-├── content/                      # 🔜 Kurucunun yayınladığı uzak içerik (GitHub Pages'te)
+├── content/                      # ✅ Kurucunun yayınladığı içerik (uygulama buradan indirir)
+│   ├── README.md                 # Kurucu rehberi
 │   ├── manifest.json
-│   └── ...                       # Hikâye / kelime paketleri ve medya
+│   ├── stories/
+│   └── word_packs/
 ├── docs/ARCHITECTURE.md          # Bu belge
 ├── lib/
 │   ├── main.dart                 # ✅ Başlangıç, dikey ekran kilidi
@@ -49,6 +51,7 @@ lernzeit/
 │   │   ├── app_scope.dart        # ✅ Durum + servisleri ağaca dağıtır
 │   │   ├── app_services.dart     # ✅ Veritabanı, ses, indirme, hikâye servisleri
 │   │   ├── platform_storage*.dart # ✅ Mobil: yerel SQLite / Web: WebAssembly SQLite
+│   │   ├── config.dart           # ✅ İçerik adresi, desteklenen şema
 │   │   └── theme.dart            # ✅ Stil + seviyeden ThemeData üreten tema fabrikası
 │   ├── models/
 │   │   ├── profile.dart          # ✅ Profile + AgeLevel (primary / secondary)
@@ -77,7 +80,7 @@ lernzeit/
 │   │   ├── media_cache.dart      # ✅ İndirilen ses/görsel dosyaları
 │   │   ├── badge_service.dart    # ✅ Rozet kazanma
 │   │   ├── pronunciation_service.dart # ✅ Kelime telaffuzu (kayıt veya TTS)
-│   │   └── content_sync.dart     # 🔜 Adım 4: uzak içerik senkronizasyonu
+│   │   └── content_sync.dart     # ✅ Uzak içerik senkronizasyonu
 │   ├── content/                  # ✅ Mevcut ders içerikleri (matematik, kelime, din ve ahlak)
 │   ├── screens/                  # ✅ Karşılama, ana sayfa, profil/stil, quiz, ebeveyn …
 │   │   ├── stories/              # ✅ Kütüphane + oynatıcı
@@ -272,33 +275,36 @@ CREATE TABLE earned_badges (
 
 Quiz yıldızları (matematik, kelime, din ve ahlak) `shared_preferences` içinde kalır. Hikâye ve hafıza oyunu sonuçları `progress` tablosundadır. Toplam yıldız ve rozetler ikisini birlikte sayar.
 
-## 5. İçerik güncelleme (senkronizasyon) tasarımı 🔜 (Adım 4)
+## 5. İçerik güncelleme (senkronizasyon) ✅ (`lib/services/content_sync.dart`)
 
-**Barındırma:** Kurucu (admin) içeriği bu depodaki `content/` klasöründe tutar. Site GitHub Pages'e her yayınlandığında bu klasör de birlikte yayınlanır, örneğin `https://edutek2027-bot.github.io/lernzeit/content/manifest.json`. Bu yöntem ücretsizdir, sunucu bakımı gerektirmez ve her değişiklik Git geçmişinde izlenir. İstenirse aynı JSON biçimi daha sonra Supabase veya Firebase Storage'a da taşınabilir; uygulamada yalnızca adres değişir.
+**Barındırma:** Kurucu (admin) yeni içeriği depodaki `content/` klasörüne ekler. Uygulama bu klasörü `https://raw.githubusercontent.com/edutek2027-bot/lernzeit/HEAD/content/` adresinden okur. `HEAD` deponun varsayılan dalını gösterir; kaydedilen bir değişiklik yaklaşık 5 dakika içinde yayına girer. Ayrı bir sunucu, veritabanı veya yayınlama adımı gerekmez ve her değişiklik Git geçmişinde izlenir. Adres `lib/core/config.dart` içindedir ve derleme sırasında `--dart-define=LERNZEIT_CONTENT_URL=…` ile değiştirilebilir. Böylece aynı JSON biçimi ileride bir CDN, Supabase Storage veya Firebase Hosting üzerinden de sunulabilir. Kurucu için adım adım rehber: [`content/README.md`](../content/README.md).
 
 **manifest.json**
 
 ```json
 {
   "schema": 1,
-  "version": 7,
-  "publishedAt": "2026-12-01T10:00:00Z",
-  "minAppVersion": "1.1.0",
-  "stories":   [{ "id": "story-the-brave-fox", "version": 2, "url": "stories/the-brave-fox.json" }],
-  "wordPacks": [{ "id": "animals-1",           "version": 1, "url": "word_packs/animals-1.json" }],
-  "removed":   ["story-old-draft"]
+  "version": 1,
+  "publishedAt": "2026-11-30T15:00:00Z",
+  "stories":   [{ "id": "de-der-kleine-drache-fridolin", "version": 1, "url": "stories/de-der-kleine-drache-fridolin.json" }],
+  "wordPacks": [{ "id": "food", "version": 1, "url": "word_packs/food.json" }],
+  "removed":   { "stories": [], "wordPacks": [] }
 }
 ```
 
 **Akış:**
 
-1. Uygulama açıldığında ve en geç 24 saatte bir, bağlantı varsa arka planda `manifest.json` indirilir. Ebeveyn panelinde ayrıca "İçeriği güncelle" butonu bulunur.
-2. `version` yereldeki `manifest_version` değerinden büyük değilse işlem burada biter.
-3. Yerel sürümü eski olan veya yerelde hiç olmayan her öğenin JSON dosyası indirilir ve şemaya göre doğrulanır. Geçersiz bir öğe atlanır ve kaydedilir; diğer öğeler işlenmeye devam eder.
-4. Tüm değişiklikler tek bir SQLite işleminde (transaction) uygulanır: ekleme, güncelleme ve `removed` listesindeki öğeler için `deleted = 1`. Herhangi bir adım hata verirse işlem geri alınır, eski içerik bozulmadan kalır.
-5. Medya (ses ve görsel) otomatik indirilmez. Çocuk veya ebeveyn bir hikâyede "İndir" butonuna bastığında indirilir; bu mobil veri kullanımını korur.
+1. **Ne zaman:** Uygulama açıldığında ve öne geldiğinde arka planda kontrol yapılır. Kontrol en fazla 24 saatte bir yapılır; başarısız olursa bir saat beklenir. Ebeveyn panelindeki "Yeni içerik var mı kontrol et" butonu kontrolü hemen başlatır.
+2. **Önce manifest:** `manifest.json` indirilir. `schema` uygulamanın desteklediğinden yeniyse içerik kurulmaz ve "uygulama güncellemesi gerekiyor" mesajı gösterilir. `version` cihazda kayıtlı sürümden büyük değilse işlem burada biter; başka hiçbir dosya indirilmez.
+3. **Yalnızca yeniler:** Cihazdaki sürümü daha eski olan veya cihazda hiç olmayan öğeler indirilir. Her öğe uygulamanın kendi ayrıştırıcısıyla doğrulanır; `id` ve `version` değerleri manifestle eşleşmelidir.
+4. **Tek işlem:** Tüm eklemeler, güncellemeler ve kaldırmalar tek bir SQLite işleminde (transaction) uygulanır. Geçersiz bir öğe atlanır, diğerleri kurulur. Bu durumda manifest sürümü kaydedilmez, böylece atlanan öğe bir sonraki kontrolde yeniden denenir.
+5. **Yenileme:** Açık olan hikâye kütüphanesi ve kelime paketi ekranı yeni içerikle kendiliğinden yenilenir.
+6. **Medya:** Ses ve görsel dosyaları otomatik indirilmez. Kullanıcı bir hikâyede "İndir" butonuna bastığında indirilir; bu mobil veri kullanımını korur.
 
-**Güvenlik:** Yalnızca HTTPS kullanılır. JSON alanları tür ve uzunluk kontrolünden geçer. URL'ler yalnızca izin verilen alan adından kabul edilir. Medya dosyaları manifestteki `sha256` ile doğrulanır.
+**Güvenlik:**
+- **Bağlantı:** Yalnızca HTTPS kullanılır. Öğe adresleri manifestle aynı sunucuda olmak zorundadır; manifest uygulamayı başka bir adrese yönlendiremez.
+- **Boyut:** Boyut sınırları vardır (manifest 512 KB, öğe 2 MB, medya 80 MB).
+- **Doğrulama:** JSON alanları tür ve uzunluk kontrolünden geçer. Çevrimdışıyken veya bir hata olduğunda mevcut içerik olduğu gibi kalır.
 
 ## 6. Kurulum adımları
 
@@ -348,4 +354,4 @@ flutter build ipa --release
 | 1 | Kişisel stil: 5 renk teması, açık/koyu mod, avatar, 3 yazı tipi, 4 yazı boyutu, seviye altyapısı | ✅ |
 | 2 | Sesli hikâye kütüphanesi: 12 hikâye (6 DE, 3 TR, 3 EN), oynatıcı (oynat/duraklat, ±10 sn, 0.75×/1×/1.25×), metin takibi, çevrimdışı indirme, SQLite, müzik ve efekt sesleri | ✅ |
 | 3 | Hafıza kartı oyunu (4×2, 4×3, 4×4) ve animasyonlu kartlar, sesli telaffuz, 4 üç dilli kelime paketi (61 kelime), 9 rozet | ✅ |
-| 4 | Kurucu içerik senkronizasyonu (`content/manifest.json`), ebeveyn panelinde "İçeriği güncelle" | 🔜 |
+| 4 | Kurucu içerik senkronizasyonu (`content/` → GitHub, günlük otomatik kontrol, ebeveyn panelinde manuel kontrol, kurucu rehberi) | ✅ |

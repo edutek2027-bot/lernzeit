@@ -1,0 +1,163 @@
+{
+  "id": "food",
+  "version": 1,
+  "category": "food",
+  "levels": [
+    "primary"
+  ],
+  "title": {
+    "tr": "Yiyecek ve içecekler",
+    "de": "Essen und Trinken",
+    "en": "Food and drinks"
+  },
+  "icon": {
+    "emoji": "🍎",
+    "color": "#E5484D"
+  },
+  "words": [
+    {
+      "id": "food-apple",
+      "emoji": "🍎",
+      "text": {
+        "de": "der Apfel",
+        "tr": "elma",
+        "en": "apple"
+      }
+    },
+    {
+      "id": "food-banana",
+      "emoji": "🍌",
+      "text": {
+        "de": "die Banane",
+        "tr": "muz",
+        "en": "banana"
+      }
+    },
+    {
+      "id": "food-strawberry",
+      "emoji": "🍓",
+      "text": {
+        "de": "die Erdbeere",
+        "tr": "çilek",
+        "en": "strawberry"
+      }
+    },
+    {
+      "id": "food-grapes",
+      "emoji": "🍇",
+      "text": {
+        "de": "die Trauben",
+        "tr": "üzüm",
+        "en": "grapes"
+      }
+    },
+    {
+      "id": "food-bread",
+      "emoji": "🍞",
+      "text": {
+        "de": "das Brot",
+        "tr": "ekmek",
+        "en": "bread"
+      }
+    },
+    {
+      "id": "food-milk",
+      "emoji": "🥛",
+      "text": {
+        "de": "die Milch",
+        "tr": "süt",
+        "en": "milk"
+      }
+    },
+    {
+      "id": "food-cheese",
+      "emoji": "🧀",
+      "text": {
+        "de": "der Käse",
+        "tr": "peynir",
+        "en": "cheese"
+      }
+    },
+    {
+      "id": "food-carrot",
+      "emoji": "🥕",
+      "text": {
+        "de": "die Karotte",
+        "tr": "havuç",
+        "en": "carrot"
+      }
+    },
+    {
+      "id": "food-egg",
+      "emoji": "🥚",
+      "text": {
+        "de": "das Ei",
+        "tr": "yumurta",
+        "en": "egg"
+      }
+    },
+    {
+      "id": "food-tomato",
+      "emoji": "🍅",
+      "text": {
+        "de": "die Tomate",
+        "tr": "domates",
+        "en": "tomato"
+      }
+    },
+    {
+      "id": "food-watermelon",
+      "emoji": "🍉",
+      "text": {
+        "de": "die Wassermelone",
+        "tr": "karpuz",
+        "en": "watermelon"
+      }
+    },
+    {
+      "id": "food-cookie",
+      "emoji": "🍪",
+      "text": {
+        "de": "der Keks",
+        "tr": "kurabiye",
+        "en": "cookie"
+      }
+    },
+    {
+      "id": "food-water",
+      "emoji": "💧",
+      "text": {
+        "de": "das Wasser",
+        "tr": "su",
+        "en": "water"
+      }
+    },
+    {
+      "id": "food-orange",
+      "emoji": "🍊",
+      "text": {
+        "de": "die Orange",
+        "tr": "portakal",
+        "en": "orange"
+      }
+    },
+    {
+      "id": "food-cucumber",
+      "emoji": "🥒",
+      "text": {
+        "de": "die Gurke",
+        "tr": "salatalık",
+        "en": "cucumber"
+      }
+    },
+    {
+      "id": "food-rice",
+      "emoji": "🍚",
+      "text": {
+        "de": "der Reis",
+        "tr": "pirinç",
+        "en": "rice"
+      }
+    }
+  ]
+}

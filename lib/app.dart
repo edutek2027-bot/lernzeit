@@ -52,6 +52,8 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
     WidgetsBinding.instance.addObserver(this);
     widget.state.addListener(_onStateChanged);
     _startUsageTimer();
+    // Look for new content in the background once the app is up.
+    WidgetsBinding.instance.addPostFrameCallback((_) => widget.services.contentSync.syncIfDue());
   }
 
   /// Sound settings may have changed: start or stop background music.
@@ -70,6 +72,7 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
     if (lifecycle == AppLifecycleState.resumed) {
       _startUsageTimer();
       widget.services.audio.resume();
+      widget.services.contentSync.syncIfDue();
     } else {
       _usageTimer?.cancel();
       widget.services.speech.stop();

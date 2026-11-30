@@ -39,6 +39,10 @@ Lernzeit, 6–10 yaş arası çocuklar için hazırlanmış bir eğitim uygulama
 
 **Sesler** 🎵: Arka plan müziği (yalnızca ana sayfada), ödül ve efekt sesleri ve sesli okuma ayrı ayrı açılıp kapatılabilir. Ses dosyaları Lernzeit için sentezlendi, lisans gerektirmez.
 
+**Yeni içerik (uygulama güncellemesi olmadan)** ☁️
+- Kurucu, depodaki `content/` klasörüne hikâye veya kelime paketi ekler. Uygulama internet olduğunda günde bir kez bu klasörü kontrol edip yeni içeriği kurar. Ebeveynler de panelden hemen kontrol başlatabilir.
+- Adım adım rehber: [content/README.md](content/README.md). Örnek olarak bir yeni hikâye (*Der kleine Drache Fridolin*) ve bir yeni kelime paketi (*Yiyecek ve içecekler*) yalnızca bu klasörde yayında.
+
 **Ebeveyn alanı** 🔒
 - İlk girişte bir yetişkin sorusu (örneğin 7 × 8) sorulur, ardından 4 haneli PIN oluşturulur.
 - PIN düz metin olarak saklanmaz. Rastgele salt ile 10.000 tur SHA-256 özeti alınır. 5 yanlış denemeden sonra giriş 30 saniye kilitlenir.
@@ -109,7 +113,7 @@ flutter build ipa --release
 ## Yeni içerik ekleme
 
 - **Kelime paketi:** `assets/content/word_packs/` klasörüne bir JSON dosyası ekleyin (her kelime `de`, `tr` ve `en` yazılışıyla, en az 8 kelime) ve dosyayı `assets/content/manifest.json` içindeki `wordPacks` listesine yazın.
-- **Hikâye:** `assets/content/stories/` klasörüne bir JSON dosyası ekleyin (biçim için [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#33-hikâye--libmodelsstorydart)) ve dosyayı `assets/content/manifest.json` listesine yazın. Ses kaydı yoksa hikâyeyi cihazın sesi okur. Kayıt eklemek için `audioUrl` alanına bir HTTPS adresi yazın. Adım 4'ten sonra hikâyeler uygulama güncellemesi beklemeden uzaktan da yayınlanabilecek.
+- **Hikâye:** `assets/content/stories/` klasörüne bir JSON dosyası ekleyin (biçim için [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#33-hikâye--libmodelsstorydart)) ve dosyayı `assets/content/manifest.json` listesine yazın. Ses kaydı yoksa hikâyeyi cihazın sesi okur. Kayıt eklemek için `audioUrl` alanına bir HTTPS adresi yazın. Uygulama güncellemesi beklemeden yayınlamak için [content/README.md](content/README.md) rehberine bakın.
 
 - **Kelime:** `lib/content/vocabulary.dart` dosyasındaki ilgili listeye bir `VocabItem` ekleyin.
 - **Din ve Ahlak senaryosu:** `lib/content/values_content.dart` dosyasına bir `ValuesItem` ekleyin. Doğru cevap her zaman ilk seçenektir; seçenekler çalışma anında karıştırılır.

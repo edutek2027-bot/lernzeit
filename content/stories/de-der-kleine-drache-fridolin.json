@@ -1,0 +1,67 @@
+{
+  "id": "de-der-kleine-drache-fridolin",
+  "version": 1,
+  "language": "de",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 8,
+  "title": "Der kleine Drache Fridolin",
+  "cover": {
+    "emoji": "🐉",
+    "color": "#2FA84F"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Fridolin ist ein kleiner grüner Drache."
+    },
+    {
+      "text": "Er wohnt in einer Höhle hoch oben auf einem Berg."
+    },
+    {
+      "text": "Alle Drachen können Feuer spucken, nur Fridolin nicht."
+    },
+    {
+      "text": "Wenn er es versucht, kommen nur kleine Seifenblasen heraus."
+    },
+    {
+      "text": "Die anderen Drachen lachen ihn aus.",
+      "newParagraph": true
+    },
+    {
+      "text": "Fridolin ist traurig und fliegt allein ins Tal."
+    },
+    {
+      "text": "Dort trifft er ein Mädchen namens Emma."
+    },
+    {
+      "text": "Emma sitzt am Fluss und weint, weil ihr Kätzchen auf einem Baum festsitzt."
+    },
+    {
+      "text": "„Ich helfe dir!“, sagt Fridolin.",
+      "newParagraph": true
+    },
+    {
+      "text": "Er fliegt vorsichtig zum Ast und lässt seine Seifenblasen schweben."
+    },
+    {
+      "text": "Das Kätzchen springt verspielt von Blase zu Blase, bis es sicher in Emmas Armen landet."
+    },
+    {
+      "text": "Emma klatscht in die Hände. „Deine Seifenblasen sind wunderbar!“"
+    },
+    {
+      "text": "Seitdem besucht Fridolin Emma jeden Tag.",
+      "newParagraph": true
+    },
+    {
+      "text": "Er hat gelernt: Man muss nicht sein wie alle anderen."
+    },
+    {
+      "text": "Jeder hat etwas Besonderes, das er schenken kann."
+    }
+  ]
+}

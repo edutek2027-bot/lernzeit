@@ -64,8 +64,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get lockedHint =>
-      'Earn at least 1 star in the level before to unlock this one.';
+  String get lockedHint => 'Earn at least 1 star in the level before to unlock this one.';
 
   @override
   String get levelMath1 => 'Counting & adding up to 10';
@@ -399,8 +398,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get storyDownloading => 'Downloading…';
 
   @override
-  String get storyDownloadFailed =>
-      'Download failed. Please check the internet connection.';
+  String get storyDownloadFailed => 'Download failed. Please check the internet connection.';
 
   @override
   String get storyRemoveDownload => 'Remove download';
@@ -409,8 +407,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get storyCompleted => 'Finished';
 
   @override
-  String get storyNoneForLanguage =>
-      'There are no stories in this language yet.';
+  String get storyNoneForLanguage => 'There are no stories in this language yet.';
 
   @override
   String get playerPlay => 'Play';
@@ -531,4 +528,43 @@ class AppLocalizationsEn extends AppLocalizations {
   String storiesDone(int count) {
     return 'Stories finished: $count';
   }
+
+  @override
+  String get contentUpdateTitle => 'New content';
+
+  @override
+  String get contentUpdateButton => 'Check for new content';
+
+  @override
+  String get contentChecking => 'Checking for new content…';
+
+  @override
+  String get contentUpToDate => 'Everything is up to date.';
+
+  @override
+  String contentUpdated(int stories, int packs) {
+    return 'New: $stories stories, $packs word packs.';
+  }
+
+  @override
+  String get contentOffline => 'No internet connection. The existing content keeps working.';
+
+  @override
+  String get contentFailed =>
+      'The update did not work right now. The existing content keeps working.';
+
+  @override
+  String get contentNeedsAppUpdate => 'New content needs a newer version of the app.';
+
+  @override
+  String contentLastChecked(String date) {
+    return 'Last checked: $date';
+  }
+
+  @override
+  String get contentNeverChecked => 'Not checked yet.';
+
+  @override
+  String get contentAutoNote =>
+      'With internet, the app checks for new stories and word packs once a day.';
 }

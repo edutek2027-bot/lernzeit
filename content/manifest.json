@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "version": 1,
+  "publishedAt": "2026-11-30T15:00:00Z",
+  "stories": [
+    {
+      "id": "de-der-kleine-drache-fridolin",
+      "version": 1,
+      "url": "stories/de-der-kleine-drache-fridolin.json"
+    }
+  ],
+  "wordPacks": [
+    {
+      "id": "food",
+      "version": 1,
+      "url": "word_packs/food.json"
+    }
+  ],
+  "removed": {
+    "stories": [],
+    "wordPacks": []
+  }
+}

@@ -63,8 +63,7 @@ import 'app_localizations_tr.dart';
 /// be consistent with the languages listed in the AppLocalizations.supportedLocales
 /// property.
 abstract class AppLocalizations {
-  AppLocalizations(String locale)
-    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -72,8 +71,7 @@ abstract class AppLocalizations {
     return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
   }
 
-  static const LocalizationsDelegate<AppLocalizations> delegate =
-      _AppLocalizationsDelegate();
+  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -94,11 +92,7 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[
-    Locale('de'),
-    Locale('en'),
-    Locale('tr'),
-  ];
+  static const List<Locale> supportedLocales = <Locale>[Locale('de'), Locale('en'), Locale('tr')];
 
   /// No description provided for @appTitle.
   ///
@@ -1053,10 +1047,75 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Stories finished: {count}'**
   String storiesDone(int count);
+
+  /// No description provided for @contentUpdateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New content'**
+  String get contentUpdateTitle;
+
+  /// No description provided for @contentUpdateButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Check for new content'**
+  String get contentUpdateButton;
+
+  /// No description provided for @contentChecking.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking for new content…'**
+  String get contentChecking;
+
+  /// No description provided for @contentUpToDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything is up to date.'**
+  String get contentUpToDate;
+
+  /// No description provided for @contentUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'New: {stories} stories, {packs} word packs.'**
+  String contentUpdated(int stories, int packs);
+
+  /// No description provided for @contentOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'No internet connection. The existing content keeps working.'**
+  String get contentOffline;
+
+  /// No description provided for @contentFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The update did not work right now. The existing content keeps working.'**
+  String get contentFailed;
+
+  /// No description provided for @contentNeedsAppUpdate.
+  ///
+  /// In en, this message translates to:
+  /// **'New content needs a newer version of the app.'**
+  String get contentNeedsAppUpdate;
+
+  /// No description provided for @contentLastChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'Last checked: {date}'**
+  String contentLastChecked(String date);
+
+  /// No description provided for @contentNeverChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'Not checked yet.'**
+  String get contentNeverChecked;
+
+  /// No description provided for @contentAutoNote.
+  ///
+  /// In en, this message translates to:
+  /// **'With internet, the app checks for new stories and word packs once a day.'**
+  String get contentAutoNote;
 }
 
-class _AppLocalizationsDelegate
-    extends LocalizationsDelegate<AppLocalizations> {
+class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
   const _AppLocalizationsDelegate();
 
   @override
@@ -1065,8 +1124,7 @@ class _AppLocalizationsDelegate
   }
 
   @override
-  bool isSupported(Locale locale) =>
-      <String>['de', 'en', 'tr'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>['de', 'en', 'tr'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;

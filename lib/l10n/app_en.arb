@@ -322,5 +322,33 @@
         "type": "int"
       }
     }
+  },
+  "contentUpdateTitle": "New content",
+  "contentUpdateButton": "Check for new content",
+  "contentChecking": "Checking for new content…",
+  "contentUpToDate": "Everything is up to date.",
+  "contentUpdated": "New: {stories} stories, {packs} word packs.",
+  "contentOffline": "No internet connection. The existing content keeps working.",
+  "contentFailed": "The update did not work right now. The existing content keeps working.",
+  "contentNeedsAppUpdate": "New content needs a newer version of the app.",
+  "contentLastChecked": "Last checked: {date}",
+  "contentNeverChecked": "Not checked yet.",
+  "contentAutoNote": "With internet, the app checks for new stories and word packs once a day.",
+  "@contentUpdated": {
+    "placeholders": {
+      "stories": {
+        "type": "int"
+      },
+      "packs": {
+        "type": "int"
+      }
+    }
+  },
+  "@contentLastChecked": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
   }
 }

@@ -5,6 +5,7 @@ import '../../core/theme.dart';
 import '../../data/progress_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/story.dart';
+import '../../services/content_sync.dart';
 import '../../services/media_cache.dart';
 import 'story_player_screen.dart';
 
@@ -23,9 +24,24 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
   Future<_LibraryData>? _data;
   String? _loadedFor;
 
+  ContentSyncService? _sync;
+
+  /// New stories arrived while the library is open: show them.
+  void _onSync() {
+    final result = _sync?.lastResult;
+    if (mounted && !(_sync?.isRunning ?? true) && (result?.changed ?? false)) _reload();
+  }
+
+  @override
+  void dispose() {
+    _sync?.removeListener(_onSync);
+    super.dispose();
+  }
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    _sync ??= AppScope.servicesOf(context).contentSync..addListener(_onSync);
     final state = AppScope.of(context);
     final key = '${state.storyLanguage}:${state.profile?.level.name}';
     if (key != _loadedFor) {

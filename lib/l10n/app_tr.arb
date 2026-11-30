@@ -158,5 +158,16 @@
   "badgeProgress": "{value} / {threshold}",
   "storiesAndGames": "Hikâyeler ve oyunlar",
   "memoryGamesDone": "Hafıza oyunları: {count}",
-  "storiesDone": "Dinlenen hikâyeler: {count}"
+  "storiesDone": "Dinlenen hikâyeler: {count}",
+  "contentUpdateTitle": "Yeni içerik",
+  "contentUpdateButton": "Yeni içerik var mı kontrol et",
+  "contentChecking": "Yeni içerik kontrol ediliyor…",
+  "contentUpToDate": "Her şey güncel.",
+  "contentUpdated": "Yeni: {stories} hikâye, {packs} kelime paketi.",
+  "contentOffline": "İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.",
+  "contentFailed": "Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.",
+  "contentNeedsAppUpdate": "Yeni içerik için uygulamanın daha yeni bir sürümü gerekiyor.",
+  "contentLastChecked": "Son kontrol: {date}",
+  "contentNeverChecked": "Henüz kontrol edilmedi.",
+  "contentAutoNote": "İnternet varsa uygulama yeni hikâye ve kelime paketlerini günde bir kez kendiliğinden kontrol eder."
 }

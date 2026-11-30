@@ -41,6 +41,7 @@ class TestApp {
     Map<String, Object> prefs = const {},
     http.Client? client,
     SilentSpeechService? speech,
+    String? contentBaseUrl,
   }) async {
     SharedPreferences.setMockInitialValues(prefs);
     final state = await AppState.load(await SharedPreferences.getInstance());
@@ -55,6 +56,7 @@ class TestApp {
       audio: audio,
       client: client ?? MockClient((_) async => http.Response('offline', 503)),
       engines: (s, m) => VoiceOnlyStoryEngineFactory(speech: s, media: m),
+      contentBaseUrl: contentBaseUrl ?? 'https://cdn.example.org/content/',
     );
     return TestApp(state, services, silentSpeech, audio);
   }
@@ -66,8 +68,11 @@ class TestApp {
     Map<String, Object> prefs = const {},
     http.Client? client,
     SilentSpeechService? speech,
+    String? contentBaseUrl,
   }) async {
-    final app = await tester.runAsync(() => create(prefs: prefs, client: client, speech: speech));
+    final app = await tester.runAsync(
+      () => create(prefs: prefs, client: client, speech: speech, contentBaseUrl: contentBaseUrl),
+    );
     return app!;
   }
 

@@ -158,5 +158,16 @@
   "badgeProgress": "{value} / {threshold}",
   "storiesAndGames": "Geschichten & Spiele",
   "memoryGamesDone": "Memory-Spiele: {count}",
-  "storiesDone": "Gehörte Geschichten: {count}"
+  "storiesDone": "Gehörte Geschichten: {count}",
+  "contentUpdateTitle": "Neue Inhalte",
+  "contentUpdateButton": "Nach neuen Inhalten suchen",
+  "contentChecking": "Suche nach neuen Inhalten…",
+  "contentUpToDate": "Alles ist aktuell.",
+  "contentUpdated": "Neu: {stories} Geschichten, {packs} Wortpakete.",
+  "contentOffline": "Keine Internetverbindung. Die vorhandenen Inhalte funktionieren weiter.",
+  "contentFailed": "Die Aktualisierung hat gerade nicht geklappt. Die vorhandenen Inhalte funktionieren weiter.",
+  "contentNeedsAppUpdate": "Für die neuen Inhalte wird eine neuere App-Version benötigt.",
+  "contentLastChecked": "Zuletzt geprüft: {date}",
+  "contentNeverChecked": "Noch nicht geprüft.",
+  "contentAutoNote": "Mit Internet sucht die App einmal am Tag nach neuen Geschichten und Wortpaketen."
 }
