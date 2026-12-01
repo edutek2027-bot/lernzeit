@@ -1,0 +1,88 @@
+{
+  "id": "tr-kissa-adem-ortaokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Hz. Âdem: İlk İnsan",
+  "category": "prophets",
+  "cover": {
+    "emoji": "🌍",
+    "color": "#3FA796"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Allah, meleklere şöyle buyurdu: \"Ben yeryüzünde bir halife yaratacağım.\""
+    },
+    {
+      "text": "Melekler, \"Orada bozgunculuk yapacak birini mi yaratacaksın?\" diye sordular."
+    },
+    {
+      "text": "Allah, \"Ben sizin bilmediklerinizi bilirim\" buyurdu."
+    },
+    {
+      "text": "Allah, Hazreti Âdem'i topraktan yarattı ve ona ruh verdi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Ona bütün eşyaların isimlerini öğretti."
+    },
+    {
+      "text": "Sonra bu isimleri meleklere sordu. Melekler, \"Senin bize öğrettiğinden başka bilgimiz yok\" dediler."
+    },
+    {
+      "text": "Hazreti Âdem ise isimleri tek tek söyledi. Böylece insana verilen bilginin değeri ortaya çıktı."
+    },
+    {
+      "text": "Allah, meleklere Âdem'e saygıyla secde etmelerini emretti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bütün melekler secde etti; yalnızca İblis kibirlendi."
+    },
+    {
+      "text": "\"Ben ondan üstünüm; beni ateşten, onu ise topraktan yarattın\" dedi."
+    },
+    {
+      "text": "İblis'in kibri, onu Allah'ın rahmetinden uzaklaştırdı."
+    },
+    {
+      "text": "Hazreti Âdem ve eşi Hazreti Havva cennete yerleştirildi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah onlara, \"Cennetin nimetlerinden dilediğiniz gibi yiyin, yalnızca şu ağaca yaklaşmayın\" buyurdu."
+    },
+    {
+      "text": "Şeytan onlara vesvese verdi ve o ağacın kendilerini ölümsüz yapacağını söyledi."
+    },
+    {
+      "text": "Onun sözüne kandılar ve yasak ağaçtan yediler."
+    },
+    {
+      "text": "Hatalarını anlayınca çok pişman oldular.",
+      "newParagraph": true
+    },
+    {
+      "text": "İçtenlikle şöyle dua ettiler: \"Rabbimiz, biz kendimize haksızlık ettik. Bizi bağışlamaz ve bize merhamet etmezsen kaybedenlerden oluruz.\""
+    },
+    {
+      "text": "Allah, tövbelerini kabul etti ve onları affetti."
+    },
+    {
+      "text": "Sonra onları yeryüzüne gönderdi; insanlığın hikâyesi böyle başladı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bu kıssa bize iki yol gösterir: İblis gibi hatada ısrar etmek ya da Âdem ve Havva gibi pişman olup tövbe etmek."
+    },
+    {
+      "text": "Allah, hatasını kabul edip kendisine dönen kullarını sever."
+    }
+  ]
+}

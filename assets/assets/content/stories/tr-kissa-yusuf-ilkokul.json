@@ -1,0 +1,69 @@
+{
+  "id": "tr-kissa-yusuf-ilkokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Hz. Yusuf ve Güzel Sabır",
+  "category": "prophets",
+  "cover": {
+    "emoji": "⭐",
+    "color": "#B57EDC"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti Yusuf, babası Hazreti Yakup'un çok sevdiği bir çocuktu."
+    },
+    {
+      "text": "Bir gece rüyasında on bir yıldızın, güneşin ve ayın kendisine eğildiğini gördü."
+    },
+    {
+      "text": "Babası, \"Bu rüyayı kardeşlerine anlatma\" dedi, çünkü onların kıskanmasından korkuyordu."
+    },
+    {
+      "text": "Ağabeyleri gerçekten de Yusuf'u kıskanıyordu.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bir gün onu yanlarına alıp bir kuyuya bıraktılar."
+    },
+    {
+      "text": "Oradan geçen bir kervan Yusuf'u kuyudan çıkardı ve Mısır'a götürdü."
+    },
+    {
+      "text": "Yusuf Mısır'da büyüdü; dürüstlüğü ve bilgisiyle herkesin güvenini kazandı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bir gün Mısır kralı garip bir rüya gördü: Yedi zayıf inek, yedi semiz ineği yiyordu."
+    },
+    {
+      "text": "Yusuf rüyayı yorumladı: \"Yedi yıl bolluk, ardından yedi yıl kıtlık olacak.\""
+    },
+    {
+      "text": "Kral, Yusuf'u ambarların başına getirdi; o da bolluk yıllarında buğday biriktirdi."
+    },
+    {
+      "text": "Kıtlık gelince ağabeyleri de yiyecek almak için Mısır'a geldiler ama onu tanımadılar.",
+      "newParagraph": true
+    },
+    {
+      "text": "Yusuf kendini tanıttığında ağabeyleri çok utandı."
+    },
+    {
+      "text": "Yusuf onlara, \"Bugün sizi kınamak yok. Allah sizi bağışlasın\" dedi."
+    },
+    {
+      "text": "Sonra babasını ve bütün ailesini Mısır'a getirdi; çocukken gördüğü rüya gerçek oldu."
+    },
+    {
+      "text": "Bu kıssa bize sabretmeyi ve affetmenin güzelliğini öğretir.",
+      "newParagraph": true
+    }
+  ]
+}

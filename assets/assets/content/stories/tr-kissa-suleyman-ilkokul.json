@@ -1,0 +1,56 @@
+{
+  "id": "tr-kissa-suleyman-ilkokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Hz. Süleyman ve Küçük Karınca",
+  "category": "prophets",
+  "cover": {
+    "emoji": "🐜",
+    "color": "#8A6A2F"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti Süleyman hem peygamber hem de çok bilge bir kraldı."
+    },
+    {
+      "text": "Allah ona büyük bir ilim vermişti; o, kuşların dilini anlayabiliyordu."
+    },
+    {
+      "text": "Bir gün ordusuyla birlikte yolculuğa çıktı."
+    },
+    {
+      "text": "Ordusunda insanlar, cinler ve kuşlar vardı."
+    },
+    {
+      "text": "Yolları bir karınca vadisinden geçiyordu.",
+      "newParagraph": true
+    },
+    {
+      "text": "Küçük bir karınca orduyu görünce arkadaşlarına seslendi:"
+    },
+    {
+      "text": "\"Ey karıncalar! Hemen yuvalarınıza girin. Süleyman ve ordusu farkında olmadan sizi ezmesin.\""
+    },
+    {
+      "text": "Hazreti Süleyman karıncanın sözünü duydu ve gülümsedi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Hemen Allah'a dua etti: \"Rabbim, bana ve anne babama verdiğin nimetlere şükretmeyi nasip et.\""
+    },
+    {
+      "text": "Bu kıssa bize, en küçük canlıya bile dikkat etmeyi ve merhametli olmayı öğretir.",
+      "newParagraph": true
+    },
+    {
+      "text": "Ayrıca sahip olduğumuz güzel şeyler için Allah'a şükretmeyi hatırlatır."
+    }
+  ]
+}

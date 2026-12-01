@@ -1,0 +1,72 @@
+{
+  "id": "tr-kissa-ibrahim-ortaokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Hz. İbrahim ve Serin Ateş",
+  "category": "prophets",
+  "cover": {
+    "emoji": "🌷",
+    "color": "#E0703A"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti İbrahim, insanların putlara taptığı bir şehirde büyüdü; babası da putlara tapıyordu."
+    },
+    {
+      "text": "Gökyüzüne bakıp yıldızın, ayın ve güneşin battığını gösterdi ve bunların ilah olamayacağını kavmine anlattı."
+    },
+    {
+      "text": "\"Ben yüzümü, gökleri ve yeri yaratan Allah'a çevirdim\" dedi."
+    },
+    {
+      "text": "Bir bayram günü herkes şehir dışına çıkınca, İbrahim putların bulunduğu yere gitti.",
+      "newParagraph": true
+    },
+    {
+      "text": "En büyükleri dışındaki bütün putları kırdı."
+    },
+    {
+      "text": "Halk geri dönünce \"Bunu kim yaptı?\" diye sordu."
+    },
+    {
+      "text": "İbrahim, \"Belki şu büyükleri yapmıştır; konuşabiliyorlarsa onlara sorun\" dedi."
+    },
+    {
+      "text": "İnsanlar bir an düşündüler, çünkü putların konuşamadığını biliyorlardı."
+    },
+    {
+      "text": "İbrahim, \"Size hiçbir yarar ve zarar veremeyen şeylere mi tapıyorsunuz?\" diye sordu."
+    },
+    {
+      "text": "Kavminin ileri gelenleri onu cezalandırmak için büyük bir ateş yaktılar ve onu içine attılar.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah, \"Ey ateş! İbrahim'e serin ve esenlik ol\" buyurdu ve ateş onu yakmadı."
+    },
+    {
+      "text": "Yıllar sonra Hazreti İbrahim, oğlu Hazreti İsmail ile birlikte Mekke'de Kâbe'nin temellerini yükseltti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Çalışırken şöyle dua ediyorlardı: \"Rabbimiz, bizden kabul buyur. Şüphesiz sen işitensin, bilensin.\""
+    },
+    {
+      "text": "Bugün dünyanın dört bir yanındaki Müslümanlar namazda bu Kâbe'ye yönelir."
+    },
+    {
+      "text": "Hazreti İbrahim'in hayatı; akılla düşünmenin, doğru bildiğini cesaretle söylemenin ve Allah'a güvenmenin örneğidir.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah onu dost edindi; bu yüzden ona Halilullah, yani Allah'ın dostu denir."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "tr-kissa-yunus-ilkokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Hz. Yunus ve Büyük Balık",
+  "category": "prophets",
+  "cover": {
+    "emoji": "🐋",
+    "color": "#1E8BA6"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti Yunus, Ninova şehrinde yaşayan insanlara peygamber olarak gönderildi."
+    },
+    {
+      "text": "Onlara Allah'a inanmalarını ve kötülükten vazgeçmelerini anlattı."
+    },
+    {
+      "text": "Ama insanlar onu dinlemedi."
+    },
+    {
+      "text": "Yunus Peygamber onlara kızdı ve Allah'ın izni gelmeden şehirden ayrıldı."
+    },
+    {
+      "text": "Bir gemiye bindi. Denizde büyük bir fırtına çıktı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Gemidekiler kura çektiler ve Yunus denize bırakıldı."
+    },
+    {
+      "text": "Allah'ın emriyle büyük bir balık onu yuttu."
+    },
+    {
+      "text": "Balığın karnı çok karanlıktı. Yunus orada Allah'a şöyle dua etti:",
+      "newParagraph": true
+    },
+    {
+      "text": "\"Senden başka ilah yoktur. Seni bütün eksikliklerden uzak tutarım. Ben gerçekten haksızlık edenlerden oldum.\""
+    },
+    {
+      "text": "Allah onun duasını işitti ve onu affetti."
+    },
+    {
+      "text": "Balık, Yunus'u bir sahile bıraktı. Çok yorgun düşmüştü.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah onun yanında geniş yapraklı bir bitki bitirdi; o da gölgesinde dinlendi."
+    },
+    {
+      "text": "İyileşince şehrine döndü. Bu sefer halkı ona inandı."
+    },
+    {
+      "text": "Bu kıssa bize, hata yaptığımızda Allah'a dönmeyi öğretir.",
+      "newParagraph": true
+    },
+    {
+      "text": "En karanlık yerde bile Allah duaları işitir."
+    }
+  ]
+}

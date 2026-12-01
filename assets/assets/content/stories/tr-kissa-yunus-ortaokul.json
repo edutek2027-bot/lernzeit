@@ -1,0 +1,73 @@
+{
+  "id": "tr-kissa-yunus-ortaokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Hz. Yunus ve Büyük Balık",
+  "category": "prophets",
+  "cover": {
+    "emoji": "🐋",
+    "color": "#1E8BA6"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti Yunus, Ninova halkına peygamber olarak gönderildi."
+    },
+    {
+      "text": "Uzun süre onları Allah'a inanmaya çağırdı ama kavmi direndi."
+    },
+    {
+      "text": "Yunus, kavmine öfkelenerek Allah'ın izni gelmeden onları bırakıp gitti."
+    },
+    {
+      "text": "Yüklü bir gemiye bindi; açık denizde gemi büyük bir tehlikeye düştü.",
+      "newParagraph": true
+    },
+    {
+      "text": "Gemidekiler kura çekti ve kura Yunus'a çıktı; o da denize bırakıldı."
+    },
+    {
+      "text": "Allah'ın emriyle büyük bir balık onu yuttu."
+    },
+    {
+      "text": "Gecenin, denizin ve balığın karnının karanlıkları içinde Yunus hatasını anladı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Şöyle dua etti: \"Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn.\""
+    },
+    {
+      "text": "Yani: \"Senden başka ilah yoktur. Seni tüm eksikliklerden tenzih ederim. Ben gerçekten kendine haksızlık edenlerden oldum.\""
+    },
+    {
+      "text": "Kur'an, eğer Allah'ı tespih edenlerden olmasaydı, kıyamete kadar balığın karnında kalacağını bildirir."
+    },
+    {
+      "text": "Allah duasını kabul etti; balık onu hasta ve yorgun halde sahile bıraktı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah onun için geniş yapraklı bir bitki bitirdi; Yunus onun gölgesinde iyileşti."
+    },
+    {
+      "text": "Bu sırada Ninova halkı, azabın işaretlerini görünce pişman olup iman etmişti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah da onlardan azabı kaldırdı. Yunus döndüğünde yüz binden fazla kişiden oluşan halkını inanmış buldu."
+    },
+    {
+      "text": "Bu kıssa; görevde sabırlı olmayı, hata yapınca hemen Allah'a dönmeyi ve samimi duanın gücünü öğretir.",
+      "newParagraph": true
+    },
+    {
+      "text": "Pek çok Müslüman, sıkıntılı anlarında bugün de Hazreti Yunus'un bu duasını okur."
+    }
+  ]
+}

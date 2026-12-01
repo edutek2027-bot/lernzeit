@@ -1,0 +1,79 @@
+{
+  "id": "tr-kissa-musa-ilkokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Hz. Musa ve İkiye Ayrılan Deniz",
+  "category": "prophets",
+  "cover": {
+    "emoji": "🌊",
+    "color": "#2D6CB5"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Bir zamanlar Mısır'ı Firavun adında zalim bir kral yönetiyordu."
+    },
+    {
+      "text": "Firavun, İsrailoğulları'na kötü davranıyor, onları korkutuyordu."
+    },
+    {
+      "text": "Hazreti Musa bu zor günlerde doğdu."
+    },
+    {
+      "text": "Allah, Musa'nın annesine, bebeğini bir sandığa koyup Nil Nehri'ne bırakmasını ilham etti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Musa'nın ablası, sandığı uzaktan takip etti."
+    },
+    {
+      "text": "Sandık suda yüzerek Firavun'un sarayına kadar geldi."
+    },
+    {
+      "text": "Firavun'un iyi kalpli hanımı Asiye, bebeği görünce çok sevdi ve onu yanında büyütmek istedi."
+    },
+    {
+      "text": "Bebek kimsenin sütünü emmedi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Musa'nın ablası, \"Size ona bakacak bir aile göstereyim mi?\" dedi ve kendi annesini getirdi."
+    },
+    {
+      "text": "Böylece Allah, Musa'yı annesine kavuşturdu."
+    },
+    {
+      "text": "Musa büyüyünce Allah onu peygamber yaptı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah, Musa'yı ve kardeşi Harun'u Firavun'a gönderdi ve \"Ona yumuşak söz söyleyin\" buyurdu."
+    },
+    {
+      "text": "Ama Firavun dinlemedi. Musa, İsrailoğulları'nı alıp gece yola çıktı."
+    },
+    {
+      "text": "Önlerine deniz çıktı, arkalarından Firavun'un askerleri geliyordu.",
+      "newParagraph": true
+    },
+    {
+      "text": "Musa, \"Rabbim benimle, bana yol gösterecek\" dedi."
+    },
+    {
+      "text": "Allah'ın emriyle asasını denize vurdu ve deniz ikiye ayrıldı."
+    },
+    {
+      "text": "İnananlar denizin ortasındaki kuru yoldan güvenle geçtiler."
+    },
+    {
+      "text": "Bu kıssa bize, en zor anda bile Allah'a güvenmeyi öğretir.",
+      "newParagraph": true
+    }
+  ]
+}

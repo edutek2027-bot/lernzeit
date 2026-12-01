@@ -1,0 +1,73 @@
+{
+  "id": "tr-kissa-suleyman-ortaokul",
+  "version": 2,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Hz. Süleyman ve Küçük Karınca",
+  "category": "prophets",
+  "cover": {
+    "emoji": "🐜",
+    "color": "#8A6A2F"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti Süleyman, babası Hazreti Davud gibi hem peygamber hem de hükümdardı."
+    },
+    {
+      "text": "Allah ona büyük bir mülk, kuşların dilini anlama ilmi ve rüzgârı onun emrine verme gibi nimetler vermişti."
+    },
+    {
+      "text": "O ise bunların hepsini Allah'ın bir lütfu olarak görür ve şükrederdi."
+    },
+    {
+      "text": "Bir gün ordusu bir karınca vadisine geldi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bir karınca, \"Ey karıncalar! Yuvalarınıza girin; Süleyman ve ordusu farkında olmadan sizi ezmesin\" dedi."
+    },
+    {
+      "text": "Süleyman gülümsedi ve dua etti: \"Rabbim, bana ve anne babama verdiğin nimetlere şükretmemi ve razı olacağın iyi işler yapmamı nasip et.\""
+    },
+    {
+      "text": "Başka bir gün Süleyman, kuşları denetlerken Hüdhüd kuşunu göremedi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Hüdhüd geri döndüğünde, Sebe ülkesinden önemli bir haber getirdiğini söyledi."
+    },
+    {
+      "text": "Sebe halkını bir kraliçe yönetiyordu ve halkı Allah'ı bırakıp güneşe tapıyordu."
+    },
+    {
+      "text": "Süleyman, \"Doğru mu söylüyorsun, göreceğiz\" dedi ve kraliçeye bir mektup gönderdi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Mektup \"Bismillahirrahmanirrahim\" diye başlıyor ve onları Allah'a teslim olmaya çağırıyordu."
+    },
+    {
+      "text": "Kraliçe, devletin ileri gelenleriyle danıştı ve önce hediyeler göndermeye karar verdi."
+    },
+    {
+      "text": "Süleyman, \"Allah'ın bana verdiği, size verdiğinden daha hayırlıdır\" diyerek hediyeleri kabul etmedi."
+    },
+    {
+      "text": "Sonunda kraliçe Süleyman'ı ziyarete geldi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Gördüklerinden etkilendi ve \"Rabbim, Süleyman ile birlikte âlemlerin Rabbi olan Allah'a teslim oldum\" dedi."
+    },
+    {
+      "text": "Bu kıssa; gücün adaletle ve şükürle kullanılmasını, en küçük canlıya bile saygıyı, haberi doğrulamayı ve danışarak karar vermeyi öğretir.",
+      "newParagraph": true
+    }
+  ]
+}
