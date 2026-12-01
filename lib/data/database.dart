@@ -68,6 +68,36 @@ class AppDatabase {
         earned_at INTEGER NOT NULL
       )''',
     ],
+    // Version 3 – curriculum: courses (subject × grade × school year) and
+    // weekly topics (Schulwoche / Wochenthema) with Lernmaterial, Übungen and
+    // Shorts. Published items only; bundled ones live in assets/content.
+    [
+      '''
+      CREATE TABLE courses (
+        id          TEXT PRIMARY KEY,
+        version     INTEGER NOT NULL,
+        json        TEXT NOT NULL,
+        source      TEXT NOT NULL,
+        deleted     INTEGER NOT NULL DEFAULT 0,
+        updated_at  INTEGER NOT NULL,
+        subject     TEXT NOT NULL,
+        grade       TEXT NOT NULL,
+        school_year TEXT NOT NULL
+      )''',
+      'CREATE INDEX idx_courses_grade ON courses(grade, subject)',
+      '''
+      CREATE TABLE week_topics (
+        id         TEXT PRIMARY KEY,
+        version    INTEGER NOT NULL,
+        json       TEXT NOT NULL,
+        source     TEXT NOT NULL,
+        deleted    INTEGER NOT NULL DEFAULT 0,
+        updated_at INTEGER NOT NULL,
+        course_id  TEXT NOT NULL,
+        week       INTEGER NOT NULL
+      )''',
+      'CREATE INDEX idx_week_topics_course ON week_topics(course_id, week)',
+    ],
   ];
 
   static int get schemaVersion => _migrations.length;

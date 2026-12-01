@@ -61,6 +61,9 @@ lernzeit/
 │   │   ├── question.dart         # ✅ Çoktan seçmeli soru
 │   │   ├── story.dart            # ✅ Hikâye + cümleler
 │   │   ├── word_pack.dart        # ✅ Kelime paketi + kart
+│   │   ├── school_grade.dart     # ✅ VS 1–4 / NMS 1–4
+│   │   ├── curriculum.dart       # ✅ Kurs, takvim, Wochenthema, Lernmaterial, Übungen, Shorts
+│   │   ├── lang_text.dart        # ✅ Almanca zorunlu çok dilli metin
 │   │   ├── memory_game.dart      # ✅ Hafıza oyunu kuralları
 │   │   ├── localized_text.dart   # ✅ Üç dilli metin
 │   │   └── badge.dart            # ✅ Rozet tanımları
@@ -70,6 +73,7 @@ lernzeit/
 │   │   ├── content_repository.dart # ✅ Paketle gelen + yayınlanan içerik (ortak)
 │   │   ├── content_bundle.dart   # ✅ assets/content manifest okuyucu
 │   │   ├── word_pack_repository.dart # ✅
+│   │   ├── curriculum_repository.dart # ✅ Kurslar ve haftalık konular
 │   │   └── progress_repository.dart # ✅ Yıldız, tamamlama, en iyi süre
 │   ├── services/
 │   │   ├── pin_service.dart      # ✅
@@ -211,9 +215,50 @@ enum BadgeRule { storiesCompleted, memoryGames, memoryThreeStars, packsCompleted
 
 Rozetler uygulamayla birlikte tanımlıdır (9 rozet). `BadgeService.evaluate()` her etkinlik bittiğinde (hikâye, hafıza oyunu, quiz turu) çağrılır. Koşulu yeni sağlanan rozetler `earned_badges` tablosuna yazılır ve kutlama penceresiyle gösterilir.
 
+### 3.6 Müfredat: sınıf, okul haftası ve haftalık konu (`lib/models/curriculum.dart`)
+
+Avusturya okul sistemine göre kurgulanmıştır. İlk ders **Religion**; yapı her ders için aynıdır.
+
+```dart
+enum SchoolGrade { vs1, vs2, vs3, vs4, nms1, nms2, nms3, nms4 }  // 1.–8. Schulstufe
+// vs1–vs4 → AgeLevel.primary, nms1–nms4 → AgeLevel.secondary (otomatik)
+
+class Profile { …; SchoolGrade? grade; }   // grade seçilince level ondan türetilir
+
+class LangText { Map<String, String> values; }  // "de" zorunlu, "tr"/"en" isteğe bağlı; eksik dilde Almanca gösterilir
+
+class Course {                       // Fach × Schulstufe × Schuljahr
+  String id, subject;                // "religion" (ileride "deutsch", "mathematik" …)
+  String? denomination;              // Din dersinde mezhep/din: "islam", "katholisch" …
+  SchoolGrade grade; String schoolYear;   // "2026/27"
+  LangText title; LangText? subjectTitle;
+  CurriculumRef curriculum;          // country "AT", Lehrplan adı (+ opsiyonel URL)
+  SchoolCalendar calendar;           // startDate, endDate, breaks (Ferien)
+}
+
+class WeekTopic {                    // Schulwoche + Wochenthema
+  String id, courseId; int week;     // 1–45
+  LangText title, summary?, lehrplanArea?;  // Lehrplan Kompetenzbereich
+  List<LangText> goals;              // "Ich kann …"
+  List<LearningMaterial> materials;  // Lernmaterial
+  List<Exercise> exercises;          // Übungen
+  List<ShortVideo> shorts;           // isteğe bağlı
+}
+
+sealed class LearningMaterial  → ReadingText (Lesetext) | Concept (Begriff) | StoryLink (sesli hikâye) | MemoryLink (hafıza paketi)
+sealed class Exercise          → MultipleChoiceExercise | TrueFalseExercise | MatchingExercise   (+ explanation = anında geri bildirim)
+class ShortVideo { id; title; url /* yalnızca https .mp4/.m4v/.webm/.mov */; durationSeconds ≤ 180 }
+```
+
+**Okul haftası hesabı:** `SchoolCalendar.schoolWeekOn(tarih)` başlangıç pazartesisinden itibaren haftaları sayar. Beş okul günü de tatile denk gelen haftalar sayılmaz. Tatil sırasında son okul haftası döner, yıl başlamadan önce 0, yaz tatilinde `null`.
+
+**İleriye uyumluluk:** Uygulamanın tanımadığı bir `materials` veya `exercises` türü atlanır, haftanın geri kalanı yüklenir. Tanıdığı bir türdeki hatalı veri ise haftayı geçersiz kılar.
+
+**İlerleme kaydı** (`progress` tablosu, yeni türler): `material` (`haftaId:materyalId`), `exercise` (`haftaId:alıştırmaId`), `weekExercises` (haftanın tüm alıştırmaları, yıldızlı).
+
 ## 4. Yerel veritabanı şeması (SQLite, `sqflite`)
 
-✅ Şema `lib/data/database.dart` içinde. Sürüm 1: `content_meta`, `stories`, `media_files`, `progress`. Sürüm 2: `word_packs`, `earned_badges`. Eski bir veritabanı açıldığında eksik göçler sırayla uygulanır ve mevcut ilerleme korunur (testle doğrulandı).
+✅ Şema `lib/data/database.dart` içinde. Sürüm 1: `content_meta`, `stories`, `media_files`, `progress`. Sürüm 2: `word_packs`, `earned_badges`. Sürüm 3: `courses`, `week_topics`. Eski bir veritabanı açıldığında eksik göçler sırayla uygulanır ve mevcut ilerleme korunur (testle doğrulandı).
 
 Ayarlar ve küçük durumlar `shared_preferences`'ta kalır. İçerik ve ilerleme kayıtları sorgulanabilir ve büyüyebilir olduğu için SQLite'a taşınır. Şema sürüm numarasıyla yönetilir: her değişiklik `onUpgrade` içinde sıralı bir göç (migration) olarak eklenir.
 
@@ -266,6 +311,21 @@ CREATE TABLE progress (
   attempts     INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY (item_type, item_id)
 );
+
+-- Müfredat (sürüm 3). Paketle gelenler assets/content içinde, yayınlananlar burada.
+CREATE TABLE courses (
+  id TEXT PRIMARY KEY, version INTEGER NOT NULL, json TEXT NOT NULL,   -- Course.toJson()
+  source TEXT NOT NULL, deleted INTEGER NOT NULL DEFAULT 0, updated_at INTEGER NOT NULL,
+  subject TEXT NOT NULL, grade TEXT NOT NULL, school_year TEXT NOT NULL
+);
+CREATE INDEX idx_courses_grade ON courses(grade, subject);
+
+CREATE TABLE week_topics (
+  id TEXT PRIMARY KEY, version INTEGER NOT NULL, json TEXT NOT NULL,   -- WeekTopic.toJson()
+  source TEXT NOT NULL, deleted INTEGER NOT NULL DEFAULT 0, updated_at INTEGER NOT NULL,
+  course_id TEXT NOT NULL, week INTEGER NOT NULL
+);
+CREATE INDEX idx_week_topics_course ON week_topics(course_id, week);
 
 -- Kazanılan rozetler (sürüm 2)
 CREATE TABLE earned_badges (

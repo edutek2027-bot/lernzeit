@@ -1,6 +1,7 @@
 import 'package:http/http.dart' as http;
 
 import '../data/content_bundle.dart';
+import '../data/curriculum_repository.dart';
 import '../data/database.dart';
 import '../data/progress_repository.dart';
 import '../data/story_repository.dart';
@@ -27,6 +28,8 @@ class AppServices {
     required this.media,
     required this.stories,
     required this.wordPacks,
+    required this.courses,
+    required this.weeks,
     required this.progress,
     required this.badges,
     required this.pronunciation,
@@ -72,6 +75,8 @@ class AppServices {
       media: media,
       stories: stories,
       wordPacks: wordPacks,
+      courses: CourseRepository(database, bundle: bundle),
+      weeks: WeekTopicRepository(database, bundle: bundle),
       progress: progress,
       badges: BadgeService(database: database, progress: progress, state: () => state),
       pronunciation: PronunciationService(speech: speech, media: media),
@@ -93,6 +98,11 @@ class AppServices {
   final MediaCache media;
   final StoryRepository stories;
   final WordPackRepository wordPacks;
+
+  /// Curriculum: courses (subject × grade × school year) and their weekly
+  /// topics with Lernmaterial, Übungen and Shorts.
+  final CourseRepository courses;
+  final WeekTopicRepository weeks;
   final ProgressRepository progress;
   final BadgeService badges;
   final PronunciationService pronunciation;

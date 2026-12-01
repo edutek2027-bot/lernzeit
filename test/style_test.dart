@@ -48,7 +48,7 @@ void main() {
     });
 
     test('level is stored and restored', () {
-      const p = Profile(name: 'Can', avatar: '🐨', level: AgeLevel.secondary);
+      final p = Profile(name: 'Can', avatar: '🐨', level: AgeLevel.secondary);
       expect(Profile.fromJson(p.toJson())!.level, AgeLevel.secondary);
     });
   });

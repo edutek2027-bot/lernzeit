@@ -4,7 +4,20 @@ import 'package:sqflite/sqflite.dart';
 import 'database.dart';
 
 /// Kinds of activities whose progress is tracked.
-enum ProgressType { story, wordPack, quiz }
+enum ProgressType {
+  story,
+  wordPack,
+  quiz,
+
+  /// A Lernmaterial was opened/read; item id `weekId:materialId`.
+  material,
+
+  /// The Übungen of a week were finished; item id is the week id.
+  weekExercises,
+
+  /// A single exercise answered right at least once; item id `weekId:exerciseId`.
+  exercise,
+}
 
 /// A stored result for one activity.
 class ProgressEntry {

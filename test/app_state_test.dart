@@ -19,7 +19,7 @@ void main() {
   test('profile and settings persist across reloads', () async {
     final state = await fresh();
     expect(state.hasProfile, isFalse);
-    await state.saveProfile(const Profile(name: 'Elif', avatar: '🦊'));
+    await state.saveProfile(Profile(name: 'Elif', avatar: '🦊'));
     await state.setLanguage('tr');
     await state.setSoundEnabled(false);
     await state.setDailyLimit(30);
@@ -60,7 +60,7 @@ void main() {
 
   test('daily limit triggers the break and resets the next day', () async {
     final state = await fresh();
-    await state.saveProfile(const Profile(name: 'A', avatar: '🐼'));
+    await state.saveProfile(Profile(name: 'A', avatar: '🐼'));
     await state.setDailyLimit(15);
     await state.addUsage(14 * 60);
     expect(state.isTimeUp, isFalse);
@@ -79,7 +79,7 @@ void main() {
 
   test('no limit means no break', () async {
     final state = await fresh();
-    await state.saveProfile(const Profile(name: 'A', avatar: '🐼'));
+    await state.saveProfile(Profile(name: 'A', avatar: '🐼'));
     await state.addUsage(5 * 60 * 60);
     expect(state.showBreak, isFalse);
   });
@@ -114,7 +114,7 @@ void main() {
 
   test('deleteAllData wipes everything', () async {
     final state = await fresh();
-    await state.saveProfile(const Profile(name: 'A', avatar: '🐼'));
+    await state.saveProfile(Profile(name: 'A', avatar: '🐼'));
     await state.recordResult(Subject.religion, 1, 3);
     await state.setPin('1111');
     await state.deleteAllData();
