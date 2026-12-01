@@ -1,4 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only used to download new stories and word packs published by
+         Lernzeit (content updates) and story audio the user chooses to
+         download. No analytics, ads or accounts. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="Lernzeit"
         android:allowBackup="false"
@@ -42,6 +46,11 @@
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- Android 11+: lets the app find the device's text-to-speech
+             engine, which reads stories and words aloud offline. -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
         </intent>
     </queries>
 </manifest>
