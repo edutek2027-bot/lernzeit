@@ -81,6 +81,12 @@ class ContentSyncService extends ChangeNotifier {
        _clock = clock ?? DateTime.now;
 
   static const _kManifestVersion = 'manifest_version';
+
+  /// Sections the installed manifest version was applied with. An app that
+  /// learns a new section (e.g. "weeks") must not trust a version recorded
+  /// by an older app that skipped it.
+  static const _kManifestSections = 'manifest_sections';
+  static const knownSections = ['stories', 'wordPacks', 'courses', 'weeks'];
   static const _kLastSync = 'last_sync_at';
   static const maxManifestBytes = 512 * 1024;
   static const maxItemBytes = 2 * 1024 * 1024;
@@ -118,8 +124,11 @@ class ContentSyncService extends ChangeNotifier {
     return _lastSuccess = ms == null ? null : DateTime.fromMillisecondsSinceEpoch(ms);
   }
 
-  Future<int> installedManifestVersion() async =>
-      int.tryParse(await _database.meta(_kManifestVersion) ?? '') ?? 0;
+  Future<int> installedManifestVersion() async {
+    final recordedSections = await _database.meta(_kManifestSections);
+    if (recordedSections != knownSections.join(',')) return 0;
+    return int.tryParse(await _database.meta(_kManifestVersion) ?? '') ?? 0;
+  }
 
   /// Checks in the background if the last successful check is older than
   /// [autoInterval]. Errors are silent: the child keeps using what exists.
@@ -196,6 +205,7 @@ class ContentSyncService extends ChangeNotifier {
         (j) => WeekTopic.fromJson(j, source: StorySource.remote),
       ),
     ];
+    assert(sections.map((s) => s.key).join(',') == knownSections.join(','));
     final removed = manifest['removed'] is Map ? manifest['removed'] as Map : const {};
     for (final section in sections) {
       await section.fetch(
@@ -217,6 +227,10 @@ class ContentSyncService extends ChangeNotifier {
         await txn.insert('content_meta', {
           'key': _kManifestVersion,
           'value': '$version',
+        }, conflictAlgorithm: ConflictAlgorithm.replace);
+        await txn.insert('content_meta', {
+          'key': _kManifestSections,
+          'value': knownSections.join(','),
         }, conflictAlgorithm: ConflictAlgorithm.replace);
       }
     });

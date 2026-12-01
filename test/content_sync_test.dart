@@ -127,6 +127,15 @@ void main() {
     expect(secondary.where((id) => id.startsWith('tr-kissa-')), hasLength(8));
   });
 
+  test('a version recorded by an older app (fewer sections) is not trusted', () async {
+    // An older app saw manifest version 4 but did not know "weeks".
+    await db.setMeta('manifest_version', '${server.manifest['version']}');
+    final result = await service().sync();
+    expect(result.outcome, SyncOutcome.updated);
+    expect(result.weeksAdded, (server.manifest['weeks'] as List).length);
+    expect(await service().installedManifestVersion(), server.manifest['version']);
+  });
+
   test('updates changed items and hides removed ones', () async {
     final sync = service();
     await sync.sync();
