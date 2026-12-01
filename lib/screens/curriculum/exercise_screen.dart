@@ -251,7 +251,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       children: [
         _promptCard(e.prompt.resolve(lang)),
         const SizedBox(height: 16),
-        for (var i = 0; i < e.options.length; i++)
+        for (final i in _session.optionOrder(e))
           _choiceButton(
             key: Key('option_$i'),
             label: e.options[i].resolve(lang),

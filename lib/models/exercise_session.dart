@@ -6,12 +6,23 @@ import 'curriculum.dart';
 /// Rules of a round of Übungen, independent of the UI so they can be
 /// tested: one exercise after the other, each answered once, then stars.
 class ExerciseSession {
-  ExerciseSession(List<Exercise> exercises)
+  ExerciseSession(List<Exercise> exercises, {Random? random})
     : assert(exercises.isNotEmpty),
-      exercises = List.unmodifiable(exercises);
+      exercises = List.unmodifiable(exercises),
+      _random = random ?? Random();
 
   final List<Exercise> exercises;
+  final Random _random;
   final Map<String, bool> _answers = {};
+  final Map<String, List<int>> _optionOrders = {};
+
+  /// Display order of a multiple-choice exercise's options (indices into
+  /// `options`), shuffled once per session so the right answer is not always
+  /// in the same place.
+  List<int> optionOrder(MultipleChoiceExercise e) => _optionOrders.putIfAbsent(e.id, () {
+    final order = List<int>.generate(e.options.length, (i) => i)..shuffle(_random);
+    return List.unmodifiable(order);
+  });
   int _index = 0;
 
   int get index => _index;

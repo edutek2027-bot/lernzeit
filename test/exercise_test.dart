@@ -41,6 +41,19 @@ void main() {
       expect(s.stars, 3);
       expect(s.mistakes, isEmpty);
     });
+
+    test('multiple-choice options are shown in a shuffled, stable order', () {
+      final mc = week.exercises.whereType<MultipleChoiceExercise>().first;
+      final positions = <int>{};
+      for (var seed = 0; seed < 30; seed++) {
+        final s = ExerciseSession(week.exercises, random: Random(seed));
+        final order = s.optionOrder(mc);
+        expect(order.toSet(), {for (var i = 0; i < mc.options.length; i++) i});
+        expect(s.optionOrder(mc), same(order), reason: 'stable within a session');
+        positions.add(order.indexOf(mc.correct));
+      }
+      expect(positions.length, greaterThan(1), reason: 'the right answer moves around');
+    });
   });
 
   group('MatchingState', () {
