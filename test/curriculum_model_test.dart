@@ -356,37 +356,39 @@ void main() {
       final courses = CourseRepository(db);
       final weeks = WeekTopicRepository(db);
 
-      await courses.upsertRemote(db.db, Course.fromJson(courseJson()));
+      await courses.upsertRemote(db.db, Course.fromJson(courseJson(id: 'test-vs2')));
       await courses.upsertRemote(
         db.db,
-        Course.fromJson({...courseJson(id: 'religion-islam-nms1-2026-27'), 'grade': 'nms1'}),
+        Course.fromJson({...courseJson(id: 'test-nms1'), 'grade': 'nms1'}),
       );
       for (final (week, title) in [(3, 'Die Propheten'), (1, 'Die Schöpfung'), (2, 'Das Gebet')]) {
         await weeks.upsertRemote(
           db.db,
           WeekTopic.fromJson({
-            ...weekJson(id: 'religion-islam-vs2-w0$week', week: week),
+            ...weekJson(id: 'test-vs2-w0$week', week: week, courseId: 'test-vs2'),
             'title': {'de': title},
           }),
         );
       }
 
       final vs2 = await courses.courses(grade: SchoolGrade.vs2, subject: 'religion');
-      expect(vs2.single.id, 'religion-islam-vs2-2026-27');
+      expect(vs2.map((c) => c.id), contains('test-vs2'));
+      expect(vs2.map((c) => c.id), contains('religion-islam-vs2-2026-27'), reason: 'bundled');
       expect(await courses.courses(grade: SchoolGrade.vs1), isEmpty);
+      expect((await courses.courses(grade: SchoolGrade.nms1)).single.id, 'test-nms1');
 
-      final list = await weeks.weeksOf('religion-islam-vs2-2026-27');
+      final list = await weeks.weeksOf('test-vs2');
       expect(list.map((w) => w.week), [1, 2, 3]);
-      expect((await weeks.weekOf('religion-islam-vs2-2026-27', 2))?.title.de, 'Das Gebet');
-      expect((await weeks.search('religion-islam-vs2-2026-27', 'gebet')).single.week, 2);
-      expect((await weeks.search('religion-islam-vs2-2026-27', 'Schöpfer')).map((w) => w.week), [
+      expect((await weeks.weekOf('test-vs2', 2))?.title.de, 'Das Gebet');
+      expect((await weeks.search('test-vs2', 'gebet')).single.week, 2);
+      expect((await weeks.search('test-vs2', 'Schöpfer')).map((w) => w.week), [
         1,
         2,
         3,
       ], reason: 'every sample week has the concept "der Schöpfer"');
 
-      await weeks.markRemoved(db.db, 'religion-islam-vs2-w02');
-      expect((await weeks.weeksOf('religion-islam-vs2-2026-27')).map((w) => w.week), [1, 3]);
+      await weeks.markRemoved(db.db, 'test-vs2-w02');
+      expect((await weeks.weeksOf('test-vs2')).map((w) => w.week), [1, 3]);
     });
   });
 }

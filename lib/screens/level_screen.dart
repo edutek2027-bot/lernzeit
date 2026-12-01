@@ -6,6 +6,7 @@ import '../models/story.dart';
 import '../models/subject.dart';
 import '../widgets/star_row.dart';
 import 'quiz_screen.dart';
+import 'curriculum/course_list_screen.dart';
 import 'stories/story_library_screen.dart';
 
 class LevelScreen extends StatelessWidget {
@@ -34,6 +35,18 @@ class LevelScreen extends StatelessWidget {
                 emoji: '🌙',
               ),
             ),
+          ),
+        ),
+      if (subject == Subject.religion)
+        _ShelfCard(
+          key: const Key('weeklyReligionButton'),
+          emoji: '🏫',
+          title: l.schoolTitle,
+          subtitle: l.schoolSubtitle,
+          color: const Color(0xFF3FA796),
+          icon: Icons.calendar_month_rounded,
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const CourseListScreen(subject: 'religion')),
           ),
         ),
     ];
@@ -135,8 +148,10 @@ class _ShelfCard extends StatelessWidget {
     required this.subtitle,
     required this.color,
     required this.onTap,
+    this.icon = Icons.headphones_rounded,
   });
 
+  final IconData icon;
   final String emoji;
   final String title;
   final String subtitle;
@@ -173,7 +188,7 @@ class _ShelfCard extends StatelessWidget {
                   ],
                 ),
               ),
-              const Icon(Icons.headphones_rounded, color: Colors.white, size: 30),
+              Icon(icon, color: Colors.white, size: 30),
             ],
           ),
         ),

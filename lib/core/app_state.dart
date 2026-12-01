@@ -27,6 +27,7 @@ class AppState extends ChangeNotifier {
   static const _kStyle = 'style';
   static const _kStoryLanguage = 'story_language';
   static const _kWordLanguage = 'word_language';
+  static const _kCurriculumLanguage = 'curriculum_language';
   static const _kDailyLimit = 'daily_limit_minutes';
   static const _kUsageDate = 'usage_date';
   static const _kUsageSeconds = 'usage_seconds';
@@ -43,6 +44,7 @@ class AppState extends ChangeNotifier {
   UserStyle _style = const UserStyle();
   String _storyLanguage = 'de';
   String _wordLanguage = 'de';
+  String _curriculumLanguage = 'de';
   int _dailyLimitMinutes = 0;
   String _usageDate = '';
   int _usageSeconds = 0;
@@ -74,6 +76,8 @@ class AppState extends ChangeNotifier {
     _style = UserStyle.fromJson(_decode(_kStyle));
     final storyLanguage = _prefs.getString(_kStoryLanguage);
     _storyLanguage = storyLanguages.contains(storyLanguage) ? storyLanguage! : 'de';
+    final curriculumLanguage = _prefs.getString(_kCurriculumLanguage);
+    _curriculumLanguage = storyLanguages.contains(curriculumLanguage) ? curriculumLanguage! : 'de';
     final wordLanguage = _prefs.getString(_kWordLanguage);
     _wordLanguage = storyLanguages.contains(wordLanguage) ? wordLanguage! : 'de';
     final limit = _prefs.getInt(_kDailyLimit) ?? 0;
@@ -151,6 +155,20 @@ class AppState extends ChangeNotifier {
     await _prefs.setString(_kStoryLanguage, code);
     notifyListeners();
   }
+
+  /// Language of curriculum texts (Lernmaterial, Übungen). German by default,
+  /// because lessons in Austria are in German; Turkish/English as help.
+  String get curriculumLanguage => _curriculumLanguage;
+
+  Future<void> setCurriculumLanguage(String code) async {
+    if (!storyLanguages.contains(code) || code == _curriculumLanguage) return;
+    _curriculumLanguage = code;
+    await _prefs.setString(_kCurriculumLanguage, code);
+    notifyListeners();
+  }
+
+  /// Today's date (from the injectable clock, so tests can fix the date).
+  DateTime get today => _clock();
 
   /// Language the child learns in the memory game (German by default).
   String get wordLanguage => _wordLanguage;
@@ -261,6 +279,7 @@ class AppState extends ChangeNotifier {
     _style = const UserStyle();
     _storyLanguage = 'de';
     _wordLanguage = 'de';
+    _curriculumLanguage = 'de';
     _dailyLimitMinutes = 0;
     _usageSeconds = 0;
     _stars.clear();

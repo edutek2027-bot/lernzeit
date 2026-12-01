@@ -1,0 +1,78 @@
+{
+  "id": "religion-islam-vs2-2026-27",
+  "version": 1,
+  "subject": "religion",
+  "subjectTitle": {
+    "de": "Religion",
+    "tr": "Din Dersi",
+    "en": "Religion"
+  },
+  "denomination": "islam",
+  "grade": "vs2",
+  "schoolYear": "2026/27",
+  "title": {
+    "de": "Islamische Religion · VS 2",
+    "tr": "İslam Din Dersi · İlkokul 2. sınıf",
+    "en": "Islamic Religion · VS 2"
+  },
+  "emoji": "🌙",
+  "curriculum": {
+    "country": "AT",
+    "title": {
+      "de": "Lehrplan für den Islamischen Religionsunterricht an Volksschulen",
+      "tr": "Avusturya ilkokulları İslam din dersi müfredatı",
+      "en": "Curriculum for Islamic religious education at primary schools (Austria)"
+    }
+  },
+  "calendar": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-07-02",
+    "breaks": [
+      {
+        "from": "2026-10-26",
+        "to": "2026-11-02",
+        "label": {
+          "de": "Herbstferien",
+          "tr": "Sonbahar tatili",
+          "en": "Autumn holidays"
+        }
+      },
+      {
+        "from": "2026-12-24",
+        "to": "2027-01-06",
+        "label": {
+          "de": "Weihnachtsferien",
+          "tr": "Kış tatili",
+          "en": "Christmas holidays"
+        }
+      },
+      {
+        "from": "2027-02-01",
+        "to": "2027-02-06",
+        "label": {
+          "de": "Semesterferien",
+          "tr": "Yarıyıl tatili",
+          "en": "Semester holidays"
+        }
+      },
+      {
+        "from": "2027-03-20",
+        "to": "2027-03-29",
+        "label": {
+          "de": "Osterferien",
+          "tr": "Bahar tatili",
+          "en": "Easter holidays"
+        }
+      },
+      {
+        "from": "2027-05-15",
+        "to": "2027-05-17",
+        "label": {
+          "de": "Pfingstferien",
+          "tr": "Pfingsten tatili",
+          "en": "Whitsun holidays"
+        }
+      }
+    ]
+  }
+}

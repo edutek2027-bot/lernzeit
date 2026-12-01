@@ -1,0 +1,134 @@
+{
+  "id": "religion-islam-vs2-w03",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 3,
+  "emoji": "📖",
+  "title": {
+    "de": "Bismillah – mit Allahs Namen beginnen",
+    "tr": "Besmele – Allah'ın adıyla başlamak"
+  },
+  "summary": {
+    "de": "Wir lernen die Bismillah und wann wir sie sagen.",
+    "tr": "Besmeleyi ve ne zaman söylediğimizi öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Bismillah sagen.",
+      "tr": "Besmele çekebilirim."
+    },
+    {
+      "de": "Ich weiß, wann Muslime die Bismillah sagen.",
+      "tr": "Müslümanların ne zaman besmele çektiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mit Allahs Namen",
+        "tr": "Allah'ın adıyla"
+      },
+      "paragraphs": [
+        {
+          "de": "Bevor Muslime etwas Gutes beginnen, sagen sie: „Bismillahir-rahmanir-rahim“.",
+          "tr": "Müslümanlar güzel bir işe başlamadan önce \"Bismillâhirrahmânirrahîm\" der."
+        },
+        {
+          "de": "Das bedeutet: „Im Namen Allahs, des Allerbarmers, des Barmherzigen.“",
+          "tr": "Bunun anlamı: \"Rahmân ve Rahîm olan Allah'ın adıyla.\""
+        },
+        {
+          "de": "Wir sagen die Bismillah vor dem Essen, vor dem Lernen und bevor wir schlafen gehen.",
+          "tr": "Besmeleyi yemekten önce, ders çalışmadan önce ve uyumadan önce söyleriz."
+        },
+        {
+          "de": "Fast jede Sure im Koran beginnt mit der Bismillah.",
+          "tr": "Kur'an'daki surelerin neredeyse hepsi besmeleyle başlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-bismillah",
+      "type": "concept",
+      "emoji": "🌱",
+      "term": {
+        "de": "die Bismillah",
+        "tr": "Besmele"
+      },
+      "explanation": {
+        "de": "„Bismillah“ heißt „Im Namen Allahs“. Damit beginnen wir gute Dinge.",
+        "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir. Güzel işlere onunla başlarız."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "essen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen Muslime vor dem Essen?",
+        "tr": "Müslümanlar yemekten önce ne der?"
+      },
+      "options": [
+        {
+          "de": "Bismillah",
+          "tr": "Bismillah"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Hallo",
+          "tr": "Merhaba"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "suren",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fast alle Suren im Koran beginnen mit der Bismillah.",
+        "tr": "Kur'an'daki surelerin neredeyse hepsi besmeleyle başlar."
+      },
+      "correct": true
+    },
+    {
+      "id": "wann",
+      "type": "matching",
+      "prompt": {
+        "de": "Was sagen wir wann?",
+        "tr": "Ne zaman ne deriz?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "vor dem Essen",
+            "tr": "yemekten önce"
+          },
+          "right": {
+            "de": "Bismillah",
+            "tr": "Bismillah"
+          }
+        },
+        {
+          "left": {
+            "de": "nach dem Essen",
+            "tr": "yemekten sonra"
+          },
+          "right": {
+            "de": "Alhamdulillah",
+            "tr": "Elhamdülillah"
+          }
+        }
+      ]
+    }
+  ]
+}

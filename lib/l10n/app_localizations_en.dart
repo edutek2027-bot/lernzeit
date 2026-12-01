@@ -64,7 +64,8 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get lockedHint => 'Earn at least 1 star in the level before to unlock this one.';
+  String get lockedHint =>
+      'Earn at least 1 star in the level before to unlock this one.';
 
   @override
   String get levelMath1 => 'Counting & adding up to 10';
@@ -398,7 +399,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get storyDownloading => 'Downloading…';
 
   @override
-  String get storyDownloadFailed => 'Download failed. Please check the internet connection.';
+  String get storyDownloadFailed =>
+      'Download failed. Please check the internet connection.';
 
   @override
   String get storyRemoveDownload => 'Remove download';
@@ -407,7 +409,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get storyCompleted => 'Finished';
 
   @override
-  String get storyNoneForLanguage => 'There are no stories in this language yet.';
+  String get storyNoneForLanguage =>
+      'There are no stories in this language yet.';
 
   @override
   String get playerPlay => 'Play';
@@ -547,14 +550,16 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get contentOffline => 'No internet connection. The existing content keeps working.';
+  String get contentOffline =>
+      'No internet connection. The existing content keeps working.';
 
   @override
   String get contentFailed =>
       'The update did not work right now. The existing content keeps working.';
 
   @override
-  String get contentNeedsAppUpdate => 'New content needs a newer version of the app.';
+  String get contentNeedsAppUpdate =>
+      'New content needs a newer version of the app.';
 
   @override
   String contentLastChecked(String date) {
@@ -590,4 +595,115 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get introSkip => 'Tap to start';
+
+  @override
+  String get schoolTitle => 'School';
+
+  @override
+  String get schoolSubtitle => 'Weekly topics by curriculum';
+
+  @override
+  String get chooseGradeTitle => 'Which grade are you in?';
+
+  @override
+  String get gradeVolksschule => 'Volksschule (primary)';
+
+  @override
+  String get gradeMittelschule => 'Mittelschule (middle school)';
+
+  @override
+  String get gradeTitle => 'Grade';
+
+  @override
+  String get gradeChange => 'Change grade';
+
+  @override
+  String get noCoursesForGrade => 'There is no content for this grade yet.';
+
+  @override
+  String schoolWeek(int week) {
+    return 'School week $week';
+  }
+
+  @override
+  String get thisWeek => 'This week';
+
+  @override
+  String schoolYearNotStarted(String date) {
+    return 'The school year starts on $date.';
+  }
+
+  @override
+  String get schoolYearOver => 'The school year is over. Happy holidays!';
+
+  @override
+  String holidayNow(String name) {
+    return 'Holidays now: $name';
+  }
+
+  @override
+  String get noTopicThisWeek => 'There is no topic for this week yet.';
+
+  @override
+  String get byWeek => 'By week';
+
+  @override
+  String get byTopic => 'By topic';
+
+  @override
+  String get searchTopic => 'Search topics';
+
+  @override
+  String get noTopicFound => 'No matching topic.';
+
+  @override
+  String get goalsTitle => 'This week I will learn';
+
+  @override
+  String get materialsTitle => 'Learning material';
+
+  @override
+  String get kindReadingText => 'Reading text';
+
+  @override
+  String get kindConcept => 'Concept';
+
+  @override
+  String get kindStory => 'Audio story';
+
+  @override
+  String get kindMemory => 'Memory game';
+
+  @override
+  String get conceptTapToReveal => 'Tap for the explanation';
+
+  @override
+  String get contentNotAvailable => 'This content is not loaded yet.';
+
+  @override
+  String get textLanguage => 'Text language';
+
+  @override
+  String get otherTopics => 'Other topics';
+
+  @override
+  String curriculumSource(String name) {
+    return 'Curriculum: $name';
+  }
+
+  @override
+  String materialsDone(int done, int total) {
+    return '$done/$total done';
+  }
+
+  @override
+  String weekRange(String from, String to) {
+    return '$from – $to';
+  }
+
+  @override
+  String get readingFinishedTitle => 'Well read!';
+
+  @override
+  String get readingFinishedText => 'You finished this text.';
 }

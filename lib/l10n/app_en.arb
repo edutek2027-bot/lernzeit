@@ -364,5 +364,86 @@
         "type": "String"
       }
     }
-  }
+  },
+  "schoolTitle": "School",
+  "schoolSubtitle": "Weekly topics by curriculum",
+  "chooseGradeTitle": "Which grade are you in?",
+  "gradeVolksschule": "Volksschule (primary)",
+  "gradeMittelschule": "Mittelschule (middle school)",
+  "gradeTitle": "Grade",
+  "gradeChange": "Change grade",
+  "noCoursesForGrade": "There is no content for this grade yet.",
+  "schoolWeek": "School week {week}",
+  "thisWeek": "This week",
+  "schoolYearNotStarted": "The school year starts on {date}.",
+  "schoolYearOver": "The school year is over. Happy holidays!",
+  "holidayNow": "Holidays now: {name}",
+  "noTopicThisWeek": "There is no topic for this week yet.",
+  "byWeek": "By week",
+  "byTopic": "By topic",
+  "searchTopic": "Search topics",
+  "noTopicFound": "No matching topic.",
+  "goalsTitle": "This week I will learn",
+  "materialsTitle": "Learning material",
+  "kindReadingText": "Reading text",
+  "kindConcept": "Concept",
+  "kindStory": "Audio story",
+  "kindMemory": "Memory game",
+  "conceptTapToReveal": "Tap for the explanation",
+  "contentNotAvailable": "This content is not loaded yet.",
+  "textLanguage": "Text language",
+  "otherTopics": "Other topics",
+  "curriculumSource": "Curriculum: {name}",
+  "materialsDone": "{done}/{total} done",
+  "weekRange": "{from} – {to}",
+  "@schoolWeek": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      }
+    }
+  },
+  "@schoolYearNotStarted": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@holidayNow": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@curriculumSource": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@materialsDone": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@weekRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "readingFinishedTitle": "Well read!",
+  "readingFinishedText": "You finished this text."
 }

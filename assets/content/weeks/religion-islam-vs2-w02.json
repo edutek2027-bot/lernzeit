@@ -1,0 +1,181 @@
+{
+  "id": "religion-islam-vs2-w02",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 2,
+  "emoji": "🌍",
+  "title": {
+    "de": "Allah hat alles erschaffen",
+    "tr": "Allah her şeyi yarattı"
+  },
+  "summary": {
+    "de": "Wir staunen über die Schöpfung und sagen Danke.",
+    "tr": "Yaratılışa hayran kalıyor ve şükrediyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Dinge aufzählen, die Allah erschaffen hat.",
+      "tr": "Allah'ın yarattığı şeyleri sayabilirim."
+    },
+    {
+      "de": "Ich weiß, was „Alhamdulillah“ bedeutet.",
+      "tr": "\"Elhamdülillah\"ın ne demek olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Schöpfung",
+        "tr": "Yaratılış"
+      },
+      "paragraphs": [
+        {
+          "de": "Schau dich um: die Sonne am Himmel, der Mond in der Nacht, die Bäume, die Blumen und die Tiere.",
+          "tr": "Etrafına bak: Gökteki güneş, gecenin ayı, ağaçlar, çiçekler ve hayvanlar."
+        },
+        {
+          "de": "Muslime glauben: Allah hat das alles erschaffen. Darum nennen wir Allah den Schöpfer.",
+          "tr": "Müslümanlar şuna inanır: Bütün bunları Allah yarattı. Bu yüzden Allah'a Yaratıcı deriz."
+        },
+        {
+          "de": "Auch dich hat Allah erschaffen – mit deinen Augen, deinen Händen und deinem Herzen.",
+          "tr": "Seni de Allah yarattı; gözlerinle, ellerinle ve kalbinle."
+        },
+        {
+          "de": "Wenn wir uns über die Schöpfung freuen, sagen wir: „Alhamdulillah“ – Gott sei Dank!",
+          "tr": "Yaratılan güzelliklere sevindiğimizde \"Elhamdülillah\" deriz; yani hamd Allah'a mahsustur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-schoepfer",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "der Schöpfer",
+        "tr": "Yaratıcı"
+      },
+      "explanation": {
+        "de": "Der Schöpfer ist der, der alles gemacht hat. Muslime glauben, dass Allah der Schöpfer ist.",
+        "tr": "Yaratıcı, her şeyi yoktan var edendir. Müslümanlar Yaratıcının Allah olduğuna inanır."
+      }
+    },
+    {
+      "id": "begriff-alhamdulillah",
+      "type": "concept",
+      "emoji": "🤲",
+      "term": {
+        "de": "Alhamdulillah",
+        "tr": "Elhamdülillah"
+      },
+      "explanation": {
+        "de": "„Alhamdulillah“ heißt „Gott sei Dank“. Wir sagen es, wenn wir dankbar sind.",
+        "tr": "\"Elhamdülillah\", \"Hamd Allah'a mahsustur\" demektir. Şükrettiğimizde söyleriz."
+      }
+    },
+    {
+      "id": "geschichte-adam",
+      "type": "story",
+      "storyId": "tr-kissa-adem-ilkokul"
+    },
+    {
+      "id": "tiere",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wer",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer hat die Sonne und den Mond erschaffen?",
+        "tr": "Güneşi ve ayı kim yarattı?"
+      },
+      "options": [
+        {
+          "de": "Allah",
+          "tr": "Allah"
+        },
+        {
+          "de": "Die Menschen",
+          "tr": "İnsanlar"
+        },
+        {
+          "de": "Die Tiere",
+          "tr": "Hayvanlar"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "Muslime glauben, dass Allah alles erschaffen hat.",
+        "tr": "Müslümanlar her şeyi Allah'ın yarattığına inanır."
+      }
+    },
+    {
+      "id": "danke",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn wir dankbar sind, sagen wir „Alhamdulillah“.",
+        "tr": "Şükrettiğimizde \"Elhamdülillah\" deriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "schoepfung",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "☀️",
+            "tr": "☀️"
+          },
+          "right": {
+            "de": "die Sonne",
+            "tr": "güneş"
+          }
+        },
+        {
+          "left": {
+            "de": "🌙",
+            "tr": "🌙"
+          },
+          "right": {
+            "de": "der Mond",
+            "tr": "ay"
+          }
+        },
+        {
+          "left": {
+            "de": "🌳",
+            "tr": "🌳"
+          },
+          "right": {
+            "de": "der Baum",
+            "tr": "ağaç"
+          }
+        },
+        {
+          "left": {
+            "de": "🐟",
+            "tr": "🐟"
+          },
+          "right": {
+            "de": "der Fisch",
+            "tr": "balık"
+          }
+        }
+      ]
+    }
+  ]
+}

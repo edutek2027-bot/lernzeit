@@ -8,6 +8,7 @@ import '../models/subject.dart';
 import 'level_screen.dart';
 import 'profile_style_screen.dart';
 import 'badges/badges_screen.dart';
+import 'curriculum/course_list_screen.dart';
 import 'memory/memory_pack_screen.dart';
 import 'stories/story_library_screen.dart';
 
@@ -176,6 +177,17 @@ class HomeScreen extends StatelessWidget {
                       ),
                     ),
                   ),
+                  // School: weekly topics by the Austrian curriculum.
+                  SliverPadding(
+                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+                    sliver: SliverToBoxAdapter(
+                      child: _SchoolCard(
+                        key: const Key('schoolButton'),
+                        title: l.schoolTitle,
+                        subtitle: l.schoolSubtitle,
+                      ),
+                    ),
+                  ),
                   SliverPadding(
                     padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
                     sliver: SliverToBoxAdapter(child: Text(l.whatToLearn, style: text.titleLarge)),
@@ -193,6 +205,59 @@ class HomeScreen extends StatelessWidget {
                 ],
               );
             },
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Wide entry card for the school courses (Wochenthemen).
+class _SchoolCard extends StatelessWidget {
+  const _SchoolCard({super.key, required this.title, required this.subtitle});
+
+  final String title;
+  final String subtitle;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: const Color(0xFF5B5BD6),
+      borderRadius: BorderRadius.circular(28),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(28),
+        onTap: () =>
+            Navigator.of(context)
+                .push(MaterialPageRoute<void>(builder: (_) => const CourseListScreen())),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+          child: Row(
+            children: [
+              const Text('🏫', style: TextStyle(fontSize: 40)),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 20,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    Text(
+                      subtitle,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: Colors.white, fontSize: 14),
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(Icons.chevron_right_rounded, color: Colors.white, size: 30),
+            ],
           ),
         ),
       ),

@@ -166,5 +166,34 @@
       "url": "word_packs/daily-life.json"
     }
   ],
-  "removed": []
+  "removed": [],
+  "courses": [
+    {
+      "id": "religion-islam-vs2-2026-27",
+      "version": 1,
+      "url": "courses/religion-islam-vs2-2026-27.json"
+    }
+  ],
+  "weeks": [
+    {
+      "id": "religion-islam-vs2-w01",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w01.json"
+    },
+    {
+      "id": "religion-islam-vs2-w02",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w02.json"
+    },
+    {
+      "id": "religion-islam-vs2-w03",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w03.json"
+    },
+    {
+      "id": "religion-islam-vs2-w12",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w12.json"
+    }
+  ]
 }

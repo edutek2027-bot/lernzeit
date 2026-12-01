@@ -42,9 +42,10 @@ class TestApp {
     http.Client? client,
     SilentSpeechService? speech,
     String? contentBaseUrl,
+    DateTime Function()? clock,
   }) async {
     SharedPreferences.setMockInitialValues(prefs);
-    final state = await AppState.load(await SharedPreferences.getInstance());
+    final state = await AppState.load(await SharedPreferences.getInstance(), clock: clock);
     final (db, dir) = await openTestDatabase();
     final silentSpeech = speech ?? SilentSpeechService();
     final audio = SilentAudioService(settings: () => state.sound);
@@ -69,9 +70,16 @@ class TestApp {
     http.Client? client,
     SilentSpeechService? speech,
     String? contentBaseUrl,
+    DateTime Function()? clock,
   }) async {
     final app = await tester.runAsync(
-      () => create(prefs: prefs, client: client, speech: speech, contentBaseUrl: contentBaseUrl),
+      () => create(
+        prefs: prefs,
+        client: client,
+        speech: speech,
+        contentBaseUrl: contentBaseUrl,
+        clock: clock,
+      ),
     );
     return app!;
   }

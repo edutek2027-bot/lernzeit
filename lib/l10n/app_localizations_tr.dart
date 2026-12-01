@@ -64,7 +64,8 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get lockedHint => 'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
+  String get lockedHint =>
+      'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
 
   @override
   String get levelMath1 => '10\'a kadar sayma ve toplama';
@@ -260,7 +261,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get resetProgress => 'İlerlemeyi sıfırla';
 
   @override
-  String get resetProgressConfirm => 'Tüm yıldızlar silinecek. Devam edilsin mi?';
+  String get resetProgressConfirm =>
+      'Tüm yıldızlar silinecek. Devam edilsin mi?';
 
   @override
   String get deleteAllData => 'Tüm verileri sil';
@@ -398,7 +400,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get storyDownloading => 'İndiriliyor…';
 
   @override
-  String get storyDownloadFailed => 'İndirme başarısız. Lütfen internet bağlantısını kontrol edin.';
+  String get storyDownloadFailed =>
+      'İndirme başarısız. Lütfen internet bağlantısını kontrol edin.';
 
   @override
   String get storyRemoveDownload => 'İndirmeyi sil';
@@ -440,7 +443,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get storyListenAgain => 'Tekrar dinle';
 
   @override
-  String get storyVoiceFallback => 'Ses kaydı yüklenemedi, hikâyeyi cihazın sesi okuyor.';
+  String get storyVoiceFallback =>
+      'Ses kaydı yüklenemedi, hikâyeyi cihazın sesi okuyor.';
 
   @override
   String get soundTitle => 'Sesler';
@@ -546,10 +550,12 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get contentOffline => 'İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.';
+  String get contentOffline =>
+      'İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.';
 
   @override
-  String get contentFailed => 'Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.';
+  String get contentFailed =>
+      'Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.';
 
   @override
   String get contentNeedsAppUpdate =>
@@ -589,4 +595,115 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get introSkip => 'Başlamak için dokun';
+
+  @override
+  String get schoolTitle => 'Okul dersleri';
+
+  @override
+  String get schoolSubtitle => 'Lehrplan\'a göre haftalık konular';
+
+  @override
+  String get chooseGradeTitle => 'Hangi sınıftasın?';
+
+  @override
+  String get gradeVolksschule => 'Volksschule (İlkokul)';
+
+  @override
+  String get gradeMittelschule => 'Mittelschule (Ortaokul)';
+
+  @override
+  String get gradeTitle => 'Sınıf';
+
+  @override
+  String get gradeChange => 'Sınıfı değiştir';
+
+  @override
+  String get noCoursesForGrade => 'Bu sınıf için henüz ders içeriği yok.';
+
+  @override
+  String schoolWeek(int week) {
+    return '$week. hafta';
+  }
+
+  @override
+  String get thisWeek => 'Bu hafta';
+
+  @override
+  String schoolYearNotStarted(String date) {
+    return 'Okul yılı $date tarihinde başlıyor.';
+  }
+
+  @override
+  String get schoolYearOver => 'Okul yılı bitti. İyi tatiller!';
+
+  @override
+  String holidayNow(String name) {
+    return 'Şu an tatil: $name';
+  }
+
+  @override
+  String get noTopicThisWeek => 'Bu hafta için henüz konu yok.';
+
+  @override
+  String get byWeek => 'Haftaya göre';
+
+  @override
+  String get byTopic => 'Konuya göre';
+
+  @override
+  String get searchTopic => 'Konu ara';
+
+  @override
+  String get noTopicFound => 'Bu aramaya uyan konu yok.';
+
+  @override
+  String get goalsTitle => 'Bu hafta öğreneceklerim';
+
+  @override
+  String get materialsTitle => 'Öğrenme materyali';
+
+  @override
+  String get kindReadingText => 'Okuma metni';
+
+  @override
+  String get kindConcept => 'Kavram';
+
+  @override
+  String get kindStory => 'Sesli hikâye';
+
+  @override
+  String get kindMemory => 'Hafıza oyunu';
+
+  @override
+  String get conceptTapToReveal => 'Açıklama için dokun';
+
+  @override
+  String get contentNotAvailable => 'Bu içerik henüz yüklenmedi.';
+
+  @override
+  String get textLanguage => 'Metin dili';
+
+  @override
+  String get otherTopics => 'Diğer konular';
+
+  @override
+  String curriculumSource(String name) {
+    return 'Müfredat: $name';
+  }
+
+  @override
+  String materialsDone(int done, int total) {
+    return '$done/$total tamamlandı';
+  }
+
+  @override
+  String weekRange(String from, String to) {
+    return '$from – $to';
+  }
+
+  @override
+  String get readingFinishedTitle => 'Harika okudun!';
+
+  @override
+  String get readingFinishedText => 'Bu metni tamamladın.';
 }

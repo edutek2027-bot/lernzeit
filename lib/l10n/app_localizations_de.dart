@@ -173,7 +173,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get quitQuizTitle => 'Aufhören?';
 
   @override
-  String get quitQuizText => 'Die Antworten dieser Runde werden nicht gespeichert.';
+  String get quitQuizText =>
+      'Die Antworten dieser Runde werden nicht gespeichert.';
 
   @override
   String get stay => 'Weiterspielen';
@@ -208,7 +209,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get enterPin => 'Eltern-PIN eingeben';
 
   @override
-  String get pinMismatch => 'Die PINs stimmen nicht überein. Bitte neu beginnen.';
+  String get pinMismatch =>
+      'Die PINs stimmen nicht überein. Bitte neu beginnen.';
 
   @override
   String get wrongPin => 'Falsche PIN.';
@@ -399,7 +401,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyDownloading => 'Wird geladen…';
 
   @override
-  String get storyDownloadFailed => 'Download fehlgeschlagen. Bitte die Internetverbindung prüfen.';
+  String get storyDownloadFailed =>
+      'Download fehlgeschlagen. Bitte die Internetverbindung prüfen.';
 
   @override
   String get storyRemoveDownload => 'Download löschen';
@@ -408,7 +411,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyCompleted => 'Fertig gehört';
 
   @override
-  String get storyNoneForLanguage => 'In dieser Sprache gibt es noch keine Geschichten.';
+  String get storyNoneForLanguage =>
+      'In dieser Sprache gibt es noch keine Geschichten.';
 
   @override
   String get playerPlay => 'Abspielen';
@@ -435,7 +439,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyFinishedTitle => 'Ende!';
 
   @override
-  String get storyFinishedText => 'Für diese Geschichte bekommst du einen Stern.';
+  String get storyFinishedText =>
+      'Für diese Geschichte bekommst du einen Stern.';
 
   @override
   String get storyListenAgain => 'Nochmal hören';
@@ -593,4 +598,116 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get introSkip => 'Tippen zum Starten';
+
+  @override
+  String get schoolTitle => 'Schule';
+
+  @override
+  String get schoolSubtitle => 'Wochenthemen nach Lehrplan';
+
+  @override
+  String get chooseGradeTitle => 'In welche Klasse gehst du?';
+
+  @override
+  String get gradeVolksschule => 'Volksschule';
+
+  @override
+  String get gradeMittelschule => 'Mittelschule';
+
+  @override
+  String get gradeTitle => 'Klasse';
+
+  @override
+  String get gradeChange => 'Klasse ändern';
+
+  @override
+  String get noCoursesForGrade =>
+      'Für diese Klasse gibt es noch keine Inhalte.';
+
+  @override
+  String schoolWeek(int week) {
+    return '$week. Schulwoche';
+  }
+
+  @override
+  String get thisWeek => 'Diese Woche';
+
+  @override
+  String schoolYearNotStarted(String date) {
+    return 'Das Schuljahr beginnt am $date.';
+  }
+
+  @override
+  String get schoolYearOver => 'Das Schuljahr ist vorbei. Schöne Ferien!';
+
+  @override
+  String holidayNow(String name) {
+    return 'Jetzt sind Ferien: $name';
+  }
+
+  @override
+  String get noTopicThisWeek => 'Für diese Woche gibt es noch kein Thema.';
+
+  @override
+  String get byWeek => 'Nach Woche';
+
+  @override
+  String get byTopic => 'Nach Thema';
+
+  @override
+  String get searchTopic => 'Thema suchen';
+
+  @override
+  String get noTopicFound => 'Kein passendes Thema gefunden.';
+
+  @override
+  String get goalsTitle => 'Das lerne ich diese Woche';
+
+  @override
+  String get materialsTitle => 'Lernmaterial';
+
+  @override
+  String get kindReadingText => 'Lesetext';
+
+  @override
+  String get kindConcept => 'Begriff';
+
+  @override
+  String get kindStory => 'Hörgeschichte';
+
+  @override
+  String get kindMemory => 'Memory';
+
+  @override
+  String get conceptTapToReveal => 'Tippen für die Erklärung';
+
+  @override
+  String get contentNotAvailable => 'Dieser Inhalt ist noch nicht geladen.';
+
+  @override
+  String get textLanguage => 'Textsprache';
+
+  @override
+  String get otherTopics => 'Weitere Themen';
+
+  @override
+  String curriculumSource(String name) {
+    return 'Lehrplan: $name';
+  }
+
+  @override
+  String materialsDone(int done, int total) {
+    return '$done/$total erledigt';
+  }
+
+  @override
+  String weekRange(String from, String to) {
+    return '$from – $to';
+  }
+
+  @override
+  String get readingFinishedTitle => 'Gut gelesen!';
+
+  @override
+  String get readingFinishedText => 'Du hast diesen Text geschafft.';
 }

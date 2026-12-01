@@ -1,0 +1,142 @@
+{
+  "id": "religion-islam-vs2-w01",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 1,
+  "emoji": "🤝",
+  "title": {
+    "de": "Ich bin ich – und wir sind eine Klasse",
+    "tr": "Ben benim – ve biz bir sınıfız"
+  },
+  "summary": {
+    "de": "Wir lernen uns kennen und begrüßen einander mit dem Salam.",
+    "tr": "Birbirimizi tanıyoruz ve selamla selamlaşıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann mich in der Klasse vorstellen.",
+      "tr": "Sınıfta kendimi tanıtabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Allah jeden Menschen einzigartig erschaffen hat.",
+      "tr": "Allah'ın her insanı eşsiz yarattığını bilirim."
+    },
+    {
+      "de": "Ich kann den Salam sagen und beantworten.",
+      "tr": "Selam verip selamı alabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Jeder ist besonders",
+        "tr": "Herkes özeldir"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Religionsunterricht sind wir eine Gemeinschaft. Jedes Kind hat einen Namen, eine Familie und eigene Talente.",
+          "tr": "Din dersinde biz bir topluluğuz. Her çocuğun bir adı, bir ailesi ve kendine özgü yetenekleri vardır."
+        },
+        {
+          "de": "Im Koran steht, dass Allah die Menschen in Völker und Stämme erschaffen hat, damit sie einander kennenlernen.",
+          "tr": "Kur'an'da, Allah'ın insanları birbirleriyle tanışsınlar diye milletler ve kabileler hâlinde yarattığı bildirilir."
+        },
+        {
+          "de": "Darum begrüßen wir einander freundlich: „As-salamu alaikum – Friede sei mit dir!“",
+          "tr": "Bu yüzden birbirimizi güler yüzle selamlarız: \"Esselâmu aleyküm – Selam üzerine olsun!\""
+        }
+      ]
+    },
+    {
+      "id": "begriff-salam",
+      "type": "concept",
+      "emoji": "👋",
+      "term": {
+        "de": "der Salam (Friedensgruß)",
+        "tr": "Selam"
+      },
+      "explanation": {
+        "de": "Mit „As-salamu alaikum“ wünschen wir einem anderen Menschen Frieden. Die Antwort lautet „Wa alaikum as-salam“.",
+        "tr": "\"Esselâmu aleyküm\" diyerek karşımızdakine esenlik dileriz. Cevabı \"Ve aleyküm selam\"dır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gruss",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie begrüßen Muslime einander?",
+        "tr": "Müslümanlar birbirini nasıl selamlar?"
+      },
+      "options": [
+        {
+          "de": "As-salamu alaikum",
+          "tr": "Esselâmu aleyküm"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Auf Wiedersehen",
+          "tr": "Hoşça kal"
+        }
+      ],
+      "correct": 0,
+      "explanation": {
+        "de": "„As-salamu alaikum“ bedeutet „Friede sei mit dir“.",
+        "tr": "\"Esselâmu aleyküm\", \"Selam üzerine olsun\" demektir."
+      }
+    },
+    {
+      "id": "einzigartig",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah hat alle Menschen gleich aussehend erschaffen.",
+        "tr": "Allah bütün insanları birbirinin aynısı yarattı."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Allah hat jeden Menschen einzigartig erschaffen.",
+        "tr": "Allah her insanı eşsiz yarattı."
+      }
+    },
+    {
+      "id": "antwort",
+      "type": "matching",
+      "prompt": {
+        "de": "Was passt zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "As-salamu alaikum",
+            "tr": "Esselâmu aleyküm"
+          },
+          "right": {
+            "de": "Wa alaikum as-salam",
+            "tr": "Ve aleyküm selam"
+          }
+        },
+        {
+          "left": {
+            "de": "Guten Morgen",
+            "tr": "Günaydın"
+          },
+          "right": {
+            "de": "Guten Morgen",
+            "tr": "Günaydın"
+          }
+        }
+      ]
+    }
+  ]
+}

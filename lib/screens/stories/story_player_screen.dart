@@ -15,9 +15,24 @@ import 'story_library_screen.dart';
 /// read-along text that highlights the current sentence. Tapping a sentence
 /// jumps there.
 class StoryPlayerScreen extends StatefulWidget {
-  const StoryPlayerScreen({super.key, required this.story});
+  const StoryPlayerScreen({
+    super.key,
+    required this.story,
+    this.autoplay = true,
+    this.progressType = ProgressType.story,
+    this.progressId,
+  });
 
   final Story story;
+
+  /// Start reading right away (stories). Reading texts wait for the child.
+  final bool autoplay;
+
+  /// What finishing counts as: a story (default) or e.g. a Lernmaterial.
+  final ProgressType progressType;
+
+  /// Progress item id; defaults to the story id.
+  final String? progressId;
 
   @override
   State<StoryPlayerScreen> createState() => _StoryPlayerScreenState();
@@ -68,7 +83,7 @@ class _StoryPlayerScreenState extends State<StoryPlayerScreen> {
     if (result.fellBackToVoice) {
       messenger.showSnackBar(SnackBar(content: Text(l.storyVoiceFallback)));
     }
-    await result.engine.play();
+    if (widget.autoplay) await result.engine.play();
   }
 
   void _onEngineChanged() {
@@ -77,9 +92,16 @@ class _StoryPlayerScreenState extends State<StoryPlayerScreen> {
       _finishedHandled = true;
       final services = AppScope.servicesOf(context);
       services.audio.playEffect(SoundEffect.reward);
-      services.progress.recordCompletion(ProgressType.story, widget.story.id, stars: 1).then((_) {
-        if (mounted) checkAndCelebrateBadges(context);
-      });
+      services.progress
+          .recordCompletion(
+            widget.progressType,
+            widget.progressId ?? widget.story.id,
+            // Only stories earn a star; reading texts just count as done.
+            stars: widget.progressType == ProgressType.story ? 1 : 0,
+          )
+          .then((_) {
+            if (mounted) checkAndCelebrateBadges(context);
+          });
     } else if (!engine.completed) {
       _finishedHandled = false;
     }
@@ -158,7 +180,11 @@ class _StoryPlayerScreenState extends State<StoryPlayerScreen> {
                         )
                       : Center(child: StoryCover(story: story, size: 200)),
                 ),
-                if (engine != null && engine.completed) _FinishedBanner(onAgain: engine.play),
+                if (engine != null && engine.completed)
+                  _FinishedBanner(
+                    onAgain: engine.play,
+                    isStory: widget.progressType == ProgressType.story,
+                  ),
                 _Controls(engine: engine, timeLabel: _time),
               ],
             ),
@@ -225,9 +251,10 @@ class _ReadAlongText extends StatelessWidget {
 }
 
 class _FinishedBanner extends StatelessWidget {
-  const _FinishedBanner({required this.onAgain});
+  const _FinishedBanner({required this.onAgain, required this.isStory});
 
   final VoidCallback onAgain;
+  final bool isStory;
 
   @override
   Widget build(BuildContext context) {
@@ -250,11 +277,11 @@ class _FinishedBanner extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  l.storyFinishedTitle,
+                  isStory ? l.storyFinishedTitle : l.readingFinishedTitle,
                   style: Theme.of(context).textTheme.titleMedium
                       ?.copyWith(fontWeight: FontWeight.w800),
                 ),
-                Text(l.storyFinishedText),
+                Text(isStory ? l.storyFinishedText : l.readingFinishedText),
               ],
             ),
           ),

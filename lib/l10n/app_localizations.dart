@@ -63,7 +63,8 @@ import 'app_localizations_tr.dart';
 /// be consistent with the languages listed in the AppLocalizations.supportedLocales
 /// property.
 abstract class AppLocalizations {
-  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  AppLocalizations(String locale)
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -71,7 +72,8 @@ abstract class AppLocalizations {
     return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
   }
 
-  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+      _AppLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -92,7 +94,11 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('de'), Locale('en'), Locale('tr')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('de'),
+    Locale('en'),
+    Locale('tr'),
+  ];
 
   /// No description provided for @appTitle.
   ///
@@ -1155,9 +1161,208 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Tap to start'**
   String get introSkip;
+
+  /// No description provided for @schoolTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'School'**
+  String get schoolTitle;
+
+  /// No description provided for @schoolSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly topics by curriculum'**
+  String get schoolSubtitle;
+
+  /// No description provided for @chooseGradeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Which grade are you in?'**
+  String get chooseGradeTitle;
+
+  /// No description provided for @gradeVolksschule.
+  ///
+  /// In en, this message translates to:
+  /// **'Volksschule (primary)'**
+  String get gradeVolksschule;
+
+  /// No description provided for @gradeMittelschule.
+  ///
+  /// In en, this message translates to:
+  /// **'Mittelschule (middle school)'**
+  String get gradeMittelschule;
+
+  /// No description provided for @gradeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Grade'**
+  String get gradeTitle;
+
+  /// No description provided for @gradeChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Change grade'**
+  String get gradeChange;
+
+  /// No description provided for @noCoursesForGrade.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no content for this grade yet.'**
+  String get noCoursesForGrade;
+
+  /// No description provided for @schoolWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'School week {week}'**
+  String schoolWeek(int week);
+
+  /// No description provided for @thisWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'This week'**
+  String get thisWeek;
+
+  /// No description provided for @schoolYearNotStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'The school year starts on {date}.'**
+  String schoolYearNotStarted(String date);
+
+  /// No description provided for @schoolYearOver.
+  ///
+  /// In en, this message translates to:
+  /// **'The school year is over. Happy holidays!'**
+  String get schoolYearOver;
+
+  /// No description provided for @holidayNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Holidays now: {name}'**
+  String holidayNow(String name);
+
+  /// No description provided for @noTopicThisWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no topic for this week yet.'**
+  String get noTopicThisWeek;
+
+  /// No description provided for @byWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'By week'**
+  String get byWeek;
+
+  /// No description provided for @byTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'By topic'**
+  String get byTopic;
+
+  /// No description provided for @searchTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'Search topics'**
+  String get searchTopic;
+
+  /// No description provided for @noTopicFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No matching topic.'**
+  String get noTopicFound;
+
+  /// No description provided for @goalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'This week I will learn'**
+  String get goalsTitle;
+
+  /// No description provided for @materialsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning material'**
+  String get materialsTitle;
+
+  /// No description provided for @kindReadingText.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading text'**
+  String get kindReadingText;
+
+  /// No description provided for @kindConcept.
+  ///
+  /// In en, this message translates to:
+  /// **'Concept'**
+  String get kindConcept;
+
+  /// No description provided for @kindStory.
+  ///
+  /// In en, this message translates to:
+  /// **'Audio story'**
+  String get kindStory;
+
+  /// No description provided for @kindMemory.
+  ///
+  /// In en, this message translates to:
+  /// **'Memory game'**
+  String get kindMemory;
+
+  /// No description provided for @conceptTapToReveal.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap for the explanation'**
+  String get conceptTapToReveal;
+
+  /// No description provided for @contentNotAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'This content is not loaded yet.'**
+  String get contentNotAvailable;
+
+  /// No description provided for @textLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Text language'**
+  String get textLanguage;
+
+  /// No description provided for @otherTopics.
+  ///
+  /// In en, this message translates to:
+  /// **'Other topics'**
+  String get otherTopics;
+
+  /// No description provided for @curriculumSource.
+  ///
+  /// In en, this message translates to:
+  /// **'Curriculum: {name}'**
+  String curriculumSource(String name);
+
+  /// No description provided for @materialsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'{done}/{total} done'**
+  String materialsDone(int done, int total);
+
+  /// No description provided for @weekRange.
+  ///
+  /// In en, this message translates to:
+  /// **'{from} – {to}'**
+  String weekRange(String from, String to);
+
+  /// No description provided for @readingFinishedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Well read!'**
+  String get readingFinishedTitle;
+
+  /// No description provided for @readingFinishedText.
+  ///
+  /// In en, this message translates to:
+  /// **'You finished this text.'**
+  String get readingFinishedText;
 }
 
-class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
   const _AppLocalizationsDelegate();
 
   @override
@@ -1166,7 +1371,8 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['de', 'en', 'tr'].contains(locale.languageCode);
+  bool isSupported(Locale locale) =>
+      <String>['de', 'en', 'tr'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;

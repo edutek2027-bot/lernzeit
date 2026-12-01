@@ -1,0 +1,118 @@
+{
+  "id": "religion-islam-vs2-w12",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 12,
+  "emoji": "⛵",
+  "title": {
+    "de": "Der Prophet Nuh und die Arche",
+    "tr": "Hz. Nuh ve gemisi"
+  },
+  "summary": {
+    "de": "Wir hören die Geschichte von Prophet Nuh und lernen, was Geduld bedeutet.",
+    "tr": "Hz. Nuh'un kıssasını dinliyor ve sabrın ne demek olduğunu öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Prophet Nuh nacherzählen.",
+      "tr": "Hz. Nuh'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, was Geduld (Sabr) bedeutet.",
+      "tr": "Sabrın ne demek olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nuh baut ein Schiff",
+        "tr": "Nuh bir gemi yapıyor"
+      },
+      "paragraphs": [
+        {
+          "de": "Prophet Nuh lud die Menschen viele Jahre lang ein, an Allah zu glauben und gut zueinander zu sein.",
+          "tr": "Hz. Nuh insanları uzun yıllar boyunca Allah'a inanmaya ve birbirlerine iyi davranmaya çağırdı."
+        },
+        {
+          "de": "Die meisten hörten nicht auf ihn. Doch Nuh blieb geduldig.",
+          "tr": "Çoğu onu dinlemedi. Ama Nuh sabırlı olmaya devam etti."
+        },
+        {
+          "de": "Allah befahl ihm, ein großes Schiff zu bauen. Die Gläubigen und von jeder Tierart ein Paar gingen an Bord.",
+          "tr": "Allah ona büyük bir gemi yapmasını emretti. İnananlar ve her hayvan türünden bir çift gemiye bindi."
+        },
+        {
+          "de": "Nach der großen Flut kam das Schiff sicher auf dem Berg Dschudi an.",
+          "tr": "Büyük tufandan sonra gemi Cudi Dağı'na güvenle oturdu."
+        }
+      ]
+    },
+    {
+      "id": "kissa-nuh",
+      "type": "story",
+      "storyId": "tr-kissa-nuh-ilkokul"
+    },
+    {
+      "id": "begriff-sabr",
+      "type": "concept",
+      "emoji": "🌱",
+      "term": {
+        "de": "die Geduld (Sabr)",
+        "tr": "Sabır"
+      },
+      "explanation": {
+        "de": "Geduld heißt: nicht aufgeben und ruhig bleiben, auch wenn etwas schwer ist.",
+        "tr": "Sabır, bir şey zor olsa bile vazgeçmemek ve sakin kalmaktır."
+      }
+    },
+    {
+      "id": "tiere-arche",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schiff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sollte Prophet Nuh bauen?",
+        "tr": "Hz. Nuh ne yapmalıydı?"
+      },
+      "options": [
+        {
+          "de": "ein Schiff",
+          "tr": "bir gemi"
+        },
+        {
+          "de": "ein Haus",
+          "tr": "bir ev"
+        },
+        {
+          "de": "einen Turm",
+          "tr": "bir kule"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aufgeben",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Prophet Nuh gab schon nach wenigen Tagen auf.",
+        "tr": "Hz. Nuh birkaç gün sonra vazgeçti."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Nuh war viele Jahre lang geduldig.",
+        "tr": "Nuh uzun yıllar sabretti."
+      }
+    }
+  ]
+}

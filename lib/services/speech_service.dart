@@ -98,8 +98,9 @@ class SilentSpeechService extends SpeechService {
   /// Finishes the utterance currently being "spoken".
   Future<void> finishCurrent() async {
     final current = _current;
+    if (current == null) return;
     _current = null;
-    current?.complete();
+    current.complete();
     // Let the reader react before the test continues.
     await Future<void>.delayed(Duration.zero);
   }

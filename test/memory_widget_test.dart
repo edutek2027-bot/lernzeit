@@ -115,8 +115,6 @@ void main() {
     await tester.tap(find.text('Tamam'));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('pack_animals')), findsOneWidget);
-    // Let the last button press's short UI timers run out before teardown.
-    await tester.pump(const Duration(seconds: 2));
   });
 
   testWidgets('learning language can be switched to English', (tester) async {
