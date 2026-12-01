@@ -710,4 +710,55 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get readingFinishedText => 'Du hast diesen Text geschafft.';
+
+  @override
+  String get exercisesTitle => 'Übungen';
+
+  @override
+  String exercisesCount(int count) {
+    return '$count Übungen';
+  }
+
+  @override
+  String exerciseProgress(int current, int total) {
+    return 'Übung $current von $total';
+  }
+
+  @override
+  String get trueLabel => 'Richtig';
+
+  @override
+  String get falseLabel => 'Falsch';
+
+  @override
+  String get matchingHint =>
+      'Tippe links ein Feld an und dann rechts das passende.';
+
+  @override
+  String get matchingWrongPair =>
+      'Das passt nicht zusammen. Versuch es noch einmal!';
+
+  @override
+  String get exercisesStart => 'Übungen starten';
+
+  @override
+  String get retryMistakes => 'Fehler wiederholen';
+
+  @override
+  String get backToWeek => 'Zurück zur Woche';
+
+  @override
+  String get shortsTitle => 'Shorts';
+
+  @override
+  String get shortUnavailable =>
+      'Das Video kann gerade nicht geladen werden. Dafür braucht es Internet – alles andere funktioniert weiter.';
+
+  @override
+  String shortSeconds(int seconds) {
+    return '$seconds Sek.';
+  }
+
+  @override
+  String get shortReplay => 'Nochmal ansehen';
 }

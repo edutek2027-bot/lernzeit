@@ -445,5 +445,43 @@
     }
   },
   "readingFinishedTitle": "Well read!",
-  "readingFinishedText": "You finished this text."
+  "readingFinishedText": "You finished this text.",
+  "exercisesTitle": "Exercises",
+  "exercisesCount": "{count} exercises",
+  "exerciseProgress": "Exercise {current} of {total}",
+  "trueLabel": "True",
+  "falseLabel": "False",
+  "matchingHint": "Tap an item on the left, then its partner on the right.",
+  "matchingWrongPair": "These do not match. Try again!",
+  "exercisesStart": "Start exercises",
+  "retryMistakes": "Practise mistakes",
+  "backToWeek": "Back to the week",
+  "shortsTitle": "Shorts",
+  "shortUnavailable": "The video cannot be loaded right now. It needs internet – everything else keeps working.",
+  "shortSeconds": "{seconds} s",
+  "shortReplay": "Watch again",
+  "@exercisesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@exerciseProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@shortSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  }
 }

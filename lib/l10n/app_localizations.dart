@@ -1359,6 +1359,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You finished this text.'**
   String get readingFinishedText;
+
+  /// No description provided for @exercisesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercises'**
+  String get exercisesTitle;
+
+  /// No description provided for @exercisesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} exercises'**
+  String exercisesCount(int count);
+
+  /// No description provided for @exerciseProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercise {current} of {total}'**
+  String exerciseProgress(int current, int total);
+
+  /// No description provided for @trueLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'True'**
+  String get trueLabel;
+
+  /// No description provided for @falseLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'False'**
+  String get falseLabel;
+
+  /// No description provided for @matchingHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap an item on the left, then its partner on the right.'**
+  String get matchingHint;
+
+  /// No description provided for @matchingWrongPair.
+  ///
+  /// In en, this message translates to:
+  /// **'These do not match. Try again!'**
+  String get matchingWrongPair;
+
+  /// No description provided for @exercisesStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start exercises'**
+  String get exercisesStart;
+
+  /// No description provided for @retryMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise mistakes'**
+  String get retryMistakes;
+
+  /// No description provided for @backToWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the week'**
+  String get backToWeek;
+
+  /// No description provided for @shortsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shorts'**
+  String get shortsTitle;
+
+  /// No description provided for @shortUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'The video cannot be loaded right now. It needs internet – everything else keeps working.'**
+  String get shortUnavailable;
+
+  /// No description provided for @shortSeconds.
+  ///
+  /// In en, this message translates to:
+  /// **'{seconds} s'**
+  String shortSeconds(int seconds);
+
+  /// No description provided for @shortReplay.
+  ///
+  /// In en, this message translates to:
+  /// **'Watch again'**
+  String get shortReplay;
 }
 
 class _AppLocalizationsDelegate

@@ -130,5 +130,18 @@
         }
       ]
     }
+  ],
+  "shorts": [
+    {
+      "id": "bismillah-short",
+      "title": {
+        "de": "Bismillah in 12 Sekunden",
+        "tr": "12 saniyede Besmele",
+        "en": "Bismillah in 12 seconds"
+      },
+      "url": "https://edutek2027-bot.github.io/lernzeit/media/shorts/bismillah.mp4",
+      "durationSeconds": 12,
+      "posterEmoji": "🌱"
+    }
   ]
 }

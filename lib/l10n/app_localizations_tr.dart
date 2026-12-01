@@ -706,4 +706,53 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get readingFinishedText => 'Bu metni tamamladın.';
+
+  @override
+  String get exercisesTitle => 'Alıştırmalar';
+
+  @override
+  String exercisesCount(int count) {
+    return '$count alıştırma';
+  }
+
+  @override
+  String exerciseProgress(int current, int total) {
+    return 'Alıştırma $current/$total';
+  }
+
+  @override
+  String get trueLabel => 'Doğru';
+
+  @override
+  String get falseLabel => 'Yanlış';
+
+  @override
+  String get matchingHint => 'Önce soldan birini, sonra sağdan eşini seç.';
+
+  @override
+  String get matchingWrongPair => 'Bu ikisi eşleşmiyor. Bir daha dene!';
+
+  @override
+  String get exercisesStart => 'Alıştırmalara başla';
+
+  @override
+  String get retryMistakes => 'Yanlışları tekrar et';
+
+  @override
+  String get backToWeek => 'Haftaya dön';
+
+  @override
+  String get shortsTitle => 'Kısa videolar';
+
+  @override
+  String get shortUnavailable =>
+      'Video şu an açılamıyor. İzlemek için internet gerekir; diğer içerikler çalışmaya devam ediyor.';
+
+  @override
+  String shortSeconds(int seconds) {
+    return '$seconds sn';
+  }
+
+  @override
+  String get shortReplay => 'Tekrar izle';
 }

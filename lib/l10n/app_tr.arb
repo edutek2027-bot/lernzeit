@@ -209,5 +209,19 @@
   "materialsDone": "{done}/{total} tamamlandı",
   "weekRange": "{from} – {to}",
   "readingFinishedTitle": "Harika okudun!",
-  "readingFinishedText": "Bu metni tamamladın."
+  "readingFinishedText": "Bu metni tamamladın.",
+  "exercisesTitle": "Alıştırmalar",
+  "exercisesCount": "{count} alıştırma",
+  "exerciseProgress": "Alıştırma {current}/{total}",
+  "trueLabel": "Doğru",
+  "falseLabel": "Yanlış",
+  "matchingHint": "Önce soldan birini, sonra sağdan eşini seç.",
+  "matchingWrongPair": "Bu ikisi eşleşmiyor. Bir daha dene!",
+  "exercisesStart": "Alıştırmalara başla",
+  "retryMistakes": "Yanlışları tekrar et",
+  "backToWeek": "Haftaya dön",
+  "shortsTitle": "Kısa videolar",
+  "shortUnavailable": "Video şu an açılamıyor. İzlemek için internet gerekir; diğer içerikler çalışmaya devam ediyor.",
+  "shortSeconds": "{seconds} sn",
+  "shortReplay": "Tekrar izle"
 }

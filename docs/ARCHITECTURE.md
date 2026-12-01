@@ -418,5 +418,5 @@ flutter build ipa --release
 | 4 | Kurucu içerik senkronizasyonu (`content/` → GitHub, günlük otomatik kontrol, ebeveyn panelinde manuel kontrol, kurucu rehberi) | ✅ |
 | M1 | Müfredat veri modelleri ve şema v3 (VS 1–4 / NMS 1–4, Course, SchoolCalendar, WeekTopic, Lernmaterial, Übungen, Shorts) | ✅ |
 | M2 | Sınıf seçimi, "Okul dersleri" ve kurs ekranı (Bu hafta, haftaya/konuya göre, arama), Wochenthema ekranı, Lernmaterial (okuma metni oynatıcıda, kavram kartı, kıssa ve hafıza bağlantısı), metin dili DE/TR/EN | ✅ |
-| M3 | Übungen ekranı (çoktan seçmeli, doğru/yanlış, eşleştirme) ve Shorts | 🔜 |
+| M3 | Übungen ekranı (çoktan seçmeli, doğru/yanlış, eşleştirme; anında geri bildirim, yıldız, yanlışları tekrar) ve Shorts (isteğe bağlı video, çevrimdışı uyarı) | ✅ |
 | M4 | Kurs ve hafta senkronizasyonu, Avusturya din dersi yıllık örnek planı | 🔜 |

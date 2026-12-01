@@ -209,5 +209,19 @@
   "materialsDone": "{done}/{total} erledigt",
   "weekRange": "{from} – {to}",
   "readingFinishedTitle": "Gut gelesen!",
-  "readingFinishedText": "Du hast diesen Text geschafft."
+  "readingFinishedText": "Du hast diesen Text geschafft.",
+  "exercisesTitle": "Übungen",
+  "exercisesCount": "{count} Übungen",
+  "exerciseProgress": "Übung {current} von {total}",
+  "trueLabel": "Richtig",
+  "falseLabel": "Falsch",
+  "matchingHint": "Tippe links ein Feld an und dann rechts das passende.",
+  "matchingWrongPair": "Das passt nicht zusammen. Versuch es noch einmal!",
+  "exercisesStart": "Übungen starten",
+  "retryMistakes": "Fehler wiederholen",
+  "backToWeek": "Zurück zur Woche",
+  "shortsTitle": "Shorts",
+  "shortUnavailable": "Das Video kann gerade nicht geladen werden. Dafür braucht es Internet – alles andere funktioniert weiter.",
+  "shortSeconds": "{seconds} Sek.",
+  "shortReplay": "Nochmal ansehen"
 }

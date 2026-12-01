@@ -10,8 +10,11 @@ import '../../models/profile.dart';
 import '../../models/story.dart';
 import '../../models/word_pack.dart';
 import '../../widgets/curriculum_language_chips.dart';
+import '../../widgets/star_row.dart';
 import '../memory/memory_game_screen.dart';
 import '../stories/story_player_screen.dart';
+import 'exercise_screen.dart';
+import 'short_player_screen.dart';
 
 /// One Schulwoche: the Wochenthema with its goals and Lernmaterial.
 class WeekTopicScreen extends StatefulWidget {
@@ -62,7 +65,8 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
     final stories = {for (final s in await services.stories.stories(allCategories: true)) s.id: s};
     final packs = {for (final p in await services.wordPacks.packs()) p.id: p};
     final progress = await services.progress.all(ProgressType.material);
-    return _Links(stories, packs, progress);
+    final exercises = await services.progress.get(ProgressType.weekExercises, widget.week.id);
+    return _Links(stories, packs, progress, exercises);
   }
 
   void _reload() {
@@ -193,6 +197,48 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
                       else
                         for (final m in week.materials) _material(context, m, links, lang),
                     ],
+                    if (week.exercises.isNotEmpty) ...[
+                      const SizedBox(height: 16),
+                      _SectionTitle(icon: '✏️', title: l.exercisesTitle),
+                      Card(
+                        color: scheme.tertiaryContainer,
+                        child: ListTile(
+                          key: const Key('startExercises'),
+                          contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                          leading: const Text('✏️', style: TextStyle(fontSize: 34)),
+                          title: Text(
+                            l.exercisesStart,
+                            style: TextStyle(
+                              fontWeight: FontWeight.w800,
+                              color: scheme.onTertiaryContainer,
+                            ),
+                          ),
+                          subtitle: Text(
+                            l.exercisesCount(week.exercises.length),
+                            style: TextStyle(color: scheme.onTertiaryContainer),
+                          ),
+                          trailing: StarRow(filled: links?.exercises?.stars ?? 0, size: 20),
+                          onTap: () => _push(ExerciseScreen(week: week)),
+                        ),
+                      ),
+                    ],
+                    // Shorts are optional; without them (or offline) the week
+                    // works exactly the same.
+                    if (week.shorts.isNotEmpty) ...[
+                      const SizedBox(height: 16),
+                      _SectionTitle(icon: '🎬', title: l.shortsTitle),
+                      for (final short in week.shorts)
+                        _MaterialTile(
+                          key: Key('short_${short.id}'),
+                          icon: short.posterEmoji,
+                          kind: short.durationSeconds == null
+                              ? l.shortsTitle
+                              : '${l.shortsTitle} · ${l.shortSeconds(short.durationSeconds!)}',
+                          title: short.title.resolve(lang),
+                          done: false,
+                          onTap: () => _push(ShortPlayerScreen(short: short)),
+                        ),
+                    ],
                   ],
                 );
               },
@@ -268,11 +314,14 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
 }
 
 class _Links {
-  _Links(this.stories, this.packs, this.progress);
+  _Links(this.stories, this.packs, this.progress, this.exercises);
 
   final Map<String, Story> stories;
   final Map<String, WordPack> packs;
   final Map<String, ProgressEntry> progress;
+
+  /// Best result of this week's Übungen, if played.
+  final ProgressEntry? exercises;
 }
 
 class _SectionTitle extends StatelessWidget {
