@@ -4,6 +4,7 @@ import '../../core/app_scope.dart';
 import '../../data/progress_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/curriculum.dart';
+import '../../services/content_sync.dart';
 import '../../widgets/curriculum_language_chips.dart';
 import 'week_topic_screen.dart';
 
@@ -27,10 +28,23 @@ class _CourseScreenState extends State<CourseScreen> {
   String _query = '';
   final _search = TextEditingController();
 
+  ContentSyncService? _sync;
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     _data ??= _load();
+    _sync ??= AppScope.servicesOf(context).contentSync..addListener(_onSync);
+  }
+
+  /// New weekly topics arrived while the course is open: show them.
+  void _onSync() {
+    final result = _sync?.lastResult;
+    if (mounted && !(_sync?.isRunning ?? true) && (result?.changed ?? false)) {
+      setState(() {
+        _data = _load();
+      });
+    }
   }
 
   Future<(List<WeekTopic>, Map<String, ProgressEntry>)> _load() async {
@@ -43,6 +57,7 @@ class _CourseScreenState extends State<CourseScreen> {
 
   @override
   void dispose() {
+    _sync?.removeListener(_onSync);
     _search.dispose();
     super.dispose();
   }

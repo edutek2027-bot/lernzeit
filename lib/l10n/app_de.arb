@@ -163,7 +163,7 @@
   "contentUpdateButton": "Nach neuen Inhalten suchen",
   "contentChecking": "Suche nach neuen Inhalten…",
   "contentUpToDate": "Alles ist aktuell.",
-  "contentUpdated": "Neu: {stories} Geschichten, {packs} Wortpakete.",
+  "contentUpdated": "Neu: {stories} Geschichten, {packs} Wortpakete, {weeks} Wochenthemen.",
   "contentOffline": "Keine Internetverbindung. Die vorhandenen Inhalte funktionieren weiter.",
   "contentFailed": "Die Aktualisierung hat gerade nicht geklappt. Die vorhandenen Inhalte funktionieren weiter.",
   "contentNeedsAppUpdate": "Für die neuen Inhalte wird eine neuere App-Version benötigt.",

@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-vs2-w05",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 5,
+  "emoji": "🤲",
+  "title": {
+    "de": "Danke sagen – Dankbarkeit",
+    "tr": "Teşekkür etmek – şükür"
+  },
+  "summary": {
+    "de": "Wir entdecken, wofür wir dankbar sein können.",
+    "tr": "Nelere şükredebileceğimizi keşfediyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Dinge nennen, für die ich dankbar bin.",
+      "tr": "Şükrettiğim üç şeyi sayabilirim."
+    },
+    {
+      "de": "Ich weiß, wie man Allah und den Menschen danke sagt.",
+      "tr": "Allah'a ve insanlara nasıl teşekkür edildiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Danke, Allah!",
+        "tr": "Elhamdülillah!"
+      },
+      "paragraphs": [
+        {
+          "de": "Jeden Tag bekommen wir viele Geschenke: Essen, Wasser, unsere Familie und Freunde.",
+          "tr": "Her gün birçok hediye alırız: yiyecek, su, ailemiz ve arkadaşlarımız."
+        },
+        {
+          "de": "Muslime danken Allah dafür und sagen „Alhamdulillah“.",
+          "tr": "Müslümanlar bunlar için Allah'a şükreder ve \"Elhamdülillah\" der."
+        },
+        {
+          "de": "Wir danken auch den Menschen, die uns helfen – den Eltern, der Lehrerin oder einem Freund.",
+          "tr": "Bize yardım eden insanlara da teşekkür ederiz: anne babamıza, öğretmenimize ya da bir arkadaşımıza."
+        },
+        {
+          "de": "Im Koran steht: Wenn ihr dankbar seid, gebe ich euch noch mehr.",
+          "tr": "Kur'an'da şöyle buyrulur: Şükrederseniz size daha fazlasını veririm."
+        }
+      ]
+    },
+    {
+      "id": "begriff-schukr",
+      "type": "concept",
+      "emoji": "🌸",
+      "term": {
+        "de": "die Dankbarkeit (Schukr)",
+        "tr": "Şükür"
+      },
+      "explanation": {
+        "de": "Dankbar sein heißt: merken, was man Gutes hat, und danke sagen.",
+        "tr": "Şükretmek; sahip olduğumuz güzellikleri fark edip teşekkür etmektir."
+      }
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "food"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wort",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen Muslime, wenn sie Allah danken?",
+        "tr": "Müslümanlar Allah'a şükrederken ne der?"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Bismillah",
+          "tr": "Bismillah"
+        },
+        {
+          "de": "As-salamu alaikum",
+          "tr": "Esselâmu aleyküm"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kinder",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nur Erwachsene müssen danke sagen.",
+        "tr": "Sadece büyükler teşekkür etmelidir."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Alle können dankbar sein – auch Kinder.",
+        "tr": "Herkes şükredebilir; çocuklar da."
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs2-w16",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 16,
+  "emoji": "⏳",
+  "title": {
+    "de": "Ein neues Jahr – Zeit ist ein Geschenk",
+    "tr": "Yeni bir yıl – zaman bir hediyedir"
+  },
+  "summary": {
+    "de": "Wir denken darüber nach, wie wir unsere Zeit gut nutzen.",
+    "tr": "Zamanımızı nasıl iyi kullanacağımızı düşünüyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Zeit ein wertvolles Geschenk ist.",
+      "tr": "Zamanın değerli bir hediye olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann einen guten Vorsatz für mich finden.",
+      "tr": "Kendim için güzel bir niyet belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Zeit",
+        "tr": "Zaman"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein neues Kalenderjahr hat begonnen.",
+          "tr": "Yeni bir takvim yılı başladı."
+        },
+        {
+          "de": "Im Koran schwört Allah bei der Zeit (Sure al-Asr). Das zeigt: Zeit ist sehr wertvoll.",
+          "tr": "Kur'an'da Allah zamana yemin eder (Asr Suresi). Bu, zamanın çok değerli olduğunu gösterir."
+        },
+        {
+          "de": "Wir können unsere Zeit für Gutes nutzen: lernen, helfen und beten.",
+          "tr": "Zamanımızı güzel işler için kullanabiliriz: öğrenmek, yardım etmek ve ibadet etmek."
+        },
+        {
+          "de": "Was ist dein guter Vorsatz? Vielleicht: jeden Tag einem Menschen helfen.",
+          "tr": "Senin güzel niyetin ne? Belki her gün bir insana yardım etmek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-niyya",
+      "type": "concept",
+      "emoji": "💭",
+      "term": {
+        "de": "die Absicht (Niyya)",
+        "tr": "Niyet"
+      },
+      "explanation": {
+        "de": "Niyya ist die Absicht im Herzen, etwas Gutes zu tun.",
+        "tr": "Niyet, kalpte iyi bir şey yapmaya karar vermektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "geschenk",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zeit ist ein wertvolles Geschenk.",
+        "tr": "Zaman değerli bir hediyedir."
+      },
+      "correct": true
+    },
+    {
+      "id": "nutzen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wofür können wir unsere Zeit gut nutzen?",
+        "tr": "Zamanımızı ne için iyi kullanabiliriz?"
+      },
+      "options": [
+        {
+          "de": "lernen und helfen",
+          "tr": "öğrenmek ve yardım etmek"
+        },
+        {
+          "de": "nur streiten",
+          "tr": "sadece kavga etmek"
+        },
+        {
+          "de": "gar nichts tun",
+          "tr": "hiçbir şey yapmamak"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-vs2-w09",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 9,
+  "emoji": "🌷",
+  "title": {
+    "de": "Der Prophet Ibrahim vertraut Allah",
+    "tr": "Hz. İbrahim Allah'a güveniyor"
+  },
+  "summary": {
+    "de": "Ibrahim denkt nach, findet zu Allah und vertraut Ihm.",
+    "tr": "İbrahim düşünür, Allah'ı bulur ve O'na güvenir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, wie Ibrahim über Allah nachdachte.",
+      "tr": "İbrahim'in Allah hakkında nasıl düşündüğünü anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, was Vertrauen auf Allah (Tawakkul) bedeutet.",
+      "tr": "Tevekkülün ne demek olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ibrahim sucht Allah",
+        "tr": "İbrahim Allah'ı arıyor"
+      },
+      "paragraphs": [
+        {
+          "de": "Ibrahim sah die Sterne, den Mond und die Sonne. Sie gingen alle unter.",
+          "tr": "İbrahim yıldızları, ayı ve güneşi gördü. Hepsi battı."
+        },
+        {
+          "de": "Er verstand: Allah hat sie erschaffen, und Allah ist immer da.",
+          "tr": "Anladı ki onları Allah yarattı ve Allah hep vardır."
+        },
+        {
+          "de": "Als Menschen ihn ins Feuer warfen, rettete ihn Allah. Das Feuer wurde kühl und sicher.",
+          "tr": "İnsanlar onu ateşe attığında Allah onu kurtardı. Ateş serin ve güvenli oldu."
+        },
+        {
+          "de": "Später baute Ibrahim mit seinem Sohn Ismail die Kaaba.",
+          "tr": "İbrahim daha sonra oğlu İsmail ile birlikte Kâbe'yi inşa etti."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-ibrahim-ilkokul"
+    },
+    {
+      "id": "begriff-tawakkul",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "das Vertrauen (Tawakkul)",
+        "tr": "Tevekkül"
+      },
+      "explanation": {
+        "de": "Tawakkul heißt: sein Bestes geben und auf Allah vertrauen.",
+        "tr": "Tevekkül; elimizden geleni yapıp Allah'a güvenmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "kaaba",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was baute Ibrahim mit seinem Sohn Ismail?",
+        "tr": "İbrahim oğlu İsmail ile ne inşa etti?"
+      },
+      "options": [
+        {
+          "de": "die Kaaba",
+          "tr": "Kâbe'yi"
+        },
+        {
+          "de": "ein Schiff",
+          "tr": "bir gemi"
+        },
+        {
+          "de": "einen Palast",
+          "tr": "bir saray"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "feuer",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das Feuer verbrannte Ibrahim.",
+        "tr": "Ateş İbrahim'i yaktı."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Allah machte das Feuer kühl und sicher.",
+        "tr": "Allah ateşi serin ve güvenli yaptı."
+      }
+    }
+  ]
+}

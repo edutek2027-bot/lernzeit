@@ -1,0 +1,148 @@
+{
+  "id": "religion-islam-vs2-w07",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 7,
+  "emoji": "🕌",
+  "title": {
+    "de": "Das Gebet – mit Allah sprechen",
+    "tr": "Namaz – Allah ile konuşmak"
+  },
+  "summary": {
+    "de": "Wir lernen das Gebet, die Gebetsrichtung und das Bittgebet kennen.",
+    "tr": "Namazı, kıbleyi ve duayı tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Muslime fünfmal am Tag beten.",
+      "tr": "Müslümanların günde beş vakit namaz kıldığını bilirim."
+    },
+    {
+      "de": "Ich kenne die Gebetsrichtung: die Kaaba in Mekka.",
+      "tr": "Kıbleyi bilirim: Mekke'deki Kâbe."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Salah – das Gebet",
+        "tr": "Namaz"
+      },
+      "paragraphs": [
+        {
+          "de": "Muslime beten fünfmal am Tag. Das Gebet heißt auf Arabisch Salah.",
+          "tr": "Müslümanlar günde beş vakit namaz kılar. Namaza Arapçada \"salât\" denir."
+        },
+        {
+          "de": "Beim Beten schauen Muslime in Richtung der Kaaba in Mekka. Diese Richtung heißt Qibla.",
+          "tr": "Namaz kılarken Müslümanlar Mekke'deki Kâbe'ye yönelir. Bu yöne kıble denir."
+        },
+        {
+          "de": "Im Gebet stehen wir, verbeugen uns und werfen uns nieder. So zeigen wir Allah unsere Liebe und Dankbarkeit.",
+          "tr": "Namazda ayakta durur, rükû ve secde ederiz. Böylece Allah'a sevgimizi ve şükrümüzü gösteririz."
+        },
+        {
+          "de": "Wir können Allah auch jederzeit mit eigenen Worten bitten. Das nennt man Dua.",
+          "tr": "Allah'a her zaman kendi sözlerimizle de dua edebiliriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-qibla",
+      "type": "concept",
+      "emoji": "🕋",
+      "term": {
+        "de": "die Qibla",
+        "tr": "Kıble"
+      },
+      "explanation": {
+        "de": "Die Qibla ist die Richtung zur Kaaba in Mekka. In diese Richtung beten Muslime.",
+        "tr": "Kıble, Mekke'deki Kâbe'nin yönüdür. Müslümanlar bu yöne dönerek namaz kılar."
+      }
+    },
+    {
+      "id": "begriff-dua",
+      "type": "concept",
+      "emoji": "🤲",
+      "term": {
+        "de": "die Dua",
+        "tr": "Dua"
+      },
+      "explanation": {
+        "de": "Die Dua ist ein Bittgebet mit eigenen Worten.",
+        "tr": "Dua, Allah'a kendi sözlerimizle yalvarmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wieoft",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie oft am Tag beten Muslime?",
+        "tr": "Müslümanlar günde kaç vakit namaz kılar?"
+      },
+      "options": [
+        {
+          "de": "fünfmal",
+          "tr": "beş vakit"
+        },
+        {
+          "de": "einmal",
+          "tr": "bir vakit"
+        },
+        {
+          "de": "zehnmal",
+          "tr": "on vakit"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "begriffe",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Salah",
+            "tr": "Salât"
+          },
+          "right": {
+            "de": "das Gebet",
+            "tr": "namaz"
+          }
+        },
+        {
+          "left": {
+            "de": "Qibla",
+            "tr": "Kıble"
+          },
+          "right": {
+            "de": "die Gebetsrichtung",
+            "tr": "namazda yönelinen yön"
+          }
+        },
+        {
+          "left": {
+            "de": "Dua",
+            "tr": "Dua"
+          },
+          "right": {
+            "de": "das Bittgebet",
+            "tr": "Allah'a yalvarma"
+          }
+        }
+      ]
+    }
+  ]
+}

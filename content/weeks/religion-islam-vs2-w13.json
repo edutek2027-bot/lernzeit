@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-vs2-w13",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 13,
+  "emoji": "🐋",
+  "title": {
+    "de": "Der Prophet Yunus betet im großen Fisch",
+    "tr": "Hz. Yunus balığın karnında dua ediyor"
+  },
+  "summary": {
+    "de": "Yunus macht einen Fehler, betet – und Allah hört ihn.",
+    "tr": "Yunus bir hata yapar, dua eder ve Allah onu işitir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Yunus erzählen.",
+      "tr": "Yunus'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Allah unsere Gebete überall hört.",
+      "tr": "Allah'ın dualarımızı her yerde işittiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Yunus im Fisch",
+        "tr": "Balığın karnındaki Yunus"
+      },
+      "paragraphs": [
+        {
+          "de": "Yunus ging weg, ohne auf Allahs Erlaubnis zu warten.",
+          "tr": "Yunus, Allah'ın izni gelmeden ayrıldı."
+        },
+        {
+          "de": "Auf dem Meer kam ein Sturm. Ein großer Fisch verschluckte Yunus.",
+          "tr": "Denizde bir fırtına çıktı. Büyük bir balık Yunus'u yuttu."
+        },
+        {
+          "de": "Im Bauch des Fisches betete Yunus: „Es gibt keinen Gott außer Dir. Ich habe einen Fehler gemacht.“",
+          "tr": "Balığın karnında Yunus şöyle dua etti: \"Senden başka ilah yoktur. Ben hata ettim.\""
+        },
+        {
+          "de": "Allah hörte ihn und rettete ihn. Der Fisch brachte ihn sicher ans Ufer.",
+          "tr": "Allah onu işitti ve kurtardı. Balık onu güvenle kıyıya bıraktı."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yunus-ilkokul"
+    },
+    {
+      "id": "begriff-sami",
+      "type": "concept",
+      "emoji": "👂",
+      "term": {
+        "de": "as-Sami – Der Allhörende",
+        "tr": "es-Semî – her şeyi işiten"
+      },
+      "explanation": {
+        "de": "As-Sami ist einer der schönen Namen Allahs: Allah hört alles.",
+        "tr": "es-Semî, Allah'ın güzel isimlerinden biridir: Allah her şeyi işitir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wo",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo betete Yunus?",
+        "tr": "Yunus nerede dua etti?"
+      },
+      "options": [
+        {
+          "de": "im Bauch eines großen Fisches",
+          "tr": "büyük bir balığın karnında"
+        },
+        {
+          "de": "auf einem Berg",
+          "tr": "bir dağda"
+        },
+        {
+          "de": "in einem Haus",
+          "tr": "bir evde"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "moschee",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah hört unsere Gebete nur in der Moschee.",
+        "tr": "Allah dualarımızı sadece camide işitir."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Allah hört uns überall – auch im Bauch eines Fisches.",
+        "tr": "Allah bizi her yerde işitir; balığın karnında bile."
+      }
+    }
+  ]
+}

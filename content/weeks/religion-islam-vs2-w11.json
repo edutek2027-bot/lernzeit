@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs2-w11",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 11,
+  "emoji": "🥪",
+  "title": {
+    "de": "Teilen macht froh",
+    "tr": "Paylaşmak mutlu eder"
+  },
+  "summary": {
+    "de": "Wir entdecken, wie viel Freude Teilen bringt.",
+    "tr": "Paylaşmanın ne kadar mutluluk getirdiğini keşfediyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Beispiele fürs Teilen nennen.",
+      "tr": "Paylaşmaya örnekler verebilirim."
+    },
+    {
+      "de": "Ich weiß, dass auch ein Lächeln eine gute Gabe (Sadaqa) ist.",
+      "tr": "Gülümsemenin de bir sadaka olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Teilen",
+        "tr": "Paylaşmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Teilen heißt: anderen etwas von dem geben, was man hat.",
+          "tr": "Paylaşmak, sahip olduklarımızdan başkalarına vermektir."
+        },
+        {
+          "de": "Man kann Essen, Spielsachen oder Zeit teilen.",
+          "tr": "Yiyeceğimizi, oyuncaklarımızı ya da zamanımızı paylaşabiliriz."
+        },
+        {
+          "de": "Der Prophet Muhammad sagte: Auch ein Lächeln für deinen Bruder ist eine Sadaqa – eine gute Gabe.",
+          "tr": "Peygamberimiz şöyle buyurdu: Kardeşine gülümsemen de bir sadakadır."
+        },
+        {
+          "de": "Wenn wir teilen, freuen sich andere – und wir auch.",
+          "tr": "Paylaştığımızda başkaları sevinir; biz de seviniriz."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-paylasmayi-ogrenen-sincap"
+    },
+    {
+      "id": "begriff-sadaqa",
+      "type": "concept",
+      "emoji": "😊",
+      "term": {
+        "de": "die Sadaqa",
+        "tr": "Sadaka"
+      },
+      "explanation": {
+        "de": "Sadaqa ist eine freiwillige gute Gabe, zum Beispiel Essen, Hilfe oder ein Lächeln.",
+        "tr": "Sadaka; yiyecek, yardım ya da bir gülümseme gibi gönülden verilen iyiliktir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "laecheln",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch ein Lächeln kann eine Sadaqa sein.",
+        "tr": "Bir gülümseme de sadaka olabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "pause",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Ein Kind hat kein Pausenbrot. Was kannst du tun?",
+        "tr": "Bir çocuğun beslenmesi yok. Ne yapabilirsin?"
+      },
+      "options": [
+        {
+          "de": "Mein Brot mit ihm teilen",
+          "tr": "Beslenmemi onunla paylaşırım"
+        },
+        {
+          "de": "Es auslachen",
+          "tr": "Ona gülerim"
+        },
+        {
+          "de": "Nichts tun",
+          "tr": "Hiçbir şey yapmam"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

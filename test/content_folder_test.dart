@@ -5,12 +5,16 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lernzeit/core/config.dart';
+import 'package:lernzeit/models/curriculum.dart';
 import 'package:lernzeit/models/story.dart';
 import 'package:lernzeit/models/word_pack.dart';
 
+Map<String, dynamic> _read(String path) =>
+    jsonDecode(File(path).readAsStringSync()) as Map<String, dynamic>;
+
 void main() {
-  final manifest = jsonDecode(File('content/manifest.json').readAsStringSync()) as Map;
-  final bundled = jsonDecode(File('assets/content/manifest.json').readAsStringSync()) as Map;
+  final manifest = _read('content/manifest.json');
+  final bundled = _read('assets/content/manifest.json');
 
   Map<String, int> versions(Map m, String section) => {
     for (final e in (m[section] as List? ?? const [])) e['id'] as String: e['version'] as int,
@@ -23,17 +27,21 @@ void main() {
     expect(manifest['version'], greaterThanOrEqualTo(1));
   });
 
-  for (final (section, parse) in [
-    ('stories', (Object? j) => (Story.fromJson(j).id, Story.fromJson(j).version)),
-    ('wordPacks', (Object? j) => (WordPack.fromJson(j).id, WordPack.fromJson(j).version)),
-  ]) {
+  (String, int) idVersion(String section, Object? json) => switch (section) {
+    'stories' => (Story.fromJson(json).id, Story.fromJson(json).version),
+    'wordPacks' => (WordPack.fromJson(json).id, WordPack.fromJson(json).version),
+    'courses' => (Course.fromJson(json).id, Course.fromJson(json).version),
+    _ => (WeekTopic.fromJson(json).id, WeekTopic.fromJson(json).version),
+  };
+
+  for (final section in ['stories', 'wordPacks', 'courses', 'weeks']) {
     test('$section: every entry exists, is valid and matches the manifest', () {
       final entries = manifest[section] as List? ?? const [];
       final ids = <String>{};
       for (final e in entries) {
         final file = File('content/${e['url']}');
         expect(file.existsSync(), isTrue, reason: '${e['url']} is missing');
-        final (id, version) = parse(jsonDecode(file.readAsStringSync()));
+        final (id, version) = idVersion(section, jsonDecode(file.readAsStringSync()));
         expect(id, e['id'], reason: 'id in ${e['url']}');
         expect(version, e['version'], reason: 'version in ${e['url']}');
         expect(ids.add(id), isTrue, reason: 'duplicate id $id');
@@ -43,4 +51,27 @@ void main() {
       }
     });
   }
+
+  test('weeks belong to a known course and link to existing stories and packs', () {
+    final courseIds = {...versions(bundled, 'courses').keys, ...versions(manifest, 'courses').keys};
+    final storyIds = {...versions(bundled, 'stories').keys, ...versions(manifest, 'stories').keys};
+    final packIds = {
+      ...versions(bundled, 'wordPacks').keys,
+      ...versions(manifest, 'wordPacks').keys,
+    };
+    final weeksPerCourse = <String, Set<int>>{};
+    for (final e in manifest['weeks'] as List? ?? const []) {
+      final w = WeekTopic.fromJson(jsonDecode(File('content/${e['url']}').readAsStringSync()));
+      expect(courseIds, contains(w.courseId), reason: w.id);
+      expect(
+        weeksPerCourse.putIfAbsent(w.courseId, () => {}).add(w.week),
+        isTrue,
+        reason: 'two topics for week ${w.week} in ${w.courseId}',
+      );
+      for (final m in w.materials) {
+        if (m is StoryLink) expect(storyIds, contains(m.storyId), reason: '${w.id}/${m.id}');
+        if (m is MemoryLink) expect(packIds, contains(m.packId), reason: '${w.id}/${m.id}');
+      }
+    }
+  });
 }

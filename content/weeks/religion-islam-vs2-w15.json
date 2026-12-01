@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-vs2-w15",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 15,
+  "emoji": "🎉",
+  "title": {
+    "de": "Feste in unserer Klasse – Respekt für alle",
+    "tr": "Sınıfımızdaki bayramlar – herkese saygı"
+  },
+  "summary": {
+    "de": "Wir lernen die islamischen Feste kennen und respektieren die Feste der anderen.",
+    "tr": "İslami bayramları tanıyor, başkalarının bayramlarına saygı gösteriyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne die zwei großen islamischen Feste.",
+      "tr": "İki büyük İslami bayramı bilirim."
+    },
+    {
+      "de": "Ich weiß, dass andere Kinder andere Feste feiern, und ich respektiere das.",
+      "tr": "Başka çocukların başka bayramlar kutladığını bilir ve buna saygı duyarım."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Viele Feste",
+        "tr": "Birçok bayram"
+      },
+      "paragraphs": [
+        {
+          "de": "Muslime feiern zwei große Feste: das Ramadanfest (Eid al-Fitr) und das Opferfest (Eid al-Adha).",
+          "tr": "Müslümanlar iki büyük bayram kutlar: Ramazan Bayramı ve Kurban Bayramı."
+        },
+        {
+          "de": "In unserer Klasse gibt es Kinder mit verschiedenen Religionen.",
+          "tr": "Sınıfımızda farklı dinlerden çocuklar var."
+        },
+        {
+          "de": "Viele christliche Kinder feiern jetzt Weihnachten. Jüdische Kinder feiern Chanukka.",
+          "tr": "Birçok Hristiyan çocuk şimdi Noel'i kutluyor. Yahudi çocuklar Hanuka'yı kutluyor."
+        },
+        {
+          "de": "Wir freuen uns mit unseren Freundinnen und Freunden und zeigen Respekt.",
+          "tr": "Arkadaşlarımızla birlikte seviniriz ve onlara saygı gösteririz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-respekt",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "der Respekt",
+        "tr": "Saygı"
+      },
+      "explanation": {
+        "de": "Respekt heißt: andere Menschen freundlich behandeln, auch wenn sie anders sind als ich.",
+        "tr": "Saygı, bizden farklı olsalar bile başkalarına nazik davranmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ramadanfest",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Fest feiern Muslime am Ende des Ramadan?",
+        "tr": "Müslümanlar Ramazan ayının sonunda hangi bayramı kutlar?"
+      },
+      "options": [
+        {
+          "de": "das Ramadanfest",
+          "tr": "Ramazan Bayramı"
+        },
+        {
+          "de": "Weihnachten",
+          "tr": "Noel"
+        },
+        {
+          "de": "Chanukka",
+          "tr": "Hanuka"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gleich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Kinder in Österreich feiern die gleichen Feste.",
+        "tr": "Avusturya'daki bütün çocuklar aynı bayramları kutlar."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Kinder feiern verschiedene Feste – wir respektieren einander.",
+        "tr": "Çocuklar farklı bayramlar kutlar; birbirimize saygı gösteririz."
+      }
+    }
+  ]
+}

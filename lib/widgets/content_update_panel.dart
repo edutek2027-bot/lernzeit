@@ -34,7 +34,11 @@ class _ContentUpdatePanelState extends State<ContentUpdatePanel> {
   }
 
   String _message(AppLocalizations l, SyncResult result) => switch (result.outcome) {
-    SyncOutcome.updated => l.contentUpdated(result.storiesAdded, result.packsAdded),
+    SyncOutcome.updated => l.contentUpdated(
+      result.storiesAdded,
+      result.packsAdded,
+      result.weeksAdded,
+    ),
     SyncOutcome.upToDate => l.contentUpToDate,
     SyncOutcome.offline => l.contentOffline,
     SyncOutcome.failed => l.contentFailed,

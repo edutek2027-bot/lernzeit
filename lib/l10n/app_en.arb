@@ -327,7 +327,7 @@
   "contentUpdateButton": "Check for new content",
   "contentChecking": "Checking for new content…",
   "contentUpToDate": "Everything is up to date.",
-  "contentUpdated": "New: {stories} stories, {packs} word packs.",
+  "contentUpdated": "New: {stories} stories, {packs} word packs, {weeks} weekly topics.",
   "contentOffline": "No internet connection. The existing content keeps working.",
   "contentFailed": "The update did not work right now. The existing content keeps working.",
   "contentNeedsAppUpdate": "New content needs a newer version of the app.",
@@ -340,6 +340,9 @@
         "type": "int"
       },
       "packs": {
+        "type": "int"
+      },
+      "weeks": {
         "type": "int"
       }
     }

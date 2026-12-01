@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs2-w06",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 6,
+  "emoji": "💧",
+  "title": {
+    "de": "Sauber vor dem Gebet – die Wudu",
+    "tr": "Namazdan önce temizlik – abdest"
+  },
+  "summary": {
+    "de": "Wir lernen, wie Muslime sich vor dem Gebet waschen.",
+    "tr": "Müslümanların namazdan önce nasıl abdest aldığını öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, warum Muslime vor dem Gebet die Wudu machen.",
+      "tr": "Müslümanların namazdan önce neden abdest aldığını bilirim."
+    },
+    {
+      "de": "Ich kann die Reihenfolge der Wudu zeigen.",
+      "tr": "Abdestin sırasını gösterebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Wudu",
+        "tr": "Abdest"
+      },
+      "paragraphs": [
+        {
+          "de": "Bevor Muslime beten, waschen sie sich auf eine besondere Weise. Das nennt man Wudu.",
+          "tr": "Müslümanlar namaz kılmadan önce özel bir şekilde yıkanır. Buna abdest denir."
+        },
+        {
+          "de": "Zuerst sagen wir „Bismillah“. Dann waschen wir die Hände, spülen Mund und Nase aus und waschen das Gesicht.",
+          "tr": "Önce \"Bismillah\" deriz. Sonra ellerimizi yıkar, ağzımızı ve burnumuzu çalkalar, yüzümüzü yıkarız."
+        },
+        {
+          "de": "Danach waschen wir die Arme bis zu den Ellbogen, streichen mit nassen Händen über den Kopf und waschen die Füße.",
+          "tr": "Ardından kollarımızı dirseklere kadar yıkar, ıslak ellerle başımızı mesheder ve ayaklarımızı yıkarız."
+        },
+        {
+          "de": "Die Wudu macht uns sauber und bereit für das Gebet.",
+          "tr": "Abdest bizi temizler ve namaza hazırlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-wudu",
+      "type": "concept",
+      "emoji": "💧",
+      "term": {
+        "de": "die Wudu",
+        "tr": "Abdest"
+      },
+      "explanation": {
+        "de": "Die Wudu ist die Waschung vor dem Gebet.",
+        "tr": "Abdest, namazdan önce yapılan temizliktir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "anfang",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Vor der Wudu sagen wir „Bismillah“.",
+        "tr": "Abdestten önce \"Bismillah\" deriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "zuletzt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was waschen wir bei der Wudu zuletzt?",
+        "tr": "Abdestte en son neyi yıkarız?"
+      },
+      "options": [
+        {
+          "de": "die Füße",
+          "tr": "ayaklarımızı"
+        },
+        {
+          "de": "die Hände",
+          "tr": "ellerimizi"
+        },
+        {
+          "de": "das Gesicht",
+          "tr": "yüzümüzü"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

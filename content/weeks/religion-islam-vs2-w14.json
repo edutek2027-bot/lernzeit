@@ -1,0 +1,140 @@
+{
+  "id": "religion-islam-vs2-w14",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 14,
+  "emoji": "🕋",
+  "title": {
+    "de": "Der Prophet Muhammad – al-Amin",
+    "tr": "Peygamberimiz Hz. Muhammed – el-Emin"
+  },
+  "summary": {
+    "de": "Wir lernen den Propheten Muhammad als vertrauenswürdigen Friedensstifter kennen.",
+    "tr": "Peygamberimizi güvenilir ve barışı sağlayan biri olarak tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, wo der Prophet Muhammad geboren wurde.",
+      "tr": "Peygamberimizin nerede doğduğunu bilirim."
+    },
+    {
+      "de": "Ich kann erzählen, wie er einen Streit friedlich gelöst hat.",
+      "tr": "Bir anlaşmazlığı nasıl barışla çözdüğünü anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der schwarze Stein",
+        "tr": "Siyah taş"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet Muhammad wurde in Mekka geboren.",
+          "tr": "Peygamberimiz Hz. Muhammed Mekke'de doğdu."
+        },
+        {
+          "de": "Weil er immer die Wahrheit sagte, nannten ihn die Menschen al-Amin – den Vertrauenswürdigen.",
+          "tr": "Hep doğruyu söylediği için insanlar ona el-Emin, yani güvenilir derdi."
+        },
+        {
+          "de": "Einmal stritten die Familien Mekkas, wer den schwarzen Stein an die Kaaba setzen darf.",
+          "tr": "Bir gün Mekke'nin aileleri, siyah taşı Kâbe'ye kimin koyacağı konusunda tartıştı."
+        },
+        {
+          "de": "Muhammad legte den Stein auf ein Tuch, und alle trugen ihn gemeinsam. So endete der Streit friedlich.",
+          "tr": "Muhammed taşı bir örtünün üzerine koydu ve hepsi onu birlikte taşıdı. Böylece tartışma barışla bitti."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-muhammed-ilkokul"
+    },
+    {
+      "id": "begriff-kaaba",
+      "type": "concept",
+      "emoji": "🕋",
+      "term": {
+        "de": "die Kaaba",
+        "tr": "Kâbe"
+      },
+      "explanation": {
+        "de": "Die Kaaba ist das Haus Allahs in Mekka. Muslime beten in ihre Richtung.",
+        "tr": "Kâbe, Mekke'deki Allah'ın evidir. Müslümanlar ona yönelerek namaz kılar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "mekka",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo wurde der Prophet Muhammad geboren?",
+        "tr": "Peygamberimiz nerede doğdu?"
+      },
+      "options": [
+        {
+          "de": "in Mekka",
+          "tr": "Mekke'de"
+        },
+        {
+          "de": "in Wien",
+          "tr": "Viyana'da"
+        },
+        {
+          "de": "in Kairo",
+          "tr": "Kahire'de"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "begriffe",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "al-Amin",
+            "tr": "el-Emin"
+          },
+          "right": {
+            "de": "der Vertrauenswürdige",
+            "tr": "güvenilir"
+          }
+        },
+        {
+          "left": {
+            "de": "Mekka",
+            "tr": "Mekke"
+          },
+          "right": {
+            "de": "Geburtsstadt des Propheten",
+            "tr": "Peygamberin doğduğu şehir"
+          }
+        },
+        {
+          "left": {
+            "de": "Kaaba",
+            "tr": "Kâbe"
+          },
+          "right": {
+            "de": "das Haus Allahs",
+            "tr": "Allah'ın evi"
+          }
+        }
+      ]
+    }
+  ]
+}

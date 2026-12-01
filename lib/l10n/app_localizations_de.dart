@@ -173,8 +173,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get quitQuizTitle => 'Aufhören?';
 
   @override
-  String get quitQuizText =>
-      'Die Antworten dieser Runde werden nicht gespeichert.';
+  String get quitQuizText => 'Die Antworten dieser Runde werden nicht gespeichert.';
 
   @override
   String get stay => 'Weiterspielen';
@@ -209,8 +208,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get enterPin => 'Eltern-PIN eingeben';
 
   @override
-  String get pinMismatch =>
-      'Die PINs stimmen nicht überein. Bitte neu beginnen.';
+  String get pinMismatch => 'Die PINs stimmen nicht überein. Bitte neu beginnen.';
 
   @override
   String get wrongPin => 'Falsche PIN.';
@@ -401,8 +399,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyDownloading => 'Wird geladen…';
 
   @override
-  String get storyDownloadFailed =>
-      'Download fehlgeschlagen. Bitte die Internetverbindung prüfen.';
+  String get storyDownloadFailed => 'Download fehlgeschlagen. Bitte die Internetverbindung prüfen.';
 
   @override
   String get storyRemoveDownload => 'Download löschen';
@@ -411,8 +408,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyCompleted => 'Fertig gehört';
 
   @override
-  String get storyNoneForLanguage =>
-      'In dieser Sprache gibt es noch keine Geschichten.';
+  String get storyNoneForLanguage => 'In dieser Sprache gibt es noch keine Geschichten.';
 
   @override
   String get playerPlay => 'Abspielen';
@@ -439,8 +435,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get storyFinishedTitle => 'Ende!';
 
   @override
-  String get storyFinishedText =>
-      'Für diese Geschichte bekommst du einen Stern.';
+  String get storyFinishedText => 'Für diese Geschichte bekommst du einen Stern.';
 
   @override
   String get storyListenAgain => 'Nochmal hören';
@@ -548,8 +543,8 @@ class AppLocalizationsDe extends AppLocalizations {
   String get contentUpToDate => 'Alles ist aktuell.';
 
   @override
-  String contentUpdated(int stories, int packs) {
-    return 'Neu: $stories Geschichten, $packs Wortpakete.';
+  String contentUpdated(int stories, int packs, int weeks) {
+    return 'Neu: $stories Geschichten, $packs Wortpakete, $weeks Wochenthemen.';
   }
 
   @override
@@ -621,8 +616,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get gradeChange => 'Klasse ändern';
 
   @override
-  String get noCoursesForGrade =>
-      'Für diese Klasse gibt es noch keine Inhalte.';
+  String get noCoursesForGrade => 'Für diese Klasse gibt es noch keine Inhalte.';
 
   @override
   String schoolWeek(int week) {
@@ -731,12 +725,10 @@ class AppLocalizationsDe extends AppLocalizations {
   String get falseLabel => 'Falsch';
 
   @override
-  String get matchingHint =>
-      'Tippe links ein Feld an und dann rechts das passende.';
+  String get matchingHint => 'Tippe links ein Feld an und dann rechts das passende.';
 
   @override
-  String get matchingWrongPair =>
-      'Das passt nicht zusammen. Versuch es noch einmal!';
+  String get matchingWrongPair => 'Das passt nicht zusammen. Versuch es noch einmal!';
 
   @override
   String get exercisesStart => 'Übungen starten';

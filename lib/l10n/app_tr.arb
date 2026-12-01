@@ -163,7 +163,7 @@
   "contentUpdateButton": "Yeni içerik var mı kontrol et",
   "contentChecking": "Yeni içerik kontrol ediliyor…",
   "contentUpToDate": "Her şey güncel.",
-  "contentUpdated": "Yeni: {stories} hikâye, {packs} kelime paketi.",
+  "contentUpdated": "Yeni: {stories} hikâye, {packs} kelime paketi, {weeks} haftalık konu.",
   "contentOffline": "İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.",
   "contentFailed": "Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.",
   "contentNeedsAppUpdate": "Yeni içerik için uygulamanın daha yeni bir sürümü gerekiyor.",

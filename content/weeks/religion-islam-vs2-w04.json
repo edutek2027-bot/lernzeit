@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs2-w04",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 4,
+  "emoji": "✨",
+  "title": {
+    "de": "Allahs schöne Namen",
+    "tr": "Allah'ın güzel isimleri"
+  },
+  "summary": {
+    "de": "Allah hat viele schöne Namen. Wir lernen zwei davon kennen.",
+    "tr": "Allah'ın birçok güzel ismi vardır. Bunlardan ikisini öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Allah 99 schöne Namen hat.",
+      "tr": "Allah'ın 99 güzel ismi olduğunu bilirim."
+    },
+    {
+      "de": "Ich kenne die Namen ar-Rahman und ar-Rahim.",
+      "tr": "Rahmân ve Rahîm isimlerini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die schönsten Namen",
+        "tr": "En güzel isimler"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran lernen wir viele schöne Namen von Allah kennen. Man nennt sie „al-Asma al-Husna“ – die schönsten Namen.",
+          "tr": "Kur'an'da Allah'ın birçok güzel ismini öğreniyoruz. Bunlara \"Esmâ-ül Hüsnâ\", yani en güzel isimler denir."
+        },
+        {
+          "de": "Ar-Rahman bedeutet: Allah ist voller Barmherzigkeit für alle Geschöpfe.",
+          "tr": "Rahmân, Allah'ın bütün yaratılmışlara karşı çok merhametli olduğu demektir."
+        },
+        {
+          "de": "Ar-Rahim bedeutet: Allah ist immer wieder barmherzig und vergibt gern.",
+          "tr": "Rahîm, Allah'ın her zaman merhamet ettiği ve affetmeyi sevdiği demektir."
+        },
+        {
+          "de": "Diese beiden Namen hören wir in der Bismillah: „Bismillahir-rahmanir-rahim“.",
+          "tr": "Bu iki ismi besmelede duyarız: \"Bismillâhirrahmânirrahîm\"."
+        }
+      ]
+    },
+    {
+      "id": "begriff-rahma",
+      "type": "concept",
+      "emoji": "💛",
+      "term": {
+        "de": "die Barmherzigkeit (Rahma)",
+        "tr": "Merhamet (Rahmet)"
+      },
+      "explanation": {
+        "de": "Barmherzig sein heißt: liebevoll sein, helfen und verzeihen.",
+        "tr": "Merhametli olmak; sevgi dolu olmak, yardım etmek ve affetmek demektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "anzahl",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele schöne Namen von Allah sind bekannt?",
+        "tr": "Allah'ın kaç güzel ismi bilinir?"
+      },
+      "options": [
+        {
+          "de": "99",
+          "tr": "99"
+        },
+        {
+          "de": "7",
+          "tr": "7"
+        },
+        {
+          "de": "12",
+          "tr": "12"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bismillah",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ar-Rahman und ar-Rahim kommen in der Bismillah vor.",
+        "tr": "Rahmân ve Rahîm isimleri besmelede geçer."
+      },
+      "correct": true
+    }
+  ]
+}

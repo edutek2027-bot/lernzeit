@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 3,
-  "publishedAt": "2026-12-01T12:00:00Z",
+  "version": 4,
+  "publishedAt": "2026-12-01T15:00:00Z",
   "stories": [
     {
       "id": "de-der-kleine-drache-fridolin",
@@ -18,6 +18,71 @@
   ],
   "removed": {
     "stories": [],
-    "wordPacks": []
-  }
+    "wordPacks": [],
+    "courses": [],
+    "weeks": []
+  },
+  "weeks": [
+    {
+      "id": "religion-islam-vs2-w04",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w04.json"
+    },
+    {
+      "id": "religion-islam-vs2-w05",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w05.json"
+    },
+    {
+      "id": "religion-islam-vs2-w06",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w06.json"
+    },
+    {
+      "id": "religion-islam-vs2-w07",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w07.json"
+    },
+    {
+      "id": "religion-islam-vs2-w08",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w08.json"
+    },
+    {
+      "id": "religion-islam-vs2-w09",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w09.json"
+    },
+    {
+      "id": "religion-islam-vs2-w10",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w10.json"
+    },
+    {
+      "id": "religion-islam-vs2-w11",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w11.json"
+    },
+    {
+      "id": "religion-islam-vs2-w13",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w13.json"
+    },
+    {
+      "id": "religion-islam-vs2-w14",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w14.json"
+    },
+    {
+      "id": "religion-islam-vs2-w15",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w15.json"
+    },
+    {
+      "id": "religion-islam-vs2-w16",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w16.json"
+    }
+  ],
+  "courses": []
 }

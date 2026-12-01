@@ -4,6 +4,7 @@ import '../../core/app_scope.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/curriculum.dart';
 import '../../models/school_grade.dart';
+import '../../services/content_sync.dart';
 import '../../widgets/grade_picker.dart';
 import 'course_screen.dart';
 
@@ -25,9 +26,30 @@ class _CourseListScreenState extends State<CourseListScreen> {
   Future<List<Course>>? _courses;
   SchoolGrade? _loadedFor;
 
+  ContentSyncService? _sync;
+
+  /// New courses arrived while the list is open: reload.
+  void _onSync() {
+    final result = _sync?.lastResult;
+    final grade = mounted ? AppScope.read(context).profile?.grade : null;
+    if (grade != null && !(_sync?.isRunning ?? true) && (result?.changed ?? false)) {
+      setState(() {
+        _courses = AppScope.servicesOf(context).courses
+            .courses(grade: grade, subject: widget.subject);
+      });
+    }
+  }
+
+  @override
+  void dispose() {
+    _sync?.removeListener(_onSync);
+    super.dispose();
+  }
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    _sync ??= AppScope.servicesOf(context).contentSync..addListener(_onSync);
     final grade = AppScope.of(context).profile?.grade;
     if (grade != null && grade != _loadedFor) {
       _loadedFor = grade;

@@ -3,11 +3,14 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
-import 'package:sqflite/sqflite.dart' show ConflictAlgorithm;
+import 'package:sqflite/sqflite.dart' show ConflictAlgorithm, DatabaseExecutor;
 
+import '../data/content_repository.dart';
+import '../data/curriculum_repository.dart';
 import '../data/database.dart';
 import '../data/story_repository.dart';
 import '../data/word_pack_repository.dart';
+import '../models/curriculum.dart';
 import '../models/story.dart';
 import '../models/word_pack.dart';
 
@@ -34,6 +37,8 @@ class SyncResult {
     this.outcome, {
     this.storiesAdded = 0,
     this.packsAdded = 0,
+    this.coursesAdded = 0,
+    this.weeksAdded = 0,
     this.removed = 0,
     this.errors = const [],
   });
@@ -41,12 +46,16 @@ class SyncResult {
   final SyncOutcome outcome;
   final int storiesAdded;
   final int packsAdded;
+  final int coursesAdded;
+
+  /// Weekly topics (Wochenthemen) added or updated.
+  final int weeksAdded;
   final int removed;
 
   /// Items that were skipped because they were invalid (for logs).
   final List<String> errors;
 
-  bool get changed => storiesAdded + packsAdded + removed > 0;
+  bool get changed => storiesAdded + packsAdded + coursesAdded + weeksAdded + removed > 0;
 }
 
 /// Downloads content the founder published (stories, word packs) and
@@ -63,6 +72,8 @@ class ContentSyncService extends ChangeNotifier {
     required this._client,
     required this._stories,
     required this._wordPacks,
+    required this._courses,
+    required this._weeks,
     required String baseUrl,
     required this._supportedSchema,
     DateTime Function()? clock,
@@ -85,6 +96,8 @@ class ContentSyncService extends ChangeNotifier {
   final http.Client _client;
   final StoryRepository _stories;
   final WordPackRepository _wordPacks;
+  final CourseRepository _courses;
+  final WeekTopicRepository _weeks;
   final Uri _base;
   final int _supportedSchema;
   final DateTime Function() _clock;
@@ -155,60 +168,48 @@ class ContentSyncService extends ChangeNotifier {
     }
 
     final errors = <String>[];
-    final knownStories = await _stories.knownVersions();
-    final knownPacks = await _wordPacks.knownVersions();
-
-    final newStories = <Story>[];
-    for (final entry in _entries(manifest['stories'], errors)) {
-      if (entry.version <= (knownStories[entry.id] ?? 0)) continue;
-      try {
-        final story = Story.fromJson(
-          await _fetchJson(_itemUri(entry.url), maxItemBytes),
-          source: StorySource.remote,
-        );
-        _checkEntry(entry, story.id, story.version);
-        newStories.add(story);
-      } on _Offline {
-        rethrow;
-      } catch (e) {
-        errors.add('story ${entry.id}: $e');
-      }
-    }
-
-    final newPacks = <WordPack>[];
-    for (final entry in _entries(manifest['wordPacks'], errors)) {
-      if (entry.version <= (knownPacks[entry.id] ?? 0)) continue;
-      try {
-        final pack = WordPack.fromJson(
-          await _fetchJson(_itemUri(entry.url), maxItemBytes),
-          source: StorySource.remote,
-        );
-        _checkEntry(entry, pack.id, pack.version);
-        newPacks.add(pack);
-      } on _Offline {
-        rethrow;
-      } catch (e) {
-        errors.add('word pack ${entry.id}: $e');
-      }
-    }
-
+    // Every content type is synced the same way; the order matters only for
+    // readability (courses before their weeks).
+    final sections = <_Section<Object>>[
+      _Section<Story>(
+        'stories',
+        'story',
+        _stories,
+        (j) => Story.fromJson(j, source: StorySource.remote),
+      ),
+      _Section<WordPack>(
+        'wordPacks',
+        'word pack',
+        _wordPacks,
+        (j) => WordPack.fromJson(j, source: StorySource.remote),
+      ),
+      _Section<Course>(
+        'courses',
+        'course',
+        _courses,
+        (j) => Course.fromJson(j, source: StorySource.remote),
+      ),
+      _Section<WeekTopic>(
+        'weeks',
+        'week',
+        _weeks,
+        (j) => WeekTopic.fromJson(j, source: StorySource.remote),
+      ),
+    ];
     final removed = manifest['removed'] is Map ? manifest['removed'] as Map : const {};
-    final removeStories = _ids(removed['stories']).where(knownStories.containsKey).toList();
-    final removePacks = _ids(removed['wordPacks']).where(knownPacks.containsKey).toList();
+    for (final section in sections) {
+      await section.fetch(
+        manifest[section.key],
+        removed[section.key],
+        errors,
+        (url) async => _fetchJson(_itemUri(url), maxItemBytes),
+      );
+    }
 
     final now = _clock();
     await _database.db.transaction((txn) async {
-      for (final s in newStories) {
-        await _stories.upsertRemote(txn, s, now: now);
-      }
-      for (final p in newPacks) {
-        await _wordPacks.upsertRemote(txn, p, now: now);
-      }
-      for (final id in removeStories) {
-        await _stories.markRemoved(txn, id, now: now);
-      }
-      for (final id in removePacks) {
-        await _wordPacks.markRemoved(txn, id, now: now);
+      for (final section in sections) {
+        await section.apply(txn, now);
       }
       // Remember the manifest only when every item worked, so failed
       // items are retried next time.
@@ -224,11 +225,14 @@ class ContentSyncService extends ChangeNotifier {
     for (final e in errors) {
       debugPrint('Content sync skipped $e');
     }
+    int added(String key) => sections.firstWhere((s) => s.key == key).fresh.length;
     final result = SyncResult(
       SyncOutcome.updated,
-      storiesAdded: newStories.length,
-      packsAdded: newPacks.length,
-      removed: removeStories.length + removePacks.length,
+      storiesAdded: added('stories'),
+      packsAdded: added('wordPacks'),
+      coursesAdded: added('courses'),
+      weeksAdded: added('weeks'),
+      removed: sections.fold(0, (sum, s) => sum + s.removed.length),
       errors: errors,
     );
     return result.changed || errors.isNotEmpty
@@ -296,6 +300,53 @@ class ContentSyncService extends ChangeNotifier {
       for (final id in list)
         if (id is String) id,
   ];
+}
+
+/// One content type in the manifest ("stories", "weeks", …) and the changes
+/// found for it during a sync.
+class _Section<T extends Object> {
+  _Section(this.key, this.label, this.repository, this.parse);
+
+  final String key;
+  final String label;
+  final ContentRepository<T> repository;
+  final T Function(Object? json) parse;
+
+  final List<T> fresh = [];
+  final List<String> removed = [];
+
+  /// Downloads and validates every entry newer than what is known.
+  Future<void> fetch(
+    Object? entries,
+    Object? removedIds,
+    List<String> errors,
+    Future<Object?> Function(String url) download,
+  ) async {
+    final known = await repository.knownVersions();
+    for (final entry in ContentSyncService._entries(entries, errors)) {
+      if (entry.version <= (known[entry.id] ?? 0)) continue;
+      try {
+        final item = parse(await download(entry.url));
+        ContentSyncService._checkEntry(entry, repository.idOf(item), repository.versionOf(item));
+        fresh.add(item);
+      } on _Offline {
+        rethrow;
+      } catch (e) {
+        errors.add('$label ${entry.id}: $e');
+      }
+    }
+    removed.addAll(ContentSyncService._ids(removedIds).where(known.containsKey));
+  }
+
+  /// Writes the changes; runs inside the sync transaction.
+  Future<void> apply(DatabaseExecutor txn, DateTime now) async {
+    for (final item in fresh) {
+      await repository.upsertRemote(txn, item, now: now);
+    }
+    for (final id in removed) {
+      await repository.markRemoved(txn, id, now: now);
+    }
+  }
 }
 
 class _Entry {

@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-vs2-w10",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 10,
+  "emoji": "🤍",
+  "title": {
+    "de": "Ehrlich sein",
+    "tr": "Dürüst olmak"
+  },
+  "summary": {
+    "de": "Wir lernen, warum die Wahrheit wichtig ist – auch wenn es schwer ist.",
+    "tr": "Zor olsa bile doğruyu söylemenin neden önemli olduğunu öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, warum Ehrlichkeit wichtig ist.",
+      "tr": "Dürüstlüğün neden önemli olduğunu bilirim."
+    },
+    {
+      "de": "Ich weiß, was ich tun kann, wenn ich einen Fehler gemacht habe.",
+      "tr": "Bir hata yaptığımda ne yapabileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Wahrheit sagen",
+        "tr": "Doğruyu söylemek"
+      },
+      "paragraphs": [
+        {
+          "de": "Ehrlich sein heißt: die Wahrheit sagen, auch wenn es schwer ist.",
+          "tr": "Dürüst olmak, zor olsa bile doğruyu söylemektir."
+        },
+        {
+          "de": "Der Prophet Muhammad wurde schon als junger Mann „al-Amin“ genannt – der Vertrauenswürdige.",
+          "tr": "Peygamberimiz Hz. Muhammed daha gençken \"el-Emin\", yani güvenilir diye anılırdı."
+        },
+        {
+          "de": "Wenn wir ehrlich sind, können uns andere Menschen vertrauen.",
+          "tr": "Dürüst olursak başkaları bize güvenebilir."
+        },
+        {
+          "de": "Hast du einen Fehler gemacht? Sag die Wahrheit und entschuldige dich. Das ist mutig!",
+          "tr": "Bir hata mı yaptın? Doğruyu söyle ve özür dile. Bu cesaret ister!"
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "de-lina-und-der-rote-ball"
+    },
+    {
+      "id": "begriff-sidq",
+      "type": "concept",
+      "emoji": "🤍",
+      "term": {
+        "de": "die Ehrlichkeit (Sidq)",
+        "tr": "Doğruluk (Sıdk)"
+      },
+      "explanation": {
+        "de": "Sidq heißt: die Wahrheit sagen und tun, was man versprochen hat.",
+        "tr": "Sıdk; doğruyu söylemek ve sözünü tutmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lina",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Lina hat aus Versehen eine Tulpe geknickt. Was ist ehrlich?",
+        "tr": "Lina yanlışlıkla bir laleyi kırdı. Dürüst davranış hangisi?"
+      },
+      "options": [
+        {
+          "de": "Sie sagt es und entschuldigt sich.",
+          "tr": "Söyler ve özür diler."
+        },
+        {
+          "de": "Sie läuft weg.",
+          "tr": "Kaçar."
+        },
+        {
+          "de": "Sie sagt, es war der Wind.",
+          "tr": "Rüzgâr yaptı der."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zuschauen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ehrlich sein ist nur wichtig, wenn jemand zuschaut.",
+        "tr": "Dürüstlük sadece biri bakarken önemlidir."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Ehrlichkeit zählt immer – auch wenn niemand zusieht.",
+        "tr": "Dürüstlük her zaman önemlidir; kimse görmese bile."
+      }
+    }
+  ]
+}

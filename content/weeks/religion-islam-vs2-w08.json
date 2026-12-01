@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs2-w08",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 8,
+  "emoji": "🌍",
+  "title": {
+    "de": "Der Prophet Adam – der erste Mensch",
+    "tr": "Hz. Âdem – ilk insan"
+  },
+  "summary": {
+    "de": "Wir hören, wie Allah den ersten Menschen erschaffen hat.",
+    "tr": "Allah'ın ilk insanı nasıl yarattığını dinliyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, wie Allah Adam erschaffen hat.",
+      "tr": "Allah'ın Âdem'i nasıl yarattığını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass man Allah um Verzeihung bitten kann.",
+      "tr": "Allah'tan af dileyebileceğimizi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Adam und Hawwa",
+        "tr": "Âdem ve Havva"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah erschuf den ersten Menschen, Adam, aus Erde.",
+          "tr": "Allah ilk insan Âdem'i topraktan yarattı."
+        },
+        {
+          "de": "Allah lehrte Adam die Namen aller Dinge.",
+          "tr": "Allah Âdem'e bütün eşyaların isimlerini öğretti."
+        },
+        {
+          "de": "Adam und seine Frau Hawwa machten einen Fehler. Sie bereuten es und baten Allah um Verzeihung.",
+          "tr": "Âdem ve eşi Havva bir hata yaptılar. Pişman oldular ve Allah'tan af dilediler."
+        },
+        {
+          "de": "Allah verzieh ihnen, denn Allah ist barmherzig.",
+          "tr": "Allah onları affetti, çünkü Allah merhametlidir."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-adem-ilkokul"
+    },
+    {
+      "id": "begriff-tawba",
+      "type": "concept",
+      "emoji": "🌱",
+      "term": {
+        "de": "die Reue (Tawba)",
+        "tr": "Tövbe"
+      },
+      "explanation": {
+        "de": "Tawba heißt: einen Fehler bereuen und Allah um Verzeihung bitten.",
+        "tr": "Tövbe; bir hatadan pişman olup Allah'tan af dilemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "erde",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woraus erschuf Allah Adam?",
+        "tr": "Allah Âdem'i neyden yarattı?"
+      },
+      "options": [
+        {
+          "de": "aus Erde",
+          "tr": "topraktan"
+        },
+        {
+          "de": "aus Holz",
+          "tr": "tahtadan"
+        },
+        {
+          "de": "aus Gold",
+          "tr": "altından"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "verzeihen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah verzeiht, wenn man ehrlich bereut.",
+        "tr": "İçtenlikle pişman olana Allah affeder."
+      },
+      "correct": true
+    }
+  ]
+}

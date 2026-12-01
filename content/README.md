@@ -41,6 +41,36 @@ Adımlar hikâyeyle aynıdır; dosyalar `word_packs/` klasörüne, kayıt da `wo
 - Bir pakette en az 8 kelime olmalı (4×4 tahta için).
 - Kayıtlı telaffuz eklemek için (isteğe bağlı): `"audio": {"de": "https://…/apfel.mp3"}`.
 
+## Haftalık ders konusu ekleme (Schulwoche / Wochenthema)
+
+Okul dersleri ("Okul dersleri" ekranı) iki tür dosyadan oluşur:
+
+- **Kurs** (`courses/…json`): ders + sınıf + okul yılı, ör. *Islamische Religion · VS 2 · 2026/27*. Kursta Avusturya müfredatının adı ve **okul takvimi** (başlangıç, bitiş ve tatiller) bulunur. Uygulama "bu hafta kaçıncı Schulwoche" hesabını bu takvimden yapar. Örnek kurs uygulamanın içindedir: `assets/content/courses/religion-islam-vs2-2026-27.json`.
+- **Hafta** (`weeks/…json`): bir Schulwoche'nin konusu. Her hafta ayrı bir dosyadır; böylece tek bir haftayı düzeltmek kolaydır. Örnek: `weeks/religion-islam-vs2-w05.json`.
+
+Bir hafta dosyasının ana alanları:
+
+| Alan | Anlamı |
+|---|---|
+| `id` | ör. `religion-islam-vs2-w17` (küçük harf, rakam, `-`) |
+| `courseId` | Haftanın ait olduğu kurs |
+| `week` | Schulwoche numarası (1–45). Tatil haftaları sayılmaz. |
+| `title`, `summary` | Wochenthema ve kısa özet |
+| `lehrplanArea` | Müfredattaki yetkinlik alanı, ör. "Propheten". "Konuya göre" görünümünde gruplama buna göre yapılır. |
+| `goals` | Öğrenme hedefleri ("Ich kann …") |
+| `materials` | Lernmaterial: `text` (okuma metni), `concept` (kavram), `story` (bir hikâyeye bağlantı), `memory` (bir kelime paketine bağlantı) |
+| `exercises` | Übungen: `multipleChoice`, `trueFalse`, `matching` (her birine isteğe bağlı `explanation`) |
+| `shorts` | İsteğe bağlı kısa videolar: yalnızca `https://…mp4` dosyaları, en fazla 3 dakika |
+
+Tüm metinler `{"de": "…", "tr": "…"}` biçimindedir. **Almanca zorunludur**, Türkçe ve İngilizce isteğe bağlıdır; çeviri yoksa Almanca gösterilir.
+
+Yeni bir hafta eklemek için:
+1. Dosyayı `weeks/` klasörüne koyun.
+2. Dosyayı `manifest.json` içindeki `"weeks"` listesine ekleyin.
+3. Manifestin en üstündeki `version` değerini artırın.
+
+Yeni bir sınıf (ör. VS 3) için önce bir kurs dosyası (`courses/`), sonra o kursun haftaları eklenir.
+
 ## Var olan bir içeriği düzeltme
 
 1. Dosyayı düzenleyin ve dosyanın içindeki `version` değerini 1 artırın.
@@ -54,7 +84,7 @@ Uygulamayla birlikte gelen bir hikâyeyi (ör. `de-flo-und-der-dunkle-wald`) dü
 `manifest.json` içindeki `removed` bölümüne öğenin `id`'sini yazın ve en üstteki `version` değerini artırın:
 
 ```json
-"removed": { "stories": ["de-lina-und-der-rote-ball"], "wordPacks": [] }
+"removed": { "stories": ["de-lina-und-der-rote-ball"], "wordPacks": [], "courses": [], "weeks": [] }
 ```
 
 Kaldırılan içerik cihazlarda gizlenir. Çocuğun kazandığı yıldızlar ve rozetler silinmez.

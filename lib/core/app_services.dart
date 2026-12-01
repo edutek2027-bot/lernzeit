@@ -68,6 +68,8 @@ class AppServices {
     final progress = ProgressRepository(database);
     final stories = StoryRepository(database, bundle: bundle);
     final wordPacks = WordPackRepository(database, bundle: bundle);
+    final courses = CourseRepository(database, bundle: bundle);
+    final weeks = WeekTopicRepository(database, bundle: bundle);
     return AppServices(
       database: database,
       speech: speech,
@@ -75,8 +77,8 @@ class AppServices {
       media: media,
       stories: stories,
       wordPacks: wordPacks,
-      courses: CourseRepository(database, bundle: bundle),
-      weeks: WeekTopicRepository(database, bundle: bundle),
+      courses: courses,
+      weeks: weeks,
       progress: progress,
       badges: BadgeService(database: database, progress: progress, state: () => state),
       pronunciation: PronunciationService(speech: speech, media: media),
@@ -86,6 +88,8 @@ class AppServices {
         client: client,
         stories: stories,
         wordPacks: wordPacks,
+        courses: courses,
+        weeks: weeks,
         baseUrl: contentBaseUrl,
         supportedSchema: AppConfig.supportedContentSchema,
       ),

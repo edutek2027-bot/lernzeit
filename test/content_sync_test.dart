@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:lernzeit/data/curriculum_repository.dart';
 import 'package:lernzeit/data/database.dart';
 import 'package:lernzeit/data/story_repository.dart';
 import 'package:lernzeit/data/word_pack_repository.dart';
@@ -54,6 +55,7 @@ void main() {
   late AppDatabase db;
   late StoryRepository stories;
   late WordPackRepository packs;
+  late WeekTopicRepository weeks;
   late FakeServer server;
   late DateTime now;
 
@@ -62,6 +64,8 @@ void main() {
     client: server.client,
     stories: stories,
     wordPacks: packs,
+    courses: CourseRepository(db),
+    weeks: weeks,
     baseUrl: base,
     supportedSchema: schema,
     clock: () => now,
@@ -71,6 +75,7 @@ void main() {
     (db, _) = await openTestDatabase();
     stories = StoryRepository(db);
     packs = WordPackRepository(db);
+    weeks = WeekTopicRepository(db);
     server = FakeServer();
     now = DateTime(2026, 12, 1, 9);
   });
@@ -86,6 +91,11 @@ void main() {
     final story = await stories.byId('de-der-kleine-drache-fridolin');
     expect(story?.source, StorySource.remote);
     expect((await packs.byId('food'))?.words, hasLength(16));
+    expect(result.weeksAdded, (server.manifest['weeks'] as List).length);
+    final allWeeks = await weeks.weeksOf('religion-islam-vs2-2026-27');
+    expect(allWeeks.map((w) => w.week), [
+      for (var i = 1; i <= 16; i++) i,
+    ], reason: 'bundled weeks 1–3, 12 plus the published first semester');
     expect(await sync.installedManifestVersion(), server.manifest['version']);
     expect(await sync.lastSuccessfulSync(), now);
 

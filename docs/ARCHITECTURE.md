@@ -349,7 +349,9 @@ Quiz yıldızları (matematik, kelime, din ve ahlak) `shared_preferences` içind
   "publishedAt": "2026-11-30T15:00:00Z",
   "stories":   [{ "id": "de-der-kleine-drache-fridolin", "version": 1, "url": "stories/de-der-kleine-drache-fridolin.json" }],
   "wordPacks": [{ "id": "food", "version": 1, "url": "word_packs/food.json" }],
-  "removed":   { "stories": [], "wordPacks": [] }
+  "courses":   [],
+  "weeks":     [{ "id": "religion-islam-vs2-w04", "version": 1, "url": "weeks/religion-islam-vs2-w04.json" }],
+  "removed":   { "stories": [], "wordPacks": [], "courses": [], "weeks": [] }
 }
 ```
 
@@ -419,4 +421,4 @@ flutter build ipa --release
 | M1 | Müfredat veri modelleri ve şema v3 (VS 1–4 / NMS 1–4, Course, SchoolCalendar, WeekTopic, Lernmaterial, Übungen, Shorts) | ✅ |
 | M2 | Sınıf seçimi, "Okul dersleri" ve kurs ekranı (Bu hafta, haftaya/konuya göre, arama), Wochenthema ekranı, Lernmaterial (okuma metni oynatıcıda, kavram kartı, kıssa ve hafıza bağlantısı), metin dili DE/TR/EN | ✅ |
 | M3 | Übungen ekranı (çoktan seçmeli, doğru/yanlış, eşleştirme; anında geri bildirim, yıldız, yanlışları tekrar) ve Shorts (isteğe bağlı video, çevrimdışı uyarı) | ✅ |
-| M4 | Kurs ve hafta senkronizasyonu, Avusturya din dersi yıllık örnek planı | 🔜 |
+| M4 | Kurs ve hafta senkronizasyonu (genel bölüm işleyici: stories, wordPacks, courses, weeks), VS 2 1. yarıyıl (16 hafta) örnek planı | ✅ |
