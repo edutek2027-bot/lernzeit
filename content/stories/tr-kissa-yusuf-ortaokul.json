@@ -1,0 +1,81 @@
+{
+  "id": "tr-kissa-yusuf-ortaokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Hz. Yusuf ve Güzel Sabır",
+  "cover": {
+    "emoji": "⭐",
+    "color": "#B57EDC"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti Yusuf, Hazreti Yakup'un on iki oğlundan biriydi."
+    },
+    {
+      "text": "Küçükken rüyasında on bir yıldızın, güneşin ve ayın kendisine secde ettiğini gördü."
+    },
+    {
+      "text": "Babası bu rüyanın önemli olduğunu anladı ve onu kardeşlerine anlatmamasını istedi."
+    },
+    {
+      "text": "Ağabeyleri, babalarının Yusuf'u daha çok sevdiğini düşünüyor ve onu kıskanıyordu.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bir gün onu bir kuyuya bıraktılar ve babalarına, gömleğine sahte kan sürerek \"Onu kurt yedi\" dediler."
+    },
+    {
+      "text": "Hazreti Yakup bu söze inanmadı ve \"Bana düşen güzel bir sabırdır\" dedi."
+    },
+    {
+      "text": "Bir kervan Yusuf'u kuyudan çıkardı ve Mısır'da birkaç gümüş paraya sattı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Yusuf, Mısır'ın ileri gelenlerinden birinin evinde büyüdü."
+    },
+    {
+      "text": "Sonra haksız yere iftiraya uğradı ve yıllarca hapiste kaldı."
+    },
+    {
+      "text": "Zindanda bile insanlara Allah'ı anlattı ve iki arkadaşının rüyasını doğru yorumladı."
+    },
+    {
+      "text": "Mısır kralı yedi semiz ineği yedi zayıf ineğin yediğini rüyasında görünce kimse yorumlayamadı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Yusuf, yedi bolluk yılından sonra yedi kıtlık yılı geleceğini söyledi ve buğdayı başaklarıyla saklamayı öğütledi."
+    },
+    {
+      "text": "Yusuf zindandan çıkmadan önce suçsuz olduğunun ortaya çıkmasını istedi; gerçek anlaşılınca kral onu ambarların başına getirdi."
+    },
+    {
+      "text": "Kıtlık yıllarında ağabeyleri yiyecek almak için Mısır'a geldiler.",
+      "newParagraph": true
+    },
+    {
+      "text": "Yusuf kendini tanıttığında, \"Bugün sizi kınamak yok. Allah sizi bağışlasın; O merhametlilerin en merhametlisidir\" dedi."
+    },
+    {
+      "text": "Gönderdiği gömlek babasının yüzüne sürülünce, üzüntüden görmez olan gözleri yeniden gördü."
+    },
+    {
+      "text": "Bütün aile Mısır'da kavuştu. Yusuf, \"İşte bu, daha önce gördüğüm rüyanın yorumudur\" dedi."
+    },
+    {
+      "text": "Kur'an bu kıssaya \"kıssaların en güzeli\" der.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bize; zor günlerde güzel sabrı, haksızlığa uğrasak bile dürüst kalmayı ve güç elimizdeyken affetmeyi öğretir."
+    }
+  ]
+}

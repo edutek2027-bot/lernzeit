@@ -1,0 +1,78 @@
+{
+  "id": "tr-kissa-nuh-ortaokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Hz. Nuh ve Büyük Gemi",
+  "cover": {
+    "emoji": "⛵",
+    "color": "#3B7DD8"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti Nuh, insanların putlara taptığı bir dönemde peygamber olarak gönderildi."
+    },
+    {
+      "text": "Kur'an'a göre kavmi arasında dokuz yüz elli yıl kaldı ve onları gece gündüz, gizli ve açık Allah'a çağırdı."
+    },
+    {
+      "text": "\"Rabbinizden bağışlanma dileyin; O çok bağışlayıcıdır\" diyordu."
+    },
+    {
+      "text": "Ama kavminin ileri gelenleri onu dinlemedi; onunla alay ettiler.",
+      "newParagraph": true
+    },
+    {
+      "text": "Ona inananların çoğu yoksul insanlardı ve ileri gelenler onları küçümsüyordu."
+    },
+    {
+      "text": "Nuh Peygamber ise, \"İnananları yanımdan kovamam\" dedi."
+    },
+    {
+      "text": "Sonunda Allah, ona gözetimi altında bir gemi yapmasını vahyetti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Kavminin ileri gelenleri yanından geçtikçe onunla alay ediyordu."
+    },
+    {
+      "text": "Nuh Peygamber ise sabırla çalışmaya devam etti."
+    },
+    {
+      "text": "Allah'ın emri gelince sular yerden kaynamaya, gökten yağmaya başladı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Nuh Peygamber, inananları ve her hayvan türünden birer çifti gemiye aldı."
+    },
+    {
+      "text": "\"Bismillah\" diyerek, yani Allah'ın adıyla yola çıktılar."
+    },
+    {
+      "text": "Nuh Peygamber'in oğlu ona inanmamıştı ve gemiye binmeyi reddetti.",
+      "newParagraph": true
+    },
+    {
+      "text": "\"Beni sudan koruyacak bir dağa sığınırım\" dedi."
+    },
+    {
+      "text": "Babası, \"Bugün Allah'ın merhamet ettiklerinden başka korunan yoktur\" diye uyardı; ama aralarına dalgalar girdi."
+    },
+    {
+      "text": "Sonunda Allah'ın emriyle yağmur durdu, sular çekildi ve gemi Cudi Dağı'na oturdu.",
+      "newParagraph": true
+    },
+    {
+      "text": "Nuh Peygamber ve inananlar esenlik içinde gemiden indiler."
+    },
+    {
+      "text": "Bu kıssa; imanın soydan değil kişinin kendi tercihinden geldiğini, sabrın ve doğru yolda kararlı olmanın değerini anlatır."
+    }
+  ]
+}

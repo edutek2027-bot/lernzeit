@@ -20,7 +20,7 @@ void main() {
       }
     });
     await tester.pumpAndSettle();
-    expect(app.services.contentSync.lastResult?.storiesAdded, 1);
+    expect(app.services.contentSync.lastResult?.storiesAdded, server.publishedStories);
 
     await tester.tap(find.byKey(const Key('storiesButton')));
     await tester.pumpAndSettle();

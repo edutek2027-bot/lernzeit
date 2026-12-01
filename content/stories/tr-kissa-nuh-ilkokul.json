@@ -1,0 +1,64 @@
+{
+  "id": "tr-kissa-nuh-ilkokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Hz. Nuh ve Büyük Gemi",
+  "cover": {
+    "emoji": "⛵",
+    "color": "#3B7DD8"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Çok eski zamanlarda Hazreti Nuh adında bir peygamber yaşardı."
+    },
+    {
+      "text": "İnsanlar Allah'ı unutmuş, taştan putlara tapıyorlardı."
+    },
+    {
+      "text": "Nuh Peygamber onlara, \"Yalnız Allah'a inanın ve birbirinize iyi davranın\" dedi."
+    },
+    {
+      "text": "Yıllarca sabırla anlattı ama çoğu insan onu dinlemedi."
+    },
+    {
+      "text": "Bir gün Allah, Nuh Peygamber'e büyük bir gemi yapmasını emretti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Nuh Peygamber, inananlarla birlikte gemiyi tahta tahta yaptı."
+    },
+    {
+      "text": "Yanından geçenler, \"Kuru yerde gemi mi yapılır?\" diye gülüyorlardı."
+    },
+    {
+      "text": "Gemi bitince Allah, inananları ve hayvanlardan birer çifti gemiye almasını söyledi."
+    },
+    {
+      "text": "Sonra gökten şiddetli yağmurlar yağdı, yerden sular fışkırdı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Her yer sularla kaplandı ama gemi dalgaların üzerinde güvenle yüzdü."
+    },
+    {
+      "text": "Bir gün yağmur durdu ve sular yavaş yavaş çekildi."
+    },
+    {
+      "text": "Gemi, Cudi Dağı'nın üzerine oturdu."
+    },
+    {
+      "text": "Nuh Peygamber ve yanındakiler gemiden inip Allah'a şükrettiler.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bu kıssa bize sabretmeyi ve Allah'a güvenmeyi öğretir."
+    }
+  ]
+}

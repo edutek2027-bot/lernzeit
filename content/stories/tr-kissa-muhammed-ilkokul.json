@@ -1,0 +1,64 @@
+{
+  "id": "tr-kissa-muhammed-ilkokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Peygamber Efendimiz ve Siyah Taş",
+  "cover": {
+    "emoji": "🕋",
+    "color": "#2F7D5B"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Peygamber Efendimiz Hazreti Muhammed, Mekke şehrinde doğdu."
+    },
+    {
+      "text": "Daha peygamber olmadan önce bile herkes onu çok severdi."
+    },
+    {
+      "text": "O hiç yalan söylemez, kimseyi aldatmaz, verdiği sözü tutardı."
+    },
+    {
+      "text": "Bu yüzden Mekkeliler ona \"Muhammedü'l-Emin\", yani \"güvenilir Muhammed\" derdi."
+    },
+    {
+      "text": "Bir gün Mekkeliler Kâbe'yi onarıyorlardı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Sıra, Hacerülesved denilen siyah taşı yerine koymaya geldi."
+    },
+    {
+      "text": "Her kabile, \"Bu şerefli işi biz yapacağız\" dedi ve büyük bir tartışma başladı."
+    },
+    {
+      "text": "Sonunda, Kâbe'nin avlusuna ilk girecek kişinin hakem olmasına karar verdiler."
+    },
+    {
+      "text": "İlk gelen Hazreti Muhammed oldu. Herkes sevinçle, \"Emin geldi!\" dedi.",
+      "newParagraph": true
+    },
+    {
+      "text": "O, yere bir örtü serdi ve taşı örtünün ortasına koydu."
+    },
+    {
+      "text": "Her kabilenin başkanı örtünün bir ucundan tuttu ve taşı birlikte kaldırdılar."
+    },
+    {
+      "text": "Sonra Peygamber Efendimiz taşı kendi elleriyle yerine yerleştirdi."
+    },
+    {
+      "text": "Böylece herkes bu şerefe ortak oldu ve kavga barışla bitti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Bu kıssa bize dürüst olmayı ve anlaşmazlıkları adaletle, barışla çözmeyi öğretir."
+    }
+  ]
+}

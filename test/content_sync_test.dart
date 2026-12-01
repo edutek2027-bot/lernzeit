@@ -7,6 +7,7 @@ import 'package:http/testing.dart';
 import 'package:lernzeit/data/database.dart';
 import 'package:lernzeit/data/story_repository.dart';
 import 'package:lernzeit/data/word_pack_repository.dart';
+import 'package:lernzeit/models/profile.dart';
 import 'package:lernzeit/models/story.dart';
 import 'package:lernzeit/services/content_sync.dart';
 
@@ -26,6 +27,9 @@ class FakeServer {
   }
 
   final files = <String, String>{};
+
+  /// Number of stories published in the real content folder.
+  int get publishedStories => (manifest['stories'] as List).length;
   final requests = <String>[];
   bool offline = false;
 
@@ -75,19 +79,37 @@ void main() {
     final sync = service();
     final result = await sync.sync();
     expect(result.outcome, SyncOutcome.updated);
-    expect(result.storiesAdded, 1);
+    expect(result.storiesAdded, server.publishedStories);
     expect(result.packsAdded, 1);
     expect(result.errors, isEmpty);
 
     final story = await stories.byId('de-der-kleine-drache-fridolin');
     expect(story?.source, StorySource.remote);
     expect((await packs.byId('food'))?.words, hasLength(16));
-    expect(await sync.installedManifestVersion(), 1);
+    expect(await sync.installedManifestVersion(), server.manifest['version']);
     expect(await sync.lastSuccessfulSync(), now);
 
     server.requests.clear();
     expect((await sync.sync()).outcome, SyncOutcome.upToDate);
     expect(server.requests, ['${base}manifest.json'], reason: 'nothing else is downloaded');
+  });
+
+  test('prophet stories are shown to the matching school stage only', () async {
+    await service().sync();
+    final primary = (await stories.stories(
+      language: 'tr',
+      level: AgeLevel.primary,
+    )).map((s) => s.id);
+    final secondary = (await stories.stories(
+      language: 'tr',
+      level: AgeLevel.secondary,
+    )).map((s) => s.id);
+    expect(primary, contains('tr-kissa-nuh-ilkokul'));
+    expect(primary, isNot(contains('tr-kissa-nuh-ortaokul')));
+    expect(secondary, contains('tr-kissa-nuh-ortaokul'));
+    expect(secondary, isNot(contains('tr-kissa-nuh-ilkokul')));
+    expect(primary.where((id) => id.startsWith('tr-kissa-')), hasLength(8));
+    expect(secondary.where((id) => id.startsWith('tr-kissa-')), hasLength(8));
   });
 
   test('updates changed items and hides removed ones', () async {
@@ -99,7 +121,7 @@ void main() {
     story['title'] = 'Fridolin, der Seifenblasendrache';
     server.files['stories/de-der-kleine-drache-fridolin.json'] = jsonEncode(story);
     final m = server.manifest;
-    m['version'] = 2;
+    m['version'] = (m['version'] as int) + 1;
     (m['stories'] as List).first['version'] = 2;
     m['removed'] = {
       'stories': ['de-lina-und-der-rote-ball'],
@@ -114,7 +136,7 @@ void main() {
     expect((await stories.byId('de-der-kleine-drache-fridolin'))?.title, contains('Seifenblasen'));
     expect(await stories.byId('de-lina-und-der-rote-ball'), isNull);
     expect(await packs.byId('verbs'), isNull);
-    expect(await sync.installedManifestVersion(), 2);
+    expect(await sync.installedManifestVersion(), m['version']);
   });
 
   test('a broken item is skipped, the rest installs, and it is retried later', () async {
@@ -122,7 +144,7 @@ void main() {
     final sync = service();
     final result = await sync.sync();
     expect(result.outcome, SyncOutcome.updated);
-    expect(result.storiesAdded, 1);
+    expect(result.storiesAdded, server.publishedStories);
     expect(result.packsAdded, 0);
     expect(result.errors, hasLength(1));
     expect(await sync.installedManifestVersion(), 0, reason: 'retry next time');
@@ -131,7 +153,7 @@ void main() {
     final retry = await sync.sync();
     expect(retry.packsAdded, 1);
     expect(retry.storiesAdded, 0, reason: 'already installed');
-    expect(await sync.installedManifestVersion(), 1);
+    expect(await sync.installedManifestVersion(), server.manifest['version']);
   });
 
   test('items whose id or version do not match the manifest are rejected', () async {
@@ -139,7 +161,7 @@ void main() {
     (m['stories'] as List).first['id'] = 'something-else';
     server.manifest = m;
     final result = await service().sync();
-    expect(result.storiesAdded, 0);
+    expect(result.storiesAdded, server.publishedStories - 1);
     expect(result.errors.single, contains('does not match'));
   });
 
@@ -148,7 +170,7 @@ void main() {
     (m['stories'] as List).first['url'] = 'https://evil.example.com/story.json';
     server.manifest = m;
     final result = await service().sync();
-    expect(result.storiesAdded, 0);
+    expect(result.storiesAdded, server.publishedStories - 1);
     expect(server.requests.any((r) => r.contains('evil')), isFalse);
   });
 

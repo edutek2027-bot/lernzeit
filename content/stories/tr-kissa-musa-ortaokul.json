@@ -1,0 +1,75 @@
+{
+  "id": "tr-kissa-musa-ortaokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Hz. Musa ve İkiye Ayrılan Deniz",
+  "cover": {
+    "emoji": "🌊",
+    "color": "#2D6CB5"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Firavun, Mısır'da kendini ilah sanan zalim bir hükümdardı."
+    },
+    {
+      "text": "İsrailoğulları'nı köle gibi çalıştırıyor, erkek çocuklarına zarar veriyordu."
+    },
+    {
+      "text": "Hazreti Musa bu dönemde doğdu."
+    },
+    {
+      "text": "Allah, annesine onu bir sandık içinde Nil'e bırakmasını ve korkmamasını ilham etti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Sandık Firavun'un sarayına ulaştı; Firavun'un mümin hanımı Asiye bebeği evlat edinmek istedi."
+    },
+    {
+      "text": "Musa hiçbir sütanneyi kabul etmeyince kendi annesi saraya getirildi. Allah, \"Onu sana geri döndüreceğiz\" sözünü böyle yerine getirdi."
+    },
+    {
+      "text": "Yıllar sonra Musa, Tur Dağı'nın yanında bir ateş gördü ve oraya yöneldi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Orada Allah onunla konuştu ve onu peygamber olarak seçti."
+    },
+    {
+      "text": "Asası yere atılınca yılana dönüşüyor, elini koynuna sokup çıkarınca eli bembeyaz parlıyordu."
+    },
+    {
+      "text": "Musa, kardeşi Harun'un da yardımcı olmasını istedi ve şöyle dua etti: \"Rabbim, göğsümü genişlet, işimi kolaylaştır, dilimdeki düğümü çöz ki sözümü anlasınlar.\"",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah ikisini Firavun'a gönderirken, \"Ona yumuşak söz söyleyin; belki öğüt alır\" buyurdu."
+    },
+    {
+      "text": "Firavun'un sihirbazları Musa'nın mucizesini görünce iman ettiler; Firavun ise kibrinden vazgeçmedi."
+    },
+    {
+      "text": "Allah'ın izniyle Musa, İsrailoğulları'nı gece Mısır'dan çıkardı.",
+      "newParagraph": true
+    },
+    {
+      "text": "Kızıldeniz'in kıyısına geldiklerinde arkalarından Firavun'un ordusu yetişti."
+    },
+    {
+      "text": "Musa, \"Asla! Rabbim benimle, bana yol gösterecek\" dedi ve asasını denize vurdu."
+    },
+    {
+      "text": "Deniz ikiye ayrıldı; inananlar geçti, sular kapanınca Firavun ve ordusu boğuldu."
+    },
+    {
+      "text": "Bu kıssa; zulüm karşısında hakkı savunmayı, en sert insana bile önce yumuşak sözle gitmeyi ve Allah'a güvenmeyi öğretir.",
+      "newParagraph": true
+    }
+  ]
+}

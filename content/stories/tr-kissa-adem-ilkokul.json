@@ -1,0 +1,57 @@
+{
+  "id": "tr-kissa-adem-ilkokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Hz. Âdem: İlk İnsan",
+  "cover": {
+    "emoji": "🌍",
+    "color": "#3FA796"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Allah, gökleri, yeri ve içindeki her şeyi yarattı."
+    },
+    {
+      "text": "Sonra ilk insanı, Hazreti Âdem'i topraktan yarattı."
+    },
+    {
+      "text": "Allah, Hazreti Âdem'e bütün eşyaların isimlerini öğretti."
+    },
+    {
+      "text": "Melekler bunu görünce Allah'ın ilmine hayran kaldılar."
+    },
+    {
+      "text": "Hazreti Âdem ve eşi Hazreti Havva, güzel bir cennet bahçesinde yaşadılar.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah onlara bir ağaç gösterdi ve \"Bu ağaca yaklaşmayın\" dedi."
+    },
+    {
+      "text": "Ama şeytan onları kandırdı ve o ağaçtan yediler."
+    },
+    {
+      "text": "Hazreti Âdem ve Hazreti Havva yaptıklarına çok üzüldüler."
+    },
+    {
+      "text": "Hemen Allah'tan bağışlanma dilediler ve tövbe ettiler.",
+      "newParagraph": true
+    },
+    {
+      "text": "Allah çok merhametlidir; onların tövbesini kabul etti ve onları affetti."
+    },
+    {
+      "text": "Sonra onları dünyaya gönderdi. Bütün insanlar onların çocuklarıdır."
+    },
+    {
+      "text": "Biz de bir hata yaptığımızda özür dileyebiliriz. Allah, tövbe edenleri affeder."
+    }
+  ]
+}

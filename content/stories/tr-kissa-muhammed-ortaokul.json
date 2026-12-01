@@ -1,0 +1,72 @@
+{
+  "id": "tr-kissa-muhammed-ortaokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "secondary"
+  ],
+  "minAge": 11,
+  "maxAge": 14,
+  "title": "Peygamber Efendimiz ve Siyah Taş",
+  "cover": {
+    "emoji": "🕋",
+    "color": "#2F7D5B"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Peygamber Efendimiz Hazreti Muhammed, Mekke'de doğdu ve küçük yaşta yetim kaldı."
+    },
+    {
+      "text": "Gençliğinde ticaretle uğraştı; hiç kimseyi aldatmadığı için insanlar ona malını güvenle emanet ederdi."
+    },
+    {
+      "text": "Mekkeliler ona \"Muhammedü'l-Emin\", yani \"güvenilir Muhammed\" adını vermişti."
+    },
+    {
+      "text": "O otuz beş yaşındayken bir sel Kâbe'nin duvarlarına zarar verdi ve Kureyş kabileleri Kâbe'yi yeniden inşa etti.",
+      "newParagraph": true
+    },
+    {
+      "text": "Hacerülesved'i yerine koyma zamanı gelince her kabile bu şerefi kendisi için istedi."
+    },
+    {
+      "text": "Tartışma büyüdü; kılıçlara el atılacak noktaya geldi."
+    },
+    {
+      "text": "En yaşlılardan biri, Kâbe'nin avlusuna ilk girecek kişinin hakem olmasını önerdi.",
+      "newParagraph": true
+    },
+    {
+      "text": "İlk giren Hazreti Muhammed oldu. \"İşte Emin geldi, onun vereceği karara razıyız\" dediler."
+    },
+    {
+      "text": "O, bir örtü istedi, taşı örtünün ortasına koydu ve her kabilenin temsilcisine örtünün bir ucundan tutmasını söyledi."
+    },
+    {
+      "text": "Taş birlikte kaldırıldı ve onu kendi eliyle yerine yerleştirdi. Kimse kendini dışlanmış hissetmedi."
+    },
+    {
+      "text": "Peygamberliğinin başında Safa tepesine çıkıp Mekkelilere seslendi:",
+      "newParagraph": true
+    },
+    {
+      "text": "\"Size bu dağın arkasında bir düşman ordusu var desem bana inanır mısınız?\""
+    },
+    {
+      "text": "Hepsi, \"Evet, senin yalan söylediğini hiç görmedik\" dedi. Sonra onları Allah'a inanmaya çağırdı."
+    },
+    {
+      "text": "Ona karşı çıkanlar bile değerli eşyalarını yine ona emanet ederdi.",
+      "newParagraph": true
+    },
+    {
+      "text": "Hicret gecesi Mekke'den ayrılırken, Hazreti Ali'yi bu emanetleri sahiplerine geri vermesi için geride bıraktı."
+    },
+    {
+      "text": "Bu kıssalar; güvenilir olmanın, herkesi gözeten adil çözümler bulmanın ve düşmana karşı bile emaneti korumanın önemini öğretir.",
+      "newParagraph": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "tr-kissa-ibrahim-ilkokul",
+  "version": 1,
+  "language": "tr",
+  "levels": [
+    "primary"
+  ],
+  "minAge": 6,
+  "maxAge": 10,
+  "title": "Hz. İbrahim ve Serin Ateş",
+  "cover": {
+    "emoji": "🌷",
+    "color": "#E0703A"
+  },
+  "coverUrl": null,
+  "audioUrl": null,
+  "segments": [
+    {
+      "text": "Hazreti İbrahim, çocukluğundan beri çok düşünen biriydi."
+    },
+    {
+      "text": "Kavmindeki insanlar, kendi elleriyle yaptıkları taş putlara tapıyordu."
+    },
+    {
+      "text": "İbrahim, \"Bu putlar ne duyar, ne görür, ne de kimseye yardım edebilir\" diye düşündü."
+    },
+    {
+      "text": "Bir gece parlak bir yıldız gördü; ama sabaha doğru yıldız kayboldu.",
+      "newParagraph": true
+    },
+    {
+      "text": "Sonra ay doğdu, o da battı. Ertesi gün güneş doğdu, akşam o da battı."
+    },
+    {
+      "text": "İbrahim, \"Ben batıp gidenleri sevmem. Ben gökleri ve yeri yaratan Allah'a yöneliyorum\" dedi."
+    },
+    {
+      "text": "İnsanlara da Allah'ın bir olduğunu anlattı."
+    },
+    {
+      "text": "Kavminin ileri gelenleri buna çok kızdı ve onu büyük bir ateşe attılar.",
+      "newParagraph": true
+    },
+    {
+      "text": "Ama Allah ateşe, \"Ey ateş! İbrahim'e serin ve esenlik ol\" diye emretti."
+    },
+    {
+      "text": "Ateş, İbrahim'i hiç yakmadı; o ateşin içinden sapasağlam çıktı."
+    },
+    {
+      "text": "Allah, kendisine güvenenleri korur.",
+      "newParagraph": true
+    },
+    {
+      "text": "Hazreti İbrahim'e \"Allah'ın dostu\" anlamında Halilullah denir."
+    }
+  ]
+}
