@@ -173,5 +173,8 @@
   "prophetStoriesTitle": "Prophetengeschichten",
   "prophetStoriesSubtitle": "Hören und mitlesen",
   "musicOn": "Musik einschalten",
-  "musicOff": "Musik ausschalten"
+  "musicOff": "Musik ausschalten",
+  "introWelcomeBack": "Schön, dass du wieder da bist, {name}!",
+  "introTagline": "Lernen macht Spaß!",
+  "introSkip": "Tippen zum Starten"
 }

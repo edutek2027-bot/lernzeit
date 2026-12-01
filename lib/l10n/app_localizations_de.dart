@@ -587,4 +587,15 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get musicOff => 'Musik ausschalten';
+
+  @override
+  String introWelcomeBack(String name) {
+    return 'Schön, dass du wieder da bist, $name!';
+  }
+
+  @override
+  String get introTagline => 'Lernen macht Spaß!';
+
+  @override
+  String get introSkip => 'Tippen zum Starten';
 }

@@ -1143,6 +1143,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Turn music off'**
   String get musicOff;
+
+  /// No description provided for @introWelcomeBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome back, {name}!'**
+  String introWelcomeBack(String name);
+
+  /// No description provided for @introTagline.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning is fun!'**
+  String get introTagline;
+
+  /// No description provided for @introSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to start'**
+  String get introSkip;
 }
 
 class _AppLocalizationsDelegate

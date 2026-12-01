@@ -584,4 +584,15 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get musicOff => 'Müziği kapat';
+
+  @override
+  String introWelcomeBack(String name) {
+    return 'Tekrar hoş geldin, $name!';
+  }
+
+  @override
+  String get introTagline => 'Öğrenmek çok eğlenceli!';
+
+  @override
+  String get introSkip => 'Başlamak için dokun';
 }

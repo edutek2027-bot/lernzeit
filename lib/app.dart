@@ -10,6 +10,7 @@ import 'l10n/app_localizations.dart';
 import 'models/profile.dart';
 import 'screens/break_screen.dart';
 import 'screens/home_screen.dart';
+import 'screens/intro_screen.dart';
 import 'screens/parent_area_screen.dart';
 import 'screens/welcome_screen.dart';
 
@@ -154,12 +155,25 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
   }
 }
 
-class _Root extends StatelessWidget {
+/// First screen: the animated intro once per app start, then the welcome
+/// form (first run) or the home screen.
+class _Root extends StatefulWidget {
   const _Root();
+
+  @override
+  State<_Root> createState() => _RootState();
+}
+
+class _RootState extends State<_Root> {
+  bool _introDone = false;
 
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
-    return state.hasProfile ? const HomeScreen() : const WelcomeScreen();
+    final Widget next = state.hasProfile ? const HomeScreen() : const WelcomeScreen();
+    return AnimatedSwitcher(
+      duration: const Duration(milliseconds: 400),
+      child: _introDone ? next : IntroScreen(onDone: () => setState(() => _introDone = true)),
+    );
   }
 }

@@ -584,4 +584,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get musicOff => 'Turn music off';
+
+  @override
+  String introWelcomeBack(String name) {
+    return 'Welcome back, $name!';
+  }
+
+  @override
+  String get introTagline => 'Learning is fun!';
+
+  @override
+  String get introSkip => 'Tap to start';
 }

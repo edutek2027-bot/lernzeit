@@ -173,5 +173,8 @@
   "prophetStoriesTitle": "Peygamber Kıssaları",
   "prophetStoriesSubtitle": "Dinle ve birlikte oku",
   "musicOn": "Müziği aç",
-  "musicOff": "Müziği kapat"
+  "musicOff": "Müziği kapat",
+  "introWelcomeBack": "Tekrar hoş geldin, {name}!",
+  "introTagline": "Öğrenmek çok eğlenceli!",
+  "introSkip": "Başlamak için dokun"
 }

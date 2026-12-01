@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <!-- Replaced by the value of `flutter build web --base-href`. -->
   <base href="$FLUTTER_BASE_HREF">
@@ -55,8 +55,23 @@
     }
     #app { position: absolute; inset: 0; }
     .loading {
-      position: absolute; inset: 0; display: grid; place-items: center;
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 14px;
       font-size: 18px; color: #6b6a7a; background: var(--stage);
+    }
+    .loading .icons { display: flex; gap: 10px; font-size: 44px; }
+    .loading .icons span { display: inline-block; animation: hop 1.1s ease-in-out infinite; }
+    .loading .icons span:nth-child(2) { animation-delay: .15s; }
+    .loading .icons span:nth-child(3) { animation-delay: .3s; }
+    .loading .word { font: 900 40px/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 1px; }
+    .loading .word b { display: inline-block; animation: hop 1.1s ease-in-out infinite; }
+    .loading .word b:nth-child(1) { color: #4F8EF7; } .loading .word b:nth-child(2) { color: #F7B32B; animation-delay: .08s; }
+    .loading .word b:nth-child(3) { color: #2EC4B6; animation-delay: .16s; } .loading .word b:nth-child(4) { color: #B57EDC; animation-delay: .24s; }
+    .loading .word b:nth-child(5) { color: #FF7A50; animation-delay: .32s; } .loading .word b:nth-child(6) { color: #3FA796; animation-delay: .40s; }
+    .loading .word b:nth-child(7) { color: #E5484D; animation-delay: .48s; } .loading .word b:nth-child(8) { color: #5B5BD6; animation-delay: .56s; }
+    @keyframes hop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .loading .icons span, .loading .word b { animation: none; }
     }
     @media (max-width: 520px) {
       body { padding: 0; gap: 0; }
@@ -66,7 +81,24 @@
 </head>
 <body>
   <div class="phone">
-    <div class="loading" id="loading">Yükleniyor…</div>
+    <div class="loading" id="loading" role="status">
+      <div class="icons" aria-hidden="true"><span>📚</span><span>✏️</span><span>⭐</span></div>
+      <div class="word" aria-hidden="true"><b>L</b><b>e</b><b>r</b><b>n</b><b>z</b><b>e</b><b>i</b><b>t</b></div>
+      <div id="loading-text">…</div>
+    </div>
+    <script>
+      // Loading text in the language the child chose in the app (stored by
+      // the app as flutter.language), otherwise the browser's language.
+      (function () {
+        var texts = { tr: 'Yükleniyor…', de: 'Wird geladen…', en: 'Loading…' };
+        var lang = null;
+        try { lang = JSON.parse(localStorage.getItem('flutter.language')); } catch (e) {}
+        if (!texts[lang]) lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+        if (!texts[lang]) lang = 'en';
+        document.documentElement.lang = lang;
+        document.getElementById('loading-text').textContent = texts[lang];
+      })();
+    </script>
     <div id="app"></div>
   </div>
   <script src="flutter_bootstrap.js" async></script>
