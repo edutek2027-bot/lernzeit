@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-vs1-w02",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 2,
+  "emoji": "🧒",
+  "title": {
+    "de": "Ich bin einzigartig",
+    "tr": "Ben eşsizim"
+  },
+  "summary": {
+    "de": "Allah hat jeden Menschen besonders erschaffen.",
+    "tr": "Allah her insanı özel olarak yarattı."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Allah mich erschaffen hat.",
+      "tr": "Allah'ın beni yarattığını bilirim."
+    },
+    {
+      "de": "Ich kann sagen, was an mir besonders ist.",
+      "tr": "Beni özel yapan şeyleri söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nur einmal ich",
+        "tr": "Benden sadece bir tane var"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah hat mich erschaffen.",
+          "tr": "Allah beni yarattı."
+        },
+        {
+          "de": "Ich habe meine Augen, meine Hände und mein Lachen.",
+          "tr": "Gözlerim, ellerim ve gülüşüm bana aittir."
+        },
+        {
+          "de": "Kein Mensch ist genau wie ich. Jeder Mensch ist besonders.",
+          "tr": "Hiç kimse tam olarak benim gibi değildir. Her insan özeldir."
+        },
+        {
+          "de": "Allah liebt alle Menschen. Darum sind wir zu allen freundlich.",
+          "tr": "Allah bütün insanları sever. Bu yüzden herkese nazik davranırız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-schoepfer",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "der Schöpfer",
+        "tr": "Yaratıcı"
+      },
+      "explanation": {
+        "de": "Allah ist der Schöpfer. Er hat alles erschaffen – auch mich.",
+        "tr": "Allah Yaratıcı'dır. Her şeyi o yarattı; beni de."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gleich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Menschen sehen genau gleich aus.",
+        "tr": "Bütün insanlar tıpatıp aynı görünür."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Jeder Mensch ist anders und besonders.",
+        "tr": "Her insan farklıdır ve özeldir."
+      }
+    },
+    {
+      "id": "wer",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer hat die Menschen erschaffen?",
+        "tr": "İnsanları kim yarattı?"
+      },
+      "options": [
+        {
+          "de": "Allah",
+          "tr": "Allah"
+        },
+        {
+          "de": "der Lehrer",
+          "tr": "öğretmen"
+        },
+        {
+          "de": "ein Roboter",
+          "tr": "bir robot"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

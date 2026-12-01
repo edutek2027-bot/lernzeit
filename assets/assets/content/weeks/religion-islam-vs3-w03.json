@@ -1,0 +1,145 @@
+{
+  "id": "religion-islam-vs3-w03",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 3,
+  "emoji": "🕋",
+  "title": {
+    "de": "Die fünf Säulen des Islam",
+    "tr": "İslam'ın beş şartı"
+  },
+  "summary": {
+    "de": "Fünf Säulen tragen den Islam wie ein Haus.",
+    "tr": "Beş şart, İslam'ı bir evi taşıyan sütunlar gibi taşır."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die fünf Säulen des Islam nennen.",
+      "tr": "İslam'ın beş şartını sayabilirim."
+    },
+    {
+      "de": "Ich kann zu jeder Säule ein Beispiel geben.",
+      "tr": "Her şart için bir örnek verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein starkes Haus",
+        "tr": "Sağlam bir ev"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Haus braucht starke Säulen. Der Islam hat fünf Säulen.",
+          "tr": "Bir evin sağlam sütunlara ihtiyacı vardır. İslam'ın beş şartı vardır."
+        },
+        {
+          "de": "Die erste Säule ist die Schahada: „Es gibt keinen Gott außer Allah, und Muhammad ist sein Gesandter.“",
+          "tr": "Birincisi kelime-i şehadettir: \"Allah'tan başka ilah yoktur ve Muhammed onun elçisidir.\""
+        },
+        {
+          "de": "Dann kommen das Gebet (Salah), die Abgabe für Bedürftige (Zakat) und das Fasten im Ramadan (Saum).",
+          "tr": "Sonra namaz, zekât ve ramazan orucu gelir."
+        },
+        {
+          "de": "Die fünfte Säule ist die Pilgerfahrt nach Mekka (Haddsch) – für alle, die gesund sind und es sich leisten können.",
+          "tr": "Beşincisi Mekke'ye hacca gitmektir; sağlığı ve imkânı olanlar için."
+        }
+      ]
+    },
+    {
+      "id": "begriff-schahada",
+      "type": "concept",
+      "emoji": "☝️",
+      "term": {
+        "de": "die Schahada",
+        "tr": "Kelime-i şehadet"
+      },
+      "explanation": {
+        "de": "Die Schahada ist das Glaubensbekenntnis der Muslime.",
+        "tr": "Kelime-i şehadet, Müslümanların inancını dile getiren sözdür."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "saeulen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne die Säulen zu!",
+        "tr": "Şartları eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Salah",
+            "tr": "Salât"
+          },
+          "right": {
+            "de": "das Gebet",
+            "tr": "namaz"
+          }
+        },
+        {
+          "left": {
+            "de": "Saum",
+            "tr": "Savm"
+          },
+          "right": {
+            "de": "das Fasten",
+            "tr": "oruç"
+          }
+        },
+        {
+          "left": {
+            "de": "Haddsch",
+            "tr": "Hac"
+          },
+          "right": {
+            "de": "die Pilgerfahrt",
+            "tr": "hac yolculuğu"
+          }
+        },
+        {
+          "left": {
+            "de": "Zakat",
+            "tr": "Zekât"
+          },
+          "right": {
+            "de": "die Abgabe für Bedürftige",
+            "tr": "ihtiyaç sahiplerine verilen pay"
+          }
+        }
+      ]
+    },
+    {
+      "id": "erste",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche ist die erste Säule?",
+        "tr": "Birinci şart hangisidir?"
+      },
+      "options": [
+        {
+          "de": "die Schahada",
+          "tr": "kelime-i şehadet"
+        },
+        {
+          "de": "das Fasten",
+          "tr": "oruç"
+        },
+        {
+          "de": "die Pilgerfahrt",
+          "tr": "hac"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

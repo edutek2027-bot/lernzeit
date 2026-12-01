@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-vs3-w01",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 1,
+  "emoji": "🎒",
+  "title": {
+    "de": "Iqra – Lies! Gemeinsam lernen",
+    "tr": "İkra – Oku! Birlikte öğrenmek"
+  },
+  "summary": {
+    "de": "Das erste Wort des Koran ruft uns zum Lernen auf.",
+    "tr": "Kur'an'ın ilk kelimesi bizi öğrenmeye çağırır."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass das erste offenbarte Wort „Iqra“ war.",
+      "tr": "İnen ilk kelimenin \"İkra\" olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann Regeln für ein gutes Miteinander in der Klasse finden.",
+      "tr": "Sınıfta iyi geçinmek için kurallar belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Lernen ist wertvoll",
+        "tr": "Öğrenmek değerlidir"
+      },
+      "paragraphs": [
+        {
+          "de": "Das erste Wort, das Allah dem Propheten Muhammad offenbart hat, war „Iqra“ – „Lies!“.",
+          "tr": "Allah'ın Peygamberimize indirdiği ilk kelime \"İkra\", yani \"Oku!\" idi."
+        },
+        {
+          "de": "Im Islam ist Lernen sehr wichtig. Wissen hilft uns, die Welt und uns selbst zu verstehen.",
+          "tr": "İslam'da öğrenmek çok önemlidir. Bilgi, dünyayı ve kendimizi anlamamıza yardım eder."
+        },
+        {
+          "de": "Der Prophet hat gesagt: Wer einen Weg geht, um Wissen zu suchen, dem erleichtert Allah den Weg ins Paradies.",
+          "tr": "Peygamberimiz şöyle buyurdu: Kim ilim öğrenmek için bir yola girerse, Allah ona cennete giden yolu kolaylaştırır."
+        },
+        {
+          "de": "In der Klasse lernen wir gemeinsam: Wir hören einander zu und helfen einander.",
+          "tr": "Sınıfta birlikte öğreniriz: Birbirimizi dinler ve birbirimize yardım ederiz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ilm",
+      "type": "concept",
+      "emoji": "📚",
+      "term": {
+        "de": "das Wissen (Ilm)",
+        "tr": "İlim"
+      },
+      "explanation": {
+        "de": "Ilm ist das Wissen. Muslime sollen ihr ganzes Leben lang lernen.",
+        "tr": "İlim bilgidir. Müslümanlar hayatları boyunca öğrenmelidir."
+      }
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "erstes",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was war das erste offenbarte Wort?",
+        "tr": "İlk inen kelime hangisiydi?"
+      },
+      "options": [
+        {
+          "de": "Iqra – Lies!",
+          "tr": "İkra – Oku!"
+        },
+        {
+          "de": "Salam – Friede",
+          "tr": "Selam – barış"
+        },
+        {
+          "de": "Allahu akbar",
+          "tr": "Allahu ekber"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nurkinder",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nur Kinder müssen lernen.",
+        "tr": "Sadece çocuklar öğrenmelidir."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Man lernt das ganze Leben lang.",
+        "tr": "İnsan hayatı boyunca öğrenir."
+      }
+    }
+  ]
+}

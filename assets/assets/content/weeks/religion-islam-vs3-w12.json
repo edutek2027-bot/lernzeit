@@ -1,0 +1,152 @@
+{
+  "id": "religion-islam-vs3-w12",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 12,
+  "emoji": "🕊️",
+  "title": {
+    "de": "Die Hidschra – von Mekka nach Medina",
+    "tr": "Hicret – Mekke'den Medine'ye"
+  },
+  "summary": {
+    "de": "Der Prophet und die Muslime finden in Medina ein neues Zuhause.",
+    "tr": "Peygamberimiz ve Müslümanlar Medine'de yeni bir yuva bulur."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, warum die Muslime nach Medina gingen.",
+      "tr": "Müslümanların neden Medine'ye gittiğini anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass mit der Hidschra die islamische Zeitrechnung beginnt.",
+      "tr": "Hicri takvimin hicretle başladığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine wichtige Reise",
+        "tr": "Önemli bir yolculuk"
+      },
+      "paragraphs": [
+        {
+          "de": "In Mekka wurden die Muslime ungerecht behandelt. Sie durften ihren Glauben nicht in Frieden leben.",
+          "tr": "Mekke'de Müslümanlara haksızlık yapılıyordu. İnançlarını huzur içinde yaşayamıyorlardı."
+        },
+        {
+          "de": "Im Jahr 622 ging der Prophet Muhammad mit seinem Freund Abu Bakr nach Medina.",
+          "tr": "622 yılında Peygamberimiz arkadaşı Ebû Bekir ile birlikte Medine'ye gitti."
+        },
+        {
+          "de": "Die Menschen in Medina empfingen sie mit Freude und Liedern. Sie teilten ihre Häuser mit den Neuankömmlingen.",
+          "tr": "Medineliler onları sevinçle ve ilahilerle karşıladı. Evlerini yeni gelenlerle paylaştılar."
+        },
+        {
+          "de": "Mit diesem Jahr beginnt der islamische Kalender.",
+          "tr": "Hicri takvim bu yılla başlar."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-muhammed-ilkokul"
+    },
+    {
+      "id": "begriff-hidschra",
+      "type": "concept",
+      "emoji": "🐪",
+      "term": {
+        "de": "die Hidschra",
+        "tr": "Hicret"
+      },
+      "explanation": {
+        "de": "Hidschra heißt Auswanderung. Gemeint ist die Reise von Mekka nach Medina.",
+        "tr": "Hicret göç demektir. Mekke'den Medine'ye yapılan yolculuktur."
+      }
+    },
+    {
+      "id": "begriff-ansar",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "die Ansar",
+        "tr": "Ensar"
+      },
+      "explanation": {
+        "de": "Die Ansar waren die Helfer in Medina, die die Muslime aus Mekka aufnahmen.",
+        "tr": "Ensar, Mekke'den gelen Müslümanları bağırlarına basan Medineli yardımcılardır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "begleiter",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer begleitete den Propheten auf der Hidschra?",
+        "tr": "Hicrette Peygamberimize kim eşlik etti?"
+      },
+      "options": [
+        {
+          "de": "Abu Bakr",
+          "tr": "Ebû Bekir"
+        },
+        {
+          "de": "Musa",
+          "tr": "Musa"
+        },
+        {
+          "de": "Yusuf",
+          "tr": "Yusuf"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kalender",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mit der Hidschra beginnt der islamische Kalender.",
+        "tr": "Hicri takvim hicretle başlar."
+      },
+      "correct": true
+    },
+    {
+      "id": "orte",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Mekka",
+            "tr": "Mekke"
+          },
+          "right": {
+            "de": "Geburtsstadt des Propheten",
+            "tr": "Peygamberimizin doğduğu şehir"
+          }
+        },
+        {
+          "left": {
+            "de": "Medina",
+            "tr": "Medine"
+          },
+          "right": {
+            "de": "neue Heimat der Muslime",
+            "tr": "Müslümanların yeni yurdu"
+          }
+        }
+      ]
+    }
+  ]
+}

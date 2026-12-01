@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs1-w01",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 1,
+  "emoji": "👋",
+  "title": {
+    "de": "As-salamu alaikum – Hallo!",
+    "tr": "Esselâmu aleyküm – Merhaba!"
+  },
+  "summary": {
+    "de": "Wir lernen uns kennen und grüßen einander.",
+    "tr": "Birbirimizi tanıyor ve selamlaşıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann meinen Namen sagen.",
+      "tr": "Adımı söyleyebilirim."
+    },
+    {
+      "de": "Ich kann den Gruß „As-salamu alaikum“ sagen.",
+      "tr": "\"Esselâmu aleyküm\" diye selam verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wir grüßen uns",
+        "tr": "Selamlaşıyoruz"
+      },
+      "paragraphs": [
+        {
+          "de": "Heute beginnt der Religionsunterricht.",
+          "tr": "Bugün din dersi başlıyor."
+        },
+        {
+          "de": "Muslime grüßen mit „As-salamu alaikum“. Das heißt: Friede sei mit dir.",
+          "tr": "Müslümanlar \"Esselâmu aleyküm\" diye selam verir. Bunun anlamı: Barış seninle olsun."
+        },
+        {
+          "de": "Die Antwort ist: „Wa alaikum as-salam“ – und mit dir sei Friede.",
+          "tr": "Cevabı şudur: \"Ve aleyküm selâm\" – barış seninle de olsun."
+        },
+        {
+          "de": "Ein Gruß macht froh. Wir lächeln dabei.",
+          "tr": "Selam vermek insanı sevindirir. Selam verirken gülümseriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-salam",
+      "type": "concept",
+      "emoji": "🕊️",
+      "term": {
+        "de": "der Salam",
+        "tr": "Selam"
+      },
+      "explanation": {
+        "de": "Salam heißt Frieden. Mit dem Salam wünschen wir einander Frieden.",
+        "tr": "Selam barış demektir. Selam vererek birbirimize barış dileriz."
+      }
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gruss",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie grüßen Muslime?",
+        "tr": "Müslümanlar nasıl selam verir?"
+      },
+      "options": [
+        {
+          "de": "As-salamu alaikum",
+          "tr": "Esselâmu aleyküm"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Auf Wiedersehen",
+          "tr": "Hoşça kal"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "laecheln",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein freundlicher Gruß macht andere froh.",
+        "tr": "Güler yüzle verilen selam başkalarını sevindirir."
+      },
+      "correct": true
+    }
+  ]
+}

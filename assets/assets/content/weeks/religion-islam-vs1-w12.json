@@ -1,0 +1,101 @@
+{
+  "id": "religion-islam-vs1-w12",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 12,
+  "emoji": "⛵",
+  "title": {
+    "de": "Der Prophet Nuh und die Tiere",
+    "tr": "Hz. Nuh ve hayvanlar"
+  },
+  "summary": {
+    "de": "Nuh baut ein großes Schiff und rettet die Tiere.",
+    "tr": "Nuh büyük bir gemi yapar ve hayvanları kurtarır."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Nuh nacherzählen.",
+      "tr": "Hz. Nuh'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Nuh Allah vertraut hat.",
+      "tr": "Hz. Nuh'un Allah'a güvendiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die große Arche",
+        "tr": "Büyük gemi"
+      },
+      "paragraphs": [
+        {
+          "de": "Nuh war ein Prophet. Er sagte den Menschen: Seid gut und glaubt an Allah.",
+          "tr": "Nuh bir peygamberdi. İnsanlara \"İyi olun ve Allah'a inanın\" dedi."
+        },
+        {
+          "de": "Allah sagte zu Nuh: Bau ein großes Schiff!",
+          "tr": "Allah Nuh'a \"Büyük bir gemi yap!\" dedi."
+        },
+        {
+          "de": "Nuh nahm seine Familie und von jedem Tier ein Paar mit.",
+          "tr": "Nuh ailesini ve her hayvandan bir çifti gemiye aldı."
+        },
+        {
+          "de": "Es regnete lange. Doch Allah beschützte alle auf dem Schiff.",
+          "tr": "Uzun süre yağmur yağdı. Ama Allah gemidekilerin hepsini korudu."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-nuh-ilkokul"
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bauen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was baute Nuh?",
+        "tr": "Nuh ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "ein großes Schiff",
+          "tr": "büyük bir gemi"
+        },
+        {
+          "de": "ein Haus",
+          "tr": "bir ev"
+        },
+        {
+          "de": "eine Brücke",
+          "tr": "bir köprü"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tiere",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nuh nahm Tiere mit auf das Schiff.",
+        "tr": "Nuh hayvanları da gemiye aldı."
+      },
+      "correct": true
+    }
+  ]
+}
