@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-vs4-w02",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 2,
+  "emoji": "☝️",
+  "title": {
+    "de": "Allah ist einer – Sure al-Ikhlas",
+    "tr": "Allah birdir – İhlâs Suresi"
+  },
+  "summary": {
+    "de": "Wir lernen den Tawhid kennen: den Glauben an den einen Gott.",
+    "tr": "Tevhidi, yani tek Allah'a inancı öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Tawhid bedeutet.",
+      "tr": "Tevhidin ne demek olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne den Inhalt der Sure al-Ikhlas.",
+      "tr": "İhlâs Suresi'nin anlamını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Sag: Er ist Allah, ein Einziger",
+        "tr": "De ki: O Allah birdir"
+      },
+      "paragraphs": [
+        {
+          "de": "Der wichtigste Glaubenssatz im Islam ist der Tawhid: Es gibt nur einen Gott.",
+          "tr": "İslam'daki en önemli inanç esası tevhittir: Yalnızca bir Allah vardır."
+        },
+        {
+          "de": "Die Sure al-Ikhlas sagt: Allah ist einer. Allah ist der Ewige, auf den alle angewiesen sind.",
+          "tr": "İhlâs Suresi şöyle der: Allah birdir. Allah Samed'dir; her şey ona muhtaçtır."
+        },
+        {
+          "de": "Er hat nicht gezeugt und ist nicht gezeugt worden. Und niemand ist ihm gleich.",
+          "tr": "O doğurmamış ve doğmamıştır. Hiçbir şey ona denk değildir."
+        },
+        {
+          "de": "Die Sure ist kurz, aber sehr wichtig. Der Prophet sagte, sie ist so viel wert wie ein Drittel des Koran.",
+          "tr": "Bu sure kısadır ama çok önemlidir. Peygamberimiz onun Kur'an'ın üçte birine denk olduğunu söyledi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tawhid",
+      "type": "concept",
+      "emoji": "☝️",
+      "term": {
+        "de": "der Tawhid",
+        "tr": "Tevhit"
+      },
+      "explanation": {
+        "de": "Tawhid ist der Glaube, dass Allah einer ist und nichts ihm gleicht.",
+        "tr": "Tevhit, Allah'ın bir olduğuna ve hiçbir şeyin ona benzemediğine inanmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sure",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Sure handelt von der Einheit Allahs?",
+        "tr": "Hangi sure Allah'ın birliğini anlatır?"
+      },
+      "options": [
+        {
+          "de": "al-Ikhlas",
+          "tr": "İhlâs"
+        },
+        {
+          "de": "an-Naml",
+          "tr": "Neml"
+        },
+        {
+          "de": "al-Asr",
+          "tr": "Asr"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gleich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Etwas in der Schöpfung ist Allah gleich.",
+        "tr": "Yaratılmışlardan biri Allah'a denktir."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Nichts ist Allah gleich.",
+        "tr": "Hiçbir şey Allah'a denk değildir."
+      }
+    }
+  ]
+}

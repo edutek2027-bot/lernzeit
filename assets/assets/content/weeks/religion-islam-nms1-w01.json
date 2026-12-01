@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms1-w01",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 1,
+  "emoji": "🏫",
+  "title": {
+    "de": "Neue Schule – wer bin ich?",
+    "tr": "Yeni okul – ben kimim?"
+  },
+  "summary": {
+    "de": "In der neuen Schule lernen wir uns und unsere Vielfalt kennen.",
+    "tr": "Yeni okulda kendimizi ve farklılıklarımızı tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann beschreiben, was zu meiner Identität gehört.",
+      "tr": "Kimliğimi oluşturan şeyleri anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Vielfalt im Koran als Zeichen Allahs gilt.",
+      "tr": "Kur'an'da farklılıkların Allah'ın ayetlerinden sayıldığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Viele Seiten von mir",
+        "tr": "Benim birçok yönüm"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Wechsel in die Mittelschule ist ein großer Schritt: neue Lehrkräfte, neue Fächer, neue Freundinnen und Freunde.",
+          "tr": "Ortaokula geçmek büyük bir adımdır: yeni öğretmenler, yeni dersler, yeni arkadaşlar."
+        },
+        {
+          "de": "Meine Identität hat viele Teile: meine Familie, meine Sprachen, meine Hobbys, meine Religion und Österreich als meine Heimat.",
+          "tr": "Kimliğimin birçok parçası vardır: ailem, dillerim, hobilerim, dinim ve yurdum Avusturya."
+        },
+        {
+          "de": "Im Koran heißt es: Zu seinen Zeichen gehört die Erschaffung der Himmel und der Erde und die Verschiedenheit eurer Sprachen und Farben (30:22).",
+          "tr": "Kur'an'da şöyle buyrulur: Göklerin ve yerin yaratılması, dillerinizin ve renklerinizin farklı olması onun ayetlerindendir (30:22)."
+        },
+        {
+          "de": "Vielfalt ist also kein Problem, sondern ein Reichtum.",
+          "tr": "Yani farklılık bir sorun değil, bir zenginliktir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-identitaet",
+      "type": "concept",
+      "emoji": "🧩",
+      "term": {
+        "de": "die Identität",
+        "tr": "Kimlik"
+      },
+      "explanation": {
+        "de": "Identität ist alles, was mich als Person ausmacht.",
+        "tr": "Kimlik, beni ben yapan her şeydir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vielfalt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Koran ist die Verschiedenheit der Sprachen ein Zeichen Allahs.",
+        "tr": "Kur'an'a göre dillerin farklılığı Allah'ın ayetlerindendir."
+      },
+      "correct": true
+    },
+    {
+      "id": "teil",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was kann Teil meiner Identität sein?",
+        "tr": "Hangisi kimliğimin bir parçası olabilir?"
+      },
+      "options": [
+        {
+          "de": "Familie, Sprachen, Hobbys und Religion",
+          "tr": "aile, diller, hobiler ve din"
+        },
+        {
+          "de": "nur meine Schuhgröße",
+          "tr": "sadece ayakkabı numaram"
+        },
+        {
+          "de": "nur die Noten",
+          "tr": "sadece notlarım"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w01",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 1,
+  "emoji": "🧩",
+  "title": {
+    "de": "Muslimisch und österreichisch",
+    "tr": "Müslüman ve Avusturyalı"
+  },
+  "summary": {
+    "de": "Wie passen Glaube, Herkunft und Heimat zusammen?",
+    "tr": "İnanç, köken ve yurt nasıl bir araya gelir?"
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann über meine verschiedenen Zugehörigkeiten sprechen.",
+      "tr": "Farklı aidiyetlerim hakkında konuşabilirim."
+    },
+    {
+      "de": "Ich kenne Rechte, die mir als Muslim in Österreich zustehen.",
+      "tr": "Avusturya'da bir Müslüman olarak sahip olduğum hakları bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mehrere Zugehörigkeiten",
+        "tr": "Birden fazla aidiyet"
+      },
+      "paragraphs": [
+        {
+          "de": "Viele Jugendliche fragen sich: Bin ich österreichisch, türkisch, bosnisch, arabisch – oder muslimisch? Die Antwort kann lauten: alles zugleich.",
+          "tr": "Birçok genç kendine şunu sorar: Avusturyalı mıyım, Türk mü, Boşnak mı, Arap mı, yoksa Müslüman mı? Cevap şu olabilir: hepsi birden."
+        },
+        {
+          "de": "Die österreichische Verfassung garantiert Religionsfreiheit. Muslime dürfen ihren Glauben leben – so wie alle anderen auch.",
+          "tr": "Avusturya anayasası din özgürlüğünü güvence altına alır. Müslümanlar da herkes gibi inançlarını yaşayabilir."
+        },
+        {
+          "de": "Der Prophet liebte seine Heimatstadt Mekka. Liebe zur Heimat und Glaube schließen sich nicht aus.",
+          "tr": "Peygamberimiz memleketi Mekke'yi severdi. Yurt sevgisi ile iman birbirini dışlamaz."
+        },
+        {
+          "de": "Zugehörigkeit heißt auch Mitverantwortung: sich für die Gesellschaft einsetzen, in der man lebt.",
+          "tr": "Aidiyet aynı zamanda sorumluluktur: içinde yaşadığımız toplum için çaba göstermek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-religionsfreiheit",
+      "type": "concept",
+      "emoji": "🗽",
+      "term": {
+        "de": "die Religionsfreiheit",
+        "tr": "Din özgürlüğü"
+      },
+      "explanation": {
+        "de": "Jeder Mensch darf seine Religion frei wählen, ausüben oder auch keine haben.",
+        "tr": "Her insan dinini özgürce seçebilir, yaşayabilir ya da hiçbir dine inanmayabilir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zugleich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man kann zugleich österreichisch und muslimisch sein.",
+        "tr": "İnsan aynı anda hem Avusturyalı hem Müslüman olabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "verfassung",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was garantiert die österreichische Verfassung?",
+        "tr": "Avusturya anayasası neyi güvence altına alır?"
+      },
+      "options": [
+        {
+          "de": "Religionsfreiheit",
+          "tr": "din özgürlüğü"
+        },
+        {
+          "de": "eine Staatsreligion für alle",
+          "tr": "herkes için tek bir devlet dini"
+        },
+        {
+          "de": "ein Verbot aller Religionen",
+          "tr": "bütün dinlerin yasaklanması"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w12",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 12,
+  "emoji": "💰",
+  "title": {
+    "de": "Ehrlich handeln – Wirtschaft und Ethik",
+    "tr": "Dürüst ticaret – ekonomi ve ahlak"
+  },
+  "summary": {
+    "de": "Der Prophet war Kaufmann. Welche Regeln gelten für fairen Handel?",
+    "tr": "Peygamberimiz tüccardı. Adil ticaretin kuralları nelerdir?"
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann islamische Prinzipien für fairen Handel nennen.",
+      "tr": "Adil ticaret için İslami ilkeleri sayabilirim."
+    },
+    {
+      "de": "Ich kann über mein eigenes Konsumverhalten nachdenken.",
+      "tr": "Kendi tüketim alışkanlıklarım üzerine düşünebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Volles Maß geben",
+        "tr": "Ölçüyü tam tutmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran warnt vor denen, die beim Messen und Wiegen betrügen (83:1–3).",
+          "tr": "Kur'an, ölçüde ve tartıda hile yapanları uyarır (83:1–3)."
+        },
+        {
+          "de": "Der Prophet sagte: Wer betrügt, gehört nicht zu uns. Ein ehrlicher Händler wird mit den Propheten und Wahrhaftigen sein.",
+          "tr": "Peygamberimiz şöyle buyurdu: Bizi aldatan bizden değildir. Dürüst tüccar peygamberlerle ve sıddıklarla beraberdir."
+        },
+        {
+          "de": "Zinsen (Riba) sind im Islam verboten, weil sie Arme ausbeuten können. Gerechter Lohn soll gezahlt werden, „bevor der Schweiß trocknet“.",
+          "tr": "İslam'da faiz (riba) yasaktır, çünkü yoksulları sömürebilir. İşçiye ücreti \"alın teri kurumadan\" ödenmelidir."
+        },
+        {
+          "de": "Auch Kaufende tragen Verantwortung: Wurde das Produkt fair hergestellt? Brauche ich es wirklich?",
+          "tr": "Alıcıların da sorumluluğu vardır: Bu ürün adil şartlarda mı üretildi? Gerçekten ihtiyacım var mı?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-riba",
+      "type": "concept",
+      "emoji": "🚫",
+      "term": {
+        "de": "der Zins (Riba)",
+        "tr": "Faiz (riba)"
+      },
+      "explanation": {
+        "de": "Riba ist Zins oder unrechtmäßiger Gewinn aus Geldverleih und im Islam verboten.",
+        "tr": "Riba, borç verilen paradan alınan haksız kazançtır ve İslam'da yasaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lohn",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann soll Lohn laut Hadith gezahlt werden?",
+        "tr": "Hadise göre ücret ne zaman ödenmelidir?"
+      },
+      "options": [
+        {
+          "de": "bevor der Schweiß trocknet",
+          "tr": "alın teri kurumadan"
+        },
+        {
+          "de": "nach einem Jahr",
+          "tr": "bir yıl sonra"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "betrug",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Betrug beim Handel ist im Islam verboten.",
+        "tr": "İslam'da ticarette hile yasaktır."
+      },
+      "correct": true
+    }
+  ]
+}

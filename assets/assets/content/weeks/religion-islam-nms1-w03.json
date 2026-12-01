@@ -1,0 +1,121 @@
+{
+  "id": "religion-islam-nms1-w03",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 3,
+  "emoji": "✨",
+  "title": {
+    "de": "Allahs schöne Namen",
+    "tr": "Esmâ-ül Hüsnâ"
+  },
+  "summary": {
+    "de": "Durch seine Namen lernen wir Allah besser kennen.",
+    "tr": "Allah'ı isimleri aracılığıyla daha iyi tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Namen Allahs und ihre Bedeutung erklären.",
+      "tr": "Allah'ın üç ismini ve anlamlarını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann einen Namen mit meinem Alltag verbinden.",
+      "tr": "Bir ismi günlük hayatımla ilişkilendirebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die schönsten Namen",
+        "tr": "En güzel isimler"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Allah gehören die schönsten Namen (7:180). Die Überlieferung nennt 99 davon.",
+          "tr": "Kur'an şöyle der: En güzel isimler Allah'ındır (7:180). Rivayetlerde bunlardan 99'u sayılır."
+        },
+        {
+          "de": "Al-Alim heißt der Allwissende: Allah weiß alles, auch was in unseren Herzen ist.",
+          "tr": "el-Alîm, her şeyi bilen demektir: Allah kalplerimizdekini bile bilir."
+        },
+        {
+          "de": "Al-Adl heißt der Gerechte: Bei Allah geht kein Unrecht verloren.",
+          "tr": "el-Adl, adaletli olan demektir: Allah katında hiçbir haksızlık kaybolmaz."
+        },
+        {
+          "de": "Al-Ghafur heißt der Vergebende: Wer ehrlich bereut, findet bei Allah Vergebung. Wir können versuchen, diese Eigenschaften auch im Kleinen zu leben – gerecht sein und verzeihen.",
+          "tr": "el-Gafûr, çok bağışlayan demektir: İçtenlikle pişman olan Allah'ın affını bulur. Biz de bu güzel özellikleri küçük ölçüde yaşamaya çalışabiliriz: adaletli olmak ve affetmek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-asma",
+      "type": "concept",
+      "emoji": "📿",
+      "term": {
+        "de": "al-Asma al-Husna",
+        "tr": "Esmâ-ül Hüsnâ"
+      },
+      "explanation": {
+        "de": "So heißen die schönsten Namen Allahs, die seine Eigenschaften beschreiben.",
+        "tr": "Allah'ın sıfatlarını anlatan en güzel isimlerine böyle denir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "namen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne die Namen zu!",
+        "tr": "İsimleri eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "al-Alim",
+            "tr": "el-Alîm"
+          },
+          "right": {
+            "de": "der Allwissende",
+            "tr": "her şeyi bilen"
+          }
+        },
+        {
+          "left": {
+            "de": "al-Adl",
+            "tr": "el-Adl"
+          },
+          "right": {
+            "de": "der Gerechte",
+            "tr": "adaletli olan"
+          }
+        },
+        {
+          "left": {
+            "de": "al-Ghafur",
+            "tr": "el-Gafûr"
+          },
+          "right": {
+            "de": "der Vergebende",
+            "tr": "çok bağışlayan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anzahl",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Überlieferung nennt 99 Namen Allahs.",
+        "tr": "Rivayetlerde Allah'ın 99 ismi sayılır."
+      },
+      "correct": true
+    }
+  ]
+}

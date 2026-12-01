@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w03",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 3,
+  "emoji": "⚖️",
+  "title": {
+    "de": "Gerechtigkeit – Adl",
+    "tr": "Adalet"
+  },
+  "summary": {
+    "de": "Gerecht sein – auch wenn es gegen uns selbst geht.",
+    "tr": "Kendi aleyhimize bile olsa adaletli olmak."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Koranvers 4:135 erklären.",
+      "tr": "Nisâ Suresi 135. ayeti açıklayabilirim."
+    },
+    {
+      "de": "Ich kann zwischen gleich und gerecht unterscheiden.",
+      "tr": "Eşit ile adil arasındaki farkı anlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Steht ein für Gerechtigkeit",
+        "tr": "Adaleti ayakta tutun"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Steht fest für Gerechtigkeit ein, auch wenn es gegen euch selbst, eure Eltern oder Verwandten geht (4:135).",
+          "tr": "Kur'an'da şöyle buyrulur: Kendiniz, anne babanız ve yakınlarınız aleyhine de olsa adaleti titizlikle ayakta tutun (4:135)."
+        },
+        {
+          "de": "Und: Der Hass auf eine Gruppe soll euch nicht dazu bringen, ungerecht zu sein (5:8).",
+          "tr": "Ve: Bir topluluğa duyduğunuz kin sizi adaletsizliğe sürüklemesin (5:8)."
+        },
+        {
+          "de": "Gerecht ist nicht immer, allen genau dasselbe zu geben. Ein Kind mit Brille braucht eine Brille – die anderen nicht.",
+          "tr": "Adalet her zaman herkese aynı şeyi vermek değildir. Gözlüğe ihtiyacı olan çocuğa gözlük gerekir, diğerlerine değil."
+        },
+        {
+          "de": "Gerechtigkeit beginnt im Kleinen: beim Teilen, beim Schiedsrichten im Sport und beim Zuhören beider Seiten.",
+          "tr": "Adalet küçük şeylerde başlar: paylaşırken, sporda hakemlik yaparken ve iki tarafı da dinlerken."
+        }
+      ]
+    },
+    {
+      "id": "begriff-adl",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "die Gerechtigkeit (Adl)",
+        "tr": "Adalet"
+      },
+      "explanation": {
+        "de": "Adl heißt, jedem das zu geben, was ihm zusteht.",
+        "tr": "Adalet, herkese hakkını vermektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "selbst",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Koran soll man gerecht sein, auch wenn es gegen einen selbst geht.",
+        "tr": "Kur'an'a göre insan kendi aleyhine de olsa adaletli olmalıdır."
+      },
+      "correct": true
+    },
+    {
+      "id": "gerecht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist gerecht?",
+        "tr": "Hangisi adildir?"
+      },
+      "options": [
+        {
+          "de": "beide Seiten anhören, bevor man urteilt",
+          "tr": "karar vermeden önce iki tarafı da dinlemek"
+        },
+        {
+          "de": "immer dem besten Freund recht geben",
+          "tr": "her zaman en iyi arkadaşı haklı bulmak"
+        },
+        {
+          "de": "nur eine Seite anhören",
+          "tr": "sadece bir tarafı dinlemek"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

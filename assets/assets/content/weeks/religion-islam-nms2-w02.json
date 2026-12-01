@@ -1,0 +1,135 @@
+{
+  "id": "religion-islam-nms2-w02",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 2,
+  "emoji": "💚",
+  "title": {
+    "de": "Islam, Iman, Ihsan",
+    "tr": "İslam, iman, ihsan"
+  },
+  "summary": {
+    "de": "Der Gabriel-Hadith beschreibt drei Stufen der Religion.",
+    "tr": "Cibril hadisi dinin üç boyutunu anlatır."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Gabriel-Hadith nacherzählen.",
+      "tr": "Cibril hadisini anlatabilirim."
+    },
+    {
+      "de": "Ich kann Islam, Iman und Ihsan unterscheiden.",
+      "tr": "İslam, iman ve ihsanı ayırt edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Fremder mit Fragen",
+        "tr": "Soru soran yabancı"
+      },
+      "paragraphs": [
+        {
+          "de": "Eines Tages kam ein Mann mit sehr weißer Kleidung zum Propheten. Niemand kannte ihn. Er setzte sich zu ihm und stellte Fragen.",
+          "tr": "Bir gün bembeyaz giysili bir adam Peygamberimizin yanına geldi. Kimse onu tanımıyordu. Yanına oturdu ve sorular sordu."
+        },
+        {
+          "de": "„Was ist Islam?“ – Der Prophet nannte die fünf Säulen. „Was ist Iman?“ – Er nannte die sechs Glaubensgrundsätze.",
+          "tr": "\"İslam nedir?\" Peygamberimiz beş şartı saydı. \"İman nedir?\" İmanın altı esasını saydı."
+        },
+        {
+          "de": "„Was ist Ihsan?“ – „Dass du Allah dienst, als ob du ihn siehst. Und wenn du ihn nicht siehst, so sieht er dich.“",
+          "tr": "\"İhsan nedir?\" \"Allah'a onu görüyormuş gibi ibadet etmendir. Sen onu görmesen de o seni görür.\""
+        },
+        {
+          "de": "Danach sagte der Prophet: Das war Dschibril. Er kam, um euch eure Religion zu lehren.",
+          "tr": "Sonra Peygamberimiz şöyle dedi: O Cebrail'di. Size dininizi öğretmeye geldi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ihsan",
+      "type": "concept",
+      "emoji": "🌟",
+      "term": {
+        "de": "der Ihsan",
+        "tr": "İhsan"
+      },
+      "explanation": {
+        "de": "Ihsan heißt, alles so gut wie möglich zu tun, im Bewusstsein, dass Allah einen sieht.",
+        "tr": "İhsan, Allah'ın bizi gördüğünün bilinciyle her şeyi en güzel şekilde yapmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "stufen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Islam",
+            "tr": "İslam"
+          },
+          "right": {
+            "de": "die fünf Säulen",
+            "tr": "beş şart"
+          }
+        },
+        {
+          "left": {
+            "de": "Iman",
+            "tr": "İman"
+          },
+          "right": {
+            "de": "die sechs Glaubensgrundsätze",
+            "tr": "imanın altı esası"
+          }
+        },
+        {
+          "left": {
+            "de": "Ihsan",
+            "tr": "İhsan"
+          },
+          "right": {
+            "de": "Allah dienen, als ob man ihn sieht",
+            "tr": "Allah'ı görüyormuş gibi ibadet etmek"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fremder",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer war der Fremde?",
+        "tr": "Yabancı kimdi?"
+      },
+      "options": [
+        {
+          "de": "der Engel Dschibril",
+          "tr": "Cebrail meleği"
+        },
+        {
+          "de": "ein Händler",
+          "tr": "bir tüccar"
+        },
+        {
+          "de": "Abu Bakr",
+          "tr": "Ebû Bekir"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

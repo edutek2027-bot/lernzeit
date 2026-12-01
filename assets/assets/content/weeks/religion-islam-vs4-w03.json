@@ -1,0 +1,131 @@
+{
+  "id": "religion-islam-vs4-w03",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 3,
+  "emoji": "📚",
+  "title": {
+    "de": "Die heiligen Bücher",
+    "tr": "İlahi kitaplar"
+  },
+  "summary": {
+    "de": "Allah hat Propheten Bücher als Rechtleitung gegeben.",
+    "tr": "Allah, peygamberlere yol gösterici kitaplar indirdi."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die vier großen Offenbarungsschriften nennen.",
+      "tr": "Dört büyük ilahi kitabı sayabilirim."
+    },
+    {
+      "de": "Ich kann sie den richtigen Propheten zuordnen.",
+      "tr": "Onları doğru peygamberle eşleştirebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bücher als Licht",
+        "tr": "Işık olan kitaplar"
+      },
+      "paragraphs": [
+        {
+          "de": "Muslime glauben an die Bücher, die Allah den Propheten offenbart hat.",
+          "tr": "Müslümanlar, Allah'ın peygamberlere indirdiği kitaplara inanır."
+        },
+        {
+          "de": "Musa erhielt die Tora, Dawud die Psalmen (Zabur) und Isa das Evangelium (Indschil).",
+          "tr": "Hz. Musa'ya Tevrat, Hz. Davud'a Zebur, Hz. İsa'ya İncil verildi."
+        },
+        {
+          "de": "Der Koran wurde dem Propheten Muhammad offenbart. Er ist die letzte Offenbarung.",
+          "tr": "Kur'an, Peygamberimiz Hz. Muhammed'e indirildi. O son ilahi kitaptır."
+        },
+        {
+          "de": "Darum nennt der Koran Juden und Christen „Leute der Schrift“.",
+          "tr": "Bu yüzden Kur'an Yahudi ve Hristiyanlara \"Ehl-i kitap\" der."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ahl-al-kitab",
+      "type": "concept",
+      "emoji": "📖",
+      "term": {
+        "de": "die Leute der Schrift",
+        "tr": "Ehl-i kitap"
+      },
+      "explanation": {
+        "de": "So nennt der Koran Juden und Christen, denen ebenfalls Schriften offenbart wurden.",
+        "tr": "Kur'an, kendilerine de kitap verilmiş olan Yahudi ve Hristiyanları böyle adlandırır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "buecher",
+      "type": "matching",
+      "prompt": {
+        "de": "Welches Buch erhielt welcher Prophet?",
+        "tr": "Hangi kitap hangi peygambere verildi?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Tora",
+            "tr": "Tevrat"
+          },
+          "right": {
+            "de": "Musa",
+            "tr": "Musa"
+          }
+        },
+        {
+          "left": {
+            "de": "Psalmen (Zabur)",
+            "tr": "Zebur"
+          },
+          "right": {
+            "de": "Dawud",
+            "tr": "Davud"
+          }
+        },
+        {
+          "left": {
+            "de": "Evangelium (Indschil)",
+            "tr": "İncil"
+          },
+          "right": {
+            "de": "Isa",
+            "tr": "İsa"
+          }
+        },
+        {
+          "left": {
+            "de": "Koran",
+            "tr": "Kur'an"
+          },
+          "right": {
+            "de": "Muhammad",
+            "tr": "Muhammed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "letzte",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran ist die letzte Offenbarung.",
+        "tr": "Kur'an son ilahi kitaptır."
+      },
+      "correct": true
+    }
+  ]
+}

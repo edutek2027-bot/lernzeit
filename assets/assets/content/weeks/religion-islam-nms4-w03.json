@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w03",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 3,
+  "emoji": "❓",
+  "title": {
+    "de": "Zweifel und Fragen",
+    "tr": "Şüphe ve sorular"
+  },
+  "summary": {
+    "de": "Auch Propheten stellten Fragen – Zweifel kann zu tieferem Glauben führen.",
+    "tr": "Peygamberler de soru sordu; şüphe daha derin bir imana götürebilir."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Frage Ibrahims in 2:260 erklären.",
+      "tr": "Hz. İbrahim'in 2:260'taki sorusunu açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, wo ich mit Glaubensfragen hingehen kann.",
+      "tr": "İnançla ilgili sorularımı kime sorabileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Damit mein Herz Ruhe findet",
+        "tr": "Kalbim mutmain olsun diye"
+      },
+      "paragraphs": [
+        {
+          "de": "Ibrahim bat Allah: „Zeige mir, wie du die Toten lebendig machst.“ Allah fragte: „Glaubst du nicht?“ Er antwortete: „Doch, aber damit mein Herz Ruhe findet“ (2:260).",
+          "tr": "İbrahim Allah'a \"Ölüleri nasıl dirilttiğini bana göster\" dedi. Allah \"İnanmıyor musun?\" diye sordu. O da \"İnanıyorum ama kalbim mutmain olsun diye\" dedi (2:260)."
+        },
+        {
+          "de": "Fragen zu haben ist menschlich. Auch große Gelehrte wie al-Ghazali erlebten Zeiten des Zweifels und schrieben darüber.",
+          "tr": "Soru sormak insanidir. Gazâlî gibi büyük âlimler de şüphe dönemleri yaşadı ve bunları yazdı."
+        },
+        {
+          "de": "Wichtig ist, Fragen ernst zu nehmen und gute Antworten zu suchen – nicht bei zweifelhaften Internetquellen, sondern bei kundigen Menschen.",
+          "tr": "Önemli olan soruları ciddiye almak ve iyi cevaplar aramaktır; şüpheli internet kaynaklarında değil, bilgili insanlarda."
+        },
+        {
+          "de": "Religionslehrkräfte, Imame und Eltern sind gute Ansprechpersonen.",
+          "tr": "Din öğretmenleri, imamlar ve anne babalar iyi muhataplardır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-yaqin",
+      "type": "concept",
+      "emoji": "🌊",
+      "term": {
+        "de": "die Gewissheit (Yaqin)",
+        "tr": "Yakîn"
+      },
+      "explanation": {
+        "de": "Yaqin ist eine tiefe innere Gewissheit im Glauben.",
+        "tr": "Yakîn, imandaki derin iç kesinliktir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ibrahim",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum stellte Ibrahim seine Frage?",
+        "tr": "İbrahim sorusunu neden sordu?"
+      },
+      "options": [
+        {
+          "de": "damit sein Herz Ruhe findet",
+          "tr": "kalbi mutmain olsun diye"
+        },
+        {
+          "de": "weil er nicht glaubte",
+          "tr": "çünkü inanmıyordu"
+        },
+        {
+          "de": "um Allah zu testen",
+          "tr": "Allah'ı denemek için"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ansprechen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mit Glaubensfragen kann man zu Religionslehrkräften gehen.",
+        "tr": "İnançla ilgili sorular için din öğretmenlerine başvurulabilir."
+      },
+      "correct": true
+    }
+  ]
+}
