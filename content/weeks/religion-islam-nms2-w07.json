@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-nms2-w07",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 7,
+  "emoji": "🌊",
+  "title": {
+    "de": "Musa – gegen Ungerechtigkeit",
+    "tr": "Hz. Musa – haksızlığa karşı"
+  },
+  "summary": {
+    "de": "Musa tritt mutig vor den mächtigen Pharao.",
+    "tr": "Musa güçlü Firavun'un karşısına cesaretle çıkar."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie Musa sich gegen Unrecht einsetzte.",
+      "tr": "Hz. Musa'nın haksızlığa karşı nasıl mücadele ettiğini açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Musas Bitte um Hilfe (20:25–28).",
+      "tr": "Hz. Musa'nın duasını bilirim (20:25–28)."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mut vor dem Mächtigen",
+        "tr": "Güçlünün karşısında cesaret"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Pharao unterdrückte die Kinder Israels und hielt sich selbst für einen Gott.",
+          "tr": "Firavun İsrailoğullarına zulmediyor ve kendini ilah sanıyordu."
+        },
+        {
+          "de": "Allah schickte Musa und seinen Bruder Harun zu ihm. Er sagte: Sprecht sanft mit ihm (20:44).",
+          "tr": "Allah, Musa'yı ve kardeşi Harun'u ona gönderdi ve \"Ona yumuşak söz söyleyin\" dedi (20:44)."
+        },
+        {
+          "de": "Musa hatte Angst und Mühe beim Sprechen. Er betete: „Mein Herr, weite mir meine Brust und erleichtere mir meine Aufgabe.“",
+          "tr": "Musa korkuyordu ve konuşmakta zorlanıyordu. Şöyle dua etti: \"Rabbim, göğsümü genişlet, işimi kolaylaştır.\""
+        },
+        {
+          "de": "Mut heißt nicht, keine Angst zu haben – sondern trotz Angst das Richtige zu tun.",
+          "tr": "Cesaret korkmamak değil, korkuya rağmen doğruyu yapmaktır."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ortaokul"
+    },
+    {
+      "id": "begriff-zulm",
+      "type": "concept",
+      "emoji": "⛓️",
+      "term": {
+        "de": "die Unterdrückung (Zulm)",
+        "tr": "Zulüm"
+      },
+      "explanation": {
+        "de": "Zulm ist Unrecht – wenn jemand anderen ihre Rechte nimmt.",
+        "tr": "Zulüm, birinin başkalarının haklarını elinden almasıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sanft",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie sollten Musa und Harun mit dem Pharao sprechen?",
+        "tr": "Musa ve Harun Firavun'la nasıl konuşmalıydı?"
+      },
+      "options": [
+        {
+          "de": "sanft",
+          "tr": "yumuşak"
+        },
+        {
+          "de": "laut und wütend",
+          "tr": "yüksek sesle ve öfkeyle"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç konuşmamalı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mut",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mut heißt, trotz Angst das Richtige zu tun.",
+        "tr": "Cesaret, korkuya rağmen doğruyu yapmaktır."
+      },
+      "correct": true
+    }
+  ]
+}

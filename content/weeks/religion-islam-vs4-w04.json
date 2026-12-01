@@ -1,0 +1,118 @@
+{
+  "id": "religion-islam-vs4-w04",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 4,
+  "emoji": "🧭",
+  "title": {
+    "de": "Die Propheten – Gesandte Allahs",
+    "tr": "Peygamberler – Allah'ın elçileri"
+  },
+  "summary": {
+    "de": "Allah hat zu allen Völkern Propheten geschickt.",
+    "tr": "Allah her topluma peygamber gönderdi."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, warum Allah Propheten geschickt hat.",
+      "tr": "Allah'ın neden peygamber gönderdiğini bilirim."
+    },
+    {
+      "de": "Ich kann fünf Propheten nennen.",
+      "tr": "Beş peygamberin adını sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine lange Kette",
+        "tr": "Uzun bir zincir"
+      },
+      "paragraphs": [
+        {
+          "de": "Propheten sind Menschen, die Allah ausgewählt hat. Sie bringen seine Botschaft und sind Vorbilder.",
+          "tr": "Peygamberler, Allah'ın seçtiği insanlardır. Onun mesajını getirir ve örnek olurlar."
+        },
+        {
+          "de": "Im Koran werden 25 Propheten mit Namen genannt. Es gab aber viel mehr.",
+          "tr": "Kur'an'da 25 peygamberin adı geçer. Ama çok daha fazlası vardır."
+        },
+        {
+          "de": "Der erste Prophet war Adam. Der letzte Prophet ist Muhammad.",
+          "tr": "İlk peygamber Hz. Âdem'dir. Son peygamber Hz. Muhammed'dir."
+        },
+        {
+          "de": "Alle Propheten riefen dazu auf, an den einen Gott zu glauben und Gutes zu tun.",
+          "tr": "Bütün peygamberler tek Allah'a inanmaya ve iyilik yapmaya çağırdı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-rasul",
+      "type": "concept",
+      "emoji": "📨",
+      "term": {
+        "de": "der Gesandte (Rasul)",
+        "tr": "Resul"
+      },
+      "explanation": {
+        "de": "Ein Rasul ist ein Prophet, dem Allah eine Botschaft für die Menschen gegeben hat.",
+        "tr": "Resul, Allah'ın insanlara iletmesi için mesaj verdiği peygamberdir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "letzter",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer ist der letzte Prophet?",
+        "tr": "Son peygamber kimdir?"
+      },
+      "options": [
+        {
+          "de": "Muhammad",
+          "tr": "Muhammed"
+        },
+        {
+          "de": "Adam",
+          "tr": "Âdem"
+        },
+        {
+          "de": "Nuh",
+          "tr": "Nuh"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "anzahl",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Propheten werden im Koran mit Namen genannt?",
+        "tr": "Kur'an'da kaç peygamberin adı geçer?"
+      },
+      "options": [
+        {
+          "de": "25",
+          "tr": "25"
+        },
+        {
+          "de": "5",
+          "tr": "5"
+        },
+        {
+          "de": "1000",
+          "tr": "1000"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

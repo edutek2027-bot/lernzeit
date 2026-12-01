@@ -1,0 +1,124 @@
+{
+  "id": "religion-islam-vs4-w10",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 10,
+  "emoji": "🧠",
+  "title": {
+    "de": "Gut entscheiden – Halal und Haram",
+    "tr": "Doğru karar vermek – helal ve haram"
+  },
+  "summary": {
+    "de": "Wir lernen, wie unser Gewissen und der Islam uns bei Entscheidungen helfen.",
+    "tr": "Vicdanımızın ve İslam'ın karar verirken bize nasıl yardım ettiğini öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was halal und haram bedeuten.",
+      "tr": "Helal ve haramın ne demek olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann in einer Situation eine gute Entscheidung begründen.",
+      "tr": "Bir durumda verdiğim iyi kararın sebebini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die innere Stimme",
+        "tr": "İç ses"
+      },
+      "paragraphs": [
+        {
+          "de": "„Halal“ heißt erlaubt. „Haram“ heißt verboten. Das Meiste im Leben ist halal.",
+          "tr": "\"Helal\" izin verilen, \"haram\" yasak olan demektir. Hayattaki şeylerin çoğu helaldir."
+        },
+        {
+          "de": "Haram ist, was uns oder anderen schadet: zum Beispiel lügen, stehlen oder jemanden verletzen.",
+          "tr": "Haram, bize ya da başkalarına zarar verendir: örneğin yalan söylemek, çalmak ya da birini incitmek."
+        },
+        {
+          "de": "Der Prophet sagte: Das Gute ist, wobei dein Herz ruhig ist. Das Schlechte ist, was in deiner Brust unruhig macht.",
+          "tr": "Peygamberimiz şöyle buyurdu: İyilik, kalbinin huzur bulduğu şeydir. Kötülük ise içini rahatsız eden şeydir."
+        },
+        {
+          "de": "Wenn wir unsicher sind, fragen wir Eltern, Lehrkräfte oder eine Person, der wir vertrauen.",
+          "tr": "Emin olmadığımızda anne babamıza, öğretmenlerimize ya da güvendiğimiz birine sorarız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-halal",
+      "type": "concept",
+      "emoji": "🟢",
+      "term": {
+        "de": "halal",
+        "tr": "Helal"
+      },
+      "explanation": {
+        "de": "Halal ist, was erlaubt und gut ist.",
+        "tr": "Helal, izin verilen ve iyi olandır."
+      }
+    },
+    {
+      "id": "begriff-haram",
+      "type": "concept",
+      "emoji": "🔴",
+      "term": {
+        "de": "haram",
+        "tr": "Haram"
+      },
+      "explanation": {
+        "de": "Haram ist, was Allah verboten hat, weil es schadet.",
+        "tr": "Haram, zarar verdiği için Allah'ın yasakladığı şeydir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "situationen",
+      "type": "matching",
+      "prompt": {
+        "de": "Halal oder haram?",
+        "tr": "Helal mi, haram mı?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "einem Freund bei den Hausaufgaben helfen",
+            "tr": "arkadaşına ödevde yardım etmek"
+          },
+          "right": {
+            "de": "halal – gut",
+            "tr": "helal – iyi"
+          }
+        },
+        {
+          "left": {
+            "de": "etwas aus einem Geschäft stehlen",
+            "tr": "mağazadan bir şey çalmak"
+          },
+          "right": {
+            "de": "haram – verboten",
+            "tr": "haram – yasak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "meistes",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das meiste im Leben ist erlaubt.",
+        "tr": "Hayattaki şeylerin çoğu helaldir."
+      },
+      "correct": true
+    }
+  ]
+}

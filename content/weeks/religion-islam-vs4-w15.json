@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs4-w15",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 15,
+  "emoji": "✨",
+  "title": {
+    "de": "Maryam und Isa im Koran",
+    "tr": "Kur'an'da Hz. Meryem ve Hz. İsa"
+  },
+  "summary": {
+    "de": "Der Koran erzählt von Maryam und ihrem Sohn, dem Propheten Isa.",
+    "tr": "Kur'an, Hz. Meryem'i ve oğlu Hz. İsa'yı anlatır."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass eine Sure nach Maryam benannt ist.",
+      "tr": "Bir surenin adının Meryem olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann erklären, was Muslime und Christen über Isa gemeinsam glauben und was unterschiedlich ist.",
+      "tr": "Müslümanların ve Hristiyanların İsa hakkında ortak ve farklı inançlarını açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine besondere Frau",
+        "tr": "Özel bir kadın"
+      },
+      "paragraphs": [
+        {
+          "de": "Maryam ist die einzige Frau, die im Koran mit Namen genannt wird. Eine ganze Sure trägt ihren Namen.",
+          "tr": "Hz. Meryem, Kur'an'da adı geçen tek kadındır. Bir sure onun adını taşır."
+        },
+        {
+          "de": "Ein Engel brachte ihr die Botschaft, dass sie ein Kind bekommen wird – ohne Vater, durch Allahs Willen.",
+          "tr": "Bir melek ona, Allah'ın dilemesiyle babasız bir çocuk doğuracağı müjdesini getirdi."
+        },
+        {
+          "de": "Ihr Sohn Isa wurde ein großer Prophet. Er heilte Kranke mit Allahs Erlaubnis und brachte das Evangelium.",
+          "tr": "Oğlu İsa büyük bir peygamber oldu. Allah'ın izniyle hastaları iyileştirdi ve İncil'i getirdi."
+        },
+        {
+          "de": "Christen glauben, dass Jesus Gottes Sohn ist. Muslime glauben, dass Isa ein Prophet und Diener Allahs ist. Beide ehren ihn sehr.",
+          "tr": "Hristiyanlar İsa'nın Tanrı'nın oğlu olduğuna inanır. Müslümanlar ise onun Allah'ın kulu ve peygamberi olduğuna inanır. Her iki taraf da ona büyük saygı gösterir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-maryam",
+      "type": "concept",
+      "emoji": "🌴",
+      "term": {
+        "de": "die Sure Maryam",
+        "tr": "Meryem Suresi"
+      },
+      "explanation": {
+        "de": "Die 19. Sure des Koran erzählt von Maryam, Isa, Yahya und anderen Propheten.",
+        "tr": "Kur'an'ın 19. suresi Meryem, İsa, Yahya ve diğer peygamberleri anlatır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "name",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Maryam wird im Koran mit Namen genannt.",
+        "tr": "Hz. Meryem'in adı Kur'an'da geçer."
+      },
+      "correct": true
+    },
+    {
+      "id": "isa",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Isa für Muslime?",
+        "tr": "Müslümanlar için Hz. İsa kimdir?"
+      },
+      "options": [
+        {
+          "de": "ein Prophet Allahs",
+          "tr": "Allah'ın bir peygamberi"
+        },
+        {
+          "de": "ein König",
+          "tr": "bir kral"
+        },
+        {
+          "de": "ein Engel",
+          "tr": "bir melek"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

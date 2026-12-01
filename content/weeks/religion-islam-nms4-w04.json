@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w04",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 4,
+  "emoji": "🌍",
+  "title": {
+    "de": "Koranübersetzungen",
+    "tr": "Kur'an mealleri"
+  },
+  "summary": {
+    "de": "Kann man den Koran übersetzen?",
+    "tr": "Kur'an tercüme edilebilir mi?"
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum eine Übersetzung immer auch Deutung ist.",
+      "tr": "Tercümenin neden aynı zamanda bir yorum olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann zwei Übersetzungen eines Verses vergleichen.",
+      "tr": "Bir ayetin iki mealini karşılaştırabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bedeutung in vielen Sprachen",
+        "tr": "Birçok dilde anlam"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran wurde auf Arabisch offenbart. Im Gebet wird er auf Arabisch rezitiert.",
+          "tr": "Kur'an Arapça indirildi. Namazda Arapça okunur."
+        },
+        {
+          "de": "Übersetzungen helfen, die Bedeutung zu verstehen. Muslime nennen sie oft „Bedeutungsübersetzung“ (Meal), weil kein Text das Original ganz ersetzt.",
+          "tr": "Mealler anlamı kavramaya yardım eder. Müslümanlar onlara genellikle \"meal\" der, çünkü hiçbir metin aslının yerini tam olarak tutamaz."
+        },
+        {
+          "de": "Ein arabisches Wort kann mehrere Bedeutungen haben. Übersetzende müssen sich entscheiden – das ist immer auch Deutung.",
+          "tr": "Arapça bir kelimenin birden fazla anlamı olabilir. Tercüme eden karar vermek zorundadır; bu her zaman bir yorumdur."
+        },
+        {
+          "de": "Darum lohnt es sich, mehrere Übersetzungen zu vergleichen – auf Deutsch, Türkisch, Bosnisch oder Englisch.",
+          "tr": "Bu yüzden birkaç meali karşılaştırmak faydalıdır: Almanca, Türkçe, Boşnakça ya da İngilizce."
+        }
+      ]
+    },
+    {
+      "id": "begriff-meal",
+      "type": "concept",
+      "emoji": "🌐",
+      "term": {
+        "de": "die Bedeutungsübersetzung (Meal)",
+        "tr": "Meal"
+      },
+      "explanation": {
+        "de": "Eine Übersetzung, die die Bedeutung des Koran in einer anderen Sprache wiedergibt.",
+        "tr": "Kur'an'ın anlamını başka bir dile aktaran tercüme."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gebet",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im rituellen Gebet wird der Koran auf Arabisch rezitiert.",
+        "tr": "Namazda Kur'an Arapça okunur."
+      },
+      "correct": true
+    },
+    {
+      "id": "vergleich",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum lohnt es sich, Übersetzungen zu vergleichen?",
+        "tr": "Mealleri karşılaştırmak neden faydalıdır?"
+      },
+      "options": [
+        {
+          "de": "weil jede Übersetzung auch eine Deutung ist",
+          "tr": "çünkü her meal aynı zamanda bir yorumdur"
+        },
+        {
+          "de": "weil sie alle falsch sind",
+          "tr": "çünkü hepsi yanlıştır"
+        },
+        {
+          "de": "weil es lustig ist",
+          "tr": "çünkü eğlencelidir"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms1-w12",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 12,
+  "emoji": "🤝",
+  "title": {
+    "de": "Freundschaft und Gruppendruck",
+    "tr": "Arkadaşlık ve grup baskısı"
+  },
+  "summary": {
+    "de": "Gute Freunde unterstützen uns – auch beim Neinsagen.",
+    "tr": "İyi arkadaşlar bizi destekler; hayır demekte de."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann beschreiben, was gute Freundschaft ausmacht.",
+      "tr": "İyi bir arkadaşlığı neyin oluşturduğunu anlatabilirim."
+    },
+    {
+      "de": "Ich kann in einer Gruppe „Nein“ sagen.",
+      "tr": "Bir grup içinde \"hayır\" diyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Parfümverkäufer und der Schmied",
+        "tr": "Misk satıcısı ve demirci"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet verglich Freunde mit zwei Menschen: einem Parfümverkäufer und einem Schmied.",
+          "tr": "Peygamberimiz arkadaşları iki kişiye benzetti: misk satıcısına ve demirciye."
+        },
+        {
+          "de": "Beim Parfümverkäufer riecht man gut, auch wenn man nichts kauft. Beim Schmied bekommt man Funken oder schlechten Geruch ab.",
+          "tr": "Misk satıcısının yanında bir şey almasan da güzel koku alırsın. Demircinin yanında ise kıvılcım ya da kötü koku bulaşır."
+        },
+        {
+          "de": "Freunde beeinflussen uns. Manchmal drängt eine Gruppe dazu, etwas Falsches zu tun – jemanden auszulachen oder Regeln zu brechen.",
+          "tr": "Arkadaşlar bizi etkiler. Bazen bir grup bizi yanlış bir şey yapmaya zorlar: birine gülmek ya da kuralları çiğnemek gibi."
+        },
+        {
+          "de": "Ein ruhiges, klares „Nein, da mache ich nicht mit“ braucht Mut – und echte Freunde respektieren es.",
+          "tr": "Sakin ve net bir \"Hayır, buna katılmıyorum\" demek cesaret ister; gerçek arkadaşlar buna saygı duyar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gruppendruck",
+      "type": "concept",
+      "emoji": "👥",
+      "term": {
+        "de": "der Gruppendruck",
+        "tr": "Grup baskısı"
+      },
+      "explanation": {
+        "de": "Gruppendruck ist, wenn andere uns drängen, etwas zu tun, das wir eigentlich nicht wollen.",
+        "tr": "Grup baskısı, başkalarının bizi aslında istemediğimiz bir şeyi yapmaya zorlamasıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vergleich",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Mit wem verglich der Prophet einen guten Freund?",
+        "tr": "Peygamberimiz iyi arkadaşı kime benzetti?"
+      },
+      "options": [
+        {
+          "de": "mit einem Parfümverkäufer",
+          "tr": "misk satıcısına"
+        },
+        {
+          "de": "mit einem Schmied",
+          "tr": "demirciye"
+        },
+        {
+          "de": "mit einem Bäcker",
+          "tr": "fırıncıya"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "respekt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Echte Freunde respektieren ein „Nein“.",
+        "tr": "Gerçek arkadaşlar \"hayır\"a saygı duyar."
+      },
+      "correct": true
+    }
+  ]
+}

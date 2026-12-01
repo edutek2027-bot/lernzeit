@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w13",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 13,
+  "emoji": "🫀",
+  "title": {
+    "de": "Der Körper als Amana",
+    "tr": "Bir emanet olarak beden"
+  },
+  "summary": {
+    "de": "Gesundheit, Sport und Selbstbild aus islamischer Sicht.",
+    "tr": "İslami bakış açısıyla sağlık, spor ve beden algısı."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum der Körper im Islam eine Amana ist.",
+      "tr": "Bedenin İslam'da neden bir emanet olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann über unrealistische Schönheitsideale in den Medien nachdenken.",
+      "tr": "Medyadaki gerçekçi olmayan güzellik idealleri üzerine düşünebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Dein Körper hat ein Recht auf dich",
+        "tr": "Bedeninin senin üzerinde hakkı var"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte zu einem Gefährten, der zu viel fastete und betete: Dein Körper hat ein Recht auf dich.",
+          "tr": "Peygamberimiz çok fazla oruç tutup namaz kılan bir sahabeye şöyle dedi: Bedeninin senin üzerinde hakkı var."
+        },
+        {
+          "de": "Schlaf, gesunde Ernährung und Bewegung sind deshalb Teil eines verantwortungsvollen Lebens. Der Prophet empfahl Sport wie Laufen, Reiten und Schwimmen.",
+          "tr": "Bu yüzden uyku, sağlıklı beslenme ve hareket sorumlu bir hayatın parçasıdır. Peygamberimiz koşu, binicilik ve yüzme gibi sporları tavsiye etti."
+        },
+        {
+          "de": "Soziale Medien zeigen oft bearbeitete Bilder. Wer sich ständig vergleicht, wird unzufrieden.",
+          "tr": "Sosyal medya çoğu zaman düzenlenmiş görüntüler gösterir. Kendini sürekli karşılaştıran kişi mutsuz olur."
+        },
+        {
+          "de": "Im Koran steht: Wir haben den Menschen in schönster Gestalt erschaffen (95:4). Jeder Körper ist wertvoll.",
+          "tr": "Kur'an'da şöyle buyrulur: Biz insanı en güzel biçimde yarattık (95:4). Her beden değerlidir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-koerper-amana",
+      "type": "concept",
+      "emoji": "🫀",
+      "term": {
+        "de": "der Körper als Amana",
+        "tr": "Emanet olarak beden"
+      },
+      "explanation": {
+        "de": "Der Körper ist von Allah anvertraut; wir sollen ihn pflegen und nicht schädigen.",
+        "tr": "Beden Allah'ın bir emanetidir; ona iyi bakmalı ve zarar vermemeliyiz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "recht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagte der Prophet zu dem Gefährten, der übertrieb?",
+        "tr": "Peygamberimiz aşırıya giden sahabeye ne dedi?"
+      },
+      "options": [
+        {
+          "de": "Dein Körper hat ein Recht auf dich.",
+          "tr": "Bedeninin senin üzerinde hakkı var."
+        },
+        {
+          "de": "Bete noch mehr.",
+          "tr": "Daha da fazla namaz kıl."
+        },
+        {
+          "de": "Schlaf ist unwichtig.",
+          "tr": "Uyku önemsizdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bilder",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Bilder in sozialen Medien sind oft bearbeitet.",
+        "tr": "Sosyal medyadaki görüntüler çoğu zaman düzenlenmiştir."
+      },
+      "correct": true
+    }
+  ]
+}

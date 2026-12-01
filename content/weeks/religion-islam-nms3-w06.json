@@ -1,0 +1,121 @@
+{
+  "id": "religion-islam-nms3-w06",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 6,
+  "emoji": "🔭",
+  "title": {
+    "de": "Wissenschaft in der islamischen Welt",
+    "tr": "İslam dünyasında bilim"
+  },
+  "summary": {
+    "de": "Muslimische Gelehrte prägten Medizin, Mathematik und Astronomie.",
+    "tr": "Müslüman âlimler tıbba, matematiğe ve astronomiye yön verdi."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei muslimische Gelehrte und ihre Leistungen nennen.",
+      "tr": "Üç Müslüman âlimi ve katkılarını sayabilirim."
+    },
+    {
+      "de": "Ich kann Spuren davon im heutigen Alltag erkennen.",
+      "tr": "Bunların izlerini bugünkü hayatta görebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Das Haus der Weisheit",
+        "tr": "Beytü'l-Hikme"
+      },
+      "paragraphs": [
+        {
+          "de": "Im 9. Jahrhundert gab es in Bagdad das „Haus der Weisheit“. Dort übersetzten und erforschten Gelehrte verschiedener Religionen Wissen aus aller Welt.",
+          "tr": "9. yüzyılda Bağdat'ta \"Beytü'l-Hikme\" vardı. Orada farklı dinlerden âlimler dünyanın her yerinden gelen bilgileri tercüme edip araştırdı."
+        },
+        {
+          "de": "Al-Chwarizmi schrieb über Algebra. Das Wort „Algorithmus“ kommt von seinem Namen.",
+          "tr": "Hârizmî cebir üzerine yazdı. \"Algoritma\" kelimesi onun adından gelir."
+        },
+        {
+          "de": "Ibn Sina schrieb den „Kanon der Medizin“, der in Europa jahrhundertelang an Universitäten gelehrt wurde.",
+          "tr": "İbn Sînâ \"el-Kânûn fi't-Tıb\" adlı eserini yazdı; bu eser Avrupa'da yüzyıllarca üniversitelerde okutuldu."
+        },
+        {
+          "de": "In al-Andalus (Spanien) lebten Muslime, Juden und Christen lange zusammen, und Städte wie Córdoba waren Zentren des Wissens.",
+          "tr": "Endülüs'te (İspanya) Müslümanlar, Yahudiler ve Hristiyanlar uzun süre bir arada yaşadı; Kurtuba gibi şehirler bilim merkezleriydi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-algebra",
+      "type": "concept",
+      "emoji": "➗",
+      "term": {
+        "de": "die Algebra",
+        "tr": "Cebir"
+      },
+      "explanation": {
+        "de": "Die Algebra ist ein Teilgebiet der Mathematik; ihr Name stammt aus einem Buch von al-Chwarizmi.",
+        "tr": "Cebir, matematiğin bir dalıdır; adı Hârizmî'nin bir kitabından gelir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gelehrte",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer gehört wozu?",
+        "tr": "Kim neyle ilgili?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "al-Chwarizmi",
+            "tr": "Hârizmî"
+          },
+          "right": {
+            "de": "Algebra und Algorithmus",
+            "tr": "cebir ve algoritma"
+          }
+        },
+        {
+          "left": {
+            "de": "Ibn Sina",
+            "tr": "İbn Sînâ"
+          },
+          "right": {
+            "de": "Medizin",
+            "tr": "tıp"
+          }
+        },
+        {
+          "left": {
+            "de": "Córdoba",
+            "tr": "Kurtuba"
+          },
+          "right": {
+            "de": "Zentrum des Wissens in al-Andalus",
+            "tr": "Endülüs'te bilim merkezi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "religionen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Haus der Weisheit arbeiteten Gelehrte verschiedener Religionen.",
+        "tr": "Beytü'l-Hikme'de farklı dinlerden âlimler çalıştı."
+      },
+      "correct": true
+    }
+  ]
+}

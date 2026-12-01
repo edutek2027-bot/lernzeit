@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w08",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 8,
+  "emoji": "🧭",
+  "title": {
+    "de": "Taqwa – das innere Gewissen",
+    "tr": "Takva – iç bilinç"
+  },
+  "summary": {
+    "de": "Taqwa ist das Bewusstsein, dass Allah alles sieht.",
+    "tr": "Takva, Allah'ın her şeyi gördüğünün bilincidir."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Taqwa mit eigenen Worten erklären.",
+      "tr": "Takvayı kendi sözlerimle açıklayabilirim."
+    },
+    {
+      "de": "Ich kann zeigen, wie Taqwa im Alltag Entscheidungen beeinflusst.",
+      "tr": "Takvanın günlük kararlarımızı nasıl etkilediğini gösterebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wenn niemand zuschaut",
+        "tr": "Kimse bakmazken"
+      },
+      "paragraphs": [
+        {
+          "de": "Umar ging nachts durch Medina. Er hörte, wie eine Mutter ihrer Tochter sagte, sie solle Wasser in die Milch mischen, um mehr zu verkaufen.",
+          "tr": "Ömer geceleyin Medine'de dolaşıyordu. Bir annenin kızına daha fazla satmak için süte su katmasını söylediğini duydu."
+        },
+        {
+          "de": "Die Tochter antwortete: „Umar sieht es nicht – aber der Herr Umars sieht es.“",
+          "tr": "Kız şöyle cevap verdi: \"Ömer görmüyor ama Ömer'in Rabbi görüyor.\""
+        },
+        {
+          "de": "Das ist Taqwa: das Richtige tun, auch wenn niemand zuschaut.",
+          "tr": "İşte takva budur: kimse bakmazken de doğruyu yapmak."
+        },
+        {
+          "de": "Im Koran steht: Der Edelste von euch bei Allah ist der Gottesfürchtigste (49:13).",
+          "tr": "Kur'an'da şöyle buyrulur: Allah katında en değerliniz, takvada en ileri olanınızdır (49:13)."
+        }
+      ]
+    },
+    {
+      "id": "begriff-taqwa",
+      "type": "concept",
+      "emoji": "🧭",
+      "term": {
+        "de": "die Taqwa",
+        "tr": "Takva"
+      },
+      "explanation": {
+        "de": "Taqwa ist das ständige Bewusstsein von Allah, das vor Unrecht schützt.",
+        "tr": "Takva, insanı haksızlıktan koruyan sürekli Allah bilincidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "milch",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was antwortete die Tochter?",
+        "tr": "Kız ne cevap verdi?"
+      },
+      "options": [
+        {
+          "de": "„Der Herr Umars sieht es.“",
+          "tr": "\"Ömer'in Rabbi görüyor.\""
+        },
+        {
+          "de": "„Gute Idee!“",
+          "tr": "\"İyi fikir!\""
+        },
+        {
+          "de": "„Niemand merkt es.“",
+          "tr": "\"Kimse fark etmez.\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zuschauen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Taqwa bedeutet, das Richtige nur zu tun, wenn andere zusehen.",
+        "tr": "Takva, doğruyu sadece başkaları bakarken yapmaktır."
+      },
+      "correct": false
+    }
+  ]
+}

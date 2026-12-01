@@ -1,0 +1,121 @@
+{
+  "id": "religion-islam-nms4-w01",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 1,
+  "emoji": "🧭",
+  "title": {
+    "de": "Arbeit und Beruf als Ibada",
+    "tr": "İbadet olarak iş ve meslek"
+  },
+  "summary": {
+    "de": "Im letzten Mittelschuljahr denken wir über Berufswahl nach.",
+    "tr": "Ortaokulun son yılında meslek seçimini düşünüyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum ehrliche Arbeit im Islam wertvoll ist.",
+      "tr": "Dürüst çalışmanın İslam'da neden değerli olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann meine Stärken für die Berufswahl beschreiben.",
+      "tr": "Meslek seçimi için güçlü yönlerimi anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Von der eigenen Hände Arbeit",
+        "tr": "Alın teri"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Niemand hat je bessere Speise gegessen als die, die er durch die Arbeit seiner eigenen Hände verdient hat.",
+          "tr": "Peygamberimiz şöyle buyurdu: Hiç kimse kendi elinin emeğinden daha hayırlı bir yemek yememiştir."
+        },
+        {
+          "de": "Viele Propheten hatten Berufe: Dawud war Schmied, Nuh Zimmermann, Muhammad Hirte und Kaufmann.",
+          "tr": "Birçok peygamberin mesleği vardı: Davud demirci, Nuh marangoz, Muhammed çoban ve tüccardı."
+        },
+        {
+          "de": "Jede ehrliche Arbeit, die mit guter Absicht getan wird, kann Ibada (Gottesdienst) sein.",
+          "tr": "İyi niyetle yapılan her dürüst iş ibadet olabilir."
+        },
+        {
+          "de": "Für die Berufswahl helfen Fragen: Was kann ich gut? Was macht mir Freude? Wie kann ich anderen nützen?",
+          "tr": "Meslek seçiminde şu sorular yardımcı olur: Neyi iyi yapıyorum? Neden keyif alıyorum? Başkalarına nasıl faydalı olabilirim?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-ibada",
+      "type": "concept",
+      "emoji": "🛠️",
+      "term": {
+        "de": "der Gottesdienst (Ibada)",
+        "tr": "İbadet"
+      },
+      "explanation": {
+        "de": "Ibada umfasst Gebet und Fasten, aber auch jede gute Tat mit guter Absicht.",
+        "tr": "İbadet; namaz ve orucu, ama aynı zamanda iyi niyetle yapılan her güzel işi kapsar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "berufe",
+      "type": "matching",
+      "prompt": {
+        "de": "Welcher Prophet hatte welchen Beruf?",
+        "tr": "Hangi peygamberin mesleği neydi?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Dawud",
+            "tr": "Davud"
+          },
+          "right": {
+            "de": "Schmied",
+            "tr": "demirci"
+          }
+        },
+        {
+          "left": {
+            "de": "Nuh",
+            "tr": "Nuh"
+          },
+          "right": {
+            "de": "Zimmermann",
+            "tr": "marangoz"
+          }
+        },
+        {
+          "left": {
+            "de": "Muhammad",
+            "tr": "Muhammed"
+          },
+          "right": {
+            "de": "Hirte und Kaufmann",
+            "tr": "çoban ve tüccar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ibada",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch ehrliche Arbeit kann Ibada sein.",
+        "tr": "Dürüst çalışmak da ibadet olabilir."
+      },
+      "correct": true
+    }
+  ]
+}

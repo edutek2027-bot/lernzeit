@@ -1,0 +1,121 @@
+{
+  "id": "religion-islam-nms4-w05",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 5,
+  "emoji": "🇦🇹",
+  "title": {
+    "de": "Islam in Österreich – Geschichte",
+    "tr": "Avusturya'da İslam – tarihçe"
+  },
+  "summary": {
+    "de": "Von den Bosniaken in der k.u.k.-Armee bis heute.",
+    "tr": "Avusturya-Macaristan ordusundaki Boşnaklardan bugüne."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann wichtige Stationen der Geschichte der Muslime in Österreich nennen.",
+      "tr": "Avusturya'daki Müslümanların tarihindeki önemli dönemleri sayabilirim."
+    },
+    {
+      "de": "Ich kann die Bedeutung des Islamgesetzes erklären.",
+      "tr": "İslam Yasası'nın önemini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine lange Geschichte",
+        "tr": "Uzun bir tarih"
+      },
+      "paragraphs": [
+        {
+          "de": "1878 kam Bosnien-Herzegowina unter österreichisch-ungarische Verwaltung. Damit lebten viele Muslime in der Monarchie.",
+          "tr": "1878'de Bosna-Hersek Avusturya-Macaristan yönetimine girdi. Böylece monarşide birçok Müslüman yaşamaya başladı."
+        },
+        {
+          "de": "1912 wurde das Islamgesetz beschlossen. Der Islam wurde als Religionsgemeinschaft anerkannt – früher als in vielen anderen Ländern Europas.",
+          "tr": "1912'de İslam Yasası çıkarıldı. İslam resmî olarak tanınan bir din oldu; Avrupa'nın birçok ülkesinden daha erken."
+        },
+        {
+          "de": "Ab den 1960er-Jahren kamen viele Arbeitskräfte aus der Türkei und Jugoslawien. 1979 wurde die Islamische Glaubensgemeinschaft (IGGÖ) gegründet.",
+          "tr": "1960'lardan itibaren Türkiye'den ve Yugoslavya'dan birçok işçi geldi. 1979'da Avusturya İslam Cemaati (IGGÖ) kuruldu."
+        },
+        {
+          "de": "2015 wurde ein neues Islamgesetz beschlossen. Heute sind Muslime ein selbstverständlicher Teil der österreichischen Gesellschaft.",
+          "tr": "2015'te yeni bir İslam Yasası çıkarıldı. Bugün Müslümanlar Avusturya toplumunun doğal bir parçasıdır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-islamgesetz",
+      "type": "concept",
+      "emoji": "📜",
+      "term": {
+        "de": "das Islamgesetz",
+        "tr": "İslam Yasası"
+      },
+      "explanation": {
+        "de": "Das Gesetz, das die Rechte und Pflichten der islamischen Religionsgemeinschaft in Österreich regelt (1912, erneuert 2015).",
+        "tr": "Avusturya'daki İslam dinî topluluğunun hak ve görevlerini düzenleyen yasa (1912, 2015'te yenilendi)."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "jahre",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne die Jahre zu!",
+        "tr": "Yılları eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "1912",
+            "tr": "1912"
+          },
+          "right": {
+            "de": "erstes Islamgesetz",
+            "tr": "ilk İslam Yasası"
+          }
+        },
+        {
+          "left": {
+            "de": "1979",
+            "tr": "1979"
+          },
+          "right": {
+            "de": "Gründung der IGGÖ",
+            "tr": "IGGÖ'nün kuruluşu"
+          }
+        },
+        {
+          "left": {
+            "de": "2015",
+            "tr": "2015"
+          },
+          "right": {
+            "de": "neues Islamgesetz",
+            "tr": "yeni İslam Yasası"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frueh",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Österreich erkannte den Islam früher an als viele andere Länder Europas.",
+        "tr": "Avusturya İslam'ı Avrupa'nın birçok ülkesinden daha erken tanıdı."
+      },
+      "correct": true
+    }
+  ]
+}

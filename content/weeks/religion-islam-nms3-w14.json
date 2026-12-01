@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w14",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 14,
+  "emoji": "🙌",
+  "title": {
+    "de": "Sich engagieren – Ehrenamt",
+    "tr": "Toplum için çalışmak – gönüllülük"
+  },
+  "summary": {
+    "de": "Gutes tun für die Gesellschaft hat im Islam eine lange Tradition.",
+    "tr": "Toplum için iyilik yapmanın İslam'da köklü bir geleneği vardır."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was ein Waqf ist.",
+      "tr": "Vakfın ne olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann ein eigenes Projekt für meine Umgebung planen.",
+      "tr": "Çevrem için bir proje planlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gutes, das bleibt",
+        "tr": "Kalıcı iyilik"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Die besten Menschen sind die, die anderen am meisten nützen.",
+          "tr": "Peygamberimiz şöyle buyurdu: İnsanların en hayırlısı, insanlara en faydalı olandır."
+        },
+        {
+          "de": "Eine Stiftung (Waqf) finanzierte in der islamischen Geschichte Brunnen, Spitäler, Schulen und sogar Tierheime.",
+          "tr": "İslam tarihinde vakıflar çeşmeleri, hastaneleri, okulları ve hatta hayvan barınaklarını finanse etti."
+        },
+        {
+          "de": "Heute engagieren sich Jugendliche ehrenamtlich: bei Lernhilfe, in Sportvereinen, bei der Feuerwehr oder bei Sammelaktionen.",
+          "tr": "Bugün gençler gönüllü olarak çalışıyor: ders desteğinde, spor kulüplerinde, itfaiyede ya da yardım kampanyalarında."
+        },
+        {
+          "de": "Schon eine kleine Aktion zählt – zum Beispiel ein Müllsammel-Tag im Park oder Vorlesen für Kinder.",
+          "tr": "Küçük bir etkinlik bile önemlidir; örneğin parkta çöp toplama günü ya da çocuklara kitap okumak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-waqf",
+      "type": "concept",
+      "emoji": "🏥",
+      "term": {
+        "de": "die Stiftung (Waqf)",
+        "tr": "Vakıf"
+      },
+      "explanation": {
+        "de": "Ein Waqf ist ein Vermögen, das dauerhaft für einen guten Zweck gestiftet wurde.",
+        "tr": "Vakıf, kalıcı olarak hayırlı bir amaca bağışlanmış maldır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "beste",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer sind laut Hadith die besten Menschen?",
+        "tr": "Hadise göre en hayırlı insanlar kimlerdir?"
+      },
+      "options": [
+        {
+          "de": "die anderen am meisten nützen",
+          "tr": "insanlara en faydalı olanlar"
+        },
+        {
+          "de": "die am reichsten sind",
+          "tr": "en zengin olanlar"
+        },
+        {
+          "de": "die am berühmtesten sind",
+          "tr": "en ünlü olanlar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tierheim",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Stiftungen finanzierten in der Geschichte auch Einrichtungen für Tiere.",
+        "tr": "Tarihte vakıflar hayvanlar için kurumlar da finanse etti."
+      },
+      "correct": true
+    }
+  ]
+}

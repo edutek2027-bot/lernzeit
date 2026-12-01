@@ -1,0 +1,121 @@
+{
+  "id": "religion-islam-nms3-w10",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 10,
+  "emoji": "📿",
+  "title": {
+    "de": "Dua und Dhikr – innere Ruhe",
+    "tr": "Dua ve zikir – iç huzur"
+  },
+  "summary": {
+    "de": "Gebet und Gedenken können in stressigen Zeiten Halt geben.",
+    "tr": "Dua ve zikir stresli zamanlarda destek olabilir."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Unterschied zwischen Salah, Dua und Dhikr erklären.",
+      "tr": "Namaz, dua ve zikir arasındaki farkı açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Möglichkeiten, mit Stress umzugehen.",
+      "tr": "Stresle başa çıkma yollarını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Herzen finden Ruhe",
+        "tr": "Kalpler huzur bulur"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Im Gedenken Allahs finden die Herzen Ruhe (13:28).",
+          "tr": "Kur'an'da şöyle buyrulur: Kalpler ancak Allah'ı anmakla huzur bulur (13:28)."
+        },
+        {
+          "de": "Dhikr ist das Gedenken an Allah, zum Beispiel mit „Subhanallah“, „Alhamdulillah“ und „Allahu akbar“ – jeweils 33-mal nach dem Gebet.",
+          "tr": "Zikir, Allah'ı anmaktır; örneğin namazdan sonra 33'er kez \"Sübhanallah\", \"Elhamdülillah\" ve \"Allahu ekber\" demek."
+        },
+        {
+          "de": "Dua ist das persönliche Gespräch mit Allah – in jeder Sprache, zu jeder Zeit.",
+          "tr": "Dua, Allah ile kişisel bir konuşmadır; her dilde ve her zaman yapılabilir."
+        },
+        {
+          "de": "Bei Stress vor Schularbeiten können Dua, ruhiges Atmen, Bewegung und ein Gespräch mit Vertrauenspersonen helfen.",
+          "tr": "Sınav stresinde dua, sakin nefes almak, hareket etmek ve güvenilir biriyle konuşmak yardımcı olabilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-dhikr",
+      "type": "concept",
+      "emoji": "📿",
+      "term": {
+        "de": "der Dhikr",
+        "tr": "Zikir"
+      },
+      "explanation": {
+        "de": "Dhikr ist das wiederholte Gedenken an Allah mit kurzen Lobpreisungen.",
+        "tr": "Zikir, kısa övgü sözleriyle Allah'ı tekrar tekrar anmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "formen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Salah",
+            "tr": "Namaz"
+          },
+          "right": {
+            "de": "das rituelle Pflichtgebet",
+            "tr": "farz olan ibadet"
+          }
+        },
+        {
+          "left": {
+            "de": "Dua",
+            "tr": "Dua"
+          },
+          "right": {
+            "de": "persönliches Gespräch mit Allah",
+            "tr": "Allah ile kişisel konuşma"
+          }
+        },
+        {
+          "left": {
+            "de": "Dhikr",
+            "tr": "Zikir"
+          },
+          "right": {
+            "de": "Gedenken mit Lobpreisungen",
+            "tr": "övgü sözleriyle anmak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprache",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Dua darf man in jeder Sprache sprechen.",
+        "tr": "Dua her dilde yapılabilir."
+      },
+      "correct": true
+    }
+  ]
+}

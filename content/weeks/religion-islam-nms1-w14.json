@@ -1,0 +1,121 @@
+{
+  "id": "religion-islam-nms1-w14",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 14,
+  "emoji": "⚖️",
+  "title": {
+    "de": "Frau und Mann – gleich an Würde",
+    "tr": "Kadın ve erkek – onurda eşit"
+  },
+  "summary": {
+    "de": "Vor Allah haben Frauen und Männer die gleiche Würde.",
+    "tr": "Allah katında kadın ve erkek aynı onura sahiptir."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Koranverse zur Gleichwürdigkeit von Frau und Mann nennen.",
+      "tr": "Kadın ve erkeğin eşit onuruna dair ayetleri bilirim."
+    },
+    {
+      "de": "Ich kann respektvoll mit allen Mitschülerinnen und Mitschülern umgehen.",
+      "tr": "Bütün sınıf arkadaşlarıma saygıyla davranabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Aus einer einzigen Seele",
+        "tr": "Tek bir nefisten"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Allah hat euch aus einer einzigen Seele erschaffen (4:1). Frauen und Männer haben denselben Ursprung.",
+          "tr": "Kur'an şöyle der: Allah sizi tek bir nefisten yarattı (4:1). Kadın ve erkeğin kökeni aynıdır."
+        },
+        {
+          "de": "Für gute Taten gibt es dieselbe Belohnung – egal ob Mann oder Frau (16:97).",
+          "tr": "İyi işlerin karşılığı, erkek ya da kadın fark etmeksizin aynıdır (16:97)."
+        },
+        {
+          "de": "Khadidscha war eine erfolgreiche Kauffrau, Aischa eine bedeutende Gelehrte, und Fatima al-Fihri gründete in Fes eine der ältesten Universitäten der Welt.",
+          "tr": "Hz. Hatice başarılı bir tüccardı, Hz. Âişe önemli bir âlimdi; Fâtıma el-Fihrî ise Fas'ta dünyanın en eski üniversitelerinden birini kurdu."
+        },
+        {
+          "de": "Respekt heißt: niemanden wegen seines Geschlechts auslachen oder ausschließen.",
+          "tr": "Saygı, kimseyi cinsiyeti yüzünden alaya almamak ya da dışlamamaktır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gleichwuerde",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "die Gleichwürdigkeit",
+        "tr": "Eşit onur"
+      },
+      "explanation": {
+        "de": "Frauen und Männer haben vor Allah die gleiche Würde und den gleichen Wert.",
+        "tr": "Kadın ve erkek Allah katında aynı onura ve değere sahiptir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "frauen",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer war wer?",
+        "tr": "Kim kimdi?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Khadidscha",
+            "tr": "Hatice"
+          },
+          "right": {
+            "de": "erfolgreiche Kauffrau",
+            "tr": "başarılı tüccar"
+          }
+        },
+        {
+          "left": {
+            "de": "Aischa",
+            "tr": "Âişe"
+          },
+          "right": {
+            "de": "bedeutende Gelehrte",
+            "tr": "önemli âlim"
+          }
+        },
+        {
+          "left": {
+            "de": "Fatima al-Fihri",
+            "tr": "Fâtıma el-Fihrî"
+          },
+          "right": {
+            "de": "gründete eine Universität",
+            "tr": "üniversite kurdu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lohn",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Für gute Taten erhalten Frauen und Männer dieselbe Belohnung.",
+        "tr": "İyi işler için kadın ve erkek aynı karşılığı alır."
+      },
+      "correct": true
+    }
+  ]
+}

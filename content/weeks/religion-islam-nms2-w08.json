@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-nms2-w08",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 8,
+  "emoji": "👑",
+  "title": {
+    "de": "Sulaiman – Macht und Dankbarkeit",
+    "tr": "Hz. Süleyman – güç ve şükür"
+  },
+  "summary": {
+    "de": "Ein König, der seine Macht als Prüfung verstand.",
+    "tr": "Gücünü bir imtihan olarak gören hükümdar."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie Sulaiman mit Macht umging.",
+      "tr": "Hz. Süleyman'ın güçle nasıl başa çıktığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann über eigene „Macht“ (Talente, Besitz) nachdenken.",
+      "tr": "Kendi \"gücüm\" (yeteneklerim, sahip olduklarım) üzerine düşünebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine Prüfung",
+        "tr": "Bir imtihan"
+      },
+      "paragraphs": [
+        {
+          "de": "Sulaiman war Prophet und König. Allah schenkte ihm große Macht und Weisheit.",
+          "tr": "Süleyman hem peygamber hem hükümdardı. Allah ona büyük güç ve hikmet verdi."
+        },
+        {
+          "de": "Als er sah, was Allah ihm gegeben hatte, sagte er: „Dies ist von der Huld meines Herrn, um mich zu prüfen, ob ich dankbar bin“ (27:40).",
+          "tr": "Kendisine verilenleri görünce şöyle dedi: \"Bu, şükür mü yoksa nankörlük mü edeceğimi sınamak için Rabbimin lütfundandır\" (27:40)."
+        },
+        {
+          "de": "Er nutzte seine Macht nicht für sich, sondern für Gerechtigkeit – und achtete sogar auf die Ameisen.",
+          "tr": "Gücünü kendi için değil, adalet için kullandı ve karıncalara bile dikkat etti."
+        },
+        {
+          "de": "Auch wir haben „Macht“: Talente, Wissen, ein Handy. Wie nutzen wir sie?",
+          "tr": "Bizim de \"gücümüz\" vardır: yeteneklerimiz, bilgimiz, bir cep telefonu. Onları nasıl kullanıyoruz?"
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-suleyman-ortaokul"
+    },
+    {
+      "id": "begriff-schukr",
+      "type": "concept",
+      "emoji": "🙏",
+      "term": {
+        "de": "die Dankbarkeit (Schukr)",
+        "tr": "Şükür"
+      },
+      "explanation": {
+        "de": "Schukr heißt, Gaben zu erkennen und sie im Sinne Allahs zu nutzen.",
+        "tr": "Şükür, nimetleri fark edip onları Allah'ın razı olacağı şekilde kullanmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "pruefung",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie sah Sulaiman seine Macht?",
+        "tr": "Süleyman gücünü nasıl görüyordu?"
+      },
+      "options": [
+        {
+          "de": "als Prüfung, ob er dankbar ist",
+          "tr": "şükredip etmeyeceğine dair bir imtihan"
+        },
+        {
+          "de": "als eigene Leistung",
+          "tr": "kendi başarısı"
+        },
+        {
+          "de": "als Spiel",
+          "tr": "bir oyun"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ameise",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Sulaiman achtete sogar auf kleine Tiere.",
+        "tr": "Süleyman küçük hayvanlara bile dikkat etti."
+      },
+      "correct": true
+    }
+  ]
+}

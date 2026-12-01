@@ -1,0 +1,134 @@
+{
+  "id": "religion-islam-nms1-w05",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 5,
+  "emoji": "📜",
+  "title": {
+    "de": "Sunna und Hadith",
+    "tr": "Sünnet ve hadis"
+  },
+  "summary": {
+    "de": "Neben dem Koran ist das Vorbild des Propheten eine Quelle des Islam.",
+    "tr": "Kur'an'ın yanında Peygamberimizin örnekliği de İslam'ın kaynağıdır."
+  },
+  "lehrplanArea": {
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Sunna und Hadith sind.",
+      "tr": "Sünnet ve hadisin ne olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne einen Hadith und kann ihn erklären.",
+      "tr": "Bir hadis bilir ve açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Das Vorbild des Propheten",
+        "tr": "Peygamberimizin örnekliği"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Sunna ist die Lebensweise des Propheten Muhammad: was er gesagt, getan und gutgeheißen hat.",
+          "tr": "Sünnet, Peygamberimizin yaşam tarzıdır: söyledikleri, yaptıkları ve onayladıkları."
+        },
+        {
+          "de": "Ein Hadith ist ein überlieferter Bericht darüber. Gelehrte haben genau geprüft, ob ein Hadith verlässlich ist.",
+          "tr": "Hadis, bunlar hakkında aktarılan haberdir. Âlimler bir hadisin güvenilir olup olmadığını dikkatle incelemiştir."
+        },
+        {
+          "de": "Bekannte Sammlungen stammen von al-Buchari und Muslim.",
+          "tr": "Bilinen hadis kitapları Buhârî ve Müslim'e aittir."
+        },
+        {
+          "de": "Ein Hadith lautet: „Keiner von euch glaubt wirklich, bis er für seinen Bruder wünscht, was er für sich selbst wünscht.“",
+          "tr": "Bir hadiste şöyle buyrulur: \"Sizden biri, kendisi için istediğini kardeşi için de istemedikçe gerçek anlamda iman etmiş olmaz.\""
+        }
+      ]
+    },
+    {
+      "id": "begriff-sunna",
+      "type": "concept",
+      "emoji": "🧭",
+      "term": {
+        "de": "die Sunna",
+        "tr": "Sünnet"
+      },
+      "explanation": {
+        "de": "Die Sunna ist das Vorbild des Propheten in Worten und Taten.",
+        "tr": "Sünnet, Peygamberimizin söz ve davranışlarıyla bıraktığı örnektir."
+      }
+    },
+    {
+      "id": "begriff-hadith",
+      "type": "concept",
+      "emoji": "📜",
+      "term": {
+        "de": "der Hadith",
+        "tr": "Hadis"
+      },
+      "explanation": {
+        "de": "Ein Hadith ist ein überlieferter Bericht über Worte oder Taten des Propheten.",
+        "tr": "Hadis, Peygamberimizin söz ya da davranışlarını aktaran rivayettir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "quellen",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Koran",
+            "tr": "Kur'an"
+          },
+          "right": {
+            "de": "Wort Allahs",
+            "tr": "Allah'ın kelamı"
+          }
+        },
+        {
+          "left": {
+            "de": "Sunna",
+            "tr": "Sünnet"
+          },
+          "right": {
+            "de": "Lebensweise des Propheten",
+            "tr": "Peygamberimizin yaşam tarzı"
+          }
+        },
+        {
+          "left": {
+            "de": "Hadith",
+            "tr": "Hadis"
+          },
+          "right": {
+            "de": "überlieferter Bericht",
+            "tr": "aktarılan rivayet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wuenschen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Hadith soll ich für andere wünschen, was ich mir selbst wünsche.",
+        "tr": "Hadise göre kendim için istediğimi başkaları için de istemeliyim."
+      },
+      "correct": true
+    }
+  ]
+}

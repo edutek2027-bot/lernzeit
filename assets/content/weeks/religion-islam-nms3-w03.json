@@ -1,0 +1,111 @@
+{
+  "id": "religion-islam-nms3-w03",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 3,
+  "emoji": "🌌",
+  "title": {
+    "de": "Schöpfung und Naturwissenschaft",
+    "tr": "Yaratılış ve bilim"
+  },
+  "summary": {
+    "de": "Das Erforschen der Natur kann Staunen über die Schöpfung wecken.",
+    "tr": "Doğayı araştırmak yaratılışa hayranlık uyandırabilir."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie Koran und Wissenschaft verschiedene Fragen beantworten.",
+      "tr": "Kur'an'ın ve bilimin farklı sorulara nasıl cevap verdiğini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann ein Beispiel für Staunen über die Natur geben.",
+      "tr": "Doğaya hayranlıkla ilgili bir örnek verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wie und Warum",
+        "tr": "Nasıl ve neden"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Naturwissenschaft fragt: Wie funktioniert die Welt? Sie erforscht Sterne, Zellen und Atome.",
+          "tr": "Bilim şunu sorar: Dünya nasıl işler? Yıldızları, hücreleri ve atomları araştırır."
+        },
+        {
+          "de": "Die Religion fragt: Warum gibt es die Welt? Woher komme ich und wozu lebe ich?",
+          "tr": "Din ise şunu sorar: Dünya neden var? Nereden geldim ve ne için yaşıyorum?"
+        },
+        {
+          "de": "Der Koran beschreibt die Natur als „Zeichen“ (Ayat) – wie die Verse des Koran selbst. Wer die Natur erforscht, liest gewissermaßen im „Buch der Schöpfung“.",
+          "tr": "Kur'an doğayı, kendi ayetleri gibi \"ayetler\" olarak anlatır. Doğayı araştıran kişi bir bakıma \"kâinat kitabını\" okur."
+        },
+        {
+          "de": "Viele muslimische Forschende erleben ihre Arbeit als Staunen über die Ordnung der Schöpfung.",
+          "tr": "Birçok Müslüman bilim insanı çalışmasını yaratılıştaki düzene duyulan bir hayranlık olarak yaşar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ayat",
+      "type": "concept",
+      "emoji": "🔭",
+      "term": {
+        "de": "die Zeichen (Ayat)",
+        "tr": "Ayetler"
+      },
+      "explanation": {
+        "de": "Ayat sind die Verse des Koran, aber auch die Zeichen Allahs in der Natur.",
+        "tr": "Ayetler hem Kur'an'ın cümleleri hem de doğadaki Allah'ın işaretleridir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "fragen",
+      "type": "matching",
+      "prompt": {
+        "de": "Welche Frage gehört wozu?",
+        "tr": "Hangi soru nereye aittir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Wie entstehen Sterne?",
+            "tr": "Yıldızlar nasıl oluşur?"
+          },
+          "right": {
+            "de": "Naturwissenschaft",
+            "tr": "bilim"
+          }
+        },
+        {
+          "left": {
+            "de": "Wozu lebe ich?",
+            "tr": "Ne için yaşıyorum?"
+          },
+          "right": {
+            "de": "Religion",
+            "tr": "din"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ayat",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das Wort Ayat bezeichnet auch Zeichen in der Natur.",
+        "tr": "Ayet kelimesi doğadaki işaretleri de ifade eder."
+      },
+      "correct": true
+    }
+  ]
+}

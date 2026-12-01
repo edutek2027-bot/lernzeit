@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms1-w07",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 7,
+  "emoji": "🕋",
+  "title": {
+    "de": "Der Haddsch – die Pilgerfahrt",
+    "tr": "Hac – kutsal yolculuk"
+  },
+  "summary": {
+    "de": "Millionen Muslime reisen jedes Jahr nach Mekka.",
+    "tr": "Her yıl milyonlarca Müslüman Mekke'ye gider."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann wichtige Stationen des Haddsch beschreiben.",
+      "tr": "Haccın önemli aşamalarını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, warum alle Pilger weiße Kleidung tragen.",
+      "tr": "Hacıların neden beyaz giydiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gemeinsam vor Allah",
+        "tr": "Allah'ın huzurunda birlikte"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Haddsch ist die fünfte Säule des Islam. Wer gesund ist und es sich leisten kann, soll einmal im Leben nach Mekka pilgern.",
+          "tr": "Hac, İslam'ın beşinci şartıdır. Sağlığı ve imkânı olan, ömründe bir kez Mekke'ye hacca gitmelidir."
+        },
+        {
+          "de": "Die Pilger tragen einfache, weiße Tücher (Ihram). Reiche und Arme sehen gleich aus.",
+          "tr": "Hacılar sade, beyaz örtüler (ihram) giyer. Zengin ve fakir aynı görünür."
+        },
+        {
+          "de": "Sie umrunden siebenmal die Kaaba (Tawaf) und stehen gemeinsam am Berg Arafat im Gebet.",
+          "tr": "Kâbe'yi yedi kez tavaf eder ve Arafat'ta birlikte dua ederler."
+        },
+        {
+          "de": "Am Ende feiern Muslime auf der ganzen Welt das Opferfest und teilen Fleisch mit Bedürftigen.",
+          "tr": "Sonunda bütün dünyadaki Müslümanlar Kurban Bayramı'nı kutlar ve eti ihtiyaç sahipleriyle paylaşır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ihram",
+      "type": "concept",
+      "emoji": "⚪",
+      "term": {
+        "de": "der Ihram",
+        "tr": "İhram"
+      },
+      "explanation": {
+        "de": "Ihram ist der Weihezustand der Pilger und ihre einfache weiße Kleidung.",
+        "tr": "İhram, hacıların girdiği özel hâl ve giydikleri sade beyaz kıyafettir."
+      }
+    },
+    {
+      "id": "begriff-tawaf",
+      "type": "concept",
+      "emoji": "🔄",
+      "term": {
+        "de": "der Tawaf",
+        "tr": "Tavaf"
+      },
+      "explanation": {
+        "de": "Tawaf ist das siebenmalige Umrunden der Kaaba.",
+        "tr": "Tavaf, Kâbe'nin etrafında yedi kez dönmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "weiss",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum tragen alle Pilger die gleiche weiße Kleidung?",
+        "tr": "Hacılar neden aynı beyaz kıyafeti giyer?"
+      },
+      "options": [
+        {
+          "de": "weil vor Allah alle gleich sind",
+          "tr": "çünkü Allah katında herkes eşittir"
+        },
+        {
+          "de": "weil es Mode ist",
+          "tr": "çünkü moda"
+        },
+        {
+          "de": "weil es kalt ist",
+          "tr": "çünkü hava soğuk"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawaf",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Tawaf umrunden Pilger siebenmal die Kaaba.",
+        "tr": "Tavafta hacılar Kâbe'nin etrafında yedi kez döner."
+      },
+      "correct": true
+    }
+  ]
+}

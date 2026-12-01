@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w11",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 11,
+  "emoji": "🌱",
+  "title": {
+    "de": "Mizan – das Gleichgewicht der Erde",
+    "tr": "Mîzan – dünyanın dengesi"
+  },
+  "summary": {
+    "de": "Klimaschutz als religiöse Verantwortung.",
+    "tr": "Dinî bir sorumluluk olarak iklimi korumak."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Begriff Mizan aus Sure ar-Rahman erklären.",
+      "tr": "Rahmân Suresi'ndeki mîzan kavramını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann konkrete Klimaschutz-Schritte für meinen Alltag planen.",
+      "tr": "Günlük hayatım için somut iklim koruma adımları planlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Stört das Gleichgewicht nicht",
+        "tr": "Dengeyi bozmayın"
+      },
+      "paragraphs": [
+        {
+          "de": "In Sure ar-Rahman heißt es: Den Himmel hat er erhoben und das Gleichgewicht (Mizan) gesetzt, damit ihr das Gleichgewicht nicht stört (55:7–8).",
+          "tr": "Rahmân Suresi'nde şöyle buyrulur: Göğü yükseltti ve mîzanı (dengeyi) koydu; sakın dengeyi bozmayın (55:7–8)."
+        },
+        {
+          "de": "Der Klimawandel zeigt, wie Menschen dieses Gleichgewicht stören: durch zu viel CO₂, Verschwendung und Zerstörung von Wäldern.",
+          "tr": "İklim değişikliği, insanların bu dengeyi nasıl bozduğunu gösteriyor: fazla karbondioksit, israf ve ormanların yok edilmesiyle."
+        },
+        {
+          "de": "Der Prophet sagte: Selbst wenn der Jüngste Tag anbricht und einer von euch hat einen Setzling in der Hand, so soll er ihn pflanzen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Kıyamet kopuyor olsa bile elinizde bir fidan varsa onu dikin."
+        },
+        {
+          "de": "Konkrete Schritte: Rad oder Öffis statt Auto, weniger Fleisch, Reparieren statt Wegwerfen, Strom sparen.",
+          "tr": "Somut adımlar: araba yerine bisiklet ya da toplu taşıma, daha az et, atmak yerine onarmak, elektrik tasarrufu."
+        }
+      ]
+    },
+    {
+      "id": "begriff-mizan",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "das Gleichgewicht (Mizan)",
+        "tr": "Mîzan"
+      },
+      "explanation": {
+        "de": "Mizan ist das Gleichgewicht, das Allah in die Schöpfung gelegt hat.",
+        "tr": "Mîzan, Allah'ın yaratılışa koyduğu dengedir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "setzling",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt der Hadith über den Setzling?",
+        "tr": "Fidan hadisi ne söyler?"
+      },
+      "options": [
+        {
+          "de": "Pflanze ihn, selbst am Jüngsten Tag.",
+          "tr": "Kıyamet kopsa bile onu dik."
+        },
+        {
+          "de": "Wirf ihn weg.",
+          "tr": "Onu at."
+        },
+        {
+          "de": "Verkaufe ihn.",
+          "tr": "Onu sat."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sure",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Begriff Mizan kommt in Sure ar-Rahman vor.",
+        "tr": "Mîzan kavramı Rahmân Suresi'nde geçer."
+      },
+      "correct": true
+    }
+  ]
+}

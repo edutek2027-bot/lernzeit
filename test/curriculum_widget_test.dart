@@ -147,7 +147,11 @@ void main() {
       }
       expect(w.exercises, isNotEmpty, reason: '${w.id} has Übungen for step 3');
     }
-    expect(courses.map((c) => c.grade), [SchoolGrade.vs2, SchoolGrade.vs1, SchoolGrade.vs3]);
+    expect(
+      courses.map((c) => c.grade).toSet(),
+      SchoolGrade.values.toSet(),
+      reason: 'one course per grade',
+    );
     for (final c in courses) {
       expect(c.calendar.schoolWeekOn(DateTime(2026, 12, 1)), 12, reason: c.id);
     }

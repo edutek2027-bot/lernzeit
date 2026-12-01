@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w12",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 12,
+  "emoji": "📱",
+  "title": {
+    "de": "Digitale Verantwortung",
+    "tr": "Dijital sorumluluk"
+  },
+  "summary": {
+    "de": "Privatsphäre, Bilder und Bildschirmzeit – ethisch handeln online.",
+    "tr": "Mahremiyet, fotoğraflar ve ekran süresi – internette ahlaklı davranmak."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann islamische Werte auf mein Online-Verhalten übertragen.",
+      "tr": "İslami değerleri internetteki davranışlarıma uygulayabilirim."
+    },
+    {
+      "de": "Ich kenne meine Rechte bei Fotos und Daten.",
+      "tr": "Fotoğraflar ve verilerle ilgili haklarımı bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Online wie offline",
+        "tr": "İnternette de gerçek hayatta olduğu gibi"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran verbietet, anderen nachzuspionieren (49:12). Das gilt auch für fremde Chats und Profile.",
+          "tr": "Kur'an başkalarının kusurlarını araştırmayı yasaklar (49:12). Bu, başkalarının sohbetleri ve profilleri için de geçerlidir."
+        },
+        {
+          "de": "Fotos von anderen darf man nur mit deren Zustimmung posten. In Österreich gibt es dafür auch ein Recht am eigenen Bild.",
+          "tr": "Başkalarının fotoğrafları ancak onların izniyle paylaşılabilir. Avusturya'da bunun için kişinin kendi görüntüsü üzerindeki hakkı da vardır."
+        },
+        {
+          "de": "Der Prophet sagte: Zum guten Islam eines Menschen gehört, das zu lassen, was ihn nichts angeht.",
+          "tr": "Peygamberimiz şöyle buyurdu: Kişinin kendisini ilgilendirmeyen şeyleri bırakması, onun Müslümanlığının güzelliğindendir."
+        },
+        {
+          "de": "Auch die Zeit ist eine Amana: Wer bewusst offline geht, gewinnt Zeit für Familie, Schlaf und Gebet.",
+          "tr": "Zaman da bir emanettir: Bilinçli olarak çevrimdışı olan kişi aileye, uykuya ve ibadete zaman kazanır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-privatsphaere",
+      "type": "concept",
+      "emoji": "🔒",
+      "term": {
+        "de": "die Privatsphäre",
+        "tr": "Mahremiyet"
+      },
+      "explanation": {
+        "de": "Privatsphäre ist der persönliche Bereich, den andere ohne Erlaubnis nicht betreten dürfen.",
+        "tr": "Mahremiyet, başkalarının izinsiz giremeyeceği kişisel alandır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "foto",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man darf Fotos von anderen ohne Erlaubnis posten.",
+        "tr": "Başkalarının fotoğrafları izinsiz paylaşılabilir."
+      },
+      "correct": false
+    },
+    {
+      "id": "hadith",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört laut Hadith zum guten Islam?",
+        "tr": "Hadise göre güzel Müslümanlığın bir parçası nedir?"
+      },
+      "options": [
+        {
+          "de": "zu lassen, was einen nichts angeht",
+          "tr": "kişiyi ilgilendirmeyen şeyleri bırakmak"
+        },
+        {
+          "de": "alles über andere zu wissen",
+          "tr": "başkaları hakkında her şeyi bilmek"
+        },
+        {
+          "de": "immer online zu sein",
+          "tr": "hep çevrimiçi olmak"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-nms1-w08",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 8,
+  "emoji": "🌳",
+  "title": {
+    "de": "Adam – die Würde des Menschen",
+    "tr": "Hz. Âdem – insanın onuru"
+  },
+  "summary": {
+    "de": "Allah hat den Menschen mit Würde und Verantwortung erschaffen.",
+    "tr": "Allah insanı onurlu ve sorumlu olarak yarattı."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was „Khalifa“ bedeutet.",
+      "tr": "\"Halife\"nin ne demek olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann aus der Geschichte Adams eine Lehre ziehen.",
+      "tr": "Hz. Âdem'in kıssasından bir ders çıkarabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der erste Mensch",
+        "tr": "İlk insan"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah sagte zu den Engeln: Ich setze auf der Erde einen Khalifa ein (2:30). Damit war der Mensch gemeint.",
+          "tr": "Allah meleklere \"Ben yeryüzünde bir halife yaratacağım\" dedi (2:30). Bununla insan kastediliyordu."
+        },
+        {
+          "de": "Allah lehrte Adam die Namen aller Dinge. Der Mensch kann denken, lernen und entscheiden.",
+          "tr": "Allah Âdem'e bütün varlıkların isimlerini öğretti. İnsan düşünebilir, öğrenebilir ve karar verebilir."
+        },
+        {
+          "de": "Adam und Hawwa machten einen Fehler. Sie gaben nicht anderen die Schuld, sondern bereuten und baten um Vergebung.",
+          "tr": "Âdem ve Havva bir hata yaptılar. Suçu başkasına atmadılar; pişman olup af dilediler."
+        },
+        {
+          "de": "Im Koran steht: Wir haben die Kinder Adams geehrt (17:70). Jeder Mensch hat Würde.",
+          "tr": "Kur'an'da şöyle buyrulur: Biz Âdemoğlunu şerefli kıldık (17:70). Her insanın onuru vardır."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-adem-ortaokul"
+    },
+    {
+      "id": "begriff-wuerde",
+      "type": "concept",
+      "emoji": "👑",
+      "term": {
+        "de": "die Menschenwürde",
+        "tr": "İnsan onuru"
+      },
+      "explanation": {
+        "de": "Jeder Mensch ist von Allah geehrt und verdient Respekt.",
+        "tr": "Her insan Allah tarafından şerefli kılınmıştır ve saygıyı hak eder."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "khalifa",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet es, dass der Mensch „Khalifa“ ist?",
+        "tr": "İnsanın \"halife\" olması ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Er trägt Verantwortung für die Erde.",
+          "tr": "Dünyadan sorumludur."
+        },
+        {
+          "de": "Er darf alles zerstören.",
+          "tr": "Her şeyi yok edebilir."
+        },
+        {
+          "de": "Er ist ein Engel.",
+          "tr": "O bir melektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "schuld",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Adam gab anderen die Schuld für seinen Fehler.",
+        "tr": "Âdem hatası için başkalarını suçladı."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Er übernahm Verantwortung und bereute.",
+        "tr": "Sorumluluk aldı ve pişman oldu."
+      }
+    }
+  ]
+}

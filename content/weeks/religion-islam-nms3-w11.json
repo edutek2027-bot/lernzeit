@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w11",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 11,
+  "emoji": "🌐",
+  "title": {
+    "de": "Menschenwürde und Menschenrechte",
+    "tr": "İnsan onuru ve insan hakları"
+  },
+  "summary": {
+    "de": "Jeder Mensch ist von Allah geehrt.",
+    "tr": "Her insan Allah tarafından şerefli kılınmıştır."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Verbindungen zwischen Koran und Menschenrechten herstellen.",
+      "tr": "Kur'an ile insan hakları arasında bağlantı kurabilirim."
+    },
+    {
+      "de": "Ich kann Beispiele für Menschenrechte nennen.",
+      "tr": "İnsan haklarına örnekler verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Geehrt von Allah",
+        "tr": "Allah'ın şerefli kıldığı"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Wir haben die Kinder Adams geehrt (17:70). Diese Würde gilt für alle Menschen.",
+          "tr": "Kur'an'da şöyle buyrulur: Biz Âdemoğlunu şerefli kıldık (17:70). Bu onur bütün insanlar içindir."
+        },
+        {
+          "de": "Und: Wer einen Menschen tötet, ist, als hätte er die ganze Menschheit getötet. Wer ein Leben rettet, ist, als hätte er die ganze Menschheit gerettet (5:32).",
+          "tr": "Ve: Kim bir insanı öldürürse bütün insanlığı öldürmüş gibidir. Kim bir hayat kurtarırsa bütün insanlığı kurtarmış gibidir (5:32)."
+        },
+        {
+          "de": "Die Allgemeine Erklärung der Menschenrechte von 1948 nennt Rechte wie Leben, Freiheit, Bildung und Schutz vor Folter.",
+          "tr": "1948 tarihli İnsan Hakları Evrensel Beyannamesi; yaşam, özgürlük, eğitim ve işkenceden korunma gibi hakları sayar."
+        },
+        {
+          "de": "Viele Muslime sehen darin Werte, die auch im Islam verankert sind.",
+          "tr": "Birçok Müslüman bunlarda İslam'da da yer alan değerleri görür."
+        }
+      ]
+    },
+    {
+      "id": "begriff-menschenrechte",
+      "type": "concept",
+      "emoji": "📜",
+      "term": {
+        "de": "die Menschenrechte",
+        "tr": "İnsan hakları"
+      },
+      "explanation": {
+        "de": "Menschenrechte sind Rechte, die jedem Menschen zustehen, weil er ein Mensch ist.",
+        "tr": "İnsan hakları, her insanın insan olduğu için sahip olduğu haklardır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vers",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 5:32 über das Retten eines Lebens?",
+        "tr": "5:32 bir hayatı kurtarmak hakkında ne der?"
+      },
+      "options": [
+        {
+          "de": "als hätte man die ganze Menschheit gerettet",
+          "tr": "bütün insanlığı kurtarmış gibidir"
+        },
+        {
+          "de": "es ist unwichtig",
+          "tr": "önemsizdir"
+        },
+        {
+          "de": "nur Verwandte zählen",
+          "tr": "sadece akrabalar önemlidir"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "alle",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Würde aus 17:70 gilt nur für Muslime.",
+        "tr": "17:70'teki onur sadece Müslümanlar içindir."
+      },
+      "correct": false
+    }
+  ]
+}

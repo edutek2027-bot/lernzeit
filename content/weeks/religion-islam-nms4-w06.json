@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w06",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 6,
+  "emoji": "🌈",
+  "title": {
+    "de": "Vielfalt im Islam",
+    "tr": "İslam'da çeşitlilik"
+  },
+  "summary": {
+    "de": "Sunniten, Schiiten, Rechtsschulen – Einheit in Vielfalt.",
+    "tr": "Sünnîler, Şiîler, mezhepler – çeşitlilik içinde birlik."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Sunniten und Schiiten und die vier sunnitischen Rechtsschulen nennen.",
+      "tr": "Sünnî ve Şiîleri ve dört Sünnî mezhebi sayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, was alle Muslime verbindet.",
+      "tr": "Bütün Müslümanları neyin birleştirdiğini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Viele Wege, eine Qibla",
+        "tr": "Birçok yol, tek kıble"
+      },
+      "paragraphs": [
+        {
+          "de": "Die meisten Muslime sind Sunniten, eine große Minderheit sind Schiiten. Die Trennung begann mit der Frage, wer die Gemeinschaft nach dem Propheten leiten soll.",
+          "tr": "Müslümanların çoğu Sünnî, büyük bir azınlığı Şiîdir. Ayrılık, Peygamberimizden sonra toplumu kimin yöneteceği sorusuyla başladı."
+        },
+        {
+          "de": "Unter Sunniten gibt es vier Rechtsschulen: hanafitisch, malikitisch, schafiitisch und hanbalitisch. Sie unterscheiden sich in Details, etwa beim Gebet.",
+          "tr": "Sünnîler arasında dört mezhep vardır: Hanefî, Mâlikî, Şâfiî ve Hanbelî. Namaz gibi konularda ayrıntılarda farklılık gösterirler."
+        },
+        {
+          "de": "Alle Muslime glauben an den einen Gott, den Propheten Muhammad, den Koran und beten in Richtung der Kaaba.",
+          "tr": "Bütün Müslümanlar tek Allah'a, Peygamber Muhammed'e ve Kur'an'a inanır ve Kâbe'ye yönelerek namaz kılar."
+        },
+        {
+          "de": "Unterschiede sind kein Grund für Feindschaft. Der Koran sagt: Haltet alle fest am Seil Allahs und spaltet euch nicht (3:103).",
+          "tr": "Farklılıklar düşmanlık sebebi değildir. Kur'an şöyle der: Hep birlikte Allah'ın ipine sımsıkı sarılın, ayrılığa düşmeyin (3:103)."
+        }
+      ]
+    },
+    {
+      "id": "begriff-madhhab",
+      "type": "concept",
+      "emoji": "🏫",
+      "term": {
+        "de": "die Rechtsschule (Madhhab)",
+        "tr": "Mezhep"
+      },
+      "explanation": {
+        "de": "Eine Madhhab ist eine Schule der islamischen Rechtsauslegung.",
+        "tr": "Mezhep, İslam hukukunu yorumlamadaki bir ekoldür."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "anzahl",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele sunnitische Rechtsschulen gibt es?",
+        "tr": "Kaç Sünnî mezhep vardır?"
+      },
+      "options": [
+        {
+          "de": "vier",
+          "tr": "dört"
+        },
+        {
+          "de": "zwei",
+          "tr": "iki"
+        },
+        {
+          "de": "zehn",
+          "tr": "on"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "verbindet",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Muslime beten in Richtung der Kaaba.",
+        "tr": "Bütün Müslümanlar Kâbe'ye yönelerek namaz kılar."
+      },
+      "correct": true
+    }
+  ]
+}

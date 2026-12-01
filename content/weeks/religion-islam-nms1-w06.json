@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms1-w06",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 6,
+  "emoji": "💧",
+  "title": {
+    "de": "Reinheit – Wudu und Ghusl",
+    "tr": "Temizlik – abdest ve gusül"
+  },
+  "summary": {
+    "de": "Wir vertiefen, wie und warum Muslime sich rituell reinigen.",
+    "tr": "Müslümanların neden ve nasıl abdest alıp gusül yaptığını derinleştiriyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Pflichtteile der Wudu nennen.",
+      "tr": "Abdestin farzlarını sayabilirim."
+    },
+    {
+      "de": "Ich kenne den Unterschied zwischen Wudu und Ghusl.",
+      "tr": "Abdest ile gusül arasındaki farkı bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Tahara",
+        "tr": "Taharet"
+      },
+      "paragraphs": [
+        {
+          "de": "Reinheit (Tahara) ist im Islam die Voraussetzung für das Gebet.",
+          "tr": "İslam'da temizlik (taharet) namazın ön şartıdır."
+        },
+        {
+          "de": "Der Koran nennt vier Pflichtteile der Wudu: Gesicht waschen, Arme bis zu den Ellbogen waschen, über den Kopf streichen und die Füße waschen (5:6).",
+          "tr": "Kur'an abdestin dört farzını bildirir: yüzü yıkamak, kolları dirseklerle birlikte yıkamak, başı meshetmek ve ayakları yıkamak (5:6)."
+        },
+        {
+          "de": "Der Ghusl ist eine Ganzkörperwaschung. Sie ist in bestimmten Fällen Pflicht, zum Beispiel ab der Pubertät.",
+          "tr": "Gusül, bütün vücudu yıkamaktır. Belirli durumlarda, örneğin ergenlikten itibaren, farz olur."
+        },
+        {
+          "de": "Wenn kein Wasser da ist oder Wasser schaden würde, ist Tayammum mit sauberer Erde erlaubt. Der Islam macht es den Menschen leicht.",
+          "tr": "Su yoksa ya da su zarar verecekse temiz toprakla teyemmüm yapılabilir. İslam insanlara kolaylık sağlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ghusl",
+      "type": "concept",
+      "emoji": "🚿",
+      "term": {
+        "de": "der Ghusl",
+        "tr": "Gusül"
+      },
+      "explanation": {
+        "de": "Ghusl ist die rituelle Ganzkörperwaschung.",
+        "tr": "Gusül, bütün vücudun yıkanmasıyla yapılan temizliktir."
+      }
+    },
+    {
+      "id": "begriff-tayammum",
+      "type": "concept",
+      "emoji": "🏜️",
+      "term": {
+        "de": "der Tayammum",
+        "tr": "Teyemmüm"
+      },
+      "explanation": {
+        "de": "Tayammum ist die Ersatzreinigung mit sauberer Erde, wenn kein Wasser da ist.",
+        "tr": "Teyemmüm, su bulunmadığında temiz toprakla yapılan temizliktir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "pflicht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zu den Pflichtteilen der Wudu laut Koran?",
+        "tr": "Kur'an'a göre hangisi abdestin farzlarındandır?"
+      },
+      "options": [
+        {
+          "de": "das Gesicht waschen",
+          "tr": "yüzü yıkamak"
+        },
+        {
+          "de": "die Haare färben",
+          "tr": "saçı boyamak"
+        },
+        {
+          "de": "die Zähne putzen",
+          "tr": "dişleri fırçalamak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tayammum",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn kein Wasser da ist, kann man Tayammum machen.",
+        "tr": "Su yoksa teyemmüm yapılabilir."
+      },
+      "correct": true
+    }
+  ]
+}

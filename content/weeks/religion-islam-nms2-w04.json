@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-nms2-w04",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 4,
+  "emoji": "🌙",
+  "title": {
+    "de": "Die Zeit in Mekka",
+    "tr": "Mekke dönemi"
+  },
+  "summary": {
+    "de": "Die ersten Muslime erlebten Spott und Verfolgung – und blieben geduldig.",
+    "tr": "İlk Müslümanlar alay ve baskıyla karşılaştı ama sabırlı kaldı."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Lage der ersten Muslime in Mekka beschreiben.",
+      "tr": "İlk Müslümanların Mekke'deki durumunu anlatabilirim."
+    },
+    {
+      "de": "Ich kenne die Auswanderung nach Abessinien.",
+      "tr": "Habeşistan'a hicreti bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die ersten Muslime",
+        "tr": "İlk Müslümanlar"
+      },
+      "paragraphs": [
+        {
+          "de": "Die ersten Menschen, die an den Propheten glaubten, waren Khadidscha, Ali, Abu Bakr und Zaid.",
+          "tr": "Peygamberimize ilk inananlar Hz. Hatice, Hz. Ali, Hz. Ebû Bekir ve Zeyd'di."
+        },
+        {
+          "de": "Viele mächtige Mekkaner lehnten die Botschaft ab. Schwache Muslime wie Bilal wurden gequält.",
+          "tr": "Mekke'nin güçlü insanlarının çoğu mesajı reddetti. Bilal gibi korunmasız Müslümanlara işkence edildi."
+        },
+        {
+          "de": "Eine Gruppe Muslime floh nach Abessinien. Dort schützte sie der christliche König, der Negus, weil er gerecht war.",
+          "tr": "Bir grup Müslüman Habeşistan'a sığındı. Orada adil bir Hristiyan hükümdar olan Necâşî onları korudu."
+        },
+        {
+          "de": "Trotz allem reagierte der Prophet nicht mit Hass, sondern mit Geduld und Gebeten für seine Gegner.",
+          "tr": "Her şeye rağmen Peygamberimiz nefretle değil, sabırla ve düşmanları için dua ederek karşılık verdi."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-muhammed-ortaokul"
+    },
+    {
+      "id": "begriff-negus",
+      "type": "concept",
+      "emoji": "👑",
+      "term": {
+        "de": "der Negus",
+        "tr": "Necâşî"
+      },
+      "explanation": {
+        "de": "Der Negus war der christliche König von Abessinien, der die Muslime schützte.",
+        "tr": "Necâşî, Müslümanları koruyan Habeşistan'ın Hristiyan hükümdarıydı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schutz",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer schützte die geflohenen Muslime in Abessinien?",
+        "tr": "Habeşistan'a sığınan Müslümanları kim korudu?"
+      },
+      "options": [
+        {
+          "de": "der christliche König, der Negus",
+          "tr": "Hristiyan hükümdar Necâşî"
+        },
+        {
+          "de": "die Mekkaner",
+          "tr": "Mekkeliler"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hass",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet antwortete auf Verfolgung mit Hass.",
+        "tr": "Peygamberimiz baskıya nefretle karşılık verdi."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Er blieb geduldig und betete sogar für seine Gegner.",
+        "tr": "Sabırlı kaldı ve düşmanları için bile dua etti."
+      }
+    }
+  ]
+}

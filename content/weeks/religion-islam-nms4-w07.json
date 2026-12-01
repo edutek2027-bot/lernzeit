@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w07",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 7,
+  "emoji": "💞",
+  "title": {
+    "de": "Freundschaft, Liebe, Respekt",
+    "tr": "Arkadaşlık, sevgi, saygı"
+  },
+  "summary": {
+    "de": "Wie gehen wir respektvoll mit Gefühlen und Grenzen um?",
+    "tr": "Duygular ve sınırlarla nasıl saygılı bir şekilde başa çıkarız?"
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was der Islam über Würde in Beziehungen sagt.",
+      "tr": "İslam'ın ilişkilerde onur hakkında ne söylediğini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann eigene Grenzen benennen und die Grenzen anderer achten.",
+      "tr": "Kendi sınırlarımı söyleyebilir ve başkalarının sınırlarına saygı duyabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gefühle sind normal",
+        "tr": "Duygular normaldir"
+      },
+      "paragraphs": [
+        {
+          "de": "In der Pubertät verändern sich Körper und Gefühle. Verliebtsein und Schwärmen sind normale menschliche Gefühle.",
+          "tr": "Ergenlikte beden ve duygular değişir. Birinden hoşlanmak normal insani duygulardır."
+        },
+        {
+          "de": "Der Islam verbindet Liebe mit Verantwortung und Würde. Der Koran spricht von „Zuneigung und Barmherzigkeit“ zwischen Partnern (30:21).",
+          "tr": "İslam sevgiyi sorumluluk ve onurla birlikte ele alır. Kur'an eşler arasındaki \"sevgi ve merhamet\"ten söz eder (30:21)."
+        },
+        {
+          "de": "Niemand darf zu etwas gedrängt werden. Ein „Nein“ ist immer zu respektieren – offline und online.",
+          "tr": "Hiç kimse bir şeye zorlanamaz. \"Hayır\" her zaman saygı görmelidir; gerçek hayatta da internette de."
+        },
+        {
+          "de": "Bei Fragen oder Sorgen helfen Vertrauenspersonen: Eltern, Lehrkräfte, Schulsozialarbeit oder Rat auf Draht (147).",
+          "tr": "Soru ya da endişelerde güvenilir kişiler yardım eder: anne babalar, öğretmenler, okul sosyal hizmeti ya da Rat auf Draht (147)."
+        }
+      ]
+    },
+    {
+      "id": "begriff-grenzen",
+      "type": "concept",
+      "emoji": "🚧",
+      "term": {
+        "de": "persönliche Grenzen",
+        "tr": "Kişisel sınırlar"
+      },
+      "explanation": {
+        "de": "Persönliche Grenzen zeigen, was für mich in Ordnung ist und was nicht.",
+        "tr": "Kişisel sınırlar, benim için neyin uygun olup neyin olmadığını gösterir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nein",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein „Nein“ muss immer respektiert werden.",
+        "tr": "\"Hayır\" her zaman saygı görmelidir."
+      },
+      "correct": true
+    },
+    {
+      "id": "vers",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wovon spricht der Koran in 30:21?",
+        "tr": "Kur'an 30:21'de neden söz eder?"
+      },
+      "options": [
+        {
+          "de": "von Zuneigung und Barmherzigkeit",
+          "tr": "sevgi ve merhametten"
+        },
+        {
+          "de": "von Geld",
+          "tr": "paradan"
+        },
+        {
+          "de": "von Macht",
+          "tr": "güçten"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "religion-islam-nms1-w16",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 16,
+  "emoji": "⏳",
+  "title": {
+    "de": "Sure al-Asr – die Zeit",
+    "tr": "Asr Suresi – zaman"
+  },
+  "summary": {
+    "de": "Eine kurze Sure mit einer großen Botschaft für das neue Jahr.",
+    "tr": "Yeni yıl için büyük bir mesajı olan kısa bir sure."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Botschaft der Sure al-Asr erklären.",
+      "tr": "Asr Suresi'nin mesajını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann einen Plan für meine Zeit machen.",
+      "tr": "Zamanım için bir plan yapabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bei der Zeit!",
+        "tr": "Zamana andolsun!"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Sure al-Asr hat nur drei Verse: „Bei der Zeit! Der Mensch ist wahrlich im Verlust –",
+          "tr": "Asr Suresi yalnızca üç ayettir: \"Zamana andolsun ki insan gerçekten ziyandadır;"
+        },
+        {
+          "de": "außer denen, die glauben, Gutes tun, einander zur Wahrheit ermahnen und einander zur Geduld ermahnen.“",
+          "tr": "ancak iman edip salih amel işleyenler, birbirlerine hakkı ve sabrı tavsiye edenler müstesna.\""
+        },
+        {
+          "de": "Der Gelehrte asch-Schafi'i sagte: Hätte Allah nur diese Sure herabgesandt, hätte sie den Menschen genügt.",
+          "tr": "İmam Şâfiî şöyle dedi: Allah yalnızca bu sureyi indirmiş olsaydı, insanlara yeterdi."
+        },
+        {
+          "de": "Zeit kann man nicht zurückholen. Wer sie gut nutzt – zum Lernen, Helfen und Erholen – gewinnt.",
+          "tr": "Zaman geri getirilemez. Onu iyi kullanan (öğrenmek, yardım etmek ve dinlenmek için) kazanır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-asr",
+      "type": "concept",
+      "emoji": "⏳",
+      "term": {
+        "de": "al-Asr",
+        "tr": "Asr"
+      },
+      "explanation": {
+        "de": "„Asr“ bedeutet Zeit oder Nachmittag. Die 103. Sure trägt diesen Namen.",
+        "tr": "\"Asr\" zaman ya da ikindi vakti demektir. 103. sure bu adı taşır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verse",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Verse hat die Sure al-Asr?",
+        "tr": "Asr Suresi kaç ayettir?"
+      },
+      "options": [
+        {
+          "de": "drei",
+          "tr": "üç"
+        },
+        {
+          "de": "sieben",
+          "tr": "yedi"
+        },
+        {
+          "de": "zwölf",
+          "tr": "on iki"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zurueck",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Verlorene Zeit kann man zurückholen.",
+        "tr": "Kaybedilen zaman geri getirilebilir."
+      },
+      "correct": false
+    },
+    {
+      "id": "ausser",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer ist laut Sure nicht im Verlust?",
+        "tr": "Sureye göre kimler ziyanda değildir?"
+      },
+      "options": [
+        {
+          "de": "wer glaubt, Gutes tut und zu Wahrheit und Geduld ermahnt",
+          "tr": "iman eden, iyi iş yapan, hakkı ve sabrı tavsiye eden"
+        },
+        {
+          "de": "wer am meisten besitzt",
+          "tr": "en çok mala sahip olan"
+        },
+        {
+          "de": "wer am längsten schläft",
+          "tr": "en uzun uyuyan"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

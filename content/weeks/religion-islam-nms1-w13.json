@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms1-w13",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 13,
+  "emoji": "🍽️",
+  "title": {
+    "de": "Halal essen",
+    "tr": "Helal beslenme"
+  },
+  "summary": {
+    "de": "Was Muslime essen und warum.",
+    "tr": "Müslümanlar ne yer ve neden?"
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, welche Speisen im Islam verboten sind.",
+      "tr": "İslam'da hangi yiyeceklerin yasak olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Maßhalten beim Essen wichtig ist.",
+      "tr": "Yemekte ölçülü olmanın önemli olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gut und erlaubt",
+        "tr": "Temiz ve helal"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Esst von den guten Dingen, die Allah euch gegeben hat (2:172).",
+          "tr": "Kur'an şöyle der: Allah'ın size verdiği temiz şeylerden yiyin (2:172)."
+        },
+        {
+          "de": "Verboten sind zum Beispiel Schweinefleisch, Blut und Alkohol. Fleisch soll von Tieren stammen, die auf erlaubte Weise geschlachtet wurden.",
+          "tr": "Örneğin domuz eti, kan ve alkol yasaktır. Et, uygun şekilde kesilmiş hayvanlardan olmalıdır."
+        },
+        {
+          "de": "Wer etwas Verbotenes aus Not essen muss, weil er sonst Schaden nimmt, dem wird vergeben.",
+          "tr": "Zorda kalan ve yemezse zarar görecek olan kişi haram bir şey yerse, Allah onu bağışlar."
+        },
+        {
+          "de": "Der Prophet empfahl Maß: Ein Drittel des Magens für Essen, ein Drittel für Trinken, ein Drittel für Luft.",
+          "tr": "Peygamberimiz ölçüyü tavsiye etti: midenin üçte biri yemeğe, üçte biri içeceğe, üçte biri nefese."
+        }
+      ]
+    },
+    {
+      "id": "begriff-halal-essen",
+      "type": "concept",
+      "emoji": "🥗",
+      "term": {
+        "de": "halal (beim Essen)",
+        "tr": "Helal (yiyecekte)"
+      },
+      "explanation": {
+        "de": "Halal sind Speisen, die erlaubt, rein und gut sind.",
+        "tr": "Helal yiyecekler, izin verilen, temiz ve iyi olanlardır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verboten",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist im Islam verboten?",
+        "tr": "İslam'da hangisi yasaktır?"
+      },
+      "options": [
+        {
+          "de": "Alkohol",
+          "tr": "alkol"
+        },
+        {
+          "de": "Äpfel",
+          "tr": "elma"
+        },
+        {
+          "de": "Brot",
+          "tr": "ekmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mass",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet empfahl, beim Essen Maß zu halten.",
+        "tr": "Peygamberimiz yemekte ölçülü olmayı tavsiye etti."
+      },
+      "correct": true
+    }
+  ]
+}

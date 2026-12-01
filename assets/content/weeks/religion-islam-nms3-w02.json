@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w02",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 2,
+  "emoji": "💡",
+  "title": {
+    "de": "Glaube und Vernunft",
+    "tr": "İman ve akıl"
+  },
+  "summary": {
+    "de": "Der Koran lädt immer wieder zum Nachdenken ein.",
+    "tr": "Kur'an sürekli düşünmeye davet eder."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Koranstellen nennen, die zum Nachdenken auffordern.",
+      "tr": "Düşünmeye çağıran ayetlerden örnek verebilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum Glaube und Vernunft kein Widerspruch sind.",
+      "tr": "İman ile aklın neden çelişmediğini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Für Menschen mit Verstand",
+        "tr": "Akıl sahipleri için"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: In der Erschaffung der Himmel und der Erde und im Wechsel von Nacht und Tag sind Zeichen für Menschen mit Verstand (3:190).",
+          "tr": "Kur'an'da şöyle buyrulur: Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için ayetler vardır (3:190)."
+        },
+        {
+          "de": "Immer wieder fragt der Koran: „Denkt ihr denn nicht nach?“ (afala ta'qilun).",
+          "tr": "Kur'an sık sık şunu sorar: \"Hâlâ akıl erdirmeyecek misiniz?\""
+        },
+        {
+          "de": "Muslimische Gelehrte sagten: Der Verstand (Aql) ist ein Geschenk Allahs. Ohne Verstand gibt es keine religiöse Verantwortung.",
+          "tr": "Müslüman âlimler şöyle dedi: Akıl, Allah'ın bir lütfudur. Akıl olmadan dinî sorumluluk da olmaz."
+        },
+        {
+          "de": "Fragen zu stellen ist daher kein Zeichen von schwachem Glauben, sondern ein Weg, ihn zu vertiefen.",
+          "tr": "Bu yüzden soru sormak zayıf imanın değil, imanı derinleştirmenin bir yoludur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-aql",
+      "type": "concept",
+      "emoji": "🧠",
+      "term": {
+        "de": "der Verstand (Aql)",
+        "tr": "Akıl"
+      },
+      "explanation": {
+        "de": "Aql ist die Fähigkeit zu denken, zu verstehen und zu unterscheiden.",
+        "tr": "Akıl, düşünme, anlama ve ayırt etme yeteneğidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "frage",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Frage stellt der Koran immer wieder?",
+        "tr": "Kur'an sık sık hangi soruyu sorar?"
+      },
+      "options": [
+        {
+          "de": "„Denkt ihr denn nicht nach?“",
+          "tr": "\"Hâlâ akıl erdirmeyecek misiniz?\""
+        },
+        {
+          "de": "„Warum lernt ihr?“",
+          "tr": "\"Neden öğreniyorsunuz?\""
+        },
+        {
+          "de": "„Wer ist der Stärkste?“",
+          "tr": "\"En güçlü kim?\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fragen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fragen zu stellen zeigt schwachen Glauben.",
+        "tr": "Soru sormak zayıf imanın göstergesidir."
+      },
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-nms1-w10",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 10,
+  "emoji": "⭐",
+  "title": {
+    "de": "Ibrahim sucht Allah",
+    "tr": "Hz. İbrahim Allah'ı arıyor"
+  },
+  "summary": {
+    "de": "Ibrahim denkt über Sterne, Mond und Sonne nach und findet den Schöpfer.",
+    "tr": "İbrahim yıldızları, ayı ve güneşi düşünerek Yaratıcı'yı bulur."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Ibrahims Gedankenweg nacherzählen.",
+      "tr": "Hz. İbrahim'in düşünce yolculuğunu anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass der Islam zum Nachdenken einlädt.",
+      "tr": "İslam'ın düşünmeye davet ettiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Was nicht untergeht",
+        "tr": "Batmayan"
+      },
+      "paragraphs": [
+        {
+          "de": "Ibrahims Volk betete Statuen und Himmelskörper an. Ibrahim dachte darüber nach.",
+          "tr": "İbrahim'in kavmi heykellere ve gök cisimlerine tapıyordu. İbrahim bunu düşündü."
+        },
+        {
+          "de": "Er sah einen Stern und sagte: Ist das mein Herr? Doch der Stern ging unter. So war es auch mit dem Mond und der Sonne (6:76–79).",
+          "tr": "Bir yıldız gördü ve \"Rabbim bu mu?\" dedi. Ama yıldız battı. Ay ve güneş için de aynısı oldu (6:76–79)."
+        },
+        {
+          "de": "Ibrahim erkannte: Wer untergeht, kann nicht Gott sein. Gott ist der, der Himmel und Erde erschaffen hat.",
+          "tr": "İbrahim anladı: Batan şey ilah olamaz. İlah, gökleri ve yeri yaratandır."
+        },
+        {
+          "de": "Der Koran lobt Menschen, die nachdenken und Fragen stellen.",
+          "tr": "Kur'an düşünen ve soru soran insanları över."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-ibrahim-ortaokul"
+    },
+    {
+      "id": "begriff-tafakkur",
+      "type": "concept",
+      "emoji": "🤔",
+      "term": {
+        "de": "das Nachdenken (Tafakkur)",
+        "tr": "Tefekkür"
+      },
+      "explanation": {
+        "de": "Tafakkur heißt: über die Schöpfung nachdenken und so Allah erkennen.",
+        "tr": "Tefekkür, yaratılışı düşünerek Allah'ı tanımaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "unter",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum konnte der Stern nicht Gott sein?",
+        "tr": "Yıldız neden ilah olamazdı?"
+      },
+      "options": [
+        {
+          "de": "Weil er unterging.",
+          "tr": "Çünkü battı."
+        },
+        {
+          "de": "Weil er zu klein war.",
+          "tr": "Çünkü çok küçüktü."
+        },
+        {
+          "de": "Weil er rot war.",
+          "tr": "Çünkü kırmızıydı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fragen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran lobt Menschen, die nachdenken.",
+        "tr": "Kur'an düşünen insanları över."
+      },
+      "correct": true
+    }
+  ]
+}

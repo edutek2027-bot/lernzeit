@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w14",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 14,
+  "emoji": "🐈",
+  "title": {
+    "de": "Tiere und Umwelt im Islam",
+    "tr": "İslam'da hayvanlar ve çevre"
+  },
+  "summary": {
+    "de": "Barmherzigkeit gilt auch Tieren und der Natur.",
+    "tr": "Merhamet hayvanları ve doğayı da kapsar."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Hadithe über den guten Umgang mit Tieren.",
+      "tr": "Hayvanlara iyi davranmakla ilgili hadisler bilirim."
+    },
+    {
+      "de": "Ich kann Maßnahmen für Tier- und Umweltschutz vorschlagen.",
+      "tr": "Hayvanları ve çevreyi korumak için öneriler sunabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gemeinschaften wie ihr",
+        "tr": "Sizin gibi topluluklar"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Es gibt kein Tier auf der Erde und keinen Vogel, die nicht Gemeinschaften sind wie ihr (6:38).",
+          "tr": "Kur'an şöyle der: Yeryüzünde yürüyen hiçbir canlı ve iki kanadıyla uçan hiçbir kuş yoktur ki sizin gibi bir topluluk olmasın (6:38)."
+        },
+        {
+          "de": "Der Prophet erzählte von einem Mann, der einem durstigen Hund Wasser gab – Allah vergab ihm seine Sünden.",
+          "tr": "Peygamberimiz, susuz bir köpeğe su veren bir adamdan bahsetti; Allah onun günahlarını bağışladı."
+        },
+        {
+          "de": "Und von einer Frau, die eine Katze einsperrte und verhungern ließ – das war eine schwere Sünde.",
+          "tr": "Bir kediyi hapsedip aç bırakan bir kadından da bahsetti; bu büyük bir günahtı."
+        },
+        {
+          "de": "Heute heißt das: Tiere gut behandeln, Lebensräume schützen, Plastik vermeiden und Wasser sparen.",
+          "tr": "Bugün bu şu demektir: hayvanlara iyi davranmak, yaşam alanlarını korumak, plastikten kaçınmak ve suyu idareli kullanmak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-rahma",
+      "type": "concept",
+      "emoji": "💛",
+      "term": {
+        "de": "die Barmherzigkeit (Rahma)",
+        "tr": "Merhamet"
+      },
+      "explanation": {
+        "de": "Rahma ist liebevolle Zuwendung zu allen Geschöpfen.",
+        "tr": "Merhamet, bütün canlılara sevgiyle yaklaşmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hund",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tat der Mann für den durstigen Hund?",
+        "tr": "Adam susuz köpek için ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Er gab ihm Wasser.",
+          "tr": "Ona su verdi."
+        },
+        {
+          "de": "Er vertrieb ihn.",
+          "tr": "Onu kovaladı."
+        },
+        {
+          "de": "Er ignorierte ihn.",
+          "tr": "Onu görmezden geldi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gemeinschaft",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Koran sind Tiere Gemeinschaften wie die Menschen.",
+        "tr": "Kur'an'a göre hayvanlar da insanlar gibi topluluklardır."
+      },
+      "correct": true
+    }
+  ]
+}

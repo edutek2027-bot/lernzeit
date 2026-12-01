@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-nms2-w09",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 9,
+  "emoji": "🐋",
+  "title": {
+    "de": "Yunus – Fehler eingestehen",
+    "tr": "Hz. Yunus – hatayı kabul etmek"
+  },
+  "summary": {
+    "de": "Yunus zeigt, dass man nach einem Fehler neu anfangen kann.",
+    "tr": "Yunus, hatadan sonra yeniden başlanabileceğini gösterir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann das Gebet von Yunus erklären.",
+      "tr": "Hz. Yunus'un duasını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann beschreiben, wie man einen Fehler wiedergutmacht.",
+      "tr": "Bir hatanın nasıl telafi edileceğini anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Aus der Tiefe",
+        "tr": "Derinliklerden"
+      },
+      "paragraphs": [
+        {
+          "de": "Yunus verließ sein Volk zu früh, ohne auf Allahs Erlaubnis zu warten.",
+          "tr": "Yunus, Allah'ın iznini beklemeden kavmini erkenden terk etti."
+        },
+        {
+          "de": "In der Dunkelheit des Fisches gab er seinen Fehler zu: „Es gibt keinen Gott außer dir, gepriesen seist du, ich war einer der Unrecht Tuenden“ (21:87).",
+          "tr": "Balığın karnındaki karanlıkta hatasını kabul etti: \"Senden başka ilah yoktur, seni tenzih ederim, ben zalimlerden oldum\" (21:87)."
+        },
+        {
+          "de": "Er gab nicht anderen die Schuld. Allah rettete ihn, und Yunus kehrte zurück, um seine Aufgabe zu erfüllen.",
+          "tr": "Suçu başkasına atmadı. Allah onu kurtardı ve Yunus görevini tamamlamak için geri döndü."
+        },
+        {
+          "de": "Einen Fehler wiedergutmachen heißt: ihn zugeben, sich entschuldigen, den Schaden beheben und es besser machen.",
+          "tr": "Hatayı telafi etmek; onu kabul etmek, özür dilemek, zararı gidermek ve daha iyisini yapmaktır."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yunus-ortaokul"
+    },
+    {
+      "id": "begriff-tawba",
+      "type": "concept",
+      "emoji": "🌱",
+      "term": {
+        "de": "die Umkehr (Tawba)",
+        "tr": "Tövbe"
+      },
+      "explanation": {
+        "de": "Tawba ist die ehrliche Umkehr zu Allah nach einem Fehler.",
+        "tr": "Tövbe, bir hatadan sonra içtenlikle Allah'a yönelmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schritte",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zum Wiedergutmachen?",
+        "tr": "Telafi etmenin bir parçası hangisidir?"
+      },
+      "options": [
+        {
+          "de": "den Fehler zugeben und sich entschuldigen",
+          "tr": "hatayı kabul edip özür dilemek"
+        },
+        {
+          "de": "anderen die Schuld geben",
+          "tr": "başkalarını suçlamak"
+        },
+        {
+          "de": "so tun, als wäre nichts",
+          "tr": "hiçbir şey olmamış gibi davranmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zurueck",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Yunus kehrte zurück, um seine Aufgabe zu erfüllen.",
+        "tr": "Yunus görevini tamamlamak için geri döndü."
+      },
+      "correct": true
+    }
+  ]
+}

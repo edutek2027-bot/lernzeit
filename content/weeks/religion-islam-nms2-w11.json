@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w11",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 11,
+  "emoji": "💬",
+  "title": {
+    "de": "Respektvoll diskutieren",
+    "tr": "Saygılı tartışmak"
+  },
+  "summary": {
+    "de": "Wie streitet man fair – auch über Religion?",
+    "tr": "Din dahil, nasıl adil tartışılır?"
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne den Koranvers über die „beste Art“ zu diskutieren.",
+      "tr": "\"En güzel şekilde\" tartışmayı anlatan ayeti bilirim."
+    },
+    {
+      "de": "Ich kann Gesprächsregeln für eine faire Diskussion aufstellen.",
+      "tr": "Adil bir tartışma için konuşma kuralları belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mit Weisheit und schöner Ermahnung",
+        "tr": "Hikmet ve güzel öğütle"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Ruf zum Weg deines Herrn mit Weisheit und schöner Ermahnung und diskutiere mit ihnen auf die beste Art (16:125).",
+          "tr": "Kur'an şöyle der: Rabbinin yoluna hikmetle ve güzel öğütle çağır; onlarla en güzel şekilde tartış (16:125)."
+        },
+        {
+          "de": "In einer guten Diskussion hören wir zu, lassen andere ausreden und greifen keine Person an, sondern sprechen über Argumente.",
+          "tr": "İyi bir tartışmada dinleriz, başkalarının sözünü kesmeyiz ve kişiye değil, fikre karşılık veririz."
+        },
+        {
+          "de": "Wir dürfen unterschiedlicher Meinung sein. Der Prophet sagte: Ich bürge für ein Haus im Paradies für den, der den Streit aufgibt, auch wenn er im Recht ist.",
+          "tr": "Farklı düşünebiliriz. Peygamberimiz şöyle buyurdu: Haklı olduğu hâlde tartışmayı bırakana cennette bir ev garanti ederim."
+        },
+        {
+          "de": "Ziel ist nicht zu „gewinnen“, sondern einander besser zu verstehen.",
+          "tr": "Amaç \"kazanmak\" değil, birbirimizi daha iyi anlamaktır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hikma",
+      "type": "concept",
+      "emoji": "🦉",
+      "term": {
+        "de": "die Weisheit (Hikma)",
+        "tr": "Hikmet"
+      },
+      "explanation": {
+        "de": "Hikma heißt, das Richtige zur richtigen Zeit auf die richtige Weise zu sagen.",
+        "tr": "Hikmet, doğru sözü doğru zamanda doğru şekilde söylemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "regel",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine gute Diskussionsregel?",
+        "tr": "Hangisi iyi bir tartışma kuralıdır?"
+      },
+      "options": [
+        {
+          "de": "andere ausreden lassen",
+          "tr": "başkalarının sözünü kesmemek"
+        },
+        {
+          "de": "lauter sein als die anderen",
+          "tr": "diğerlerinden daha yüksek sesle konuşmak"
+        },
+        {
+          "de": "die Person beleidigen",
+          "tr": "kişiye hakaret etmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ziel",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das Ziel einer Diskussion ist, einander besser zu verstehen.",
+        "tr": "Tartışmanın amacı birbirimizi daha iyi anlamaktır."
+      },
+      "correct": true
+    }
+  ]
+}

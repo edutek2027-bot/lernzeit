@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-nms3-w09",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 9,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Tod, Trauer und das Jenseits",
+    "tr": "Ölüm, yas ve ahiret"
+  },
+  "summary": {
+    "de": "Wie der Islam mit Tod und Trauer umgeht.",
+    "tr": "İslam'ın ölüm ve yasa bakışı."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann islamische Bräuche bei einem Todesfall beschreiben.",
+      "tr": "Bir vefat durumundaki İslami gelenekleri anlatabilirim."
+    },
+    {
+      "de": "Ich kann trauernden Menschen angemessen begegnen.",
+      "tr": "Yas tutan insanlara uygun şekilde yaklaşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wir gehören Allah",
+        "tr": "Biz Allah'a aidiz"
+      },
+      "paragraphs": [
+        {
+          "de": "Wenn jemand stirbt, sagen Muslime: „Inna lillahi wa inna ilaihi radschi'un“ – Wir gehören Allah, und zu ihm kehren wir zurück (2:156).",
+          "tr": "Biri vefat ettiğinde Müslümanlar \"İnnâ lillâhi ve innâ ileyhi râciûn\" der: Biz Allah'a aidiz ve ona döneceğiz (2:156)."
+        },
+        {
+          "de": "Der Verstorbene wird gewaschen, in weiße Tücher gehüllt, und die Gemeinde spricht das Totengebet. Die Beerdigung findet möglichst bald statt.",
+          "tr": "Vefat eden kişi yıkanır, beyaz kefene sarılır ve cemaat cenaze namazını kılar. Defin mümkün olduğunca çabuk yapılır."
+        },
+        {
+          "de": "Trauer ist erlaubt. Als sein Sohn Ibrahim starb, weinte der Prophet und sagte: Das Auge weint und das Herz ist traurig.",
+          "tr": "Yas tutmak serbesttir. Oğlu İbrahim vefat ettiğinde Peygamberimiz ağladı ve \"Göz yaşarır, kalp hüzünlenir\" dedi."
+        },
+        {
+          "de": "Muslime glauben an ein Leben nach dem Tod (Achira), in dem Allah gerecht und barmherzig richtet.",
+          "tr": "Müslümanlar, Allah'ın adalet ve merhametle hükmedeceği ölümden sonraki hayata (ahiret) inanır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-achira",
+      "type": "concept",
+      "emoji": "🌅",
+      "term": {
+        "de": "das Jenseits (Achira)",
+        "tr": "Ahiret"
+      },
+      "explanation": {
+        "de": "Achira ist das ewige Leben nach dem Tod.",
+        "tr": "Ahiret, ölümden sonraki sonsuz hayattır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "weinen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Islam ist es verboten, um Verstorbene zu weinen.",
+        "tr": "İslam'da ölenin arkasından ağlamak yasaktır."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Auch der Prophet weinte aus Trauer.",
+        "tr": "Peygamberimiz de hüzünden ağladı."
+      }
+    },
+    {
+      "id": "satz",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen Muslime, wenn jemand stirbt?",
+        "tr": "Biri vefat ettiğinde Müslümanlar ne der?"
+      },
+      "options": [
+        {
+          "de": "Inna lillahi wa inna ilaihi radschi'un",
+          "tr": "İnnâ lillâhi ve innâ ileyhi râciûn"
+        },
+        {
+          "de": "Bismillah",
+          "tr": "Bismillah"
+        },
+        {
+          "de": "Masch'allah",
+          "tr": "Maşallah"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

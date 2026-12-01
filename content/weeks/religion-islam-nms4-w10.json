@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w10",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 10,
+  "emoji": "🕊️",
+  "title": {
+    "de": "Extremismus erkennen",
+    "tr": "Aşırılıkçılığı tanımak"
+  },
+  "summary": {
+    "de": "Extremisten missbrauchen Religion – der Islam lehrt Mäßigung.",
+    "tr": "Aşırılıkçılar dini istismar eder; İslam ölçülülüğü öğretir."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Merkmale extremistischer Propaganda erkennen.",
+      "tr": "Aşırılıkçı propagandanın özelliklerini tanıyabilirim."
+    },
+    {
+      "de": "Ich weiß, wo ich mich bei Sorgen hinwenden kann.",
+      "tr": "Endişelendiğimde kime başvurabileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Keine Übertreibung in der Religion",
+        "tr": "Dinde aşırılık yoktur"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet warnte: Hütet euch vor Übertreibung in der Religion, denn sie hat die vor euch zugrunde gerichtet.",
+          "tr": "Peygamberimiz şöyle uyardı: Dinde aşırılıktan sakının; sizden öncekileri aşırılık helak etti."
+        },
+        {
+          "de": "Extremistische Gruppen reißen Verse aus dem Zusammenhang, teilen die Welt in „wir“ und „die anderen“ und rechtfertigen Gewalt.",
+          "tr": "Aşırılıkçı gruplar ayetleri bağlamından koparır, dünyayı \"biz\" ve \"onlar\" diye ayırır ve şiddeti meşrulaştırır."
+        },
+        {
+          "de": "Online sprechen sie Jugendliche gezielt an – mit Videos, die Gemeinschaft, Abenteuer oder einfache Antworten versprechen.",
+          "tr": "İnternette gençleri özellikle hedef alırlar; topluluk, macera ya da basit cevaplar vaat eden videolarla."
+        },
+        {
+          "de": "Wer solche Inhalte sieht oder sich Sorgen um jemanden macht, kann mit Lehrkräften sprechen oder sich an die Beratungsstelle Extremismus (0800 20 20 44) wenden.",
+          "tr": "Böyle içerikler gören ya da biri için endişelenen kişi öğretmenleriyle konuşabilir veya Extremismus danışma hattına (0800 20 20 44) başvurabilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ghuluw",
+      "type": "concept",
+      "emoji": "⚠️",
+      "term": {
+        "de": "die Übertreibung (Ghuluw)",
+        "tr": "Aşırılık (gulüv)"
+      },
+      "explanation": {
+        "de": "Ghuluw ist das Übertreiben in der Religion, vor dem der Prophet gewarnt hat.",
+        "tr": "Gulüv, Peygamberimizin uyardığı dinde aşırıya gitmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "merkmal",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Merkmal extremistischer Propaganda?",
+        "tr": "Hangisi aşırılıkçı propagandanın bir özelliğidir?"
+      },
+      "options": [
+        {
+          "de": "die Welt in „wir“ und „die anderen“ teilen",
+          "tr": "dünyayı \"biz\" ve \"onlar\" diye ayırmak"
+        },
+        {
+          "de": "verschiedene Meinungen respektieren",
+          "tr": "farklı görüşlere saygı duymak"
+        },
+        {
+          "de": "Verse im Zusammenhang erklären",
+          "tr": "ayetleri bağlamıyla açıklamak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "warnung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet warnte vor Übertreibung in der Religion.",
+        "tr": "Peygamberimiz dinde aşırılığa karşı uyardı."
+      },
+      "correct": true
+    }
+  ]
+}

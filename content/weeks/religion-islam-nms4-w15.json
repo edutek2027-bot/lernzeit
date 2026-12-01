@@ -1,0 +1,121 @@
+{
+  "id": "religion-islam-nms4-w15",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 15,
+  "emoji": "🎄",
+  "title": {
+    "de": "Feste der anderen respektieren",
+    "tr": "Başkalarının bayramlarına saygı"
+  },
+  "summary": {
+    "de": "Weihnachten, Chanukka, Eid – Respekt in einer vielfältigen Gesellschaft.",
+    "tr": "Noel, Hanuka, bayram – çeşitli bir toplumda saygı."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Bedeutung und Bräuche verschiedener religiöser Feste erklären.",
+      "tr": "Farklı dinî bayramların anlamını ve geleneklerini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann respektvoll mit Festen anderer umgehen und meine eigenen erklären.",
+      "tr": "Başkalarının bayramlarına saygı gösterebilir ve kendi bayramlarımı anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gemeinsam leben, verschieden feiern",
+        "tr": "Birlikte yaşamak, farklı kutlamak"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Dezember feiern Christen Weihnachten, die Geburt Jesu. Jüdische Familien feiern Chanukka, das Lichterfest.",
+          "tr": "Aralık ayında Hristiyanlar İsa'nın doğumunu, yani Noel'i kutlar. Yahudi aileler ışık bayramı Hanuka'yı kutlar."
+        },
+        {
+          "de": "Muslime feiern Eid al-Fitr nach dem Ramadan und Eid al-Adha zur Zeit des Haddsch.",
+          "tr": "Müslümanlar Ramazan'dan sonra Ramazan Bayramı'nı, hac zamanında Kurban Bayramı'nı kutlar."
+        },
+        {
+          "de": "Respekt heißt: sich für die Feste anderer interessieren, nicht abwerten – und selbst erklären können, was man feiert.",
+          "tr": "Saygı; başkalarının bayramlarına ilgi göstermek, küçümsememek ve kendi kutladığımızı anlatabilmektir."
+        },
+        {
+          "de": "Der Koran fordert, Menschen anderer Religionen gütig und gerecht zu behandeln, solange sie uns nicht bekämpfen (60:8).",
+          "tr": "Kur'an, bizimle savaşmadıkları sürece farklı dinlerden insanlara iyilik ve adaletle davranmamızı ister (60:8)."
+        }
+      ]
+    },
+    {
+      "id": "begriff-eid",
+      "type": "concept",
+      "emoji": "🌙",
+      "term": {
+        "de": "das Fest (Eid)",
+        "tr": "Bayram (Iyd)"
+      },
+      "explanation": {
+        "de": "Eid ist das arabische Wort für Fest. Muslime feiern zwei große Eids.",
+        "tr": "Iyd, bayram anlamına gelen Arapça kelimedir. Müslümanlar iki büyük bayram kutlar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "feste",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Chanukka",
+            "tr": "Hanuka"
+          },
+          "right": {
+            "de": "jüdisches Lichterfest",
+            "tr": "Yahudilerin ışık bayramı"
+          }
+        },
+        {
+          "left": {
+            "de": "Weihnachten",
+            "tr": "Noel"
+          },
+          "right": {
+            "de": "Geburt Jesu",
+            "tr": "İsa'nın doğumu"
+          }
+        },
+        {
+          "left": {
+            "de": "Eid al-Fitr",
+            "tr": "Ramazan Bayramı"
+          },
+          "right": {
+            "de": "Fest nach dem Ramadan",
+            "tr": "Ramazan'dan sonraki bayram"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guetig",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut 60:8 sollen Muslime Menschen anderer Religionen gütig und gerecht behandeln.",
+        "tr": "60:8'e göre Müslümanlar farklı dinlerden insanlara iyilik ve adaletle davranmalıdır."
+      },
+      "correct": true
+    }
+  ]
+}

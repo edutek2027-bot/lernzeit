@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs4-w06",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 6,
+  "emoji": "🕌",
+  "title": {
+    "de": "Das Freitagsgebet",
+    "tr": "Cuma namazı"
+  },
+  "summary": {
+    "de": "Am Freitag kommen Muslime in der Moschee zusammen.",
+    "tr": "Cuma günü Müslümanlar camide bir araya gelir."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was beim Freitagsgebet geschieht.",
+      "tr": "Cuma namazında neler olduğunu bilirim."
+    },
+    {
+      "de": "Ich kenne die Aufgaben des Imams.",
+      "tr": "İmamın görevlerini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Dschumua",
+        "tr": "Cuma"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Freitag heißt auf Arabisch „Dschumua“ – Tag der Versammlung.",
+          "tr": "Cuma, Arapçada \"toplanma günü\" demektir."
+        },
+        {
+          "de": "Zu Mittag treffen sich Muslime in der Moschee. Vor dem Gebet hält der Imam eine Predigt, die Chutba.",
+          "tr": "Öğle vakti Müslümanlar camide buluşur. Namazdan önce imam bir konuşma yapar: hutbe."
+        },
+        {
+          "de": "Danach beten alle gemeinsam zwei Gebetseinheiten. Sie stehen Schulter an Schulter in Reihen.",
+          "tr": "Ardından herkes birlikte iki rekât namaz kılar. Saflarda omuz omuza dururlar."
+        },
+        {
+          "de": "Vor dem Freitagsgebet waschen sich viele und ziehen schöne, saubere Kleidung an.",
+          "tr": "Cuma namazından önce birçok kişi yıkanır ve temiz, güzel kıyafetler giyer."
+        }
+      ]
+    },
+    {
+      "id": "begriff-chutba",
+      "type": "concept",
+      "emoji": "🎙️",
+      "term": {
+        "de": "die Chutba",
+        "tr": "Hutbe"
+      },
+      "explanation": {
+        "de": "Die Chutba ist die Predigt des Imams beim Freitagsgebet.",
+        "tr": "Hutbe, cuma namazında imamın yaptığı konuşmadır."
+      }
+    },
+    {
+      "id": "begriff-imam",
+      "type": "concept",
+      "emoji": "🧑‍🏫",
+      "term": {
+        "de": "der Imam",
+        "tr": "İmam"
+      },
+      "explanation": {
+        "de": "Der Imam leitet das gemeinsame Gebet.",
+        "tr": "İmam, cemaatle kılınan namazı kıldırır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "predigt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie heißt die Predigt beim Freitagsgebet?",
+        "tr": "Cuma namazındaki konuşmaya ne denir?"
+      },
+      "options": [
+        {
+          "de": "Chutba",
+          "tr": "hutbe"
+        },
+        {
+          "de": "Adhan",
+          "tr": "ezan"
+        },
+        {
+          "de": "Dua",
+          "tr": "dua"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "reihen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim gemeinsamen Gebet stehen alle in Reihen nebeneinander.",
+        "tr": "Cemaatle namazda herkes saflarda yan yana durur."
+      },
+      "correct": true
+    }
+  ]
+}

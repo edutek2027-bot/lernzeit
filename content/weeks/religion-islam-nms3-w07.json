@@ -1,0 +1,144 @@
+{
+  "id": "religion-islam-nms3-w07",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 7,
+  "emoji": "🛡️",
+  "title": {
+    "de": "Die Ziele der Scharia",
+    "tr": "Şeriatın amaçları"
+  },
+  "summary": {
+    "de": "Islamische Normen sollen fünf Grundgüter schützen.",
+    "tr": "İslami hükümler beş temel değeri korumayı amaçlar."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die fünf Grundgüter (Maqasid) nennen.",
+      "tr": "Beş temel değeri (makâsıd) sayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum Scharia mehr als „Strafrecht“ ist.",
+      "tr": "Şeriatın neden \"ceza hukuku\"ndan daha fazlası olduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wozu gibt es Regeln?",
+        "tr": "Kurallar ne içindir?"
+      },
+      "paragraphs": [
+        {
+          "de": "Das Wort Scharia bedeutet ursprünglich „Weg zur Wasserquelle“ – also ein Weg zum Leben.",
+          "tr": "Şeriat kelimesi aslında \"suya giden yol\" demektir; yani hayata giden yol."
+        },
+        {
+          "de": "Die Scharia umfasst vor allem Gebet, Fasten, Ethik und den Umgang mit anderen – nur ein kleiner Teil betrifft Recht im engen Sinn.",
+          "tr": "Şeriat öncelikle namaz, oruç, ahlak ve insan ilişkilerini kapsar; yalnızca küçük bir kısmı dar anlamda hukukla ilgilidir."
+        },
+        {
+          "de": "Gelehrte wie asch-Schatibi beschrieben fünf Ziele: Schutz des Lebens, des Glaubens, des Verstandes, der Familie und des Eigentums.",
+          "tr": "Şâtıbî gibi âlimler beş amaç belirledi: canın, dinin, aklın, neslin ve malın korunması."
+        },
+        {
+          "de": "Muslime in Österreich halten sich an die Gesetze des Staates. Der Islam verlangt, Verträge und Abmachungen einzuhalten (5:1).",
+          "tr": "Avusturya'daki Müslümanlar devletin yasalarına uyar. İslam, sözleşmelere ve anlaşmalara bağlı kalmayı emreder (5:1)."
+        }
+      ]
+    },
+    {
+      "id": "begriff-maqasid",
+      "type": "concept",
+      "emoji": "🎯",
+      "term": {
+        "de": "die Maqasid",
+        "tr": "Makâsıd"
+      },
+      "explanation": {
+        "de": "Die Maqasid sind die Ziele der Scharia: Leben, Glaube, Verstand, Familie und Eigentum schützen.",
+        "tr": "Makâsıd, şeriatın amaçlarıdır: can, din, akıl, nesil ve malı korumak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bedeutung",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Scharia“ ursprünglich?",
+        "tr": "\"Şeriat\" kelimesinin asıl anlamı nedir?"
+      },
+      "options": [
+        {
+          "de": "Weg zur Wasserquelle",
+          "tr": "suya giden yol"
+        },
+        {
+          "de": "Gefängnis",
+          "tr": "hapishane"
+        },
+        {
+          "de": "Krieg",
+          "tr": "savaş"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gueter",
+      "type": "matching",
+      "prompt": {
+        "de": "Welche Regel schützt welches Gut?",
+        "tr": "Hangi kural hangi değeri korur?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Verbot von Alkohol",
+            "tr": "alkol yasağı"
+          },
+          "right": {
+            "de": "Verstand",
+            "tr": "akıl"
+          }
+        },
+        {
+          "left": {
+            "de": "Verbot zu töten",
+            "tr": "öldürme yasağı"
+          },
+          "right": {
+            "de": "Leben",
+            "tr": "can"
+          }
+        },
+        {
+          "left": {
+            "de": "Verbot zu stehlen",
+            "tr": "hırsızlık yasağı"
+          },
+          "right": {
+            "de": "Eigentum",
+            "tr": "mal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gesetze",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime in Österreich halten sich an die staatlichen Gesetze.",
+        "tr": "Avusturya'daki Müslümanlar devlet yasalarına uyar."
+      },
+      "correct": true
+    }
+  ]
+}

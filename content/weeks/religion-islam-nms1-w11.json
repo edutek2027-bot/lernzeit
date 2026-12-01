@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms1-w11",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 11,
+  "emoji": "📱",
+  "title": {
+    "de": "Medien und Wahrheit",
+    "tr": "Medya ve doğruluk"
+  },
+  "summary": {
+    "de": "Nicht alles, was im Internet steht, ist wahr.",
+    "tr": "İnternette yazan her şey doğru değildir."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Koranvers über das Prüfen von Nachrichten erklären.",
+      "tr": "Haberleri araştırmakla ilgili ayeti açıklayabilirim."
+    },
+    {
+      "de": "Ich kann drei Schritte nennen, um Falschmeldungen zu erkennen.",
+      "tr": "Yalan haberleri tanımak için üç adım sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Erst prüfen, dann teilen",
+        "tr": "Önce araştır, sonra paylaş"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Wenn euch jemand eine Nachricht bringt, dann prüft sie genau, damit ihr niemandem aus Unwissenheit schadet (49:6).",
+          "tr": "Kur'an'da şöyle buyrulur: Size bir haber gelirse onu iyice araştırın; yoksa bilmeden birine zarar verirsiniz (49:6)."
+        },
+        {
+          "de": "Der Prophet sagte: Es genügt als Lüge, alles weiterzuerzählen, was man hört.",
+          "tr": "Peygamberimiz şöyle buyurdu: Duyduğu her şeyi anlatması, kişiye yalan olarak yeter."
+        },
+        {
+          "de": "Im Internet verbreiten sich Gerüchte und gefälschte Bilder sehr schnell.",
+          "tr": "İnternette söylentiler ve sahte resimler çok hızlı yayılır."
+        },
+        {
+          "de": "Darum fragen wir: Wer hat das geschrieben? Gibt es andere Quellen? Würde es jemandem schaden, wenn ich es teile?",
+          "tr": "Bu yüzden sorarız: Bunu kim yazdı? Başka kaynaklar var mı? Paylaşırsam birine zarar verir mi?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-fake",
+      "type": "concept",
+      "emoji": "🔍",
+      "term": {
+        "de": "die Falschmeldung",
+        "tr": "Yalan haber"
+      },
+      "explanation": {
+        "de": "Eine Falschmeldung ist eine Nachricht, die nicht stimmt, aber wie eine echte aussieht.",
+        "tr": "Yalan haber, gerçek gibi görünen ama doğru olmayan haberdir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vers",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt der Koran über Nachrichten?",
+        "tr": "Kur'an haberler hakkında ne der?"
+      },
+      "options": [
+        {
+          "de": "Prüft sie genau.",
+          "tr": "Onları iyice araştırın."
+        },
+        {
+          "de": "Teilt sie sofort.",
+          "tr": "Hemen paylaşın."
+        },
+        {
+          "de": "Glaubt alles.",
+          "tr": "Her şeye inanın."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "alles",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alles, was im Internet steht, ist wahr.",
+        "tr": "İnternette yazan her şey doğrudur."
+      },
+      "correct": false
+    }
+  ]
+}

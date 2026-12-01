@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms3-w04",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 4,
+  "emoji": "📖",
+  "title": {
+    "de": "Den Koran verstehen – Tafsir",
+    "tr": "Kur'an'ı anlamak – tefsir"
+  },
+  "summary": {
+    "de": "Wie erschließt man die Bedeutung eines Koranverses?",
+    "tr": "Bir ayetin anlamı nasıl ortaya çıkarılır?"
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Tafsir ist.",
+      "tr": "Tefsirin ne olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, warum der Offenbarungsanlass wichtig ist.",
+      "tr": "Nüzul sebebinin neden önemli olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Lesen mit Verstand",
+        "tr": "Anlayarak okumak"
+      },
+      "paragraphs": [
+        {
+          "de": "Tafsir ist die Erklärung des Koran. Gelehrte wie at-Tabari oder Ibn Kathir haben große Tafsir-Werke geschrieben.",
+          "tr": "Tefsir, Kur'an'ın açıklanmasıdır. Taberî ve İbn Kesîr gibi âlimler büyük tefsirler yazmıştır."
+        },
+        {
+          "de": "Um einen Vers zu verstehen, achtet man auf die arabische Sprache, den Zusammenhang und andere Verse zum selben Thema.",
+          "tr": "Bir ayeti anlamak için Arapçaya, bağlama ve aynı konudaki diğer ayetlere bakılır."
+        },
+        {
+          "de": "Viele Verse wurden in einer bestimmten Situation offenbart. Diesen Hintergrund nennt man Offenbarungsanlass (Sabab an-Nuzul).",
+          "tr": "Birçok ayet belirli bir olay üzerine inmiştir. Bu arka plana nüzul sebebi denir."
+        },
+        {
+          "de": "Wer einzelne Verse aus dem Zusammenhang reißt, kann sie falsch verstehen.",
+          "tr": "Ayetleri bağlamından koparan kişi onları yanlış anlayabilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tafsir",
+      "type": "concept",
+      "emoji": "🔎",
+      "term": {
+        "de": "der Tafsir",
+        "tr": "Tefsir"
+      },
+      "explanation": {
+        "de": "Tafsir ist die wissenschaftliche Erklärung des Koran.",
+        "tr": "Tefsir, Kur'an'ın ilmî olarak açıklanmasıdır."
+      }
+    },
+    {
+      "id": "begriff-nuzul",
+      "type": "concept",
+      "emoji": "📍",
+      "term": {
+        "de": "der Offenbarungsanlass",
+        "tr": "Nüzul sebebi"
+      },
+      "explanation": {
+        "de": "Der Anlass oder die Situation, in der ein Vers offenbart wurde.",
+        "tr": "Bir ayetin indiği olay ya da durum."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zusammenhang",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was hilft, einen Vers richtig zu verstehen?",
+        "tr": "Bir ayeti doğru anlamaya ne yardım eder?"
+      },
+      "options": [
+        {
+          "de": "Zusammenhang und Offenbarungsanlass beachten",
+          "tr": "bağlama ve nüzul sebebine dikkat etmek"
+        },
+        {
+          "de": "nur einen halben Satz lesen",
+          "tr": "sadece yarım cümle okumak"
+        },
+        {
+          "de": "raten",
+          "tr": "tahmin etmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kathir",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ibn Kathir schrieb ein bekanntes Tafsir-Werk.",
+        "tr": "İbn Kesîr meşhur bir tefsir yazdı."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "religion-islam-nms1-w15",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 15,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Judentum, Christentum, Islam",
+    "tr": "Yahudilik, Hristiyanlık, İslam"
+  },
+  "summary": {
+    "de": "Die drei Religionen haben gemeinsame Wurzeln bei Ibrahim/Abraham.",
+    "tr": "Bu üç dinin ortak kökü Hz. İbrahim'e dayanır."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Gemeinsamkeiten der drei abrahamitischen Religionen nennen.",
+      "tr": "Üç İbrahimî dinin ortak yönlerini sayabilirim."
+    },
+    {
+      "de": "Ich kann Gotteshäuser, Schriften und Feste zuordnen.",
+      "tr": "İbadethaneleri, kutsal kitapları ve bayramları eşleştirebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine gemeinsame Wurzel",
+        "tr": "Ortak bir kök"
+      },
+      "paragraphs": [
+        {
+          "de": "Judentum, Christentum und Islam nennen Ibrahim (Abraham) ihren Stammvater. Man nennt sie abrahamitische Religionen.",
+          "tr": "Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'i ataları olarak görür. Bunlara İbrahimî dinler denir."
+        },
+        {
+          "de": "Alle drei glauben an einen Gott, an Propheten, an Offenbarung und an ein Leben nach dem Tod.",
+          "tr": "Üçü de tek Tanrı'ya, peygamberlere, vahye ve ölümden sonraki hayata inanır."
+        },
+        {
+          "de": "Es gibt auch Unterschiede, zum Beispiel darin, wer Jesus/Isa ist.",
+          "tr": "Farklılıklar da vardır; örneğin İsa'nın kim olduğu konusunda."
+        },
+        {
+          "de": "In Wien stehen Kirchen, Synagogen und Moscheen nah beieinander. Gegenseitiger Respekt macht das Zusammenleben möglich.",
+          "tr": "Viyana'da kiliseler, sinagoglar ve camiler birbirine yakındır. Karşılıklı saygı birlikte yaşamayı mümkün kılar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-abrahamitisch",
+      "type": "concept",
+      "emoji": "🌳",
+      "term": {
+        "de": "abrahamitische Religionen",
+        "tr": "İbrahimî dinler"
+      },
+      "explanation": {
+        "de": "So heißen Judentum, Christentum und Islam, weil sie sich auf Abraham/Ibrahim berufen.",
+        "tr": "Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'e dayandıkları için böyle adlandırılır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zuordnen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Synagoge",
+            "tr": "Sinagog"
+          },
+          "right": {
+            "de": "Judentum",
+            "tr": "Yahudilik"
+          }
+        },
+        {
+          "left": {
+            "de": "Kirche",
+            "tr": "Kilise"
+          },
+          "right": {
+            "de": "Christentum",
+            "tr": "Hristiyanlık"
+          }
+        },
+        {
+          "left": {
+            "de": "Moschee",
+            "tr": "Cami"
+          },
+          "right": {
+            "de": "Islam",
+            "tr": "İslam"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stammvater",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wen sehen alle drei Religionen als Stammvater?",
+        "tr": "Üç din de kimi ataları olarak görür?"
+      },
+      "options": [
+        {
+          "de": "Ibrahim/Abraham",
+          "tr": "İbrahim"
+        },
+        {
+          "de": "Sulaiman",
+          "tr": "Süleyman"
+        },
+        {
+          "de": "Yunus",
+          "tr": "Yunus"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

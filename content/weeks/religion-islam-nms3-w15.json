@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w15",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 15,
+  "emoji": "🤝",
+  "title": {
+    "de": "Kein Zwang im Glauben",
+    "tr": "Dinde zorlama yoktur"
+  },
+  "summary": {
+    "de": "Der Islam respektiert die Glaubensfreiheit anderer.",
+    "tr": "İslam başkalarının inanç özgürlüğüne saygı duyar."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann 2:256 und Sure 109 erklären.",
+      "tr": "Bakara 256 ve Kâfirûn Suresi'ni açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Regeln für einen guten interreligiösen Dialog nennen.",
+      "tr": "İyi bir dinler arası diyalog için kurallar sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Euch eure Religion, mir meine",
+        "tr": "Sizin dininiz size, benim dinim bana"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt klar: Es gibt keinen Zwang im Glauben (2:256).",
+          "tr": "Kur'an açıkça şöyle der: Dinde zorlama yoktur (2:256)."
+        },
+        {
+          "de": "Die Sure al-Kafirun endet mit: „Euch eure Religion und mir meine Religion“ (109:6).",
+          "tr": "Kâfirûn Suresi şu ayetle biter: \"Sizin dininiz size, benim dinim bana\" (109:6)."
+        },
+        {
+          "de": "Der Prophet ließ eine christliche Delegation aus Nadschran in seiner Moschee in Medina beten.",
+          "tr": "Peygamberimiz, Necran'dan gelen Hristiyan heyetin Medine'deki mescidinde ibadet etmesine izin verdi."
+        },
+        {
+          "de": "Dialog heißt: zuhören, nachfragen, den eigenen Glauben kennen und den anderen nicht abwerten.",
+          "tr": "Diyalog; dinlemek, soru sormak, kendi inancını bilmek ve karşıdakini küçümsememektir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-dialog",
+      "type": "concept",
+      "emoji": "💬",
+      "term": {
+        "de": "der interreligiöse Dialog",
+        "tr": "Dinler arası diyalog"
+      },
+      "explanation": {
+        "de": "Ein respektvolles Gespräch zwischen Menschen verschiedener Religionen.",
+        "tr": "Farklı dinlerden insanlar arasında saygılı bir konuşma."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zwang",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 2:256?",
+        "tr": "Bakara 256 ne der?"
+      },
+      "options": [
+        {
+          "de": "Es gibt keinen Zwang im Glauben.",
+          "tr": "Dinde zorlama yoktur."
+        },
+        {
+          "de": "Alle müssen gleich glauben.",
+          "tr": "Herkes aynı şeye inanmalıdır."
+        },
+        {
+          "de": "Glaube ist unwichtig.",
+          "tr": "İnanç önemsizdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nadschran",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet ließ Christen aus Nadschran in seiner Moschee beten.",
+        "tr": "Peygamberimiz Necranlı Hristiyanların mescidinde ibadet etmesine izin verdi."
+      },
+      "correct": true
+    }
+  ]
+}

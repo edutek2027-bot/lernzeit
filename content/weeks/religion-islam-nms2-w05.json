@@ -1,0 +1,124 @@
+{
+  "id": "religion-islam-nms2-w05",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 5,
+  "emoji": "🏛️",
+  "title": {
+    "de": "Die Gemeinde von Medina",
+    "tr": "Medine toplumu"
+  },
+  "summary": {
+    "de": "In Medina entstand eine Gemeinschaft mit Regeln für alle.",
+    "tr": "Medine'de herkes için kuralları olan bir toplum oluştu."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Verfassung von Medina erklären.",
+      "tr": "Medine Sözleşmesi'ni açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, wie Muhadschirun und Ansar einander halfen.",
+      "tr": "Muhacir ve Ensar'ın birbirine nasıl yardım ettiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zusammenleben in Medina",
+        "tr": "Medine'de birlikte yaşam"
+      },
+      "paragraphs": [
+        {
+          "de": "Nach der Hidschra verband der Prophet die Auswanderer aus Mekka (Muhadschirun) mit den Helfern aus Medina (Ansar) als Geschwister.",
+          "tr": "Hicretten sonra Peygamberimiz Mekke'den gelen muhacirleri, Medineli ensarla kardeş yaptı."
+        },
+        {
+          "de": "Die Ansar teilten ihre Häuser, Felder und ihr Essen mit den Neuankömmlingen.",
+          "tr": "Ensar evlerini, tarlalarını ve yiyeceklerini yeni gelenlerle paylaştı."
+        },
+        {
+          "de": "Der Prophet schrieb mit allen Gruppen der Stadt – auch den jüdischen Stämmen – einen Vertrag: die Verfassung von Medina.",
+          "tr": "Peygamberimiz şehirdeki bütün gruplarla, Yahudi kabileleri de dahil, bir sözleşme yaptı: Medine Sözleşmesi."
+        },
+        {
+          "de": "Darin stand: Alle verteidigen gemeinsam die Stadt, und jede Gruppe darf ihre Religion ausüben.",
+          "tr": "Buna göre herkes şehri birlikte savunacak ve her topluluk kendi dinini yaşayabilecekti."
+        }
+      ]
+    },
+    {
+      "id": "begriff-verfassung",
+      "type": "concept",
+      "emoji": "📜",
+      "term": {
+        "de": "die Verfassung von Medina",
+        "tr": "Medine Sözleşmesi"
+      },
+      "explanation": {
+        "de": "Ein Vertrag zwischen Muslimen, Juden und anderen Gruppen in Medina über Rechte und Pflichten.",
+        "tr": "Medine'deki Müslümanlar, Yahudiler ve diğer gruplar arasında hak ve görevleri belirleyen anlaşma."
+      }
+    },
+    {
+      "id": "begriff-muhadschirun",
+      "type": "concept",
+      "emoji": "🧳",
+      "term": {
+        "de": "die Muhadschirun",
+        "tr": "Muhacirler"
+      },
+      "explanation": {
+        "de": "So heißen die Muslime, die von Mekka nach Medina ausgewandert sind.",
+        "tr": "Mekke'den Medine'ye göç eden Müslümanlara denir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gruppen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Muhadschirun",
+            "tr": "Muhacirler"
+          },
+          "right": {
+            "de": "Auswanderer aus Mekka",
+            "tr": "Mekke'den göç edenler"
+          }
+        },
+        {
+          "left": {
+            "de": "Ansar",
+            "tr": "Ensar"
+          },
+          "right": {
+            "de": "Helfer aus Medina",
+            "tr": "Medineli yardımcılar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "religion",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut der Verfassung von Medina durfte jede Gruppe ihre Religion ausüben.",
+        "tr": "Medine Sözleşmesi'ne göre her topluluk kendi dinini yaşayabilirdi."
+      },
+      "correct": true
+    }
+  ]
+}

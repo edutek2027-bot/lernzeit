@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w10",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 10,
+  "emoji": "🕌",
+  "title": {
+    "de": "Moscheegemeinden in Österreich",
+    "tr": "Avusturya'da cami cemaatleri"
+  },
+  "summary": {
+    "de": "Wie funktioniert eine Moscheegemeinde?",
+    "tr": "Bir cami cemaati nasıl işler?"
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Aufgaben einer Moscheegemeinde beschreiben.",
+      "tr": "Bir cami cemaatinin görevlerini anlatabilirim."
+    },
+    {
+      "de": "Ich kenne die Islamische Glaubensgemeinschaft in Österreich (IGGÖ).",
+      "tr": "Avusturya İslam Cemaati'ni (IGGÖ) bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mehr als ein Gebetsraum",
+        "tr": "Bir namaz yerinden fazlası"
+      },
+      "paragraphs": [
+        {
+          "de": "In Österreich gibt es mehrere hundert Moscheen und Gebetsräume. Viele sind in ganz normalen Häusern.",
+          "tr": "Avusturya'da birkaç yüz cami ve mescit vardır. Birçoğu sıradan binaların içindedir."
+        },
+        {
+          "de": "Eine Moschee ist nicht nur zum Beten da: Es gibt Unterricht, Jugendgruppen, Feste und Hilfe für Bedürftige.",
+          "tr": "Cami yalnızca namaz için değildir: Kurslar, gençlik grupları, kutlamalar ve ihtiyaç sahiplerine yardım da vardır."
+        },
+        {
+          "de": "Die Islamische Glaubensgemeinschaft in Österreich (IGGÖ) vertritt die Muslime gegenüber dem Staat und organisiert den Religionsunterricht.",
+          "tr": "Avusturya İslam Cemaati (IGGÖ), Müslümanları devlet karşısında temsil eder ve din derslerini düzenler."
+        },
+        {
+          "de": "Am „Tag der offenen Moschee“ können alle Menschen Moscheen besuchen und Fragen stellen.",
+          "tr": "\"Açık Cami Günü\"nde herkes camileri ziyaret edip soru sorabilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-iggoe",
+      "type": "concept",
+      "emoji": "🏛️",
+      "term": {
+        "de": "die IGGÖ",
+        "tr": "IGGÖ"
+      },
+      "explanation": {
+        "de": "Die Islamische Glaubensgemeinschaft in Österreich ist die offizielle Vertretung der Muslime in Österreich.",
+        "tr": "Avusturya İslam Cemaati, Avusturya'daki Müslümanların resmî temsilcisidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "aufgabe",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine Aufgabe der IGGÖ?",
+        "tr": "IGGÖ'nün görevlerinden biri hangisidir?"
+      },
+      "options": [
+        {
+          "de": "den islamischen Religionsunterricht organisieren",
+          "tr": "İslam din derslerini düzenlemek"
+        },
+        {
+          "de": "Fußballspiele leiten",
+          "tr": "futbol maçlarını yönetmek"
+        },
+        {
+          "de": "Steuern einziehen",
+          "tr": "vergi toplamak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "offen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Am Tag der offenen Moschee dürfen nur Muslime kommen.",
+        "tr": "Açık Cami Günü'ne sadece Müslümanlar gelebilir."
+      },
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w16",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 16,
+  "emoji": "🐪",
+  "title": {
+    "de": "Gottvertrauen und eigene Anstrengung",
+    "tr": "Tevekkül ve çaba"
+  },
+  "summary": {
+    "de": "„Binde dein Kamel an und vertraue auf Allah.“",
+    "tr": "\"Deveni bağla, sonra Allah'a tevekkül et.\""
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Tawakkul bedeutet.",
+      "tr": "Tevekkülün ne demek olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann für ein Ziel im neuen Jahr Schritte planen.",
+      "tr": "Yeni yıldaki bir hedefim için adımlar planlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Das Kamel anbinden",
+        "tr": "Deveyi bağlamak"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Mann fragte den Propheten: Soll ich mein Kamel anbinden und auf Allah vertrauen, oder es frei lassen und auf Allah vertrauen?",
+          "tr": "Bir adam Peygamberimize sordu: Devemi bağlayıp mı tevekkül edeyim, yoksa salıverip mi tevekkül edeyim?"
+        },
+        {
+          "de": "Der Prophet antwortete: Binde es an und vertraue auf Allah.",
+          "tr": "Peygamberimiz şöyle cevap verdi: Onu bağla, sonra tevekkül et."
+        },
+        {
+          "de": "Tawakkul heißt nicht, nichts zu tun. Wir lernen für die Schularbeit – und vertrauen dann auf Allah.",
+          "tr": "Tevekkül hiçbir şey yapmamak değildir. Sınava çalışırız, sonra Allah'a güveniriz."
+        },
+        {
+          "de": "Für das neue Jahr hilft ein Plan: ein klares Ziel, kleine Schritte und Geduld, wenn etwas nicht sofort gelingt.",
+          "tr": "Yeni yıl için bir plan yardımcı olur: net bir hedef, küçük adımlar ve bir şey hemen olmazsa sabır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tawakkul",
+      "type": "concept",
+      "emoji": "🤲",
+      "term": {
+        "de": "das Gottvertrauen (Tawakkul)",
+        "tr": "Tevekkül"
+      },
+      "explanation": {
+        "de": "Tawakkul heißt: sein Bestes tun und das Ergebnis Allah anvertrauen.",
+        "tr": "Tevekkül, elinden geleni yapıp sonucu Allah'a bırakmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "kamel",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was riet der Prophet dem Mann?",
+        "tr": "Peygamberimiz adama ne tavsiye etti?"
+      },
+      "options": [
+        {
+          "de": "Binde es an und vertraue auf Allah.",
+          "tr": "Onu bağla, sonra tevekkül et."
+        },
+        {
+          "de": "Lass es frei.",
+          "tr": "Onu serbest bırak."
+        },
+        {
+          "de": "Verkaufe es.",
+          "tr": "Onu sat."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nichts",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Tawakkul heißt, nichts zu tun und abzuwarten.",
+        "tr": "Tevekkül, hiçbir şey yapmadan beklemektir."
+      },
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-nms2-w06",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 6,
+  "emoji": "🌟",
+  "title": {
+    "de": "Yusuf – stark bleiben",
+    "tr": "Hz. Yusuf – güçlü kalmak"
+  },
+  "summary": {
+    "de": "Yusuf widersteht der Versuchung und verzeiht seinen Brüdern.",
+    "tr": "Yusuf kötülüğe direnir ve kardeşlerini affeder."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie Yusuf mit Ungerechtigkeit umging.",
+      "tr": "Hz. Yusuf'un haksızlıkla nasıl başa çıktığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann den Satz „Heute gibt es keinen Vorwurf gegen euch“ deuten.",
+      "tr": "\"Bugün size ayıplama yok\" sözünü yorumlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die schönste Geschichte",
+        "tr": "En güzel kıssa"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran nennt die Geschichte von Yusuf „die schönste Geschichte“ (12:3).",
+          "tr": "Kur'an, Yusuf kıssasını \"en güzel kıssa\" olarak anar (12:3)."
+        },
+        {
+          "de": "Yusuf wurde von seinen Brüdern verraten, als Sklave verkauft und unschuldig ins Gefängnis geworfen.",
+          "tr": "Yusuf kardeşleri tarafından ihanete uğradı, köle olarak satıldı ve suçsuz yere hapse atıldı."
+        },
+        {
+          "de": "Er blieb aufrichtig, widerstand der Versuchung und half sogar im Gefängnis anderen, indem er ihre Träume deutete.",
+          "tr": "Dürüst kaldı, kötülüğe direndi ve hapiste bile rüyaları yorumlayarak başkalarına yardım etti."
+        },
+        {
+          "de": "Als er mächtig war und seine Brüder vor ihm standen, rächte er sich nicht. Er sagte: „Heute gibt es keinen Vorwurf gegen euch“ (12:92).",
+          "tr": "Güçlü olduğunda ve kardeşleri karşısına geldiğinde intikam almadı. \"Bugün size ayıplama yok\" dedi (12:92)."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yusuf-ortaokul"
+    },
+    {
+      "id": "begriff-afw",
+      "type": "concept",
+      "emoji": "🕊️",
+      "term": {
+        "de": "das Verzeihen (Afw)",
+        "tr": "Af"
+      },
+      "explanation": {
+        "de": "Verzeihen heißt, auf Rache zu verzichten, obwohl man sie üben könnte.",
+        "tr": "Affetmek, intikam alabilecekken ondan vazgeçmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schoenste",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nennt der Koran die Geschichte von Yusuf?",
+        "tr": "Kur'an Yusuf kıssasını nasıl adlandırır?"
+      },
+      "options": [
+        {
+          "de": "die schönste Geschichte",
+          "tr": "en güzel kıssa"
+        },
+        {
+          "de": "die kürzeste Geschichte",
+          "tr": "en kısa kıssa"
+        },
+        {
+          "de": "eine Fabel",
+          "tr": "bir masal"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "rache",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Yusuf rächte sich an seinen Brüdern.",
+        "tr": "Yusuf kardeşlerinden intikam aldı."
+      },
+      "correct": false
+    }
+  ]
+}

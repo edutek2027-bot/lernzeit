@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-nms4-w08",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 8,
+  "emoji": "🏡",
+  "title": {
+    "de": "Familie im Islam",
+    "tr": "İslam'da aile"
+  },
+  "summary": {
+    "de": "Familie als Ort von Geborgenheit, Rechten und Pflichten.",
+    "tr": "Güven, haklar ve görevlerin yeri olarak aile."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann islamische Grundsätze für das Familienleben nennen.",
+      "tr": "Aile hayatı için İslami ilkeleri sayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum eine Ehe nur mit Zustimmung beider gültig ist.",
+      "tr": "Evliliğin neden ancak iki tarafın rızasıyla geçerli olduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zuneigung und Barmherzigkeit",
+        "tr": "Sevgi ve merhamet"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Islam ist die Familie die Grundlage der Gesellschaft. Sie soll ein Ort von Ruhe, Liebe und Barmherzigkeit sein (30:21).",
+          "tr": "İslam'da aile toplumun temelidir. Huzur, sevgi ve merhametin yeri olmalıdır (30:21)."
+        },
+        {
+          "de": "Eine Ehe ist nur gültig, wenn Frau und Mann freiwillig zustimmen. Zwangsheirat widerspricht dem Islam und ist in Österreich verboten.",
+          "tr": "Evlilik ancak kadın ve erkek gönüllü olarak kabul ederse geçerlidir. Zorla evlendirme İslam'a aykırıdır ve Avusturya'da yasaktır."
+        },
+        {
+          "de": "Der Prophet half im Haushalt, flickte seine Kleidung und sagte: Die Besten von euch sind die, die am besten zu ihren Familien sind.",
+          "tr": "Peygamberimiz ev işlerine yardım eder, elbisesini kendisi yamardı ve şöyle buyurdu: Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır."
+        },
+        {
+          "de": "Gewalt hat in der Familie keinen Platz. Wer Gewalt erlebt, hat das Recht auf Schutz und Hilfe.",
+          "tr": "Ailede şiddete yer yoktur. Şiddete uğrayan herkesin korunma ve yardım alma hakkı vardır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-zustimmung",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "die Zustimmung",
+        "tr": "Rıza"
+      },
+      "explanation": {
+        "de": "Ohne freie Zustimmung beider Partner gibt es keine gültige Ehe.",
+        "tr": "İki tarafın özgür rızası olmadan geçerli bir evlilik olmaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zwang",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zwangsheirat ist mit dem Islam vereinbar.",
+        "tr": "Zorla evlendirme İslam'a uygundur."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Eine Ehe braucht die freie Zustimmung beider.",
+        "tr": "Evlilik iki tarafın özgür rızasını gerektirir."
+      }
+    },
+    {
+      "id": "haushalt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tat der Prophet zu Hause?",
+        "tr": "Peygamberimiz evde ne yapardı?"
+      },
+      "options": [
+        {
+          "de": "Er half im Haushalt.",
+          "tr": "Ev işlerine yardım ederdi."
+        },
+        {
+          "de": "Er ließ sich nur bedienen.",
+          "tr": "Sadece kendisine hizmet edilmesini beklerdi."
+        },
+        {
+          "de": "Er war nie zu Hause.",
+          "tr": "Hiç evde olmazdı."
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

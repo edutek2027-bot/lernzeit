@@ -1,0 +1,135 @@
+{
+  "id": "religion-islam-vs4-w07",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 7,
+  "emoji": "🧎",
+  "title": {
+    "de": "So beten Muslime",
+    "tr": "Namaz nasıl kılınır"
+  },
+  "summary": {
+    "de": "Wir lernen die Teile einer Gebetseinheit kennen.",
+    "tr": "Bir rekâtın bölümlerini tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Haltungen im Gebet in der richtigen Reihenfolge nennen.",
+      "tr": "Namazdaki duruşları doğru sırayla sayabilirim."
+    },
+    {
+      "de": "Ich weiß, was eine Rakaa ist.",
+      "tr": "Rekâtın ne olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine Gebetseinheit",
+        "tr": "Bir rekât"
+      },
+      "paragraphs": [
+        {
+          "de": "Das Gebet beginnt mit „Allahu akbar“ – Allah ist größer.",
+          "tr": "Namaz \"Allahu ekber\" ile başlar: Allah en büyüktür."
+        },
+        {
+          "de": "Im Stehen (Qiyam) sprechen wir die Fatiha. Dann verbeugen wir uns (Ruku).",
+          "tr": "Ayakta (kıyam) Fâtiha'yı okuruz. Sonra eğiliriz (rükû)."
+        },
+        {
+          "de": "Danach werfen wir uns zweimal nieder (Sudschud). Die Stirn berührt den Boden – so zeigen wir Demut vor Allah.",
+          "tr": "Ardından iki kez secdeye gideriz. Alnımız yere değer; böylece Allah'a saygı ve tevazu gösteririz."
+        },
+        {
+          "de": "Diese Abfolge heißt Rakaa. Am Ende sitzen wir und grüßen nach rechts und links mit dem Salam.",
+          "tr": "Bu sıraya rekât denir. Sonunda oturur ve sağa sola selam veririz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-rakaa",
+      "type": "concept",
+      "emoji": "🔁",
+      "term": {
+        "de": "die Rakaa",
+        "tr": "Rekât"
+      },
+      "explanation": {
+        "de": "Eine Rakaa ist eine Gebetseinheit aus Stehen, Verbeugen und Niederwerfen.",
+        "tr": "Rekât; kıyam, rükû ve secdeden oluşan namaz birimidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "haltungen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne die Haltungen zu!",
+        "tr": "Duruşları eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Qiyam",
+            "tr": "Kıyam"
+          },
+          "right": {
+            "de": "Stehen",
+            "tr": "ayakta durmak"
+          }
+        },
+        {
+          "left": {
+            "de": "Ruku",
+            "tr": "Rükû"
+          },
+          "right": {
+            "de": "Verbeugen",
+            "tr": "eğilmek"
+          }
+        },
+        {
+          "left": {
+            "de": "Sudschud",
+            "tr": "Secde"
+          },
+          "right": {
+            "de": "Niederwerfen",
+            "tr": "alnı yere koymak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "beginn",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Womit beginnt das Gebet?",
+        "tr": "Namaz neyle başlar?"
+      },
+      "options": [
+        {
+          "de": "Allahu akbar",
+          "tr": "Allahu ekber"
+        },
+        {
+          "de": "As-salamu alaikum",
+          "tr": "Esselâmu aleyküm"
+        },
+        {
+          "de": "Amin",
+          "tr": "Âmin"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

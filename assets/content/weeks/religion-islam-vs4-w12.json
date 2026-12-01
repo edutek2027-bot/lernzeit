@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs4-w12",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 12,
+  "emoji": "🌙",
+  "title": {
+    "de": "Der islamische Kalender",
+    "tr": "Hicri takvim"
+  },
+  "summary": {
+    "de": "Muslime zählen die Monate nach dem Mond.",
+    "tr": "Müslümanlar ayları aya göre sayar."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, warum sich der Ramadan jedes Jahr verschiebt.",
+      "tr": "Ramazan'ın neden her yıl kaydığını bilirim."
+    },
+    {
+      "de": "Ich kann einige islamische Monate nennen.",
+      "tr": "Bazı hicri ayların adını sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Kalender nach dem Mond",
+        "tr": "Aya göre bir takvim"
+      },
+      "paragraphs": [
+        {
+          "de": "Der islamische Kalender richtet sich nach dem Mond. Ein Monat beginnt, wenn die neue Mondsichel zu sehen ist.",
+          "tr": "Hicri takvim aya göre düzenlenir. Bir ay, yeni hilal göründüğünde başlar."
+        },
+        {
+          "de": "Ein Mondjahr ist etwa 11 Tage kürzer als ein Sonnenjahr. Darum ist der Ramadan jedes Jahr etwas früher.",
+          "tr": "Bir kameri yıl, güneş yılından yaklaşık 11 gün kısadır. Bu yüzden Ramazan her yıl biraz daha erken gelir."
+        },
+        {
+          "de": "Das Jahr hat 12 Monate, zum Beispiel Muharram, Ramadan und Dhul-Hiddscha.",
+          "tr": "Yılda 12 ay vardır; örneğin Muharrem, Ramazan ve Zilhicce."
+        },
+        {
+          "de": "Die Zählung beginnt mit der Hidschra im Jahr 622.",
+          "tr": "Takvim 622 yılındaki hicretle başlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hilal",
+      "type": "concept",
+      "emoji": "🌙",
+      "term": {
+        "de": "die Mondsichel (Hilal)",
+        "tr": "Hilal"
+      },
+      "explanation": {
+        "de": "Der Hilal ist die dünne, neue Mondsichel. Mit ihm beginnt ein islamischer Monat.",
+        "tr": "Hilal, yeni doğan ince aydır. Hicri ay onunla başlar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "kuerzer",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Um wie viele Tage ist ein Mondjahr kürzer?",
+        "tr": "Kameri yıl kaç gün daha kısadır?"
+      },
+      "options": [
+        {
+          "de": "etwa 11 Tage",
+          "tr": "yaklaşık 11 gün"
+        },
+        {
+          "de": "etwa 100 Tage",
+          "tr": "yaklaşık 100 gün"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç değil"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ramadan",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ramadan ist ein Monat im islamischen Kalender.",
+        "tr": "Ramazan hicri takvimde bir aydır."
+      },
+      "correct": true
+    },
+    {
+      "id": "monate",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das islamische Jahr hat 10 Monate.",
+        "tr": "Hicri yılda 10 ay vardır."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Es hat 12 Monate.",
+        "tr": "12 ay vardır."
+      }
+    }
+  ]
+}

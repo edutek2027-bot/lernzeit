@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w09",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 9,
+  "emoji": "🧱",
+  "title": {
+    "de": "Vorurteile und Rassismus",
+    "tr": "Ön yargılar ve ırkçılık"
+  },
+  "summary": {
+    "de": "Gegen Rassismus, Antisemitismus und Islamfeindlichkeit.",
+    "tr": "Irkçılığa, antisemitizme ve İslam düşmanlığına karşı."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie Vorurteile entstehen.",
+      "tr": "Ön yargıların nasıl oluştuğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, warum Muslime gegen jede Form von Diskriminierung eintreten.",
+      "tr": "Müslümanların neden her türlü ayrımcılığa karşı çıktığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Damit ihr einander kennenlernt",
+        "tr": "Tanışasınız diye"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Vorurteil ist ein Urteil über Menschen, bevor man sie kennt – oft wegen Hautfarbe, Herkunft oder Religion.",
+          "tr": "Ön yargı, insanları tanımadan, çoğu zaman ten rengi, köken ya da dinleri yüzünden onlar hakkında hüküm vermektir."
+        },
+        {
+          "de": "Muslime erleben manchmal Islamfeindlichkeit. Jüdische Menschen erleben Antisemitismus, Schwarze Menschen Rassismus. Alle Formen sind falsch.",
+          "tr": "Müslümanlar bazen İslam düşmanlığıyla karşılaşır. Yahudiler antisemitizmle, siyahiler ırkçılıkla karşılaşır. Bunların hepsi yanlıştır."
+        },
+        {
+          "de": "Der Koran sagt: Wir haben euch zu Völkern und Stämmen gemacht, damit ihr einander kennenlernt (49:13).",
+          "tr": "Kur'an şöyle der: Sizi tanışasınız diye milletlere ve kabilelere ayırdık (49:13)."
+        },
+        {
+          "de": "Wer selbst Diskriminierung erlebt, versteht, wie wichtig es ist, auch für andere einzustehen.",
+          "tr": "Kendisi ayrımcılık yaşayan kişi, başkaları için de ses çıkarmanın ne kadar önemli olduğunu anlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-vorurteil",
+      "type": "concept",
+      "emoji": "🙈",
+      "term": {
+        "de": "das Vorurteil",
+        "tr": "Ön yargı"
+      },
+      "explanation": {
+        "de": "Ein Vorurteil ist eine Meinung über Menschen ohne echtes Wissen über sie.",
+        "tr": "Ön yargı, insanlar hakkında onları gerçekten tanımadan sahip olunan fikirdir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vers",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum hat Allah laut 49:13 Völker geschaffen?",
+        "tr": "49:13'e göre Allah milletleri neden yarattı?"
+      },
+      "options": [
+        {
+          "de": "damit wir einander kennenlernen",
+          "tr": "birbirimizi tanıyalım diye"
+        },
+        {
+          "de": "damit wir uns bekämpfen",
+          "tr": "birbirimizle savaşalım diye"
+        },
+        {
+          "de": "damit eines herrscht",
+          "tr": "biri hükmetsin diye"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "alle",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Rassismus, Antisemitismus und Islamfeindlichkeit sind alle falsch.",
+        "tr": "Irkçılık, antisemitizm ve İslam düşmanlığının hepsi yanlıştır."
+      },
+      "correct": true
+    }
+  ]
+}

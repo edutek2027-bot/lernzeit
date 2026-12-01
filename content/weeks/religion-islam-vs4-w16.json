@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs4-w16",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 16,
+  "emoji": "🎯",
+  "title": {
+    "de": "Gute Vorsätze – auf die Absicht kommt es an",
+    "tr": "Güzel niyetler – amel niyete göredir"
+  },
+  "summary": {
+    "de": "Wir überlegen uns gute Vorsätze für das neue Jahr.",
+    "tr": "Yeni yıl için güzel niyetler belirliyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne den Hadith über die Absicht.",
+      "tr": "Niyet hadisini bilirim."
+    },
+    {
+      "de": "Ich kann einen guten Vorsatz formulieren und planen.",
+      "tr": "Güzel bir niyet belirleyip planlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Alles beginnt im Herzen",
+        "tr": "Her şey kalpte başlar"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Die Taten werden nach den Absichten beurteilt.",
+          "tr": "Peygamberimiz şöyle buyurdu: Ameller niyetlere göredir."
+        },
+        {
+          "de": "Wenn ich jemandem helfe, um gelobt zu werden, ist das anders, als wenn ich helfe, weil ich Gutes tun will.",
+          "tr": "Övülmek için birine yardım etmekle, iyilik yapmak istediğim için yardım etmek farklıdır."
+        },
+        {
+          "de": "Ein guter Vorsatz ist klar und machbar: „Ich lese jeden Tag zehn Minuten“ statt „Ich werde perfekt“.",
+          "tr": "Güzel bir niyet açık ve yapılabilir olmalıdır: \"Mükemmel olacağım\" yerine \"Her gün on dakika okuyacağım\"."
+        },
+        {
+          "de": "Schon die gute Absicht wird belohnt – auch wenn etwas nicht gleich klappt.",
+          "tr": "İyi niyet bile sevaptır; bir şey hemen başarılmasa da."
+        }
+      ]
+    },
+    {
+      "id": "begriff-niyya",
+      "type": "concept",
+      "emoji": "💭",
+      "term": {
+        "de": "die Absicht (Niyya)",
+        "tr": "Niyet"
+      },
+      "explanation": {
+        "de": "Niyya ist die Absicht im Herzen, warum ich etwas tue.",
+        "tr": "Niyet, bir şeyi neden yaptığımıza dair kalbimizdeki karardır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vorsatz",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Vorsatz ist klar und machbar?",
+        "tr": "Hangi niyet açık ve yapılabilir?"
+      },
+      "options": [
+        {
+          "de": "Ich lese jeden Tag zehn Minuten.",
+          "tr": "Her gün on dakika okuyacağım."
+        },
+        {
+          "de": "Ich werde perfekt.",
+          "tr": "Mükemmel olacağım."
+        },
+        {
+          "de": "Ich mache alles.",
+          "tr": "Her şeyi yapacağım."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "absicht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Absicht hinter einer Tat ist wichtig.",
+        "tr": "Bir işin arkasındaki niyet önemlidir."
+      },
+      "correct": true
+    }
+  ]
+}

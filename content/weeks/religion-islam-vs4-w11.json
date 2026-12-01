@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs4-w11",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 11,
+  "emoji": "😤",
+  "title": {
+    "de": "Wenn ich wütend bin",
+    "tr": "Öfkelendiğimde"
+  },
+  "summary": {
+    "de": "Wir lernen, mit Wut gut umzugehen.",
+    "tr": "Öfkeyle iyi başa çıkmayı öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Tipps des Propheten gegen Wut.",
+      "tr": "Peygamberimizin öfkeye karşı tavsiyelerini bilirim."
+    },
+    {
+      "de": "Ich kann einen Streit friedlich lösen.",
+      "tr": "Bir anlaşmazlığı barışçıl yolla çözebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der wirklich Starke",
+        "tr": "Gerçek güçlü"
+      },
+      "paragraphs": [
+        {
+          "de": "Jeder Mensch ist manchmal wütend. Das ist normal. Wichtig ist, was wir dann tun.",
+          "tr": "Her insan bazen öfkelenir. Bu normaldir. Önemli olan o zaman ne yaptığımızdır."
+        },
+        {
+          "de": "Der Prophet sagte: Stark ist nicht, wer andere niederringt, sondern wer sich im Zorn beherrscht.",
+          "tr": "Peygamberimiz şöyle buyurdu: Güçlü kişi güreşte yenen değil, öfkelendiğinde kendine hâkim olandır."
+        },
+        {
+          "de": "Er gab Tipps: Wenn du stehst, setz dich hin. Sag „A'udhu billah“. Wasch dich mit Wasser.",
+          "tr": "Şu tavsiyeleri verdi: Ayaktaysan otur. \"Eûzü billah\" de. Abdest al."
+        },
+        {
+          "de": "Danach können wir in Ruhe sprechen und eine Lösung finden.",
+          "tr": "Sonra sakin bir şekilde konuşup çözüm bulabiliriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hilm",
+      "type": "concept",
+      "emoji": "🧊",
+      "term": {
+        "de": "die Sanftmut (Hilm)",
+        "tr": "Hilim"
+      },
+      "explanation": {
+        "de": "Hilm heißt: ruhig und geduldig bleiben, auch wenn man sich ärgert.",
+        "tr": "Hilim, kızgın olsak bile sakin ve sabırlı kalmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "stark",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer ist laut dem Propheten wirklich stark?",
+        "tr": "Peygamberimize göre gerçekten güçlü olan kimdir?"
+      },
+      "options": [
+        {
+          "de": "wer sich im Zorn beherrscht",
+          "tr": "öfkesine hâkim olan"
+        },
+        {
+          "de": "wer am lautesten schreit",
+          "tr": "en çok bağıran"
+        },
+        {
+          "de": "wer andere schlägt",
+          "tr": "başkalarına vuran"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hinsetzen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Tipp gegen Wut ist, sich hinzusetzen.",
+        "tr": "Öfkeye karşı tavsiyelerden biri oturmaktır."
+      },
+      "correct": true
+    }
+  ]
+}

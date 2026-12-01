@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w01",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 1,
+  "emoji": "✅",
+  "title": {
+    "de": "Ehrlichkeit – Sidq",
+    "tr": "Doğruluk – sıdk"
+  },
+  "summary": {
+    "de": "Ehrlichkeit ist die Grundlage für Vertrauen.",
+    "tr": "Doğruluk güvenin temelidir."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Ehrlichkeit im Islam so wichtig ist.",
+      "tr": "Doğruluğun İslam'da neden bu kadar önemli olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann schwierige Situationen ehrlich lösen.",
+      "tr": "Zor durumları dürüstçe çözebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Wahrheit führt zum Guten",
+        "tr": "Doğruluk iyiliğe götürür"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Die Wahrhaftigkeit führt zum Guten, und das Gute führt ins Paradies.",
+          "tr": "Peygamberimiz şöyle buyurdu: Doğruluk iyiliğe, iyilik de cennete götürür."
+        },
+        {
+          "de": "Ehrlich sein heißt nicht nur, nicht zu lügen. Es heißt auch: nicht schummeln, keine falschen Versprechen machen und Fehler zugeben.",
+          "tr": "Dürüst olmak sadece yalan söylememek değildir. Kopya çekmemek, boş sözler vermemek ve hatayı kabul etmek de dürüstlüktür."
+        },
+        {
+          "de": "Manchmal ist die Wahrheit unangenehm. Man kann sie trotzdem freundlich und taktvoll sagen.",
+          "tr": "Bazen doğru söz hoşa gitmez. Yine de onu nazik ve incelikli bir şekilde söyleyebiliriz."
+        },
+        {
+          "de": "Wer ehrlich ist, dem vertrauen andere – in der Schule, im Freundeskreis und später im Beruf.",
+          "tr": "Dürüst insana başkaları güvenir: okulda, arkadaşlar arasında ve ileride iş hayatında."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sidq",
+      "type": "concept",
+      "emoji": "✅",
+      "term": {
+        "de": "die Wahrhaftigkeit (Sidq)",
+        "tr": "Sıdk"
+      },
+      "explanation": {
+        "de": "Sidq bedeutet, in Worten und Taten wahrhaftig zu sein.",
+        "tr": "Sıdk, söz ve davranışta doğru olmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schummeln",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Schummeln bei einer Schularbeit ist eine Form von Unehrlichkeit.",
+        "tr": "Sınavda kopya çekmek bir tür dürüstsüzlüktür."
+      },
+      "correct": true
+    },
+    {
+      "id": "fuehrt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin führt laut Hadith die Wahrhaftigkeit?",
+        "tr": "Hadise göre doğruluk nereye götürür?"
+      },
+      "options": [
+        {
+          "de": "zum Guten",
+          "tr": "iyiliğe"
+        },
+        {
+          "de": "zu Streit",
+          "tr": "kavgaya"
+        },
+        {
+          "de": "zu nichts",
+          "tr": "hiçbir yere"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

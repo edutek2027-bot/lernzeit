@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs4-w14",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 14,
+  "emoji": "🧒",
+  "title": {
+    "de": "Kinder haben Rechte",
+    "tr": "Çocukların hakları"
+  },
+  "summary": {
+    "de": "Der Islam und die Kinderrechte schützen Kinder.",
+    "tr": "İslam ve çocuk hakları çocukları korur."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Kinderrechte nennen.",
+      "tr": "Üç çocuk hakkını sayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass der Prophet Kinder liebevoll behandelt hat.",
+      "tr": "Peygamberimizin çocuklara sevgiyle davrandığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Rechte für alle Kinder",
+        "tr": "Bütün çocuklar için haklar"
+      },
+      "paragraphs": [
+        {
+          "de": "In Österreich gelten die Kinderrechte. Jedes Kind hat ein Recht auf Schutz, Bildung, Spiel und Mitsprache.",
+          "tr": "Avusturya'da çocuk hakları geçerlidir. Her çocuğun korunma, eğitim, oyun ve söz hakkı vardır."
+        },
+        {
+          "de": "Auch im Islam haben Kinder Rechte: einen schönen Namen, Liebe, Versorgung und Bildung.",
+          "tr": "İslam'da da çocukların hakları vardır: güzel bir isim, sevgi, bakım ve eğitim."
+        },
+        {
+          "de": "Der Prophet Muhammad spielte mit Kindern, grüßte sie und küsste seine Enkel Hasan und Husain.",
+          "tr": "Peygamberimiz çocuklarla oynar, onlara selam verir ve torunları Hasan ile Hüseyin'i öperdi."
+        },
+        {
+          "de": "Niemand darf Kinder schlagen oder schlecht behandeln. Wenn das passiert, dürfen Kinder Hilfe holen – zum Beispiel bei Rat auf Draht (147).",
+          "tr": "Kimse çocuklara vuramaz ya da kötü davranamaz. Böyle bir şey olursa çocuklar yardım isteyebilir; örneğin Rat auf Draht (147) hattından."
+        }
+      ]
+    },
+    {
+      "id": "begriff-kinderrechte",
+      "type": "concept",
+      "emoji": "🛡️",
+      "term": {
+        "de": "die Kinderrechte",
+        "tr": "Çocuk hakları"
+      },
+      "explanation": {
+        "de": "Kinderrechte sind Rechte, die jedes Kind auf der Welt hat.",
+        "tr": "Çocuk hakları, dünyadaki her çocuğun sahip olduğu haklardır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "recht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches ist ein Kinderrecht?",
+        "tr": "Hangisi bir çocuk hakkıdır?"
+      },
+      "options": [
+        {
+          "de": "das Recht auf Bildung",
+          "tr": "eğitim hakkı"
+        },
+        {
+          "de": "das Recht, Auto zu fahren",
+          "tr": "araba kullanma hakkı"
+        },
+        {
+          "de": "das Recht, nie zu lernen",
+          "tr": "hiç öğrenmeme hakkı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hilfe",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kinder dürfen Hilfe holen, wenn sie schlecht behandelt werden.",
+        "tr": "Kötü davranılan çocuklar yardım isteyebilir."
+      },
+      "correct": true
+    }
+  ]
+}

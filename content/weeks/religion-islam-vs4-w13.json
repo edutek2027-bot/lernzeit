@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs4-w13",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 13,
+  "emoji": "👵",
+  "title": {
+    "de": "Ältere Menschen ehren",
+    "tr": "Büyüklere saygı"
+  },
+  "summary": {
+    "de": "Großeltern und ältere Menschen verdienen besonderen Respekt.",
+    "tr": "Büyükanne, büyükbaba ve yaşlılar özel saygıyı hak eder."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was der Islam über den Umgang mit Älteren sagt.",
+      "tr": "İslam'ın büyüklere davranış hakkında ne söylediğini bilirim."
+    },
+    {
+      "de": "Ich kann Ideen nennen, wie ich Älteren eine Freude mache.",
+      "tr": "Büyükleri nasıl sevindirebileceğime dair fikirler sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Respekt und Barmherzigkeit",
+        "tr": "Saygı ve merhamet"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Wer sich nicht der Kleinen erbarmt und die Älteren nicht ehrt, gehört nicht zu uns.",
+          "tr": "Peygamberimiz şöyle buyurdu: Küçüklerimize merhamet etmeyen ve büyüklerimize saygı göstermeyen bizden değildir."
+        },
+        {
+          "de": "Im Koran steht: Wenn deine Eltern alt werden, sag nicht einmal „Uff“ zu ihnen und sprich freundlich.",
+          "tr": "Kur'an'da şöyle buyrulur: Anne baban yaşlandığında onlara \"öf\" bile deme ve onlara güzel söz söyle."
+        },
+        {
+          "de": "Ältere Menschen haben viel erlebt. Wir können von ihren Geschichten lernen.",
+          "tr": "Yaşlılar çok şey yaşamıştır. Onların hikâyelerinden öğrenebiliriz."
+        },
+        {
+          "de": "Wir können sie anrufen, besuchen, ihnen zuhören oder beim Einkaufen helfen.",
+          "tr": "Onları arayabilir, ziyaret edebilir, dinleyebilir ya da alışverişte yardım edebiliriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-birr",
+      "type": "concept",
+      "emoji": "💐",
+      "term": {
+        "de": "die Güte zu den Eltern (Birr al-Walidain)",
+        "tr": "Anne babaya iyilik"
+      },
+      "explanation": {
+        "de": "Birr al-Walidain heißt: den Eltern Gutes tun, besonders wenn sie alt sind.",
+        "tr": "Anne babaya, özellikle yaşlandıklarında iyilik etmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "uff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sollen wir laut Koran nicht einmal zu alten Eltern sagen?",
+        "tr": "Kur'an'a göre yaşlı anne babaya ne bile dememeliyiz?"
+      },
+      "options": [
+        {
+          "de": "„Uff“",
+          "tr": "\"Öf\""
+        },
+        {
+          "de": "„Danke“",
+          "tr": "\"Teşekkürler\""
+        },
+        {
+          "de": "„Guten Morgen“",
+          "tr": "\"Günaydın\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lernen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir können von den Geschichten älterer Menschen lernen.",
+        "tr": "Yaşlıların hikâyelerinden öğrenebiliriz."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms1-w02",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 2,
+  "emoji": "🌍",
+  "title": {
+    "de": "Islam – Frieden und Hingabe",
+    "tr": "İslam – barış ve teslimiyet"
+  },
+  "summary": {
+    "de": "Was bedeutet das Wort Islam und wo leben Muslime?",
+    "tr": "İslam kelimesi ne demektir ve Müslümanlar nerede yaşar?"
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Bedeutung des Wortes „Islam“ erklären.",
+      "tr": "\"İslam\" kelimesinin anlamını açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, seit wann der Islam in Österreich anerkannt ist.",
+      "tr": "İslam'ın Avusturya'da ne zamandan beri tanındığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Wort mit Bedeutung",
+        "tr": "Anlamlı bir kelime"
+      },
+      "paragraphs": [
+        {
+          "de": "Das Wort „Islam“ kommt von der arabischen Wurzel s-l-m. Daraus kommen auch „Salam“ (Frieden) und „Muslim“.",
+          "tr": "\"İslam\" kelimesi Arapça s-l-m kökünden gelir. \"Selam\" (barış) ve \"Müslim\" kelimeleri de bu köktendir."
+        },
+        {
+          "de": "Islam bedeutet Hingabe an Allah. Ein Muslim ist ein Mensch, der sich Allah anvertraut.",
+          "tr": "İslam, Allah'a teslim olmak demektir. Müslüman, kendini Allah'a teslim eden insandır."
+        },
+        {
+          "de": "Heute leben fast zwei Milliarden Muslime auf der Welt – in Indonesien, der Türkei, Bosnien, Ägypten und vielen anderen Ländern.",
+          "tr": "Bugün dünyada yaklaşık iki milyar Müslüman yaşıyor: Endonezya'da, Türkiye'de, Bosna'da, Mısır'da ve daha birçok ülkede."
+        },
+        {
+          "de": "In Österreich ist der Islam seit dem Islamgesetz von 1912 als Religionsgemeinschaft anerkannt. Darum gibt es islamischen Religionsunterricht an Schulen.",
+          "tr": "Avusturya'da İslam, 1912 İslam Yasası'ndan beri tanınmış bir dindir. Bu yüzden okullarda İslam din dersi verilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-islam",
+      "type": "concept",
+      "emoji": "🕊️",
+      "term": {
+        "de": "Islam",
+        "tr": "İslam"
+      },
+      "explanation": {
+        "de": "Islam heißt Hingabe an Allah; das Wort ist mit „Salam“ (Frieden) verwandt.",
+        "tr": "İslam, Allah'a teslimiyet demektir; kelime \"selam\" (barış) ile akrabadır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "jahr",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Seit wann ist der Islam in Österreich gesetzlich anerkannt?",
+        "tr": "İslam Avusturya'da ne zamandan beri yasal olarak tanınıyor?"
+      },
+      "options": [
+        {
+          "de": "seit 1912",
+          "tr": "1912'den beri"
+        },
+        {
+          "de": "seit 2020",
+          "tr": "2020'den beri"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç tanınmıyor"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wurzel",
+      "type": "trueFalse",
+      "statement": {
+        "de": "„Islam“ und „Salam“ haben dieselbe Wortwurzel.",
+        "tr": "\"İslam\" ve \"selam\" aynı kökten gelir."
+      },
+      "correct": true
+    }
+  ]
+}

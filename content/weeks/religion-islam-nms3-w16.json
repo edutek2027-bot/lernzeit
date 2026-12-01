@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-nms3-w16",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 16,
+  "emoji": "🛡️",
+  "title": {
+    "de": "Der Bund der Tugendhaften",
+    "tr": "Hilfu'l-Fudûl"
+  },
+  "summary": {
+    "de": "Schon als junger Mann setzte sich Muhammad für Schwache ein.",
+    "tr": "Hz. Muhammed gençken bile zayıfları korudu."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Hilf al-Fudul erklären.",
+      "tr": "Hilfu'l-Fudûl'ü açıklayabilirim."
+    },
+    {
+      "de": "Ich kann überlegen, wie ich mich für Gerechtigkeit einsetzen kann.",
+      "tr": "Adalet için nasıl çaba gösterebileceğimi düşünebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Bündnis für Gerechtigkeit",
+        "tr": "Adalet için bir ittifak"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Händler aus dem Jemen wurde in Mekka um sein Geld betrogen. Niemand half ihm.",
+          "tr": "Yemenli bir tüccar Mekke'de parası konusunda dolandırıldı. Kimse ona yardım etmedi."
+        },
+        {
+          "de": "Darauf schlossen einige Männer aus Mekka einen Bund: Sie wollten jedem Unterdrückten helfen – egal, woher er kam.",
+          "tr": "Bunun üzerine Mekkeli bazı adamlar bir ittifak kurdu: Nereden gelirse gelsin her mazluma yardım edeceklerdi."
+        },
+        {
+          "de": "Der junge Muhammad war dabei. Später sagte er: Würde man mich heute zu einem solchen Bund rufen, ich würde zustimmen.",
+          "tr": "Genç Muhammed de oradaydı. Daha sonra şöyle dedi: Bugün de böyle bir ittifaka çağrılsam kabul ederim."
+        },
+        {
+          "de": "Für das neue Jahr: Wo kann ich mich für andere einsetzen – in der Klasse, online, in der Nachbarschaft?",
+          "tr": "Yeni yıl için: Sınıfta, internette, mahallede başkaları için nerede çaba gösterebilirim?"
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-muhammed-ortaokul"
+    },
+    {
+      "id": "begriff-hilf",
+      "type": "concept",
+      "emoji": "🛡️",
+      "term": {
+        "de": "der Hilf al-Fudul",
+        "tr": "Hilfu'l-Fudûl"
+      },
+      "explanation": {
+        "de": "Ein Bündnis in Mekka zum Schutz der Unterdrückten, an dem der junge Muhammad teilnahm.",
+        "tr": "Genç Muhammed'in de katıldığı, mazlumları korumak için Mekke'de kurulan ittifak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wem",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wem wollte der Bund helfen?",
+        "tr": "İttifak kime yardım etmek istiyordu?"
+      },
+      "options": [
+        {
+          "de": "jedem Unterdrückten, egal woher",
+          "tr": "nereden gelirse gelsin her mazluma"
+        },
+        {
+          "de": "nur Reichen",
+          "tr": "sadece zenginlere"
+        },
+        {
+          "de": "nur Verwandten",
+          "tr": "sadece akrabalara"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zustimmen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet sagte später, er würde einem solchen Bund wieder zustimmen.",
+        "tr": "Peygamberimiz daha sonra böyle bir ittifakı yine kabul edeceğini söyledi."
+      },
+      "correct": true
+    }
+  ]
+}

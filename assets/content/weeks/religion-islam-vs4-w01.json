@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs4-w01",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 1,
+  "emoji": "🎒",
+  "title": {
+    "de": "Verantwortung in der Klasse",
+    "tr": "Sınıfta sorumluluk"
+  },
+  "summary": {
+    "de": "Im letzten Volksschuljahr übernehmen wir Verantwortung füreinander.",
+    "tr": "İlkokulun son yılında birbirimiz için sorumluluk alıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was „Amana“ (anvertrautes Gut) bedeutet.",
+      "tr": "\"Emanet\"in ne demek olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann eine Aufgabe für die Klasse übernehmen.",
+      "tr": "Sınıf için bir görev üstlenebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Etwas Anvertrautes",
+        "tr": "Bize emanet edilenler"
+      },
+      "paragraphs": [
+        {
+          "de": "Jetzt sind wir die Großen in der Volksschule. Die Jüngeren schauen auf uns.",
+          "tr": "Artık ilkokulun büyükleriyiz. Küçükler bize bakıyor."
+        },
+        {
+          "de": "Im Islam heißt etwas, das uns anvertraut wurde, „Amana“. Unser Körper, unsere Zeit und unsere Schulsachen sind eine Amana.",
+          "tr": "İslam'da bize emanet edilen şeye \"emanet\" denir. Bedenimiz, zamanımız ve okul eşyalarımız birer emanettir."
+        },
+        {
+          "de": "Der Prophet Muhammad wurde „al-Amin“ genannt – der Vertrauenswürdige. Die Menschen gaben ihm ihre Wertsachen zur Aufbewahrung.",
+          "tr": "Peygamberimize \"el-Emin\", yani güvenilir kişi denirdi. İnsanlar değerli eşyalarını ona emanet ederdi."
+        },
+        {
+          "de": "Wer Verantwortung übernimmt, hält Versprechen und hilft, wo es nötig ist.",
+          "tr": "Sorumluluk alan kişi sözünü tutar ve gereken yerde yardım eder."
+        }
+      ]
+    },
+    {
+      "id": "begriff-amana",
+      "type": "concept",
+      "emoji": "🤲",
+      "term": {
+        "de": "die Amana",
+        "tr": "Emanet"
+      },
+      "explanation": {
+        "de": "Amana ist etwas, das uns anvertraut wurde und auf das wir gut aufpassen.",
+        "tr": "Emanet, bize güvenilerek bırakılan ve iyi korumamız gereken şeydir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "amin",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welchen Beinamen hatte der Prophet Muhammad?",
+        "tr": "Peygamberimizin lakabı neydi?"
+      },
+      "options": [
+        {
+          "de": "al-Amin – der Vertrauenswürdige",
+          "tr": "el-Emin – güvenilir"
+        },
+        {
+          "de": "der Starke",
+          "tr": "güçlü olan"
+        },
+        {
+          "de": "der Reiche",
+          "tr": "zengin olan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "versprechen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer Verantwortung übernimmt, hält seine Versprechen.",
+        "tr": "Sorumluluk alan kişi sözünü tutar."
+      },
+      "correct": true
+    }
+  ]
+}

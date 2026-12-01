@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs4-w05",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 5,
+  "emoji": "🐋",
+  "title": {
+    "de": "Yunus im großen Fisch",
+    "tr": "Hz. Yunus balığın karnında"
+  },
+  "summary": {
+    "de": "Yunus macht einen Fehler, bereut und findet zu Allah zurück.",
+    "tr": "Yunus bir hata yapar, pişman olur ve Allah'a yönelir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Yunus erzählen.",
+      "tr": "Hz. Yunus'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass man nie die Hoffnung verlieren muss.",
+      "tr": "Asla ümidi kaybetmemek gerektiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gebet in der Dunkelheit",
+        "tr": "Karanlıkta dua"
+      },
+      "paragraphs": [
+        {
+          "de": "Yunus rief sein Volk zu Allah. Aber die Menschen hörten nicht. Yunus wurde ungeduldig und ging fort.",
+          "tr": "Yunus kavmini Allah'a çağırdı. Ama insanlar dinlemedi. Yunus sabırsızlandı ve oradan ayrıldı."
+        },
+        {
+          "de": "Er fuhr mit einem Schiff. Im Sturm kam er ins Meer, und ein großer Fisch verschluckte ihn.",
+          "tr": "Bir gemiye bindi. Fırtınada denize düştü ve büyük bir balık onu yuttu."
+        },
+        {
+          "de": "Im Bauch des Fisches betete er: „Es gibt keinen Gott außer dir. Gepriesen seist du. Ich habe Unrecht getan.“",
+          "tr": "Balığın karnında şöyle dua etti: \"Senden başka ilah yoktur. Seni tenzih ederim. Ben haksızlık edenlerden oldum.\""
+        },
+        {
+          "de": "Allah erhörte ihn. Yunus kam ans Ufer, kehrte zurück, und sein Volk glaubte.",
+          "tr": "Allah onun duasını kabul etti. Yunus kıyıya çıktı, geri döndü ve kavmi iman etti."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yunus-ilkokul"
+    },
+    {
+      "id": "begriff-hoffnung",
+      "type": "concept",
+      "emoji": "🌅",
+      "term": {
+        "de": "die Hoffnung",
+        "tr": "Ümit"
+      },
+      "explanation": {
+        "de": "Ein Muslim gibt die Hoffnung nie auf, denn Allah ist barmherzig.",
+        "tr": "Müslüman asla ümidini kaybetmez, çünkü Allah merhametlidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wo",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo betete Yunus?",
+        "tr": "Yunus nerede dua etti?"
+      },
+      "options": [
+        {
+          "de": "im Bauch des Fisches",
+          "tr": "balığın karnında"
+        },
+        {
+          "de": "auf einem Berg",
+          "tr": "bir dağda"
+        },
+        {
+          "de": "in einer Höhle",
+          "tr": "bir mağarada"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "erhoert",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah erhörte das Gebet von Yunus.",
+        "tr": "Allah, Yunus'un duasını kabul etti."
+      },
+      "correct": true
+    }
+  ]
+}

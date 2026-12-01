@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms4-w02",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 2,
+  "emoji": "☝️",
+  "title": {
+    "de": "Wer ist Allah?",
+    "tr": "Allah kimdir?"
+  },
+  "summary": {
+    "de": "Wie spricht der Islam über Gott – und wo sind die Grenzen unserer Vorstellung?",
+    "tr": "İslam Allah'ı nasıl anlatır ve hayal gücümüzün sınırları nerededir?"
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Vers „Nichts ist ihm gleich“ (42:11) erklären.",
+      "tr": "\"Hiçbir şey onun benzeri değildir\" ayetini (42:11) açıklayabilirim."
+    },
+    {
+      "de": "Ich kann über Nähe und Größe Allahs sprechen.",
+      "tr": "Allah'ın yakınlığı ve yüceliği hakkında konuşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Größer als jede Vorstellung",
+        "tr": "Her hayalden yüce"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Nichts ist ihm gleich, und er ist der Hörende, der Sehende (42:11). Deshalb machen Muslime keine Bilder von Allah.",
+          "tr": "Kur'an şöyle der: Hiçbir şey onun benzeri değildir; o işitendir, görendir (42:11). Bu yüzden Müslümanlar Allah'ı resmetmez."
+        },
+        {
+          "de": "Allah ist größer als alles, was wir uns vorstellen können – darum „Allahu akbar“.",
+          "tr": "Allah, hayal edebileceğimiz her şeyden büyüktür; bu yüzden \"Allahu ekber\" deriz."
+        },
+        {
+          "de": "Gleichzeitig ist Allah sehr nah: „Wir sind ihm näher als seine Halsschlagader“ (50:16).",
+          "tr": "Aynı zamanda Allah çok yakındır: \"Biz ona şah damarından daha yakınız\" (50:16)."
+        },
+        {
+          "de": "Muslime lernen Allah durch seine Namen, durch die Offenbarung und durch das Nachdenken über die Schöpfung kennen.",
+          "tr": "Müslümanlar Allah'ı isimleri, vahiy ve yaratılış üzerine düşünerek tanır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tanzih",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "die Unvergleichlichkeit (Tanzih)",
+        "tr": "Tenzih"
+      },
+      "explanation": {
+        "de": "Tanzih heißt: Allah ist mit nichts in der Schöpfung vergleichbar.",
+        "tr": "Tenzih, Allah'ın yaratılmışlardan hiçbirine benzemediğini kabul etmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nah",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nah ist Allah laut 50:16?",
+        "tr": "50:16'ya göre Allah ne kadar yakındır?"
+      },
+      "options": [
+        {
+          "de": "näher als die Halsschlagader",
+          "tr": "şah damarından daha yakın"
+        },
+        {
+          "de": "sehr weit weg",
+          "tr": "çok uzak"
+        },
+        {
+          "de": "nur in der Moschee",
+          "tr": "sadece camide"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bilder",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime machen keine Bilder von Allah, weil nichts ihm gleicht.",
+        "tr": "Hiçbir şey ona benzemediği için Müslümanlar Allah'ı resmetmez."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w13",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 13,
+  "emoji": "👨‍👩‍👦",
+  "title": {
+    "de": "Eltern und Kinder – Rechte und Pflichten",
+    "tr": "Anne baba ve çocuk – haklar ve görevler"
+  },
+  "summary": {
+    "de": "In der Familie haben alle Rechte und Verantwortung.",
+    "tr": "Ailede herkesin hakları ve sorumlulukları vardır."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Rechte und Pflichten von Eltern und Kindern nennen.",
+      "tr": "Anne babaların ve çocukların hak ve görevlerini sayabilirim."
+    },
+    {
+      "de": "Ich kann Konflikte in der Familie respektvoll ansprechen.",
+      "tr": "Ailedeki anlaşmazlıkları saygılı bir şekilde konuşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gegenseitige Verantwortung",
+        "tr": "Karşılıklı sorumluluk"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran verbindet den Glauben an Allah mit der Güte zu den Eltern (17:23).",
+          "tr": "Kur'an, Allah'a imanı anne babaya iyilikle birlikte anar (17:23)."
+        },
+        {
+          "de": "Eltern sorgen für ihre Kinder: Liebe, Schutz, Bildung und eine gute Erziehung. Der Prophet sagte: Jeder von euch ist ein Hirte und verantwortlich für seine Herde.",
+          "tr": "Anne babalar çocuklarına sevgi, koruma, eğitim ve güzel terbiye verir. Peygamberimiz şöyle buyurdu: Hepiniz çobansınız ve sürünüzden sorumlusunuz."
+        },
+        {
+          "de": "Kinder zeigen Respekt, helfen mit und sprechen höflich – auch wenn sie anderer Meinung sind.",
+          "tr": "Çocuklar saygı gösterir, yardım eder ve farklı düşünseler bile kibar konuşur."
+        },
+        {
+          "de": "Bei Streit hilft: in Ruhe reden, Ich-Botschaften verwenden („Ich fühle mich …“) und gemeinsam Lösungen suchen.",
+          "tr": "Anlaşmazlıkta şunlar yardımcı olur: sakin konuşmak, ben dili kullanmak (\"Ben … hissediyorum\") ve birlikte çözüm aramak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ich-botschaft",
+      "type": "concept",
+      "emoji": "🗨️",
+      "term": {
+        "de": "die Ich-Botschaft",
+        "tr": "Ben dili"
+      },
+      "explanation": {
+        "de": "Eine Ich-Botschaft beschreibt eigene Gefühle, ohne den anderen anzugreifen.",
+        "tr": "Ben dili, karşıdakini suçlamadan kendi duygularımızı anlatmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ich",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Satz ist eine Ich-Botschaft?",
+        "tr": "Hangisi ben dilidir?"
+      },
+      "options": [
+        {
+          "de": "„Ich bin traurig, wenn ich nicht mitreden darf.“",
+          "tr": "\"Fikrimi söyleyemediğimde üzülüyorum.\""
+        },
+        {
+          "de": "„Du bist immer unfair!“",
+          "tr": "\"Sen hep haksızsın!\""
+        },
+        {
+          "de": "„Ihr versteht gar nichts!“",
+          "tr": "\"Siz hiçbir şey anlamıyorsunuz!\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hirte",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Hadith ist jeder für die ihm Anvertrauten verantwortlich.",
+        "tr": "Hadise göre herkes kendisine emanet edilenlerden sorumludur."
+      },
+      "correct": true
+    }
+  ]
+}

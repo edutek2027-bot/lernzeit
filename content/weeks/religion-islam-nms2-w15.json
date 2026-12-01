@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms2-w15",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 15,
+  "emoji": "🎄",
+  "title": {
+    "de": "Isa – im Islam und im Christentum",
+    "tr": "İsa – İslam'da ve Hristiyanlıkta"
+  },
+  "summary": {
+    "de": "Zu Weihnachten vergleichen wir, was Muslime und Christen über Jesus glauben.",
+    "tr": "Noel zamanı, Müslümanların ve Hristiyanların İsa hakkındaki inançlarını karşılaştırıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Gemeinsamkeiten und Unterschiede im Bild von Jesus/Isa nennen.",
+      "tr": "İsa hakkındaki ortak ve farklı inançları sayabilirim."
+    },
+    {
+      "de": "Ich kann respektvoll über Unterschiede sprechen.",
+      "tr": "Farklılıklar hakkında saygılı bir şekilde konuşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein gemeinsamer Prophet – zwei Sichtweisen",
+        "tr": "Ortak bir isim, iki bakış"
+      },
+      "paragraphs": [
+        {
+          "de": "Muslime und Christen glauben, dass Jesus/Isa von Maryam ohne Vater geboren wurde und Wunder vollbrachte.",
+          "tr": "Müslümanlar ve Hristiyanlar, İsa'nın Meryem'den babasız doğduğuna ve mucizeler gösterdiğine inanır."
+        },
+        {
+          "de": "Im Koran wird Isa „Messias“ (al-Masih) und „Wort von Allah“ genannt.",
+          "tr": "Kur'an'da İsa'ya \"Mesih\" ve \"Allah'ın kelimesi\" denir."
+        },
+        {
+          "de": "Christen glauben, dass Jesus Gottes Sohn ist und am Kreuz starb und auferstand. Muslime glauben, dass Isa ein Mensch und Prophet ist und Allah ihn zu sich erhoben hat.",
+          "tr": "Hristiyanlar İsa'nın Tanrı'nın oğlu olduğuna, çarmıhta öldüğüne ve dirildiğine inanır. Müslümanlar ise İsa'nın insan ve peygamber olduğuna ve Allah'ın onu kendi katına yükselttiğine inanır."
+        },
+        {
+          "de": "Man kann Unterschiede klar benennen und trotzdem einander respektieren und gemeinsam feiern, was uns verbindet.",
+          "tr": "Farklılıkları açıkça söyleyip yine de birbirimize saygı gösterebilir ve bizi birleştiren şeylere birlikte sevinebiliriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-masih",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "al-Masih",
+        "tr": "Mesih"
+      },
+      "explanation": {
+        "de": "Al-Masih (der Messias) ist im Koran ein Ehrentitel für Isa.",
+        "tr": "Mesih, Kur'an'da Hz. İsa için kullanılan onurlu bir unvandır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gemeinsam",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was glauben Muslime und Christen gemeinsam?",
+        "tr": "Müslümanlar ve Hristiyanlar ortak olarak neye inanır?"
+      },
+      "options": [
+        {
+          "de": "Isa/Jesus wurde von Maryam ohne Vater geboren.",
+          "tr": "İsa, Meryem'den babasız doğdu."
+        },
+        {
+          "de": "Isa ist Gottes Sohn.",
+          "tr": "İsa Tanrı'nın oğludur."
+        },
+        {
+          "de": "Isa hat nie gelebt.",
+          "tr": "İsa hiç yaşamadı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "respekt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man kann Unterschiede benennen und einander trotzdem respektieren.",
+        "tr": "Farklılıkları söyleyip yine de birbirimize saygı gösterebiliriz."
+      },
+      "correct": true
+    }
+  ]
+}

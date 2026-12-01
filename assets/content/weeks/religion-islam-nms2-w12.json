@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-nms2-w12",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 12,
+  "emoji": "📵",
+  "title": {
+    "de": "Cybermobbing und üble Nachrede",
+    "tr": "Siber zorbalık ve gıybet"
+  },
+  "summary": {
+    "de": "Was hinter dem Rücken gesagt oder gepostet wird, verletzt.",
+    "tr": "Arkadan söylenen ya da paylaşılan şeyler incitir."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Ghiba ist.",
+      "tr": "Gıybetin ne olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, was ich bei Cybermobbing tun kann.",
+      "tr": "Siber zorbalıkta ne yapabileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Worte, die verletzen",
+        "tr": "İncitici sözler"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Spioniert nicht und redet nicht schlecht übereinander hinter dem Rücken (49:12).",
+          "tr": "Kur'an şöyle der: Birbirinizin kusurlarını araştırmayın ve birbirinizin gıybetini yapmayın (49:12)."
+        },
+        {
+          "de": "Ghiba heißt, über jemanden etwas zu sagen, das er nicht hören möchte – auch wenn es stimmt.",
+          "tr": "Gıybet, birinin hoşuna gitmeyecek bir şeyi arkasından söylemektir; doğru olsa bile."
+        },
+        {
+          "de": "Online geht das noch schneller: gemeine Kommentare, peinliche Fotos, Ausschluss aus Gruppen. Das ist Cybermobbing.",
+          "tr": "İnternette bu daha da hızlıdır: kötü yorumlar, utandırıcı fotoğraflar, gruplardan dışlamak. Buna siber zorbalık denir."
+        },
+        {
+          "de": "Was hilft: nicht mitmachen, Beweise sichern (Screenshots), Betroffene unterstützen und Erwachsenen Bescheid sagen. Rat auf Draht hilft unter 147.",
+          "tr": "Yapılabilecekler: katılmamak, kanıtları saklamak (ekran görüntüsü), mağdura destek olmak ve yetişkinlere haber vermek. Rat auf Draht 147'den yardım eder."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ghiba",
+      "type": "concept",
+      "emoji": "🤐",
+      "term": {
+        "de": "die üble Nachrede (Ghiba)",
+        "tr": "Gıybet"
+      },
+      "explanation": {
+        "de": "Ghiba ist, über Abwesende so zu reden, wie sie es nicht möchten.",
+        "tr": "Gıybet, orada olmayan birinden hoşlanmayacağı şekilde söz etmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wahr",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn etwas wahr ist, ist es keine Ghiba.",
+        "tr": "Söylenen doğruysa gıybet sayılmaz."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Auch Wahres hinter dem Rücken zu erzählen, kann Ghiba sein.",
+        "tr": "Doğru olsa bile arkadan anlatmak gıybet olabilir."
+      }
+    },
+    {
+      "id": "tun",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was kann man bei Cybermobbing tun?",
+        "tr": "Siber zorbalıkta ne yapılabilir?"
+      },
+      "options": [
+        {
+          "de": "Screenshots sichern und Erwachsenen Bescheid sagen",
+          "tr": "ekran görüntüsü alıp yetişkinlere haber vermek"
+        },
+        {
+          "de": "selbst gemeine Kommentare schreiben",
+          "tr": "kendin de kötü yorum yazmak"
+        },
+        {
+          "de": "alles weiterleiten",
+          "tr": "her şeyi başkalarına iletmek"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

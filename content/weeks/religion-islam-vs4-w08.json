@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs4-w08",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 8,
+  "emoji": "🌱",
+  "title": {
+    "de": "Muhammad – der Vertrauenswürdige",
+    "tr": "Hz. Muhammed – güvenilir insan"
+  },
+  "summary": {
+    "de": "Schon vor seiner Berufung war Muhammad für seine Ehrlichkeit bekannt.",
+    "tr": "Peygamberliğinden önce bile Hz. Muhammed dürüstlüğüyle tanınırdı."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Stationen aus dem jungen Leben des Propheten erzählen.",
+      "tr": "Peygamberimizin gençliğinden olaylar anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, wie er einen Streit um den schwarzen Stein gelöst hat.",
+      "tr": "Hacerü'l-esved anlaşmazlığını nasıl çözdüğünü bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein ehrlicher Kaufmann",
+        "tr": "Dürüst bir tüccar"
+      },
+      "paragraphs": [
+        {
+          "de": "Als junger Mann arbeitete Muhammad als Kaufmann. Er betrog nie und hielt sein Wort.",
+          "tr": "Genç bir adamken Muhammed tüccarlık yaptı. Hiç kimseyi aldatmadı ve sözünü tuttu."
+        },
+        {
+          "de": "Die Kauffrau Khadidscha vertraute ihm ihre Waren an. Später heirateten sie.",
+          "tr": "Tüccar Hatice mallarını ona emanet etti. Daha sonra evlendiler."
+        },
+        {
+          "de": "Einmal stritten die Stämme von Mekka, wer den schwarzen Stein an die Kaaba setzen darf.",
+          "tr": "Bir gün Mekke kabileleri Kâbe'ye Hacerü'l-esved'i kimin yerleştireceği konusunda tartıştı."
+        },
+        {
+          "de": "Muhammad legte den Stein auf ein Tuch. Jeder Stamm hielt einen Zipfel – so trugen alle ihn gemeinsam.",
+          "tr": "Muhammed taşı bir örtünün üzerine koydu. Her kabile bir ucundan tuttu; böylece hepsi birlikte taşıdı."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-muhammed-ilkokul"
+    },
+    {
+      "id": "begriff-sidq",
+      "type": "concept",
+      "emoji": "✅",
+      "term": {
+        "de": "die Ehrlichkeit (Sidq)",
+        "tr": "Doğruluk (Sıdk)"
+      },
+      "explanation": {
+        "de": "Sidq heißt: die Wahrheit sagen und ehrlich handeln.",
+        "tr": "Sıdk; doğruyu söylemek ve dürüst davranmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tuch",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie löste Muhammad den Streit um den Stein?",
+        "tr": "Muhammed taş anlaşmazlığını nasıl çözdü?"
+      },
+      "options": [
+        {
+          "de": "Alle Stämme trugen ihn gemeinsam auf einem Tuch.",
+          "tr": "Bütün kabileler onu bir örtüyle birlikte taşıdı."
+        },
+        {
+          "de": "Er trug ihn allein.",
+          "tr": "Taşı tek başına taşıdı."
+        },
+        {
+          "de": "Er ließ den Stein liegen.",
+          "tr": "Taşı olduğu yerde bıraktı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "khadidscha",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Khadidscha vertraute Muhammad ihre Waren an.",
+        "tr": "Hatice mallarını Muhammed'e emanet etti."
+      },
+      "correct": true
+    }
+  ]
+}

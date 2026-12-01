@@ -1,0 +1,145 @@
+{
+  "id": "religion-islam-nms3-w05",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 5,
+  "emoji": "🏛️",
+  "title": {
+    "de": "Die vier ersten Kalifen",
+    "tr": "Dört halife"
+  },
+  "summary": {
+    "de": "Nach dem Tod des Propheten führten vier Gefährten die Gemeinschaft.",
+    "tr": "Peygamberimizin vefatından sonra dört sahabe toplumu yönetti."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die vier ersten Kalifen in der richtigen Reihenfolge nennen.",
+      "tr": "Dört halifeyi doğru sırayla sayabilirim."
+    },
+    {
+      "de": "Ich weiß, wie der Koran als Buch gesammelt wurde.",
+      "tr": "Kur'an'ın nasıl kitap hâline getirildiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Rechtgeleiteten",
+        "tr": "Hulefâ-yi Râşidîn"
+      },
+      "paragraphs": [
+        {
+          "de": "Nach dem Tod des Propheten im Jahr 632 wählten die Muslime Abu Bakr zum ersten Kalifen. Er ließ den Koran zum ersten Mal vollständig sammeln.",
+          "tr": "632'de Peygamberimizin vefatından sonra Müslümanlar Ebû Bekir'i ilk halife seçti. O, Kur'an'ı ilk kez eksiksiz bir araya getirtti."
+        },
+        {
+          "de": "Umar war für seine Gerechtigkeit bekannt. Er führte den islamischen Kalender ein.",
+          "tr": "Ömer adaletiyle tanınırdı. Hicri takvimi o başlattı."
+        },
+        {
+          "de": "Uthman ließ einheitliche Abschriften des Koran in die großen Städte schicken.",
+          "tr": "Osman, Kur'an'ın standart nüshalarını büyük şehirlere gönderdi."
+        },
+        {
+          "de": "Ali, der Cousin und Schwiegersohn des Propheten, war für sein Wissen berühmt. Sunniten nennen die vier „die rechtgeleiteten Kalifen“.",
+          "tr": "Peygamberimizin amcasının oğlu ve damadı Ali, ilmiyle meşhurdu. Sünnîler bu dördüne \"Hulefâ-yi Râşidîn\" der."
+        }
+      ]
+    },
+    {
+      "id": "begriff-kalif",
+      "type": "concept",
+      "emoji": "🏛️",
+      "term": {
+        "de": "der Kalif",
+        "tr": "Halife"
+      },
+      "explanation": {
+        "de": "Kalif heißt Nachfolger – gemeint ist die Leitung der Gemeinschaft nach dem Propheten.",
+        "tr": "Halife, ardıl demektir; Peygamberimizden sonra toplumu yöneten kişidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "kalifen",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer tat was?",
+        "tr": "Kim ne yaptı?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Abu Bakr",
+            "tr": "Ebû Bekir"
+          },
+          "right": {
+            "de": "ließ den Koran sammeln",
+            "tr": "Kur'an'ı bir araya getirtti"
+          }
+        },
+        {
+          "left": {
+            "de": "Umar",
+            "tr": "Ömer"
+          },
+          "right": {
+            "de": "führte den Kalender ein",
+            "tr": "takvimi başlattı"
+          }
+        },
+        {
+          "left": {
+            "de": "Uthman",
+            "tr": "Osman"
+          },
+          "right": {
+            "de": "verschickte einheitliche Abschriften",
+            "tr": "standart nüshaları gönderdi"
+          }
+        },
+        {
+          "left": {
+            "de": "Ali",
+            "tr": "Ali"
+          },
+          "right": {
+            "de": "berühmt für sein Wissen",
+            "tr": "ilmiyle meşhur"
+          }
+        }
+      ]
+    },
+    {
+      "id": "erster",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer war der erste Kalif?",
+        "tr": "İlk halife kimdi?"
+      },
+      "options": [
+        {
+          "de": "Abu Bakr",
+          "tr": "Ebû Bekir"
+        },
+        {
+          "de": "Ali",
+          "tr": "Ali"
+        },
+        {
+          "de": "Umar",
+          "tr": "Ömer"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

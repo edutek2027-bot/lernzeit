@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w13",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 13,
+  "emoji": "🎮",
+  "title": {
+    "de": "Sucht und Maß halten",
+    "tr": "Bağımlılık ve ölçülülük"
+  },
+  "summary": {
+    "de": "Alkohol, Glücksspiel, Handy – was tut uns gut?",
+    "tr": "Alkol, kumar, telefon – ne bize iyi gelir?"
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum der Islam Rauschmittel und Glücksspiel verbietet.",
+      "tr": "İslam'ın neden sarhoş edici maddeleri ve kumarı yasakladığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann mein eigenes Medienverhalten einschätzen.",
+      "tr": "Kendi medya kullanımımı değerlendirebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Mittelweg",
+        "tr": "Orta yol"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran verbietet berauschende Getränke und Glücksspiel, weil sie Feindschaft säen und vom Gedenken an Allah abhalten (5:90–91).",
+          "tr": "Kur'an, düşmanlık tohumları ektikleri ve Allah'ı anmaktan alıkoydukları için sarhoş edici içkileri ve kumarı yasaklar (5:90–91)."
+        },
+        {
+          "de": "Heute gibt es neue Formen: Lootboxen in Spielen, Sportwetten oder stundenlanges Scrollen.",
+          "tr": "Bugün yeni biçimler var: oyunlardaki ganimet kutuları, spor bahisleri ya da saatlerce ekran kaydırmak."
+        },
+        {
+          "de": "Der Koran nennt die Muslime eine „Gemeinschaft der Mitte“ (2:143) – Maß halten ist ein islamischer Wert.",
+          "tr": "Kur'an Müslümanları \"orta yolda bir ümmet\" olarak anar (2:143); ölçülü olmak İslami bir değerdir."
+        },
+        {
+          "de": "Hilfreich ist: Bildschirmzeit beobachten, handyfreie Zeiten einplanen und bei Problemen Hilfe holen.",
+          "tr": "Şunlar yardımcı olur: ekran süresini takip etmek, telefonsuz zamanlar planlamak ve sorun olduğunda yardım istemek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-wasat",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "die Mitte (Wasat)",
+        "tr": "Orta yol (vasat)"
+      },
+      "explanation": {
+        "de": "Wasat heißt, das richtige Maß zu finden und Extreme zu vermeiden.",
+        "tr": "Vasat, doğru ölçüyü bulmak ve aşırılıklardan kaçınmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "warum",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum verbietet der Koran Glücksspiel?",
+        "tr": "Kur'an kumarı neden yasaklar?"
+      },
+      "options": [
+        {
+          "de": "weil es Feindschaft sät und schadet",
+          "tr": "çünkü düşmanlık doğurur ve zarar verir"
+        },
+        {
+          "de": "weil es langweilig ist",
+          "tr": "çünkü sıkıcıdır"
+        },
+        {
+          "de": "ohne Grund",
+          "tr": "sebepsiz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lootbox",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Lootboxen in Spielen können dem Glücksspiel ähneln.",
+        "tr": "Oyunlardaki ganimet kutuları kumara benzeyebilir."
+      },
+      "correct": true
+    }
+  ]
+}

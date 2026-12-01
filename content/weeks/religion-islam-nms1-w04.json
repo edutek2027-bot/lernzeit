@@ -1,0 +1,127 @@
+{
+  "id": "religion-islam-nms1-w04",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 4,
+  "emoji": "📖",
+  "title": {
+    "de": "Der Aufbau des Koran",
+    "tr": "Kur'an'ın yapısı"
+  },
+  "summary": {
+    "de": "Wir lernen, wie der Koran aufgebaut ist.",
+    "tr": "Kur'an'ın nasıl düzenlendiğini öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Sure, Aya und Dschuz erklären.",
+      "tr": "Sure, ayet ve cüzü açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne den Unterschied zwischen mekkanischen und medinensischen Suren.",
+      "tr": "Mekkî ve Medenî sureler arasındaki farkı bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "114 Suren",
+        "tr": "114 sure"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran hat 114 Suren. Die längste ist al-Baqara, die kürzeste al-Kauthar.",
+          "tr": "Kur'an'da 114 sure vardır. En uzunu Bakara, en kısası Kevser Suresi'dir."
+        },
+        {
+          "de": "Jede Sure besteht aus Versen (Ayat). Insgesamt sind es über 6.200 Verse.",
+          "tr": "Her sure ayetlerden oluşur. Toplamda 6.200'den fazla ayet vardır."
+        },
+        {
+          "de": "Für das Lesen wird der Koran in 30 gleich lange Teile geteilt. Ein Teil heißt Dschuz. Im Ramadan lesen viele jeden Tag einen Dschuz.",
+          "tr": "Okuma kolaylığı için Kur'an 30 eşit bölüme ayrılır. Her birine cüz denir. Ramazan'da birçok kişi her gün bir cüz okur."
+        },
+        {
+          "de": "Suren aus der Zeit in Mekka sprechen oft über Glauben und das Jenseits. Suren aus Medina regeln oft das Zusammenleben.",
+          "tr": "Mekke döneminde inen sureler çoğunlukla iman ve ahiretten bahseder. Medine'de inen sureler ise çoğunlukla toplum hayatını düzenler."
+        }
+      ]
+    },
+    {
+      "id": "begriff-dschuz",
+      "type": "concept",
+      "emoji": "📑",
+      "term": {
+        "de": "der Dschuz",
+        "tr": "Cüz"
+      },
+      "explanation": {
+        "de": "Ein Dschuz ist einer der 30 Teile des Koran.",
+        "tr": "Cüz, Kur'an'ın 30 bölümünden her biridir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "laengste",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Sure ist die längste?",
+        "tr": "En uzun sure hangisidir?"
+      },
+      "options": [
+        {
+          "de": "al-Baqara",
+          "tr": "Bakara"
+        },
+        {
+          "de": "al-Kauthar",
+          "tr": "Kevser"
+        },
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "teile",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "In wie viele Teile (Dschuz) ist der Koran geteilt?",
+        "tr": "Kur'an kaç cüze ayrılır?"
+      },
+      "options": [
+        {
+          "de": "30",
+          "tr": "30"
+        },
+        {
+          "de": "12",
+          "tr": "12"
+        },
+        {
+          "de": "114",
+          "tr": "114"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "medina",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Medinensische Suren regeln oft das Zusammenleben.",
+        "tr": "Medenî sureler çoğunlukla toplum hayatını düzenler."
+      },
+      "correct": true
+    }
+  ]
+}

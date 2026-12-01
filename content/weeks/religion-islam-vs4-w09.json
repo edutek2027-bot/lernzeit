@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-vs4-w09",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 9,
+  "emoji": "🌍",
+  "title": {
+    "de": "Alle Menschen sind gleich viel wert",
+    "tr": "Bütün insanlar eşit değerdedir"
+  },
+  "summary": {
+    "de": "In seiner Abschiedspredigt betonte der Prophet die Gleichheit aller Menschen.",
+    "tr": "Veda hutbesinde Peygamberimiz bütün insanların eşitliğini vurguladı."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne eine wichtige Aussage der Abschiedspredigt.",
+      "tr": "Veda hutbesinden önemli bir sözü bilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum niemand wegen Hautfarbe oder Herkunft besser ist.",
+      "tr": "Kimsenin ten rengi ya da kökeni yüzünden üstün olmadığını açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Abschiedspredigt",
+        "tr": "Veda hutbesi"
+      },
+      "paragraphs": [
+        {
+          "de": "Bei seiner letzten Pilgerfahrt sprach der Prophet Muhammad zu sehr vielen Menschen.",
+          "tr": "Son haccında Peygamberimiz çok sayıda insana hitap etti."
+        },
+        {
+          "de": "Er sagte: Alle Menschen stammen von Adam ab. Kein Araber ist besser als ein Nichtaraber, und keiner mit heller Haut ist besser als einer mit dunkler Haut.",
+          "tr": "Şöyle buyurdu: Bütün insanlar Âdem'in çocuklarıdır. Arap'ın Arap olmayana, beyazın siyaha üstünlüğü yoktur."
+        },
+        {
+          "de": "Wertvoll vor Allah ist, wer Gutes tut und Allah achtet.",
+          "tr": "Allah katında değerli olan, iyilik yapan ve Allah'a saygı gösterendir."
+        },
+        {
+          "de": "Auch Bilal, der früher versklavt war, wurde ein geachteter Gefährte und der erste Gebetsrufer.",
+          "tr": "Daha önce köle olan Bilal de saygın bir sahabi ve ilk müezzin oldu."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gleichheit",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "die Gleichwertigkeit",
+        "tr": "Eşitlik"
+      },
+      "explanation": {
+        "de": "Alle Menschen haben die gleiche Würde – egal welche Hautfarbe, Sprache oder Herkunft.",
+        "tr": "Ten rengi, dili ya da kökeni ne olursa olsun bütün insanlar aynı onura sahiptir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hautfarbe",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Menschen mit heller Haut sind vor Allah besser.",
+        "tr": "Açık tenli insanlar Allah katında daha üstündür."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Vor Allah zählen gute Taten, nicht die Hautfarbe.",
+        "tr": "Allah katında ten rengi değil, güzel davranışlar önemlidir."
+      }
+    },
+    {
+      "id": "bilal",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer war der erste Gebetsrufer im Islam?",
+        "tr": "İslam'da ilk müezzin kimdi?"
+      },
+      "options": [
+        {
+          "de": "Bilal",
+          "tr": "Bilal"
+        },
+        {
+          "de": "Abu Talib",
+          "tr": "Ebû Tâlib"
+        },
+        {
+          "de": "Halima",
+          "tr": "Halime"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}
