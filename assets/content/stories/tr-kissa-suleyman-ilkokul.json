@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-suleyman-ilkokul",
-  "version": 1,
+  "version": 2,
   "language": "tr",
   "levels": [
     "primary"
@@ -8,6 +8,7 @@
   "minAge": 6,
   "maxAge": 10,
   "title": "Hz. Süleyman ve Küçük Karınca",
+  "category": "prophets",
   "cover": {
     "emoji": "🐜",
     "color": "#8A6A2F"

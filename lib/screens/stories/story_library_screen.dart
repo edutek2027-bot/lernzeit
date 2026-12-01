@@ -11,8 +11,16 @@ import 'story_player_screen.dart';
 
 /// Audio story library: language filter (German first), story cards with
 /// age, length, completion star and offline download state.
+///
+/// With a [category] it is a subject shelf instead (e.g. the prophet stories
+/// in Religion & Values): only languages that have stories are offered, and
+/// the child's own language is chosen first.
 class StoryLibraryScreen extends StatefulWidget {
-  const StoryLibraryScreen({super.key});
+  const StoryLibraryScreen({super.key, this.category, this.title, this.emoji = '📖'});
+
+  final String? category;
+  final String? title;
+  final String emoji;
 
   @override
   State<StoryLibraryScreen> createState() => _StoryLibraryScreenState();
@@ -23,6 +31,9 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
 
   Future<_LibraryData>? _data;
   String? _loadedFor;
+
+  /// Language picked on a category shelf (general library uses AppState).
+  String? _shelfLanguage;
 
   ContentSyncService? _sync;
 
@@ -53,17 +64,34 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
   void _reload() {
     final state = AppScope.read(context);
     final services = AppScope.servicesOf(context);
+    final ui = Localizations.localeOf(context).languageCode;
+    final category = widget.category;
     _data = () async {
-      final stories = await services.stories.stories(
-        language: state.storyLanguage,
-        level: state.profile?.level,
-      );
+      List<Story> stories;
+      var languages = storyLanguages;
+      var language = state.storyLanguage;
+      if (category == null) {
+        stories = await services.stories.stories(language: language, level: state.profile?.level);
+      } else {
+        final all = await services.stories.stories(category: category, level: state.profile?.level);
+        languages = [
+          for (final code in storyLanguages)
+            if (all.any((s) => s.language == code)) code,
+        ];
+        language = languages.contains(_shelfLanguage)
+            ? _shelfLanguage!
+            : (languages.contains(ui) ? ui : (languages.firstOrNull ?? ui));
+        stories = [
+          for (final s in all)
+            if (s.language == language) s,
+        ];
+      }
       final progress = await services.progress.all(ProgressType.story);
       final downloaded = <String>{
         for (final s in stories)
           if (s.audioUrl != null && await services.media.isDownloaded(s.audioUrl!)) s.id,
       };
-      return _LibraryData(stories, progress, downloaded);
+      return _LibraryData(stories, progress, downloaded, languages, language);
     }();
     setState(() {});
   }
@@ -91,35 +119,40 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
     if (mounted) _reload();
   }
 
+  Widget _languageChips(List<String> codes, String selected, void Function(String) onSelected) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
+      child: Wrap(
+        spacing: 8,
+        runSpacing: 8,
+        alignment: WrapAlignment.center,
+        children: [
+          for (final code in codes)
+            ChoiceChip(
+              key: Key('storyLang_$code'),
+              label: Text(_languageLabels[code]!),
+              selected: selected == code,
+              onSelected: (_) => onSelected(code),
+            ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final state = AppScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text('📖  ${l.storiesTitle}')),
+      appBar: AppBar(title: Text('${widget.emoji}  ${widget.title ?? l.storiesTitle}')),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 640),
             child: Column(
               children: [
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
-                  child: Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    alignment: WrapAlignment.center,
-                    children: [
-                      for (final code in storyLanguages)
-                        ChoiceChip(
-                          key: Key('storyLang_$code'),
-                          label: Text(_languageLabels[code]!),
-                          selected: state.storyLanguage == code,
-                          onSelected: (_) => state.setStoryLanguage(code),
-                        ),
-                    ],
-                  ),
-                ),
+                if (widget.category == null)
+                  _languageChips(storyLanguages, state.storyLanguage, state.setStoryLanguage),
                 Expanded(
                   child: FutureBuilder<_LibraryData>(
                     future: _data,
@@ -128,6 +161,12 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
                       if (data == null) {
                         return const Center(child: CircularProgressIndicator());
                       }
+                      final shelfChips = widget.category != null && data.languages.length > 1
+                          ? _languageChips(data.languages, data.language, (code) {
+                              _shelfLanguage = code;
+                              _reload();
+                            })
+                          : null;
                       if (data.stories.isEmpty) {
                         return Center(
                           child: Padding(
@@ -140,7 +179,7 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
                           ),
                         );
                       }
-                      return ListView.separated(
+                      final list = ListView.separated(
                         padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
                         itemCount: data.stories.length,
                         separatorBuilder: (_, _) => const SizedBox(height: 12),
@@ -156,6 +195,14 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
                           );
                         },
                       );
+                      return shelfChips == null
+                          ? list
+                          : Column(
+                              children: [
+                                shelfChips,
+                                Expanded(child: list),
+                              ],
+                            );
                     },
                   ),
                 ),
@@ -169,7 +216,11 @@ class _StoryLibraryScreenState extends State<StoryLibraryScreen> {
 }
 
 class _LibraryData {
-  _LibraryData(this.stories, this.progress, this.downloaded);
+  _LibraryData(this.stories, this.progress, this.downloaded, this.languages, this.language);
+
+  /// Languages offered as chips, and the one shown.
+  final List<String> languages;
+  final String language;
 
   final List<Story> stories;
   final Map<String, ProgressEntry> progress;

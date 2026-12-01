@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-adem-ortaokul",
-  "version": 1,
+  "version": 2,
   "language": "tr",
   "levels": [
     "secondary"
@@ -8,6 +8,7 @@
   "minAge": 11,
   "maxAge": 14,
   "title": "Hz. Âdem: İlk İnsan",
+  "category": "prophets",
   "cover": {
     "emoji": "🌍",
     "color": "#3FA796"

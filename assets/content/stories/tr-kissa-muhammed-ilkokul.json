@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-muhammed-ilkokul",
-  "version": 1,
+  "version": 2,
   "language": "tr",
   "levels": [
     "primary"
@@ -8,6 +8,7 @@
   "minAge": 6,
   "maxAge": 10,
   "title": "Peygamber Efendimiz ve Siyah Taş",
+  "category": "prophets",
   "cover": {
     "emoji": "🕋",
     "color": "#2F7D5B"

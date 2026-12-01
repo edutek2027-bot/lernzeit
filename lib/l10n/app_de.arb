@@ -169,5 +169,9 @@
   "contentNeedsAppUpdate": "Für die neuen Inhalte wird eine neuere App-Version benötigt.",
   "contentLastChecked": "Zuletzt geprüft: {date}",
   "contentNeverChecked": "Noch nicht geprüft.",
-  "contentAutoNote": "Mit Internet sucht die App einmal am Tag nach neuen Geschichten und Wortpaketen."
+  "contentAutoNote": "Mit Internet sucht die App einmal am Tag nach neuen Geschichten und Wortpaketen.",
+  "prophetStoriesTitle": "Prophetengeschichten",
+  "prophetStoriesSubtitle": "Hören und mitlesen",
+  "musicOn": "Musik einschalten",
+  "musicOff": "Musik ausschalten"
 }

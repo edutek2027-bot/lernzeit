@@ -94,21 +94,26 @@ void main() {
     expect(server.requests, ['${base}manifest.json'], reason: 'nothing else is downloaded');
   });
 
-  test('prophet stories are shown to the matching school stage only', () async {
+  test('prophet stories live in Religion & Values, per school stage', () async {
     await service().sync();
-    final primary = (await stories.stories(
-      language: 'tr',
-      level: AgeLevel.primary,
-    )).map((s) => s.id);
-    final secondary = (await stories.stories(
-      language: 'tr',
-      level: AgeLevel.secondary,
-    )).map((s) => s.id);
+    Future<List<String>> shelf(AgeLevel level) async => [
+      for (final s in await stories.stories(category: Story.prophetsCategory, level: level)) s.id,
+    ];
+    final primary = await shelf(AgeLevel.primary);
+    final secondary = await shelf(AgeLevel.secondary);
+    final library = [for (final s in await stories.stories(language: 'tr')) s.id];
+    expect(
+      library.where((id) => id.startsWith('tr-kissa-')),
+      isEmpty,
+      reason: 'not in the general story library',
+    );
     expect(primary, contains('tr-kissa-nuh-ilkokul'));
     expect(primary, isNot(contains('tr-kissa-nuh-ortaokul')));
     expect(secondary, contains('tr-kissa-nuh-ortaokul'));
     expect(secondary, isNot(contains('tr-kissa-nuh-ilkokul')));
     expect(primary.where((id) => id.startsWith('tr-kissa-')), hasLength(8));
+    expect(primary.first, 'tr-kissa-adem-ilkokul', reason: 'historical order');
+    expect(primary.last, 'tr-kissa-muhammed-ilkokul');
     expect(secondary.where((id) => id.startsWith('tr-kissa-')), hasLength(8));
   });
 

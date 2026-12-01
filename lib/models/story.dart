@@ -71,8 +71,12 @@ class Story {
     this.coverUrl,
     this.audioUrl,
     this.durationMs,
+    this.category,
     this.source = StorySource.bundled,
   });
+
+  /// Category of the Religion & Values subject's prophet stories.
+  static const prophetsCategory = 'prophets';
 
   static const maxSegments = 400;
   static const maxTextLength = 600;
@@ -92,6 +96,10 @@ class Story {
   final String? audioUrl;
   final int? durationMs;
   final List<StorySegment> segments;
+
+  /// Where the story belongs. Null: the general story library. Other values
+  /// put it in a subject area, e.g. [prophetsCategory] in Religion & Values.
+  final String? category;
   final StorySource source;
 
   bool get hasAudioFile => audioUrl != null;
@@ -122,6 +130,7 @@ class Story {
     audioUrl: audioUrl,
     durationMs: durationMs,
     segments: segments,
+    category: category,
     source: source ?? this.source,
   );
 
@@ -138,6 +147,7 @@ class Story {
     'audioUrl': audioUrl,
     'durationMs': durationMs,
     'segments': [for (final s in segments) s.toJson()],
+    if (category != null) 'category': category,
   };
 
   /// Parses and validates story JSON. Anything that could break the UI
@@ -176,6 +186,11 @@ class Story {
         ...AgeLevel.values.where((v) => v.name == l),
     ];
     final cover = json['cover'] is Map ? json['cover'] as Map : const {};
+    final category = json['category'];
+    if (category != null &&
+        (category is! String || !RegExp(r'^[a-z0-9_-]{1,40}$').hasMatch(category))) {
+      throw ContentFormatException('invalid category "$category"');
+    }
     return Story(
       id: id,
       version: integer('version', 1),
@@ -190,6 +205,7 @@ class Story {
       audioUrl: _httpsUrl(json['audioUrl']),
       durationMs: json['durationMs'] is int ? json['durationMs'] as int : null,
       segments: segments,
+      category: category as String?,
       source: source,
     );
   }

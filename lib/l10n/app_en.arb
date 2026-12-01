@@ -350,5 +350,9 @@
         "type": "String"
       }
     }
-  }
+  },
+  "prophetStoriesTitle": "Stories of the Prophets",
+  "prophetStoriesSubtitle": "Listen and read along",
+  "musicOn": "Turn music on",
+  "musicOff": "Turn music off"
 }

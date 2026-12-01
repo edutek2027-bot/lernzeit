@@ -575,4 +575,16 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get contentAutoNote =>
       'Mit Internet sucht die App einmal am Tag nach neuen Geschichten und Wortpaketen.';
+
+  @override
+  String get prophetStoriesTitle => 'Prophetengeschichten';
+
+  @override
+  String get prophetStoriesSubtitle => 'Hören und mitlesen';
+
+  @override
+  String get musicOn => 'Musik einschalten';
+
+  @override
+  String get musicOff => 'Musik ausschalten';
 }

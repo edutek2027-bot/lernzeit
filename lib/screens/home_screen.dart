@@ -86,16 +86,20 @@ class HomeScreen extends StatelessWidget {
                                     const Icon(Icons.star_rounded, color: LernzeitTheme.star),
                                     const SizedBox(width: 4),
                                     // Quiz stars + stars from stories and memory games.
-                                    ListenableBuilder(
-                                      listenable: AppScope.servicesOf(context).progress,
-                                      builder: (context, _) => Text(
-                                        l.starCount(
-                                          state.totalStars +
-                                              AppScope.servicesOf(context)
-                                                  .progress
-                                                  .cachedTotalStars,
+                                    Flexible(
+                                      child: ListenableBuilder(
+                                        listenable: AppScope.servicesOf(context).progress,
+                                        builder: (context, _) => Text(
+                                          l.starCount(
+                                            state.totalStars +
+                                                AppScope.servicesOf(context)
+                                                    .progress
+                                                    .cachedTotalStars,
+                                          ),
+                                          style: text.titleMedium,
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
                                         ),
-                                        style: text.titleMedium,
                                       ),
                                     ),
                                   ],
@@ -103,8 +107,23 @@ class HomeScreen extends StatelessWidget {
                               ],
                             ),
                           ),
+                          // Quick music on/off for the child.
+                          IconButton(
+                            key: const Key('musicButton'),
+                            visualDensity: VisualDensity.compact,
+                            tooltip: state.sound.music ? l.musicOff : l.musicOn,
+                            iconSize: 28,
+                            icon: Icon(
+                              state.sound.music
+                                  ? Icons.music_note_rounded
+                                  : Icons.music_off_rounded,
+                            ),
+                            onPressed: () =>
+                                state.setSound(state.sound.copyWith(music: !state.sound.music)),
+                          ),
                           IconButton(
                             key: const Key('badgesButton'),
+                            visualDensity: VisualDensity.compact,
                             tooltip: l.badgesTitle,
                             iconSize: 28,
                             icon: const Text('🏅', style: TextStyle(fontSize: 26)),
@@ -114,6 +133,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           IconButton(
                             key: const Key('parentButton'),
+                            visualDensity: VisualDensity.compact,
                             tooltip: l.parentArea,
                             iconSize: 28,
                             icon: const Icon(Icons.lock_outline_rounded),

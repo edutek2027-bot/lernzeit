@@ -2,9 +2,11 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/app_scope.dart';
 import '../l10n/app_localizations.dart';
+import '../models/story.dart';
 import '../models/subject.dart';
 import '../widgets/star_row.dart';
 import 'quiz_screen.dart';
+import 'stories/story_library_screen.dart';
 
 class LevelScreen extends StatelessWidget {
   const LevelScreen({super.key, required this.subject});
@@ -15,6 +17,26 @@ class LevelScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final state = AppScope.of(context);
+    // Religion & Values also holds the prophet stories (Peygamber kıssaları).
+    final extras = <Widget>[
+      if (subject == Subject.religion)
+        _ShelfCard(
+          key: const Key('prophetStoriesButton'),
+          emoji: '🌙',
+          title: l.prophetStoriesTitle,
+          subtitle: l.prophetStoriesSubtitle,
+          color: subject.color,
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => StoryLibraryScreen(
+                category: Story.prophetsCategory,
+                title: l.prophetStoriesTitle,
+                emoji: '🌙',
+              ),
+            ),
+          ),
+        ),
+    ];
     return Scaffold(
       appBar: AppBar(
         title: Text(
@@ -28,10 +50,11 @@ class LevelScreen extends StatelessWidget {
             constraints: const BoxConstraints(maxWidth: 640),
             child: ListView.separated(
               padding: const EdgeInsets.all(16),
-              itemCount: subject.levelCount,
+              itemCount: extras.length + subject.levelCount,
               separatorBuilder: (_, _) => const SizedBox(height: 12),
               itemBuilder: (context, i) {
-                final level = i + 1;
+                if (i < extras.length) return extras[i];
+                final level = i - extras.length + 1;
                 final unlocked = state.isUnlocked(subject, level);
                 return Opacity(
                   opacity: unlocked ? 1 : 0.55,
@@ -96,6 +119,62 @@ class LevelScreen extends StatelessWidget {
                 );
               },
             ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// A coloured entry card at the top of a subject (e.g. prophet stories).
+class _ShelfCard extends StatelessWidget {
+  const _ShelfCard({
+    super.key,
+    required this.emoji,
+    required this.title,
+    required this.subtitle,
+    required this.color,
+    required this.onTap,
+  });
+
+  final String emoji;
+  final String title;
+  final String subtitle;
+  final Color color;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: color,
+      borderRadius: BorderRadius.circular(24),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(24),
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Row(
+            children: [
+              Text(emoji, style: const TextStyle(fontSize: 40)),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 20,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    Text(subtitle, style: const TextStyle(color: Colors.white, fontSize: 15)),
+                  ],
+                ),
+              ),
+              const Icon(Icons.headphones_rounded, color: Colors.white, size: 30),
+            ],
           ),
         ),
       ),

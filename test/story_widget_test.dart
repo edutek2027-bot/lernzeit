@@ -42,9 +42,17 @@ void main() {
     );
     expect(progress?.stars, 1);
 
+    // The first finished story earns a badge, celebrated in a dialog.
+    expect(find.byKey(const Key('newBadgesDialog')), findsOneWidget);
+    expect(find.text('İlk hikâye'), findsOneWidget);
+    await tester.tap(find.text('Tamam'));
+    await tester.pumpAndSettle();
+
     // Speed and text toggles are available.
     await tester.tap(find.text('1.25×'));
     await tester.pumpAndSettle();
+    final speed = tester.widget<SegmentedButton<double>>(find.byType(SegmentedButton<double>));
+    expect(speed.selected, {1.25});
     await tester.tap(find.byKey(const Key('toggleText')));
     await tester.pumpAndSettle();
     expect(find.text('Flo ist ein kleiner Fuchs mit einem buschigen roten Schwanz.'), findsNothing);

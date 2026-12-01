@@ -1119,6 +1119,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'With internet, the app checks for new stories and word packs once a day.'**
   String get contentAutoNote;
+
+  /// No description provided for @prophetStoriesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories of the Prophets'**
+  String get prophetStoriesTitle;
+
+  /// No description provided for @prophetStoriesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen and read along'**
+  String get prophetStoriesSubtitle;
+
+  /// No description provided for @musicOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn music on'**
+  String get musicOn;
+
+  /// No description provided for @musicOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn music off'**
+  String get musicOff;
 }
 
 class _AppLocalizationsDelegate

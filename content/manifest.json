@@ -1,92 +1,12 @@
 {
   "schema": 1,
-  "version": 2,
-  "publishedAt": "2026-12-01T10:00:00Z",
+  "version": 3,
+  "publishedAt": "2026-12-01T12:00:00Z",
   "stories": [
     {
       "id": "de-der-kleine-drache-fridolin",
       "version": 1,
       "url": "stories/de-der-kleine-drache-fridolin.json"
-    },
-    {
-      "id": "tr-kissa-adem-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-adem-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-adem-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-adem-ortaokul.json"
-    },
-    {
-      "id": "tr-kissa-nuh-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-nuh-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-nuh-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-nuh-ortaokul.json"
-    },
-    {
-      "id": "tr-kissa-ibrahim-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-ibrahim-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-ibrahim-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-ibrahim-ortaokul.json"
-    },
-    {
-      "id": "tr-kissa-yusuf-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-yusuf-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-yusuf-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-yusuf-ortaokul.json"
-    },
-    {
-      "id": "tr-kissa-musa-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-musa-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-musa-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-musa-ortaokul.json"
-    },
-    {
-      "id": "tr-kissa-yunus-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-yunus-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-yunus-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-yunus-ortaokul.json"
-    },
-    {
-      "id": "tr-kissa-suleyman-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-suleyman-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-suleyman-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-suleyman-ortaokul.json"
-    },
-    {
-      "id": "tr-kissa-muhammed-ilkokul",
-      "version": 1,
-      "url": "stories/tr-kissa-muhammed-ilkokul.json"
-    },
-    {
-      "id": "tr-kissa-muhammed-ortaokul",
-      "version": 1,
-      "url": "stories/tr-kissa-muhammed-ortaokul.json"
     }
   ],
   "wordPacks": [

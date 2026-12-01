@@ -572,4 +572,16 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get contentAutoNote =>
       'With internet, the app checks for new stories and word packs once a day.';
+
+  @override
+  String get prophetStoriesTitle => 'Stories of the Prophets';
+
+  @override
+  String get prophetStoriesSubtitle => 'Listen and read along';
+
+  @override
+  String get musicOn => 'Turn music on';
+
+  @override
+  String get musicOff => 'Turn music off';
 }

@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-ibrahim-ilkokul",
-  "version": 1,
+  "version": 2,
   "language": "tr",
   "levels": [
     "primary"
@@ -8,6 +8,7 @@
   "minAge": 6,
   "maxAge": 10,
   "title": "Hz. İbrahim ve Serin Ateş",
+  "category": "prophets",
   "cover": {
     "emoji": "🌷",
     "color": "#E0703A"

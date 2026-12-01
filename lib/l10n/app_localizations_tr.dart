@@ -572,4 +572,16 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get contentAutoNote =>
       'İnternet varsa uygulama yeni hikâye ve kelime paketlerini günde bir kez kendiliğinden kontrol eder.';
+
+  @override
+  String get prophetStoriesTitle => 'Peygamber Kıssaları';
+
+  @override
+  String get prophetStoriesSubtitle => 'Dinle ve birlikte oku';
+
+  @override
+  String get musicOn => 'Müziği aç';
+
+  @override
+  String get musicOff => 'Müziği kapat';
 }

@@ -145,6 +145,7 @@ class Story {
   final String? audioUrl;          // Opsiyonel ses kaydı (https, mp3/m4a)
   final int? durationMs;
   final List<StorySegment> segments; // Cümleler
+  final String? category;          // null: genel kütüphane, "prophets": Din ve Ahlak → Peygamber Kıssaları
 }
 
 class StorySegment { String text; int? startMs; int? endMs; bool newParagraph; }

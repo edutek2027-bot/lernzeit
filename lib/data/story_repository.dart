@@ -22,16 +22,28 @@ class StoryRepository extends ContentRepository<Story> {
 
   /// Visible stories, optionally filtered by language and school stage,
   /// sorted by minimum age and title.
-  Future<List<Story>> stories({String? language, AgeLevel? level}) async {
-    final list =
-        (await allItems())
-            .where((s) => language == null || s.language == language)
-            .where((s) => level == null || s.levels.contains(level))
-            .toList()
-          ..sort((a, b) {
-            final age = a.minAge.compareTo(b.minAge);
-            return age != 0 ? age : a.title.compareTo(b.title);
-          });
+  ///
+  /// By default only general library stories (no category) are returned;
+  /// pass [category] for a subject shelf, or [allCategories] for everything.
+  Future<List<Story>> stories({
+    String? language,
+    AgeLevel? level,
+    String? category,
+    bool allCategories = false,
+  }) async {
+    final list = (await allItems())
+        .where((s) => allCategories || s.category == category)
+        .where((s) => language == null || s.language == language)
+        .where((s) => level == null || s.levels.contains(level))
+        .toList();
+    // Subject shelves keep the curated order of the content manifest (e.g.
+    // prophets in historical order); the general library sorts by age, title.
+    if (category == null && !allCategories) {
+      list.sort((a, b) {
+        final age = a.minAge.compareTo(b.minAge);
+        return age != 0 ? age : a.title.compareTo(b.title);
+      });
+    }
     return list;
   }
 

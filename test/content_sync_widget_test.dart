@@ -71,4 +71,27 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.textContaining('İnternet bağlantısı yok'), findsOneWidget);
   });
+
+  testWidgets('prophet stories open from Religion & Values; music can be toggled', (tester) async {
+    final server = FakeServer();
+    final app = await TestApp.start(tester, prefs: prefs, client: server.client);
+    await tester.runAsync(() => app.services.contentSync.sync());
+    await app.pump(tester);
+
+    expect(app.state.sound.music, isTrue);
+    await tester.tap(find.byKey(const Key('musicButton')));
+    await tester.pump();
+    expect(app.state.sound.music, isFalse);
+    expect(find.byIcon(Icons.music_off_rounded), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('subject_religion')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('prophetStoriesButton')));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Peygamber Kıssaları'), findsOneWidget);
+    expect(find.byKey(const Key('story_tr-kissa-nuh-ilkokul')), findsOneWidget);
+    expect(find.byKey(const Key('story_tr-kissa-nuh-ortaokul')), findsNothing);
+    // Only Turkish versions exist, so no language chips are shown.
+    expect(find.byKey(const Key('storyLang_de')), findsNothing);
+  });
 }

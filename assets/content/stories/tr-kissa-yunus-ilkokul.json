@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-yunus-ilkokul",
-  "version": 1,
+  "version": 2,
   "language": "tr",
   "levels": [
     "primary"
@@ -8,6 +8,7 @@
   "minAge": 6,
   "maxAge": 10,
   "title": "Hz. Yunus ve Büyük Balık",
+  "category": "prophets",
   "cover": {
     "emoji": "🐋",
     "color": "#1E8BA6"

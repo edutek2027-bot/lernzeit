@@ -23,6 +23,8 @@ content/
    - `language`: Hikâyenin dili, `de`, `tr` veya `en`.
    - `segments`: Hikâyenin cümleleri, sırayla. Yeni bir paragraf başlatan cümleye `"newParagraph": true` ekleyin.
    - `cover`: Kapakta gösterilecek emoji ve renk (`#RRGGBB`).
+   - `category` (isteğe bağlı): Hikâyenin hangi bölümde görüneceğini belirler. Yazılmazsa hikâye genel "Hikâyeler" kütüphanesinde görünür. `"prophets"` yazılırsa **Din ve Ahlak → Peygamber Kıssaları** rafında görünür.
+   - `levels`: `["primary"]` ilkokul (6–10), `["secondary"]` ortaokul (11–14) profillerinde görünür. İkisini birden yazarsanız her iki seviyede de görünür.
    - `audioUrl` (isteğe bağlı): Ses kaydının HTTPS adresi (mp3 veya m4a). Kayıt yoksa `null` bırakın; hikâyeyi cihazın sesi okur.
 2. `manifest.json` dosyasındaki `stories` listesine bir satır ekleyin:
    ```json

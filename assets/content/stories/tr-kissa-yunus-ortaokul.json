@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-yunus-ortaokul",
-  "version": 1,
+  "version": 2,
   "language": "tr",
   "levels": [
     "secondary"
@@ -8,6 +8,7 @@
   "minAge": 11,
   "maxAge": 14,
   "title": "Hz. Yunus ve Büyük Balık",
+  "category": "prophets",
   "cover": {
     "emoji": "🐋",
     "color": "#1E8BA6"
