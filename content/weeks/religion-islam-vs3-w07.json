@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs3-w07",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 7,
+  "emoji": "🕋",
+  "title": {
+    "de": "Ibrahim und Ismail bauen die Kaaba",
+    "tr": "Hz. İbrahim ve İsmail Kâbe'yi inşa ediyor"
+  },
+  "summary": {
+    "de": "Vater und Sohn bauen gemeinsam das Haus Allahs.",
+    "tr": "Baba ve oğul birlikte Allah'ın evini inşa ediyor."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, wer die Kaaba gebaut hat.",
+      "tr": "Kâbe'yi kimin inşa ettiğini anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, warum die Kaaba für Muslime wichtig ist.",
+      "tr": "Kâbe'nin Müslümanlar için neden önemli olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Das Haus Allahs",
+        "tr": "Allah'ın evi"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet Ibrahim vertraute Allah in allem.",
+          "tr": "Hz. İbrahim her konuda Allah'a güvendi."
+        },
+        {
+          "de": "Allah befahl ihm, in Mekka ein Haus zu bauen, in dem man nur Allah anbetet.",
+          "tr": "Allah ona, Mekke'de yalnızca Allah'a ibadet edilecek bir ev yapmasını emretti."
+        },
+        {
+          "de": "Ibrahim und sein Sohn Ismail trugen die Steine und bauten die Kaaba. Dabei beteten sie: „Herr, nimm es von uns an!“",
+          "tr": "İbrahim ve oğlu İsmail taşları taşıyıp Kâbe'yi inşa ettiler. Bu sırada \"Rabbimiz, bizden kabul et!\" diye dua ettiler."
+        },
+        {
+          "de": "Heute beten Muslime auf der ganzen Welt in Richtung der Kaaba.",
+          "tr": "Bugün bütün dünyadaki Müslümanlar Kâbe'ye yönelerek namaz kılar."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-ibrahim-ilkokul"
+    },
+    {
+      "id": "begriff-kaaba",
+      "type": "concept",
+      "emoji": "🕋",
+      "term": {
+        "de": "die Kaaba",
+        "tr": "Kâbe"
+      },
+      "explanation": {
+        "de": "Die Kaaba ist das erste Haus, das für die Anbetung Allahs gebaut wurde. Sie steht in Mekka.",
+        "tr": "Kâbe, Allah'a ibadet için yapılan ilk evdir. Mekke'dedir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wer",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer baute die Kaaba?",
+        "tr": "Kâbe'yi kim inşa etti?"
+      },
+      "options": [
+        {
+          "de": "Ibrahim und Ismail",
+          "tr": "İbrahim ve İsmail"
+        },
+        {
+          "de": "Nuh und seine Söhne",
+          "tr": "Nuh ve oğulları"
+        },
+        {
+          "de": "Musa und Harun",
+          "tr": "Musa ve Harun"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "richtung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime beten in Richtung der Kaaba.",
+        "tr": "Müslümanlar Kâbe'ye yönelerek namaz kılar."
+      },
+      "correct": true
+    }
+  ]
+}

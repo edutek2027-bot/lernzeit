@@ -1,0 +1,127 @@
+{
+  "id": "religion-islam-vs3-w05",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 5,
+  "emoji": "🌙",
+  "title": {
+    "de": "Die Sure al-Fatiha",
+    "tr": "Fâtiha Suresi"
+  },
+  "summary": {
+    "de": "Die erste Sure des Koran sprechen wir in jedem Gebet.",
+    "tr": "Kur'an'ın ilk suresini her namazda okuruz."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass al-Fatiha die erste Sure ist.",
+      "tr": "Fâtiha'nın ilk sure olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann sagen, worum wir Allah in der Fatiha bitten.",
+      "tr": "Fâtiha'da Allah'tan ne istediğimizi söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Eröffnende",
+        "tr": "Açılış suresi"
+      },
+      "paragraphs": [
+        {
+          "de": "Al-Fatiha heißt „die Eröffnende“. Mit ihr beginnt der Koran.",
+          "tr": "Fâtiha \"açan\" demektir. Kur'an onunla başlar."
+        },
+        {
+          "de": "Sie hat sieben Verse. Muslime sprechen sie in jedem Gebet.",
+          "tr": "Yedi ayettir. Müslümanlar onu her namazda okur."
+        },
+        {
+          "de": "In der Fatiha loben wir Allah, den Herrn der Welten, den Barmherzigen.",
+          "tr": "Fâtiha'da âlemlerin Rabbi, merhametli olan Allah'a hamd ederiz."
+        },
+        {
+          "de": "Wir bitten Allah: „Führe uns den geraden Weg.“",
+          "tr": "Allah'tan şunu isteriz: \"Bizi doğru yola ilet.\""
+        }
+      ]
+    },
+    {
+      "id": "begriff-aya",
+      "type": "concept",
+      "emoji": "✍️",
+      "term": {
+        "de": "der Vers (Aya)",
+        "tr": "Ayet"
+      },
+      "explanation": {
+        "de": "Eine Aya ist ein Vers des Koran. Viele Verse bilden eine Sure.",
+        "tr": "Ayet, Kur'an'ın cümlelerinden her biridir. Ayetler sureleri oluşturur."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verse",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Verse hat die Fatiha?",
+        "tr": "Fâtiha kaç ayettir?"
+      },
+      "options": [
+        {
+          "de": "sieben",
+          "tr": "yedi"
+        },
+        {
+          "de": "drei",
+          "tr": "üç"
+        },
+        {
+          "de": "hundert",
+          "tr": "yüz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bitte",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worum bitten wir Allah in der Fatiha?",
+        "tr": "Fâtiha'da Allah'tan ne isteriz?"
+      },
+      "options": [
+        {
+          "de": "um den geraden Weg",
+          "tr": "doğru yolu"
+        },
+        {
+          "de": "um ein neues Spielzeug",
+          "tr": "yeni bir oyuncak"
+        },
+        {
+          "de": "um schönes Wetter",
+          "tr": "güzel hava"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gebet",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Fatiha wird in jedem Gebet gesprochen.",
+        "tr": "Fâtiha her namazda okunur."
+      },
+      "correct": true
+    }
+  ]
+}

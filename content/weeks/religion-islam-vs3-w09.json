@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs3-w09",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 9,
+  "emoji": "🌊",
+  "title": {
+    "de": "Der Prophet Musa",
+    "tr": "Hz. Musa"
+  },
+  "summary": {
+    "de": "Allah beschützt Musa vom Baby im Korb bis zum Weg durch das Meer.",
+    "tr": "Allah, sepetteki bebeklikten denizdeki yola kadar Musa'yı korur."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann wichtige Stationen im Leben von Musa nennen.",
+      "tr": "Hz. Musa'nın hayatındaki önemli olayları sayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Musa sich für Gerechtigkeit eingesetzt hat.",
+      "tr": "Hz. Musa'nın adalet için çalıştığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Musa und der Pharao",
+        "tr": "Musa ve Firavun"
+      },
+      "paragraphs": [
+        {
+          "de": "In Ägypten herrschte ein ungerechter Pharao. Musas Mutter legte ihr Baby in einen Korb auf dem Nil, um es zu retten.",
+          "tr": "Mısır'da zalim bir Firavun hüküm sürüyordu. Musa'nın annesi bebeğini kurtarmak için onu bir sepete koyup Nil'e bıraktı."
+        },
+        {
+          "de": "Die Frau des Pharao fand den Korb und zog Musa im Palast groß.",
+          "tr": "Firavun'un eşi sepeti buldu ve Musa'yı sarayda büyüttü."
+        },
+        {
+          "de": "Später sprach Allah zu Musa und machte ihn zum Propheten. Musa forderte den Pharao auf, die Menschen freizulassen.",
+          "tr": "Daha sonra Allah Musa ile konuştu ve onu peygamber yaptı. Musa Firavun'dan insanları serbest bırakmasını istedi."
+        },
+        {
+          "de": "Allah öffnete einen Weg durch das Meer, und Musa und sein Volk wurden gerettet.",
+          "tr": "Allah denizde bir yol açtı; Musa ve kavmi kurtuldu."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ilkokul"
+    },
+    {
+      "id": "begriff-gerechtigkeit",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "die Gerechtigkeit (Adl)",
+        "tr": "Adalet"
+      },
+      "explanation": {
+        "de": "Gerecht sein heißt: alle fair behandeln und niemandem Unrecht tun.",
+        "tr": "Adaletli olmak, herkese hakkını vermek ve kimseye haksızlık etmemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "korb",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo legte Musas Mutter ihr Baby hinein?",
+        "tr": "Musa'nın annesi bebeğini nereye koydu?"
+      },
+      "options": [
+        {
+          "de": "in einen Korb auf dem Nil",
+          "tr": "Nil'deki bir sepete"
+        },
+        {
+          "de": "in eine Höhle",
+          "tr": "bir mağaraya"
+        },
+        {
+          "de": "in ein Schiff",
+          "tr": "bir gemiye"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "meer",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah öffnete für Musa einen Weg durch das Meer.",
+        "tr": "Allah Musa için denizde bir yol açtı."
+      },
+      "correct": true
+    }
+  ]
+}

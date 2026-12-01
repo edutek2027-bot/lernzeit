@@ -1,0 +1,132 @@
+{
+  "id": "religion-islam-vs3-w08",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 8,
+  "emoji": "🌟",
+  "title": {
+    "de": "Der Prophet Yusuf – Geduld und Vergebung",
+    "tr": "Hz. Yusuf – sabır ve affetmek"
+  },
+  "summary": {
+    "de": "Yusuf erlebt viel Schweres und verzeiht am Ende seinen Brüdern.",
+    "tr": "Yusuf birçok zorluk yaşar ve sonunda kardeşlerini affeder."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Yusuf in Bildern nacherzählen.",
+      "tr": "Hz. Yusuf'un kıssasını resimlerle anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, warum Verzeihen stark macht.",
+      "tr": "Affetmenin neden güçlü kıldığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Yusuf und seine Brüder",
+        "tr": "Yusuf ve kardeşleri"
+      },
+      "paragraphs": [
+        {
+          "de": "Yusuf hatte elf Brüder. Einige waren eifersüchtig, weil ihr Vater Yaqub Yusuf sehr lieb hatte.",
+          "tr": "Yusuf'un on bir kardeşi vardı. Bazıları, babaları Yakup Yusuf'u çok sevdiği için kıskanıyordu."
+        },
+        {
+          "de": "Sie warfen ihn in einen Brunnen. Händler fanden ihn und brachten ihn nach Ägypten.",
+          "tr": "Onu bir kuyuya attılar. Tüccarlar onu buldu ve Mısır'a götürdü."
+        },
+        {
+          "de": "Yusuf blieb geduldig und ehrlich. Später wurde er ein wichtiger Minister in Ägypten.",
+          "tr": "Yusuf sabırlı ve dürüst kaldı. Daha sonra Mısır'da önemli bir yönetici oldu."
+        },
+        {
+          "de": "Als seine Brüder kamen, verzieh er ihnen. Die Familie war wieder vereint.",
+          "tr": "Kardeşleri geldiğinde onları affetti. Aile yeniden bir araya geldi."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yusuf-ilkokul"
+    },
+    {
+      "id": "begriff-sabr",
+      "type": "concept",
+      "emoji": "🌿",
+      "term": {
+        "de": "die Geduld (Sabr)",
+        "tr": "Sabır"
+      },
+      "explanation": {
+        "de": "Geduld heißt: in schweren Zeiten ruhig bleiben und auf Allah vertrauen.",
+        "tr": "Sabır, zor zamanlarda sakin kalıp Allah'a güvenmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "brunnen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin warfen die Brüder Yusuf?",
+        "tr": "Kardeşleri Yusuf'u nereye attı?"
+      },
+      "options": [
+        {
+          "de": "in einen Brunnen",
+          "tr": "bir kuyuya"
+        },
+        {
+          "de": "ins Meer",
+          "tr": "denize"
+        },
+        {
+          "de": "in einen Wald",
+          "tr": "bir ormana"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "verzeihen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Yusuf verzieh seinen Brüdern.",
+        "tr": "Yusuf kardeşlerini affetti."
+      },
+      "correct": true
+    },
+    {
+      "id": "land",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "In welchem Land wurde Yusuf Minister?",
+        "tr": "Yusuf hangi ülkede yönetici oldu?"
+      },
+      "options": [
+        {
+          "de": "Ägypten",
+          "tr": "Mısır"
+        },
+        {
+          "de": "Österreich",
+          "tr": "Avusturya"
+        },
+        {
+          "de": "China",
+          "tr": "Çin"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

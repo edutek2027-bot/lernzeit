@@ -374,7 +374,7 @@ void main() {
       final vs2 = await courses.courses(grade: SchoolGrade.vs2, subject: 'religion');
       expect(vs2.map((c) => c.id), contains('test-vs2'));
       expect(vs2.map((c) => c.id), contains('religion-islam-vs2-2026-27'), reason: 'bundled');
-      expect(await courses.courses(grade: SchoolGrade.vs1), isEmpty);
+      expect(await courses.courses(grade: SchoolGrade.vs4), isEmpty);
       expect((await courses.courses(grade: SchoolGrade.nms1)).single.id, 'test-nms1');
 
       final list = await weeks.weeksOf('test-vs2');

@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-vs3-w10",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 10,
+  "emoji": "🐜",
+  "title": {
+    "de": "Sulaiman und die Ameise",
+    "tr": "Hz. Süleyman ve karınca"
+  },
+  "summary": {
+    "de": "Ein mächtiger König hört auf eine kleine Ameise.",
+    "tr": "Güçlü bir hükümdar küçük bir karıncayı dinler."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Sulaiman und der Ameise erzählen.",
+      "tr": "Hz. Süleyman ile karıncanın kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass wir auch kleine Tiere achten.",
+      "tr": "Küçük hayvanlara da saygı göstermemiz gerektiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Im Tal der Ameisen",
+        "tr": "Karınca vadisinde"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet Sulaiman war ein König. Allah schenkte ihm, die Sprache der Tiere zu verstehen.",
+          "tr": "Hz. Süleyman bir hükümdardı. Allah ona hayvanların dilini anlama yeteneği verdi."
+        },
+        {
+          "de": "Einmal zog er mit seinem Heer durch ein Tal. Eine Ameise rief: „Ameisen, geht in eure Wohnungen, damit ihr nicht zertreten werdet!“",
+          "tr": "Bir gün ordusuyla bir vadiden geçiyordu. Bir karınca \"Ey karıncalar, ezilmemek için yuvalarınıza girin!\" diye seslendi."
+        },
+        {
+          "de": "Sulaiman lächelte und dankte Allah. Er achtete darauf, dass den Ameisen nichts geschah.",
+          "tr": "Süleyman gülümsedi ve Allah'a şükretti. Karıncalara bir şey olmamasına dikkat etti."
+        },
+        {
+          "de": "Diese Geschichte steht in der Sure an-Naml – „die Ameisen“.",
+          "tr": "Bu kıssa Neml (Karınca) Suresi'nde geçer."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-suleyman-ilkokul"
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sure",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie heißt die Sure mit dieser Geschichte?",
+        "tr": "Bu kıssa hangi surede geçer?"
+      },
+      "options": [
+        {
+          "de": "an-Naml – die Ameisen",
+          "tr": "Neml – karınca"
+        },
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        },
+        {
+          "de": "al-Asr",
+          "tr": "Asr"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "klein",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kleine Tiere sind nicht wichtig.",
+        "tr": "Küçük hayvanlar önemli değildir."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Alle Geschöpfe Allahs verdienen Achtung.",
+        "tr": "Allah'ın bütün yarattıkları saygıyı hak eder."
+      }
+    }
+  ]
+}

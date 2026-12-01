@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs1-w03",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 3,
+  "emoji": "👨‍👩‍👧",
+  "title": {
+    "de": "Meine Familie",
+    "tr": "Ailem"
+  },
+  "summary": {
+    "de": "Die Familie ist ein Geschenk von Allah.",
+    "tr": "Aile, Allah'ın bir hediyesidir."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann meine Familie vorstellen.",
+      "tr": "Ailemi tanıtabilirim."
+    },
+    {
+      "de": "Ich weiß, wie ich meinen Eltern helfen kann.",
+      "tr": "Anne babama nasıl yardım edebileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zu Hause",
+        "tr": "Evde"
+      },
+      "paragraphs": [
+        {
+          "de": "Jede Familie ist anders. Manche sind groß, manche sind klein.",
+          "tr": "Her aile farklıdır. Bazıları kalabalık, bazıları küçüktür."
+        },
+        {
+          "de": "In der Familie sorgen wir füreinander.",
+          "tr": "Ailede birbirimize göz kulak oluruz."
+        },
+        {
+          "de": "Der Prophet Muhammad hat gesagt: Das Paradies liegt unter den Füßen der Mütter.",
+          "tr": "Peygamberimiz şöyle buyurdu: Cennet annelerin ayakları altındadır."
+        },
+        {
+          "de": "Ich kann helfen: den Tisch decken, aufräumen oder Oma etwas bringen.",
+          "tr": "Yardım edebilirim: sofrayı kurmak, ortalığı toplamak ya da nineme bir şey getirmek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-familie",
+      "type": "concept",
+      "emoji": "🏠",
+      "term": {
+        "de": "die Familie",
+        "tr": "Aile"
+      },
+      "explanation": {
+        "de": "Die Familie sind die Menschen, die zu Hause zusammengehören und einander lieb haben.",
+        "tr": "Aile, evde bir arada yaşayan ve birbirini seven insanlardır."
+      }
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "daily-life"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "helfen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie kann ich zu Hause helfen?",
+        "tr": "Evde nasıl yardım edebilirim?"
+      },
+      "options": [
+        {
+          "de": "den Tisch decken",
+          "tr": "sofrayı kurmak"
+        },
+        {
+          "de": "Spielzeug herumwerfen",
+          "tr": "oyuncakları etrafa atmak"
+        },
+        {
+          "de": "laut schreien",
+          "tr": "bağırmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gleich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Familien sind genau gleich.",
+        "tr": "Bütün aileler tıpatıp aynıdır."
+      },
+      "correct": false
+    }
+  ]
+}

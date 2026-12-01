@@ -1,0 +1,127 @@
+{
+  "id": "religion-islam-vs1-w10",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 10,
+  "emoji": "🐫",
+  "title": {
+    "de": "Der Prophet Muhammad als Kind",
+    "tr": "Peygamberimizin çocukluğu"
+  },
+  "summary": {
+    "de": "Wir hören, wie der Prophet Muhammad aufgewachsen ist.",
+    "tr": "Peygamberimizin nasıl büyüdüğünü dinliyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, wo der Prophet Muhammad geboren wurde.",
+      "tr": "Peygamberimizin nerede doğduğunu bilirim."
+    },
+    {
+      "de": "Ich kann zwei Menschen nennen, die für ihn gesorgt haben.",
+      "tr": "Ona bakan iki kişinin adını söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein besonderes Kind",
+        "tr": "Özel bir çocuk"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet Muhammad wurde in Mekka geboren.",
+          "tr": "Peygamberimiz Mekke'de doğdu."
+        },
+        {
+          "de": "Seine Mutter hieß Amina. Sein Vater Abdullah starb vor seiner Geburt.",
+          "tr": "Annesinin adı Âmine idi. Babası Abdullah, o doğmadan önce vefat etti."
+        },
+        {
+          "de": "Als Baby lebte er bei Halima in der Wüste. Sie hatte ihn sehr lieb.",
+          "tr": "Bebekken çölde Halime'nin yanında yaşadı. Halime onu çok severdi."
+        },
+        {
+          "de": "Später sorgten sein Großvater und sein Onkel Abu Talib für ihn. Schon als Kind war er ehrlich und freundlich.",
+          "tr": "Daha sonra dedesi ve amcası Ebû Tâlib ona baktı. Çocukken bile dürüst ve nazikti."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-muhammed-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "stadt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "In welcher Stadt wurde der Prophet Muhammad geboren?",
+        "tr": "Peygamberimiz hangi şehirde doğdu?"
+      },
+      "options": [
+        {
+          "de": "in Mekka",
+          "tr": "Mekke'de"
+        },
+        {
+          "de": "in Wien",
+          "tr": "Viyana'da"
+        },
+        {
+          "de": "in Paris",
+          "tr": "Paris'te"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "personen",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer ist wer?",
+        "tr": "Kim kimdir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Amina",
+            "tr": "Âmine"
+          },
+          "right": {
+            "de": "seine Mutter",
+            "tr": "annesi"
+          }
+        },
+        {
+          "left": {
+            "de": "Halima",
+            "tr": "Halime"
+          },
+          "right": {
+            "de": "sorgte in der Wüste für ihn",
+            "tr": "çölde ona baktı"
+          }
+        },
+        {
+          "left": {
+            "de": "Abu Talib",
+            "tr": "Ebû Tâlib"
+          },
+          "right": {
+            "de": "sein Onkel",
+            "tr": "amcası"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs1-w06",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 6,
+  "emoji": "🌱",
+  "title": {
+    "de": "Bismillah – gut beginnen",
+    "tr": "Bismillah – güzel bir başlangıç"
+  },
+  "summary": {
+    "de": "Mit „Bismillah“ beginnen wir gute Dinge.",
+    "tr": "Güzel işlere \"Bismillah\" diyerek başlarız."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann „Bismillah“ sagen.",
+      "tr": "\"Bismillah\" diyebilirim."
+    },
+    {
+      "de": "Ich weiß, wann ich „Bismillah“ sage.",
+      "tr": "Ne zaman \"Bismillah\" diyeceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Im Namen Allahs",
+        "tr": "Allah'ın adıyla"
+      },
+      "paragraphs": [
+        {
+          "de": "„Bismillah“ heißt: im Namen Allahs.",
+          "tr": "\"Bismillah\", Allah'ın adıyla demektir."
+        },
+        {
+          "de": "Wir sagen es vor dem Essen.",
+          "tr": "Yemekten önce söyleriz."
+        },
+        {
+          "de": "Wir sagen es, bevor wir lernen oder losgehen.",
+          "tr": "Ders çalışmadan ya da yola çıkmadan önce söyleriz."
+        },
+        {
+          "de": "So denken wir an Allah, wenn wir etwas beginnen.",
+          "tr": "Böylece bir işe başlarken Allah'ı hatırlarız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-bismillah",
+      "type": "concept",
+      "emoji": "🌱",
+      "term": {
+        "de": "Bismillah",
+        "tr": "Bismillah"
+      },
+      "explanation": {
+        "de": "„Bismillah“ heißt „im Namen Allahs“.",
+        "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wann",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann sagen wir „Bismillah“?",
+        "tr": "Ne zaman \"Bismillah\" deriz?"
+      },
+      "options": [
+        {
+          "de": "vor dem Essen",
+          "tr": "yemekten önce"
+        },
+        {
+          "de": "nie",
+          "tr": "hiçbir zaman"
+        },
+        {
+          "de": "nur im Winter",
+          "tr": "sadece kışın"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bedeutung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "„Bismillah“ heißt „im Namen Allahs“.",
+        "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir."
+      },
+      "correct": true
+    }
+  ]
+}

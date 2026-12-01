@@ -1,0 +1,124 @@
+{
+  "id": "religion-islam-vs3-w14",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 14,
+  "emoji": "💝",
+  "title": {
+    "de": "Zakat und Sadaqa – teilen macht reich",
+    "tr": "Zekât ve sadaka – paylaşmak zenginleştirir"
+  },
+  "summary": {
+    "de": "Muslime teilen mit Menschen, die Hilfe brauchen.",
+    "tr": "Müslümanlar ihtiyaç sahipleriyle paylaşır."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Unterschied zwischen Zakat und Sadaqa erklären.",
+      "tr": "Zekât ile sadaka arasındaki farkı açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Möglichkeiten, wie Kinder Sadaqa geben können.",
+      "tr": "Çocukların nasıl sadaka verebileceğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Geben und teilen",
+        "tr": "Vermek ve paylaşmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Zakat ist eine der fünf Säulen. Erwachsene, die genug haben, geben jedes Jahr einen Teil ihres Vermögens an Bedürftige.",
+          "tr": "Zekât beş şarttan biridir. İmkânı olan yetişkinler her yıl mallarının bir kısmını ihtiyaç sahiplerine verir."
+        },
+        {
+          "de": "Sadaqa ist jede freiwillige gute Gabe. Sie kann klein sein.",
+          "tr": "Sadaka gönüllü olarak yapılan her iyiliktir. Küçük olabilir."
+        },
+        {
+          "de": "Der Prophet sagte: Auch ein Lächeln für deinen Bruder ist Sadaqa.",
+          "tr": "Peygamberimiz şöyle buyurdu: Kardeşine gülümsemen bile sadakadır."
+        },
+        {
+          "de": "Kinder können Sadaqa geben: Spielsachen spenden, jemandem helfen oder freundlich sein.",
+          "tr": "Çocuklar da sadaka verebilir: oyuncak bağışlamak, birine yardım etmek ya da nazik olmak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-zakat",
+      "type": "concept",
+      "emoji": "💰",
+      "term": {
+        "de": "die Zakat",
+        "tr": "Zekât"
+      },
+      "explanation": {
+        "de": "Die Zakat ist die Pflichtabgabe für Bedürftige – eine der fünf Säulen.",
+        "tr": "Zekât, ihtiyaç sahiplerine verilmesi farz olan paydır; İslam'ın beş şartından biridir."
+      }
+    },
+    {
+      "id": "begriff-sadaqa",
+      "type": "concept",
+      "emoji": "😊",
+      "term": {
+        "de": "die Sadaqa",
+        "tr": "Sadaka"
+      },
+      "explanation": {
+        "de": "Sadaqa ist eine freiwillige gute Gabe oder Tat.",
+        "tr": "Sadaka, gönüllü olarak yapılan iyilik ya da bağıştır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "unterschied",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Zakat",
+            "tr": "Zekât"
+          },
+          "right": {
+            "de": "Pflicht, eine der fünf Säulen",
+            "tr": "farz, beş şarttan biri"
+          }
+        },
+        {
+          "left": {
+            "de": "Sadaqa",
+            "tr": "Sadaka"
+          },
+          "right": {
+            "de": "freiwillig, auch klein",
+            "tr": "gönüllü, küçük de olabilir"
+          }
+        }
+      ]
+    },
+    {
+      "id": "laecheln",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Lächeln kann Sadaqa sein.",
+        "tr": "Gülümsemek de sadaka olabilir."
+      },
+      "correct": true
+    }
+  ]
+}

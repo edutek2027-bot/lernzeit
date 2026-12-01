@@ -1,0 +1,108 @@
+{
+  "id": "religion-islam-vs3-w13",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 13,
+  "emoji": "🏘️",
+  "title": {
+    "de": "Gute Nachbarn",
+    "tr": "İyi komşular"
+  },
+  "summary": {
+    "de": "Der Islam lehrt, Nachbarn gut zu behandeln – egal welcher Religion.",
+    "tr": "İslam, hangi dinden olursa olsun komşulara iyi davranmayı öğretir."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was der Prophet über Nachbarn gesagt hat.",
+      "tr": "Peygamberimizin komşular hakkında ne dediğini bilirim."
+    },
+    {
+      "de": "Ich kann Ideen sammeln, wie ich ein guter Nachbar bin.",
+      "tr": "İyi bir komşu olmak için fikirler toplayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nebenan",
+        "tr": "Yan komşu"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet Muhammad sagte: Wer an Allah glaubt, soll seinem Nachbarn Gutes tun.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah'a inanan, komşusuna iyilik etsin."
+        },
+        {
+          "de": "Ein Nachbar kann jung oder alt sein, Muslim, Christ, Jude oder ohne Religion.",
+          "tr": "Komşu genç ya da yaşlı olabilir; Müslüman, Hristiyan, Yahudi ya da dinsiz olabilir."
+        },
+        {
+          "de": "Gute Nachbarn grüßen einander, helfen beim Tragen und sind nicht zu laut.",
+          "tr": "İyi komşular selamlaşır, eşya taşımaya yardım eder ve fazla gürültü yapmaz."
+        },
+        {
+          "de": "Wenn wir etwas Gutes kochen, können wir den Nachbarn etwas davon bringen.",
+          "tr": "Güzel bir yemek pişirdiğimizde komşulara da götürebiliriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-nachbar",
+      "type": "concept",
+      "emoji": "🏡",
+      "term": {
+        "de": "der Nachbar / die Nachbarin",
+        "tr": "Komşu"
+      },
+      "explanation": {
+        "de": "Nachbarn sind die Menschen, die neben uns wohnen.",
+        "tr": "Komşular yakınımızda oturan insanlardır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tun",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was macht ein guter Nachbar?",
+        "tr": "İyi bir komşu ne yapar?"
+      },
+      "options": [
+        {
+          "de": "beim Tragen helfen",
+          "tr": "taşımaya yardım eder"
+        },
+        {
+          "de": "nachts laut Musik hören",
+          "tr": "gece yüksek sesle müzik dinler"
+        },
+        {
+          "de": "nie grüßen",
+          "tr": "hiç selam vermez"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "religion",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir helfen nur Nachbarn, die Muslime sind.",
+        "tr": "Sadece Müslüman komşulara yardım ederiz."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Der Islam lehrt, allen Nachbarn Gutes zu tun.",
+        "tr": "İslam bütün komşulara iyilik etmeyi öğretir."
+      }
+    }
+  ]
+}

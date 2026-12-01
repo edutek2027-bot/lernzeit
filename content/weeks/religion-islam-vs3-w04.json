@@ -1,0 +1,130 @@
+{
+  "id": "religion-islam-vs3-w04",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 4,
+  "emoji": "📖",
+  "title": {
+    "de": "Wie der Koran herabgesandt wurde",
+    "tr": "Kur'an nasıl indirildi"
+  },
+  "summary": {
+    "de": "In der Höhle Hira begann die Offenbarung.",
+    "tr": "Vahiy Hira mağarasında başladı."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, wie die Offenbarung begann.",
+      "tr": "Vahyin nasıl başladığını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass der Engel Dschibril den Koran überbrachte.",
+      "tr": "Kur'an'ı Cebrail meleğin getirdiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "In der Höhle Hira",
+        "tr": "Hira mağarasında"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet Muhammad ging oft auf den Berg Nur bei Mekka. Dort, in der Höhle Hira, dachte er still über Allah nach.",
+          "tr": "Peygamberimiz sık sık Mekke yakınındaki Nur dağına çıkardı. Oradaki Hira mağarasında Allah'ı düşünürdü."
+        },
+        {
+          "de": "Als er 40 Jahre alt war, kam der Engel Dschibril zu ihm und sagte: „Iqra – Lies!“",
+          "tr": "Kırk yaşındayken Cebrail meleği ona geldi ve \"İkra – Oku!\" dedi."
+        },
+        {
+          "de": "So begann die Offenbarung. Über 23 Jahre hinweg wurde der Koran Stück für Stück herabgesandt.",
+          "tr": "Böylece vahiy başladı. Kur'an 23 yıl boyunca parça parça indirildi."
+        },
+        {
+          "de": "Der Koran hat 114 Suren. Muslime lesen ihn auf Arabisch und lernen ihn auswendig.",
+          "tr": "Kur'an'da 114 sure vardır. Müslümanlar onu Arapça okur ve ezberler."
+        }
+      ]
+    },
+    {
+      "id": "begriff-wahy",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "die Offenbarung (Wahy)",
+        "tr": "Vahiy"
+      },
+      "explanation": {
+        "de": "Offenbarung heißt: Allah teilt einem Propheten seine Botschaft mit.",
+        "tr": "Vahiy, Allah'ın mesajını bir peygambere bildirmesidir."
+      }
+    },
+    {
+      "id": "begriff-sure",
+      "type": "concept",
+      "emoji": "📖",
+      "term": {
+        "de": "die Sure",
+        "tr": "Sure"
+      },
+      "explanation": {
+        "de": "Eine Sure ist ein Kapitel des Koran.",
+        "tr": "Sure, Kur'an'ın bölümlerinden her biridir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "engel",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Engel brachte die Offenbarung?",
+        "tr": "Vahyi hangi melek getirdi?"
+      },
+      "options": [
+        {
+          "de": "Dschibril",
+          "tr": "Cebrail"
+        },
+        {
+          "de": "Mikail",
+          "tr": "Mikail"
+        },
+        {
+          "de": "Israfil",
+          "tr": "İsrafil"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "suren",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran hat 114 Suren.",
+        "tr": "Kur'an'da 114 sure vardır."
+      },
+      "correct": true
+    },
+    {
+      "id": "einmal",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran wurde an einem einzigen Tag herabgesandt.",
+        "tr": "Kur'an tek bir günde indirildi."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Er wurde über 23 Jahre herabgesandt.",
+        "tr": "23 yıl boyunca indirildi."
+      }
+    }
+  ]
+}

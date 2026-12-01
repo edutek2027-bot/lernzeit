@@ -1,0 +1,125 @@
+{
+  "id": "religion-islam-vs3-w06",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 6,
+  "emoji": "👼",
+  "title": {
+    "de": "Die Engel",
+    "tr": "Melekler"
+  },
+  "summary": {
+    "de": "Engel sind Geschöpfe Allahs, die wir nicht sehen.",
+    "tr": "Melekler Allah'ın göremediğimiz varlıklarıdır."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, woraus Engel erschaffen sind.",
+      "tr": "Meleklerin neyden yaratıldığını bilirim."
+    },
+    {
+      "de": "Ich kann zwei Engel und ihre Aufgaben nennen.",
+      "tr": "İki meleği ve görevlerini sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Geschöpfe aus Licht",
+        "tr": "Nurdan yaratılmış varlıklar"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah hat die Engel aus Licht erschaffen. Wir können sie nicht sehen.",
+          "tr": "Allah melekleri nurdan yarattı. Onları göremeyiz."
+        },
+        {
+          "de": "Engel gehorchen Allah immer. Sie essen nicht und schlafen nicht.",
+          "tr": "Melekler Allah'a her zaman itaat eder. Yemez ve uyumazlar."
+        },
+        {
+          "de": "Dschibril brachte die Offenbarung zu den Propheten.",
+          "tr": "Cebrail vahyi peygamberlere getirdi."
+        },
+        {
+          "de": "Zwei Engel schreiben unsere guten und schlechten Taten auf. Sie heißen Kiraman Katibin.",
+          "tr": "İki melek iyi ve kötü işlerimizi yazar. Onlara Kirâmen Kâtibîn denir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-malaika",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "die Engel (Malaika)",
+        "tr": "Melekler (Melâike)"
+      },
+      "explanation": {
+        "de": "Engel sind Diener Allahs aus Licht.",
+        "tr": "Melekler, Allah'ın nurdan yarattığı kullarıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "licht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woraus hat Allah die Engel erschaffen?",
+        "tr": "Allah melekleri neyden yarattı?"
+      },
+      "options": [
+        {
+          "de": "aus Licht",
+          "tr": "nurdan"
+        },
+        {
+          "de": "aus Erde",
+          "tr": "topraktan"
+        },
+        {
+          "de": "aus Wasser",
+          "tr": "sudan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aufgaben",
+      "type": "matching",
+      "prompt": {
+        "de": "Welcher Engel hat welche Aufgabe?",
+        "tr": "Hangi meleğin görevi ne?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Dschibril",
+            "tr": "Cebrail"
+          },
+          "right": {
+            "de": "bringt die Offenbarung",
+            "tr": "vahiy getirir"
+          }
+        },
+        {
+          "left": {
+            "de": "Kiraman Katibin",
+            "tr": "Kirâmen Kâtibîn"
+          },
+          "right": {
+            "de": "schreiben unsere Taten auf",
+            "tr": "işlerimizi yazar"
+          }
+        }
+      ]
+    }
+  ]
+}

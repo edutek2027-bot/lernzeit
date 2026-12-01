@@ -1,0 +1,113 @@
+{
+  "id": "religion-islam-vs1-w16",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 16,
+  "emoji": "🌙",
+  "title": {
+    "de": "Tag und Nacht",
+    "tr": "Gece ve gündüz"
+  },
+  "summary": {
+    "de": "Allah hat die Sonne für den Tag und den Mond für die Nacht erschaffen.",
+    "tr": "Allah gündüz için güneşi, gece için ayı yarattı."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was wir am Tag und in der Nacht tun.",
+      "tr": "Gündüz ve gece ne yaptığımızı bilirim."
+    },
+    {
+      "de": "Ich kann sagen, wer Sonne und Mond erschaffen hat.",
+      "tr": "Güneşi ve ayı kimin yarattığını söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Sonne und Mond",
+        "tr": "Güneş ve ay"
+      },
+      "paragraphs": [
+        {
+          "de": "Am Tag scheint die Sonne. Wir spielen, lernen und helfen.",
+          "tr": "Gündüz güneş parlar. Oynar, öğrenir ve yardım ederiz."
+        },
+        {
+          "de": "In der Nacht leuchten Mond und Sterne. Wir schlafen und ruhen uns aus.",
+          "tr": "Gece ay ve yıldızlar parlar. Uyur ve dinleniriz."
+        },
+        {
+          "de": "Allah hat Tag und Nacht erschaffen. Beides ist gut für uns.",
+          "tr": "Allah geceyi ve gündüzü yarattı. İkisi de bizim için iyidir."
+        },
+        {
+          "de": "Vor dem Schlafen sagen wir „Bismillah“.",
+          "tr": "Uyumadan önce \"Bismillah\" deriz."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "de-der-mond-der-nicht-schlafen-konnte"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tagnacht",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "☀️ die Sonne",
+            "tr": "☀️ güneş"
+          },
+          "right": {
+            "de": "der Tag",
+            "tr": "gündüz"
+          }
+        },
+        {
+          "left": {
+            "de": "🌙 der Mond",
+            "tr": "🌙 ay"
+          },
+          "right": {
+            "de": "die Nacht",
+            "tr": "gece"
+          }
+        },
+        {
+          "left": {
+            "de": "😴 schlafen",
+            "tr": "😴 uyumak"
+          },
+          "right": {
+            "de": "in der Nacht",
+            "tr": "gece"
+          }
+        }
+      ]
+    },
+    {
+      "id": "schoepfer",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah hat Sonne und Mond erschaffen.",
+        "tr": "Güneşi ve ayı Allah yarattı."
+      },
+      "correct": true
+    }
+  ]
+}

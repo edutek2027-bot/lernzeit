@@ -1,0 +1,125 @@
+{
+  "id": "religion-islam-vs1-w13",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 13,
+  "emoji": "💬",
+  "title": {
+    "de": "Schöne Worte",
+    "tr": "Güzel sözler"
+  },
+  "summary": {
+    "de": "Freundliche und ehrliche Worte machen andere froh.",
+    "tr": "Nazik ve dürüst sözler başkalarını sevindirir."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann „Bitte“, „Danke“ und „Entschuldigung“ sagen.",
+      "tr": "\"Lütfen\", \"Teşekkürler\" ve \"Özür dilerim\" diyebilirim."
+    },
+    {
+      "de": "Ich weiß, dass ich die Wahrheit sage.",
+      "tr": "Doğruyu söylemem gerektiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Worte wie Blumen",
+        "tr": "Çiçek gibi sözler"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein schönes Wort ist wie ein Geschenk.",
+          "tr": "Güzel bir söz bir hediye gibidir."
+        },
+        {
+          "de": "Der Prophet Muhammad hat gesagt: Ein gutes Wort ist eine gute Tat.",
+          "tr": "Peygamberimiz şöyle buyurdu: Güzel söz bir sadakadır."
+        },
+        {
+          "de": "Zauberwörter sind: Bitte, Danke und Entschuldigung.",
+          "tr": "Sihirli sözler şunlardır: lütfen, teşekkürler ve özür dilerim."
+        },
+        {
+          "de": "Wir sagen immer die Wahrheit, auch wenn es schwer ist.",
+          "tr": "Zor olsa bile her zaman doğruyu söyleriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-wahrheit",
+      "type": "concept",
+      "emoji": "✅",
+      "term": {
+        "de": "die Wahrheit",
+        "tr": "Doğruluk"
+      },
+      "explanation": {
+        "de": "Die Wahrheit sagen heißt: nicht lügen.",
+        "tr": "Doğruyu söylemek, yalan söylememektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zauber",
+      "type": "matching",
+      "prompt": {
+        "de": "Was sagst du?",
+        "tr": "Ne dersin?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Ich möchte etwas haben.",
+            "tr": "Bir şey istiyorum."
+          },
+          "right": {
+            "de": "Bitte",
+            "tr": "Lütfen"
+          }
+        },
+        {
+          "left": {
+            "de": "Jemand hilft mir.",
+            "tr": "Biri bana yardım ediyor."
+          },
+          "right": {
+            "de": "Danke",
+            "tr": "Teşekkürler"
+          }
+        },
+        {
+          "left": {
+            "de": "Ich habe einen Fehler gemacht.",
+            "tr": "Bir hata yaptım."
+          },
+          "right": {
+            "de": "Entschuldigung",
+            "tr": "Özür dilerim"
+          }
+        }
+      ]
+    },
+    {
+      "id": "luege",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Eine kleine Lüge ist in Ordnung.",
+        "tr": "Küçük bir yalan söylemek sorun değildir."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Wir sagen immer die Wahrheit.",
+        "tr": "Her zaman doğruyu söyleriz."
+      }
+    }
+  ]
+}

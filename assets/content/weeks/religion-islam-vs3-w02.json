@@ -1,0 +1,135 @@
+{
+  "id": "religion-islam-vs3-w02",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 2,
+  "emoji": "📜",
+  "title": {
+    "de": "Woran Muslime glauben",
+    "tr": "Müslümanlar neye inanır"
+  },
+  "summary": {
+    "de": "Wir lernen die sechs Glaubensgrundsätze kennen.",
+    "tr": "İmanın altı esasını öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die sechs Glaubensgrundsätze nennen.",
+      "tr": "İmanın altı esasını sayabilirim."
+    },
+    {
+      "de": "Ich weiß, was „Iman“ bedeutet.",
+      "tr": "\"İman\"ın ne demek olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Iman",
+        "tr": "İman"
+      },
+      "paragraphs": [
+        {
+          "de": "Iman heißt Glaube. Muslime glauben an sechs Dinge.",
+          "tr": "İman inanmak demektir. Müslümanlar altı şeye inanır."
+        },
+        {
+          "de": "Sie glauben an Allah, an seine Engel, an seine Bücher und an seine Propheten.",
+          "tr": "Allah'a, meleklerine, kitaplarına ve peygamberlerine inanırlar."
+        },
+        {
+          "de": "Sie glauben an den Jüngsten Tag und daran, dass alles mit Allahs Wissen und Willen geschieht.",
+          "tr": "Ahiret gününe ve her şeyin Allah'ın bilgisi ve dilemesiyle olduğuna (kadere) inanırlar."
+        },
+        {
+          "de": "Der Glaube ist im Herzen. Man zeigt ihn durch gute Taten.",
+          "tr": "İman kalptedir. İnsan onu güzel davranışlarla gösterir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-iman",
+      "type": "concept",
+      "emoji": "💚",
+      "term": {
+        "de": "der Glaube (Iman)",
+        "tr": "İman"
+      },
+      "explanation": {
+        "de": "Iman ist der Glaube an Allah und an das, was er uns mitgeteilt hat.",
+        "tr": "İman; Allah'a ve onun bize bildirdiklerine inanmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "anzahl",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Glaubensgrundsätze gibt es?",
+        "tr": "İmanın kaç esası vardır?"
+      },
+      "options": [
+        {
+          "de": "sechs",
+          "tr": "altı"
+        },
+        {
+          "de": "drei",
+          "tr": "üç"
+        },
+        {
+          "de": "zehn",
+          "tr": "on"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "grundsaetze",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "die Engel",
+            "tr": "melekler"
+          },
+          "right": {
+            "de": "Malaika",
+            "tr": "Melâike"
+          }
+        },
+        {
+          "left": {
+            "de": "die Bücher",
+            "tr": "kitaplar"
+          },
+          "right": {
+            "de": "zum Beispiel der Koran",
+            "tr": "örneğin Kur'an"
+          }
+        },
+        {
+          "left": {
+            "de": "der Jüngste Tag",
+            "tr": "ahiret günü"
+          },
+          "right": {
+            "de": "das Leben nach dem Tod",
+            "tr": "ölümden sonraki hayat"
+          }
+        }
+      ]
+    }
+  ]
+}

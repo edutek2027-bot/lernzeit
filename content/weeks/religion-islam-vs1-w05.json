@@ -1,0 +1,101 @@
+{
+  "id": "religion-islam-vs1-w05",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 5,
+  "emoji": "🍎",
+  "title": {
+    "de": "Herbst – Allah schenkt uns Früchte",
+    "tr": "Sonbahar – Allah bize meyveler verir"
+  },
+  "summary": {
+    "de": "Im Herbst ernten wir viele Früchte und sagen danke.",
+    "tr": "Sonbaharda birçok meyve toplar ve şükrederiz."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Herbstfrüchte nennen.",
+      "tr": "Sonbahar meyvelerini sayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass das Essen ein Geschenk von Allah ist.",
+      "tr": "Yiyeceklerin Allah'ın hediyesi olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bunte Früchte",
+        "tr": "Rengârenk meyveler"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Herbst werden die Blätter bunt.",
+          "tr": "Sonbaharda yapraklar rengârenk olur."
+        },
+        {
+          "de": "Äpfel, Birnen und Trauben sind reif.",
+          "tr": "Elmalar, armutlar ve üzümler olgunlaşır."
+        },
+        {
+          "de": "Allah lässt die Früchte wachsen – mit Sonne und Regen.",
+          "tr": "Allah meyveleri güneş ve yağmurla büyütür."
+        },
+        {
+          "de": "Vor dem Essen sagen wir „Bismillah“, danach „Alhamdulillah“.",
+          "tr": "Yemekten önce \"Bismillah\", sonra \"Elhamdülillah\" deriz."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "de-die-igel-familie-im-herbst"
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "food"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "danach",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen wir nach dem Essen?",
+        "tr": "Yemekten sonra ne deriz?"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Hallo",
+          "tr": "Merhaba"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "regen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Früchte brauchen Sonne und Regen zum Wachsen.",
+        "tr": "Meyvelerin büyümesi için güneş ve yağmur gerekir."
+      },
+      "correct": true
+    }
+  ]
+}

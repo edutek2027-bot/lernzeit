@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs1-w14",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 14,
+  "emoji": "🤲",
+  "title": {
+    "de": "Helfen macht froh",
+    "tr": "Yardım etmek mutlu eder"
+  },
+  "summary": {
+    "de": "Wir helfen anderen und teilen gern.",
+    "tr": "Başkalarına yardım eder ve seve seve paylaşırız."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, wem ich helfen kann.",
+      "tr": "Kime yardım edebileceğimi söyleyebilirim."
+    },
+    {
+      "de": "Ich weiß, dass Teilen froh macht.",
+      "tr": "Paylaşmanın mutlu ettiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine helfende Hand",
+        "tr": "Yardım eden el"
+      },
+      "paragraphs": [
+        {
+          "de": "Lea hat ihre Jause vergessen. Ali teilt sein Brot mit ihr.",
+          "tr": "Lea beslenmesini unuttu. Ali ekmeğini onunla paylaşıyor."
+        },
+        {
+          "de": "Jetzt sind beide froh.",
+          "tr": "Şimdi ikisi de mutlu."
+        },
+        {
+          "de": "Allah liebt Menschen, die anderen helfen.",
+          "tr": "Allah başkalarına yardım edenleri sever."
+        },
+        {
+          "de": "Ich kann helfen: in der Klasse, zu Hause und bei den Nachbarn.",
+          "tr": "Sınıfta, evde ve komşularımıza yardım edebilirim."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-paylasmayi-ogrenen-sincap"
+    },
+    {
+      "id": "begriff-teilen",
+      "type": "concept",
+      "emoji": "🥪",
+      "term": {
+        "de": "teilen",
+        "tr": "Paylaşmak"
+      },
+      "explanation": {
+        "de": "Teilen heißt: anderen etwas von dem geben, was ich habe.",
+        "tr": "Paylaşmak, sahip olduğum şeyden başkalarına vermektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ali",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was macht Ali?",
+        "tr": "Ali ne yapıyor?"
+      },
+      "options": [
+        {
+          "de": "Er teilt sein Brot.",
+          "tr": "Ekmeğini paylaşıyor."
+        },
+        {
+          "de": "Er lacht Lea aus.",
+          "tr": "Lea'ya gülüyor."
+        },
+        {
+          "de": "Er geht weg.",
+          "tr": "Çekip gidiyor."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "froh",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Teilen macht beide froh.",
+        "tr": "Paylaşmak iki tarafı da mutlu eder."
+      },
+      "correct": true
+    }
+  ]
+}

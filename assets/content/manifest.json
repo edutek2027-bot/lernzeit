@@ -172,6 +172,16 @@
       "id": "religion-islam-vs2-2026-27",
       "version": 1,
       "url": "courses/religion-islam-vs2-2026-27.json"
+    },
+    {
+      "id": "religion-islam-vs1-2026-27",
+      "version": 1,
+      "url": "courses/religion-islam-vs1-2026-27.json"
+    },
+    {
+      "id": "religion-islam-vs3-2026-27",
+      "version": 1,
+      "url": "courses/religion-islam-vs3-2026-27.json"
     }
   ],
   "weeks": [
@@ -194,6 +204,46 @@
       "id": "religion-islam-vs2-w12",
       "version": 1,
       "url": "weeks/religion-islam-vs2-w12.json"
+    },
+    {
+      "id": "religion-islam-vs1-w01",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w01.json"
+    },
+    {
+      "id": "religion-islam-vs1-w02",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w02.json"
+    },
+    {
+      "id": "religion-islam-vs1-w03",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w03.json"
+    },
+    {
+      "id": "religion-islam-vs1-w12",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w12.json"
+    },
+    {
+      "id": "religion-islam-vs3-w01",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w01.json"
+    },
+    {
+      "id": "religion-islam-vs3-w02",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w02.json"
+    },
+    {
+      "id": "religion-islam-vs3-w03",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w03.json"
+    },
+    {
+      "id": "religion-islam-vs3-w12",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w12.json"
     }
   ]
 }

@@ -1,0 +1,145 @@
+{
+  "id": "religion-islam-vs3-w16",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 16,
+  "emoji": "⏰",
+  "title": {
+    "de": "Die fünf Gebetszeiten",
+    "tr": "Beş vakit namaz"
+  },
+  "summary": {
+    "de": "Die Gebete geben dem Tag eine Ordnung.",
+    "tr": "Namazlar güne bir düzen verir."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die fünf Gebetszeiten in der richtigen Reihenfolge nennen.",
+      "tr": "Beş vakti doğru sırayla sayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass sich die Gebetszeiten mit der Sonne verändern.",
+      "tr": "Namaz vakitlerinin güneşe göre değiştiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Tag mit fünf Gebeten",
+        "tr": "Beş vakitli bir gün"
+      },
+      "paragraphs": [
+        {
+          "de": "Das erste Gebet ist Fadschr, vor dem Sonnenaufgang.",
+          "tr": "İlk namaz sabah namazıdır, güneş doğmadan önce kılınır."
+        },
+        {
+          "de": "Zu Mittag betet man Dhuhr, am Nachmittag Asr.",
+          "tr": "Öğlen öğle namazı, ikindi vakti ikindi namazı kılınır."
+        },
+        {
+          "de": "Nach dem Sonnenuntergang kommt Maghrib, in der Nacht Ischa.",
+          "tr": "Güneş battıktan sonra akşam namazı, gece de yatsı namazı gelir."
+        },
+        {
+          "de": "Die Zeiten richten sich nach der Sonne. Im Winter liegen sie näher beisammen als im Sommer.",
+          "tr": "Vakitler güneşe göre belirlenir. Kışın vakitler yazın olduğundan daha yakındır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-adhan",
+      "type": "concept",
+      "emoji": "📢",
+      "term": {
+        "de": "der Adhan",
+        "tr": "Ezan"
+      },
+      "explanation": {
+        "de": "Der Adhan ist der Gebetsruf. Er sagt: Es ist Zeit zum Beten.",
+        "tr": "Ezan namaza çağrıdır. Namaz vaktinin geldiğini bildirir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zeiten",
+      "type": "matching",
+      "prompt": {
+        "de": "Wann wird gebetet?",
+        "tr": "Hangi namaz ne zaman kılınır?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Fadschr",
+            "tr": "Sabah"
+          },
+          "right": {
+            "de": "vor Sonnenaufgang",
+            "tr": "güneş doğmadan önce"
+          }
+        },
+        {
+          "left": {
+            "de": "Dhuhr",
+            "tr": "Öğle"
+          },
+          "right": {
+            "de": "zu Mittag",
+            "tr": "öğlen"
+          }
+        },
+        {
+          "left": {
+            "de": "Maghrib",
+            "tr": "Akşam"
+          },
+          "right": {
+            "de": "nach Sonnenuntergang",
+            "tr": "güneş battıktan sonra"
+          }
+        },
+        {
+          "left": {
+            "de": "Ischa",
+            "tr": "Yatsı"
+          },
+          "right": {
+            "de": "in der Nacht",
+            "tr": "gece"
+          }
+        }
+      ]
+    },
+    {
+      "id": "erstes",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches ist das erste Gebet des Tages?",
+        "tr": "Günün ilk namazı hangisidir?"
+      },
+      "options": [
+        {
+          "de": "Fadschr",
+          "tr": "sabah namazı"
+        },
+        {
+          "de": "Ischa",
+          "tr": "yatsı namazı"
+        },
+        {
+          "de": "Asr",
+          "tr": "ikindi namazı"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

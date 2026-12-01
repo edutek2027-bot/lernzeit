@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs1-w15",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 15,
+  "emoji": "🎉",
+  "title": {
+    "de": "Viele Kinder, viele Feste",
+    "tr": "Birçok çocuk, birçok bayram"
+  },
+  "summary": {
+    "de": "Wir lernen unsere Feste kennen und freuen uns mit anderen.",
+    "tr": "Kendi bayramlarımızı tanıyor ve başkalarıyla birlikte seviniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die zwei islamischen Feste nennen.",
+      "tr": "İki İslami bayramın adını söyleyebilirim."
+    },
+    {
+      "de": "Ich respektiere die Feste der anderen Kinder.",
+      "tr": "Diğer çocukların bayramlarına saygı gösteririm."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wir feiern",
+        "tr": "Kutluyoruz"
+      },
+      "paragraphs": [
+        {
+          "de": "Muslime feiern das Ramadanfest und das Opferfest.",
+          "tr": "Müslümanlar Ramazan Bayramı'nı ve Kurban Bayramı'nı kutlar."
+        },
+        {
+          "de": "Dann besuchen wir die Familie und schenken einander etwas.",
+          "tr": "Bayramda aileyi ziyaret eder ve birbirimize hediyeler veririz."
+        },
+        {
+          "de": "Viele Kinder in unserer Klasse feiern jetzt Weihnachten.",
+          "tr": "Sınıfımızdaki birçok çocuk şimdi Noel'i kutluyor."
+        },
+        {
+          "de": "Wir freuen uns mit ihnen und sind freundlich zueinander.",
+          "tr": "Onlarla birlikte seviniriz ve birbirimize nazik davranırız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-fest",
+      "type": "concept",
+      "emoji": "🎈",
+      "term": {
+        "de": "das Fest",
+        "tr": "Bayram"
+      },
+      "explanation": {
+        "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern.",
+        "tr": "Bayram, birlikte kutladığımız sevinçli bir gündür."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "feste",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches ist ein islamisches Fest?",
+        "tr": "Hangisi bir İslami bayramdır?"
+      },
+      "options": [
+        {
+          "de": "das Ramadanfest",
+          "tr": "Ramazan Bayramı"
+        },
+        {
+          "de": "der Muttertag",
+          "tr": "Anneler Günü"
+        },
+        {
+          "de": "der Schulbeginn",
+          "tr": "okulun ilk günü"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "respekt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir sind freundlich, auch wenn andere andere Feste feiern.",
+        "tr": "Başkaları farklı bayramlar kutlasa da onlara nazik davranırız."
+      },
+      "correct": true
+    }
+  ]
+}

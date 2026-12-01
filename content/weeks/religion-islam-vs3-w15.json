@@ -1,0 +1,144 @@
+{
+  "id": "religion-islam-vs3-w15",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 15,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Religionen in Österreich",
+    "tr": "Avusturya'daki dinler"
+  },
+  "summary": {
+    "de": "In Österreich leben Menschen mit verschiedenen Religionen friedlich zusammen.",
+    "tr": "Avusturya'da farklı dinlerden insanlar barış içinde birlikte yaşar."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Religionen in Österreich und ihre Gotteshäuser nennen.",
+      "tr": "Avusturya'daki üç dini ve ibadethanelerini sayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Isa (Jesus) im Islam ein Prophet ist.",
+      "tr": "Hz. İsa'nın İslam'da bir peygamber olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Viele Wege, ein Miteinander",
+        "tr": "Farklı inançlar, ortak yaşam"
+      },
+      "paragraphs": [
+        {
+          "de": "In Österreich leben Christen, Muslime, Juden, Buddhisten und Menschen ohne Religion.",
+          "tr": "Avusturya'da Hristiyanlar, Müslümanlar, Yahudiler, Budistler ve dini olmayan insanlar yaşar."
+        },
+        {
+          "de": "Christen beten in der Kirche, Juden in der Synagoge und Muslime in der Moschee.",
+          "tr": "Hristiyanlar kilisede, Yahudiler sinagogda, Müslümanlar camide ibadet eder."
+        },
+        {
+          "de": "Zu Weihnachten feiern Christen die Geburt von Jesus. Im Islam heißt er Isa und ist ein großer Prophet. Seine Mutter Maryam wird im Koran geehrt.",
+          "tr": "Noel'de Hristiyanlar İsa'nın doğumunu kutlar. İslam'da o Hz. İsa'dır ve büyük bir peygamberdir. Annesi Hz. Meryem Kur'an'da övülür."
+        },
+        {
+          "de": "Im Koran steht: Allah hat euch zu Völkern gemacht, damit ihr einander kennenlernt.",
+          "tr": "Kur'an'da şöyle buyrulur: Allah sizi tanışasınız diye milletler hâlinde yarattı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-respekt",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "der Respekt",
+        "tr": "Saygı"
+      },
+      "explanation": {
+        "de": "Respekt heißt: den Glauben der anderen achten, auch wenn man selbst anders glaubt.",
+        "tr": "Saygı, kendimiz farklı inansak da başkalarının inancına değer vermektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "haeuser",
+      "type": "matching",
+      "prompt": {
+        "de": "Wo beten die Menschen?",
+        "tr": "İnsanlar nerede ibadet eder?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Christen",
+            "tr": "Hristiyanlar"
+          },
+          "right": {
+            "de": "in der Kirche",
+            "tr": "kilisede"
+          }
+        },
+        {
+          "left": {
+            "de": "Juden",
+            "tr": "Yahudiler"
+          },
+          "right": {
+            "de": "in der Synagoge",
+            "tr": "sinagogda"
+          }
+        },
+        {
+          "left": {
+            "de": "Muslime",
+            "tr": "Müslümanlar"
+          },
+          "right": {
+            "de": "in der Moschee",
+            "tr": "camide"
+          }
+        }
+      ]
+    },
+    {
+      "id": "isa",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Isa (Jesus) ist im Islam ein Prophet.",
+        "tr": "Hz. İsa İslam'da bir peygamberdir."
+      },
+      "correct": true
+    },
+    {
+      "id": "warum",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum hat Allah verschiedene Völker erschaffen?",
+        "tr": "Allah neden farklı milletler yarattı?"
+      },
+      "options": [
+        {
+          "de": "damit wir einander kennenlernen",
+          "tr": "birbirimizi tanıyalım diye"
+        },
+        {
+          "de": "damit wir streiten",
+          "tr": "kavga edelim diye"
+        },
+        {
+          "de": "ohne Grund",
+          "tr": "sebepsiz"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

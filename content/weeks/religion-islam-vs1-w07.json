@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs1-w07",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 7,
+  "emoji": "🤲",
+  "title": {
+    "de": "Alhamdulillah – danke sagen",
+    "tr": "Elhamdülillah – teşekkür etmek"
+  },
+  "summary": {
+    "de": "Wir sagen Allah und den Menschen danke.",
+    "tr": "Allah'a şükreder, insanlara teşekkür ederiz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann „Alhamdulillah“ sagen.",
+      "tr": "\"Elhamdülillah\" diyebilirim."
+    },
+    {
+      "de": "Ich sage danke, wenn mir jemand hilft.",
+      "tr": "Biri bana yardım ettiğinde teşekkür ederim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Danke!",
+        "tr": "Teşekkürler!"
+      },
+      "paragraphs": [
+        {
+          "de": "Ich kann sehen, hören und laufen.",
+          "tr": "Görebiliyorum, duyabiliyorum ve koşabiliyorum."
+        },
+        {
+          "de": "Das sind Geschenke von Allah.",
+          "tr": "Bunlar Allah'ın hediyeleridir."
+        },
+        {
+          "de": "Dafür sagen wir: „Alhamdulillah“ – Lob und Dank sei Allah.",
+          "tr": "Bunun için \"Elhamdülillah\" deriz: Hamd Allah'a mahsustur."
+        },
+        {
+          "de": "Wenn mir ein Mensch hilft, sage ich: „Danke!“",
+          "tr": "Bir insan bana yardım ettiğinde \"Teşekkürler!\" derim."
+        }
+      ]
+    },
+    {
+      "id": "begriff-alhamdulillah",
+      "type": "concept",
+      "emoji": "💛",
+      "term": {
+        "de": "Alhamdulillah",
+        "tr": "Elhamdülillah"
+      },
+      "explanation": {
+        "de": "Mit „Alhamdulillah“ danken wir Allah.",
+        "tr": "\"Elhamdülillah\" diyerek Allah'a şükrederiz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "geschenk",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Geschenk von Allah?",
+        "tr": "Hangisi Allah'ın bir hediyesidir?"
+      },
+      "options": [
+        {
+          "de": "meine Augen",
+          "tr": "gözlerim"
+        },
+        {
+          "de": "ein Streit",
+          "tr": "bir kavga"
+        },
+        {
+          "de": "eine Lüge",
+          "tr": "bir yalan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "danke",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn mir jemand hilft, sage ich danke.",
+        "tr": "Biri bana yardım ettiğinde teşekkür ederim."
+      },
+      "correct": true
+    }
+  ]
+}

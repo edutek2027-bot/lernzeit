@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs1-w09",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 9,
+  "emoji": "🧼",
+  "title": {
+    "de": "Sauber sein",
+    "tr": "Temiz olmak"
+  },
+  "summary": {
+    "de": "Sauberkeit ist im Islam sehr wichtig.",
+    "tr": "Temizlik İslam'da çok önemlidir."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, warum Sauberkeit wichtig ist.",
+      "tr": "Temizliğin neden önemli olduğunu bilirim."
+    },
+    {
+      "de": "Ich wasche meine Hände vor dem Essen.",
+      "tr": "Yemekten önce ellerimi yıkarım."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Sauber und frisch",
+        "tr": "Tertemiz"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet Muhammad hat gesagt: Sauberkeit ist ein Teil des Glaubens.",
+          "tr": "Peygamberimiz şöyle buyurdu: Temizlik imanın yarısıdır."
+        },
+        {
+          "de": "Wir waschen die Hände vor und nach dem Essen.",
+          "tr": "Yemekten önce ve sonra ellerimizi yıkarız."
+        },
+        {
+          "de": "Wir putzen morgens und abends die Zähne.",
+          "tr": "Sabah ve akşam dişlerimizi fırçalarız."
+        },
+        {
+          "de": "Auch unser Zimmer und unsere Klasse halten wir sauber.",
+          "tr": "Odamızı ve sınıfımızı da temiz tutarız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sauberkeit",
+      "type": "concept",
+      "emoji": "🧼",
+      "term": {
+        "de": "die Sauberkeit",
+        "tr": "Temizlik"
+      },
+      "explanation": {
+        "de": "Sauberkeit heißt: Körper, Kleidung und Ort sauber halten.",
+        "tr": "Temizlik; vücudumuzu, kıyafetimizi ve yaşadığımız yeri temiz tutmaktır."
+      }
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "daily-life"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "haende",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann waschen wir die Hände?",
+        "tr": "Ellerimizi ne zaman yıkarız?"
+      },
+      "options": [
+        {
+          "de": "vor dem Essen",
+          "tr": "yemekten önce"
+        },
+        {
+          "de": "nie",
+          "tr": "hiçbir zaman"
+        },
+        {
+          "de": "nur am Sonntag",
+          "tr": "sadece pazar günü"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zaehne",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir putzen jeden Tag die Zähne.",
+        "tr": "Her gün dişlerimizi fırçalarız."
+      },
+      "correct": true
+    }
+  ]
+}

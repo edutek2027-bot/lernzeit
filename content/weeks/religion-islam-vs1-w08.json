@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-vs1-w08",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 8,
+  "emoji": "🤝",
+  "title": {
+    "de": "Gute Freunde",
+    "tr": "İyi arkadaşlar"
+  },
+  "summary": {
+    "de": "Wir überlegen, was einen guten Freund ausmacht.",
+    "tr": "İyi bir arkadaşı neyin iyi yaptığını düşünüyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, was ein guter Freund tut.",
+      "tr": "İyi bir arkadaşın ne yaptığını söyleyebilirim."
+    },
+    {
+      "de": "Ich kann mich nach einem Streit versöhnen.",
+      "tr": "Kavgadan sonra barışabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Freundschaft",
+        "tr": "Arkadaşlık"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein guter Freund spielt mit mir und teilt mit mir.",
+          "tr": "İyi bir arkadaş benimle oynar ve paylaşır."
+        },
+        {
+          "de": "Ein guter Freund tröstet mich, wenn ich traurig bin.",
+          "tr": "İyi bir arkadaş üzgün olduğumda beni teselli eder."
+        },
+        {
+          "de": "Manchmal streiten Freunde. Dann sagen wir „Entschuldigung“ und vertragen uns wieder.",
+          "tr": "Bazen arkadaşlar kavga eder. O zaman \"Özür dilerim\" der ve yeniden barışırız."
+        },
+        {
+          "de": "Der Prophet Muhammad hatte viele Freunde und war zu allen freundlich.",
+          "tr": "Peygamberimizin birçok arkadaşı vardı ve herkese nazik davranırdı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-versoehnen",
+      "type": "concept",
+      "emoji": "🫂",
+      "term": {
+        "de": "sich versöhnen",
+        "tr": "Barışmak"
+      },
+      "explanation": {
+        "de": "Sich versöhnen heißt: nach einem Streit wieder Freunde sein.",
+        "tr": "Barışmak, kavgadan sonra yeniden arkadaş olmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "streit",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was machen wir nach einem Streit?",
+        "tr": "Kavgadan sonra ne yaparız?"
+      },
+      "options": [
+        {
+          "de": "uns entschuldigen",
+          "tr": "özür dileriz"
+        },
+        {
+          "de": "nie mehr sprechen",
+          "tr": "bir daha hiç konuşmayız"
+        },
+        {
+          "de": "weiter schreien",
+          "tr": "bağırmaya devam ederiz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "troesten",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein guter Freund tröstet mich.",
+        "tr": "İyi bir arkadaş beni teselli eder."
+      },
+      "correct": true
+    }
+  ]
+}

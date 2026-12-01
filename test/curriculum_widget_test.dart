@@ -147,7 +147,10 @@ void main() {
       }
       expect(w.exercises, isNotEmpty, reason: '${w.id} has Übungen for step 3');
     }
-    expect(courses.single.calendar.schoolWeekOn(DateTime(2026, 12, 1)), 12);
+    expect(courses.map((c) => c.grade), [SchoolGrade.vs2, SchoolGrade.vs1, SchoolGrade.vs3]);
+    for (final c in courses) {
+      expect(c.calendar.schoolWeekOn(DateTime(2026, 12, 1)), 12, reason: c.id);
+    }
     expect(wordLanguages, contains('de'));
   });
 }

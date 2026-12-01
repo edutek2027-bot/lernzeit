@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs1-w11",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 11,
+  "emoji": "🕌",
+  "title": {
+    "de": "Die Moschee",
+    "tr": "Cami"
+  },
+  "summary": {
+    "de": "Wir lernen die Moschee kennen.",
+    "tr": "Camiyi tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was Muslime in der Moschee tun.",
+      "tr": "Müslümanların camide ne yaptığını bilirim."
+    },
+    {
+      "de": "Ich kenne das Minarett und den Gebetsteppich.",
+      "tr": "Minareyi ve seccadeyi tanırım."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Das Haus des Gebets",
+        "tr": "İbadet evi"
+      },
+      "paragraphs": [
+        {
+          "de": "In der Moschee beten Muslime gemeinsam.",
+          "tr": "Camide Müslümanlar birlikte namaz kılar."
+        },
+        {
+          "de": "Vor dem Eingang ziehen wir die Schuhe aus. So bleibt der Teppich sauber.",
+          "tr": "Girişte ayakkabılarımızı çıkarırız. Böylece halı temiz kalır."
+        },
+        {
+          "de": "Viele Moscheen haben einen hohen Turm. Er heißt Minarett.",
+          "tr": "Birçok caminin yüksek bir kulesi vardır. Buna minare denir."
+        },
+        {
+          "de": "In der Moschee sind wir leise und freundlich.",
+          "tr": "Camide sessiz ve nazik oluruz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-moschee",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "die Moschee",
+        "tr": "Cami"
+      },
+      "explanation": {
+        "de": "Die Moschee ist das Gotteshaus der Muslime.",
+        "tr": "Cami, Müslümanların ibadet ettiği yerdir."
+      }
+    },
+    {
+      "id": "begriff-minarett",
+      "type": "concept",
+      "emoji": "🗼",
+      "term": {
+        "de": "das Minarett",
+        "tr": "Minare"
+      },
+      "explanation": {
+        "de": "Das Minarett ist der Turm einer Moschee.",
+        "tr": "Minare, caminin kulesidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schuhe",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In der Moschee ziehen wir die Schuhe aus.",
+        "tr": "Camide ayakkabılarımızı çıkarırız."
+      },
+      "correct": true
+    },
+    {
+      "id": "turm",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie heißt der Turm der Moschee?",
+        "tr": "Caminin kulesine ne denir?"
+      },
+      "options": [
+        {
+          "de": "Minarett",
+          "tr": "minare"
+        },
+        {
+          "de": "Kirchturm",
+          "tr": "çan kulesi"
+        },
+        {
+          "de": "Leuchtturm",
+          "tr": "deniz feneri"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

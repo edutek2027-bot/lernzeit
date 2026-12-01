@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs3-w11",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 11,
+  "emoji": "🌍",
+  "title": {
+    "de": "Die Erde bewahren",
+    "tr": "Dünyayı korumak"
+  },
+  "summary": {
+    "de": "Allah hat uns die Erde anvertraut.",
+    "tr": "Allah dünyayı bize emanet etti."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass der Mensch für die Erde Verantwortung trägt.",
+      "tr": "İnsanın dünyadan sorumlu olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann drei Dinge nennen, mit denen ich die Umwelt schütze.",
+      "tr": "Çevreyi korumak için yapabileceğim üç şeyi sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gute Verwalter",
+        "tr": "İyi emanetçiler"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran nennt Allah den Menschen „Khalifa“ auf der Erde. Das heißt: Wir sollen gut auf die Erde aufpassen.",
+          "tr": "Kur'an'da Allah insanı yeryüzünün \"halifesi\" olarak anar. Yani dünyaya iyi bakmalıyız."
+        },
+        {
+          "de": "Der Prophet Muhammad sagte, man solle kein Wasser verschwenden – auch nicht an einem Fluss.",
+          "tr": "Peygamberimiz, akan bir nehrin kenarında bile suyu israf etmememizi söyledi."
+        },
+        {
+          "de": "Er sagte auch: Wer einen Baum pflanzt, bekommt Belohnung, solange Menschen und Tiere davon essen.",
+          "tr": "Ayrıca şöyle buyurdu: Bir ağaç diken, o ağaçtan insanlar ve hayvanlar yedikçe sevap kazanır."
+        },
+        {
+          "de": "Wir können helfen: Wasser sparen, Müll trennen und das Licht ausschalten.",
+          "tr": "Biz de yardım edebiliriz: suyu idareli kullanmak, çöpleri ayırmak ve ışığı kapatmak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-khalifa",
+      "type": "concept",
+      "emoji": "🌱",
+      "term": {
+        "de": "der Khalifa",
+        "tr": "Halife"
+      },
+      "explanation": {
+        "de": "Khalifa heißt hier: Der Mensch ist verantwortlich für die Erde und soll sie bewahren.",
+        "tr": "Halife burada şu anlama gelir: İnsan dünyadan sorumludur ve onu korumalıdır."
+      }
+    },
+    {
+      "id": "begriff-israf",
+      "type": "concept",
+      "emoji": "🚱",
+      "term": {
+        "de": "die Verschwendung (Israf)",
+        "tr": "İsraf"
+      },
+      "explanation": {
+        "de": "Israf heißt: mehr verbrauchen, als man braucht. Der Islam verbietet Verschwendung.",
+        "tr": "İsraf, ihtiyaçtan fazlasını harcamaktır. İslam israfı yasaklar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tun",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was schützt die Umwelt?",
+        "tr": "Hangisi çevreyi korur?"
+      },
+      "options": [
+        {
+          "de": "Wasser sparen",
+          "tr": "suyu idareli kullanmak"
+        },
+        {
+          "de": "Licht immer anlassen",
+          "tr": "ışığı hep açık bırakmak"
+        },
+        {
+          "de": "Müll in den Park werfen",
+          "tr": "çöpü parka atmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "baum",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer einen Baum pflanzt, tut eine gute Tat.",
+        "tr": "Ağaç dikmek güzel bir iştir."
+      },
+      "correct": true
+    }
+  ]
+}

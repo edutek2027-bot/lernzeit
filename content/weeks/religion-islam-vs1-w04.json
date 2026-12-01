@@ -1,0 +1,130 @@
+{
+  "id": "religion-islam-vs1-w04",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 4,
+  "emoji": "🌳",
+  "title": {
+    "de": "Allahs wunderbare Schöpfung",
+    "tr": "Allah'ın harika yaratışı"
+  },
+  "summary": {
+    "de": "Tiere, Pflanzen, Himmel und Meer – alles hat Allah erschaffen.",
+    "tr": "Hayvanlar, bitkiler, gök ve deniz – hepsini Allah yarattı."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Dinge aus der Natur nennen, die Allah erschaffen hat.",
+      "tr": "Allah'ın yarattığı doğadaki varlıkları sayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass wir die Natur schützen.",
+      "tr": "Doğayı korumamız gerektiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Schau dich um!",
+        "tr": "Etrafına bak!"
+      },
+      "paragraphs": [
+        {
+          "de": "Schau in den Himmel: Da sind Sonne, Wolken und Vögel.",
+          "tr": "Gökyüzüne bak: Güneş, bulutlar ve kuşlar var."
+        },
+        {
+          "de": "Schau auf die Erde: Da sind Blumen, Bäume und Tiere.",
+          "tr": "Yere bak: Çiçekler, ağaçlar ve hayvanlar var."
+        },
+        {
+          "de": "Allah hat das alles erschaffen.",
+          "tr": "Bunların hepsini Allah yarattı."
+        },
+        {
+          "de": "Wir passen auf die Natur auf. Wir werfen keinen Müll weg und sind lieb zu Tieren.",
+          "tr": "Doğayı koruruz. Çöpleri yere atmayız ve hayvanlara iyi davranırız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-natur",
+      "type": "concept",
+      "emoji": "🌼",
+      "term": {
+        "de": "die Natur",
+        "tr": "Doğa"
+      },
+      "explanation": {
+        "de": "Die Natur ist alles, was Allah erschaffen hat: Pflanzen, Tiere, Wasser und Himmel.",
+        "tr": "Doğa, Allah'ın yarattığı her şeydir: bitkiler, hayvanlar, su ve gökyüzü."
+      }
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "muell",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir werfen Müll in den Wald.",
+        "tr": "Çöpleri ormana atarız."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Wir schützen die Natur und werfen Müll in den Mülleimer.",
+        "tr": "Doğayı koruruz ve çöpleri çöp kutusuna atarız."
+      }
+    },
+    {
+      "id": "natur",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "🐦 der Vogel",
+            "tr": "🐦 kuş"
+          },
+          "right": {
+            "de": "fliegt am Himmel",
+            "tr": "gökyüzünde uçar"
+          }
+        },
+        {
+          "left": {
+            "de": "🐟 der Fisch",
+            "tr": "🐟 balık"
+          },
+          "right": {
+            "de": "schwimmt im Wasser",
+            "tr": "suda yüzer"
+          }
+        },
+        {
+          "left": {
+            "de": "🌸 die Blume",
+            "tr": "🌸 çiçek"
+          },
+          "right": {
+            "de": "wächst auf der Erde",
+            "tr": "toprakta büyür"
+          }
+        }
+      ]
+    }
+  ]
+}
