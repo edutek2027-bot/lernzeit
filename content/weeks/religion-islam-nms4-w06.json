@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w06",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 6,
   "emoji": "📨",
@@ -95,6 +95,54 @@
         "tr": "35:24'e göre her topluluğa bir uyarıcı geldi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rasul-nabi-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Rasul und Nabi“?",
+        "tr": "„Resul ve nebi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Nabi: Prophet mit Offenbarung. Rasul: Gesandter mit neuer Botschaft.",
+          "tr": "Nebi: vahiy alan peygamber. Resul: yeni mesajla gönderilen elçi."
+        },
+        {
+          "de": "Ibada umfasst Gebet und Fasten, aber auch jede gute Tat mit guter Absicht.",
+          "tr": "İbadet; namaz ve orucu, ama aynı zamanda iyi niyetle yapılan her güzel işi kapsar."
+        },
+        {
+          "de": "Anerkennen, was andere für uns getan haben.",
+          "tr": "Başkalarının bizim için yaptıklarını takdir etmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rasul-nabi-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Nabi: Prophet mit Offenbarung. Rasul: Gesandter mit neuer Botschaft.“",
+        "tr": "Hangi kavram uyar? „Nebi: vahiy alan peygamber. Resul: yeni mesajla gönderilen elçi.“"
+      },
+      "options": [
+        {
+          "de": "Rasul und Nabi",
+          "tr": "Resul ve nebi"
+        },
+        {
+          "de": "der Gottesdienst (Ibada)",
+          "tr": "İbadet"
+        },
+        {
+          "de": "der Dank",
+          "tr": "Teşekkür"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w39",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 39,
   "emoji": "🎒",
@@ -95,6 +95,54 @@
         "tr": "Küçük alışkanlıklar da çok şey değiştirebilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-bestaendigkeit-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Beständigkeit“?",
+        "tr": "„Süreklilik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Kleine gute Taten regelmäßig tun.",
+          "tr": "Küçük iyilikleri düzenli olarak yapmak."
+        },
+        {
+          "de": "Versöhnung heißt, einen Streit beenden und neu anfangen.",
+          "tr": "Barışma, bir kırgınlığı bitirip yeniden başlamaktır."
+        },
+        {
+          "de": "Ein ehrlicher Rat, der dem anderen helfen soll.",
+          "tr": "Karşıdakine yardım etmek için verilen dürüst öğüt."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-bestaendigkeit-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Kleine gute Taten regelmäßig tun.“",
+        "tr": "Hangi kavram uyar? „Küçük iyilikleri düzenli olarak yapmak.“"
+      },
+      "options": [
+        {
+          "de": "die Beständigkeit",
+          "tr": "Süreklilik"
+        },
+        {
+          "de": "die Versöhnung",
+          "tr": "Barışma"
+        },
+        {
+          "de": "der gute Rat (Nasiha)",
+          "tr": "Nasihat"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

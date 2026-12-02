@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w19",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 19,
   "emoji": "📄",
@@ -87,6 +87,81 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was liebt Allah laut Hadith?",
+        "tr": "Hadise göre Allah neyi sever?"
+      },
+      "options": [
+        {
+          "de": "wenn jemand eine Arbeit gut macht",
+          "tr": "bir işi güzel yapanı"
+        },
+        {
+          "de": "Faulheit",
+          "tr": "tembelliği"
+        },
+        {
+          "de": "Angeberei",
+          "tr": "böbürlenmeyi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir lachen andere wegen ihrer Noten aus.",
+        "tr": "Başkalarına notları yüzünden güleriz."
+      },
+      "correct": false
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Jeder lernt unterschiedlich schnell.",
+        "tr": "Herkes farklı hızda öğrenir."
+      },
+      "correct": true
+    },
+    {
+      "id": "x1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was hat jedes Kind im halben Schuljahr getan?",
+        "tr": "Her çocuk dönem boyunca ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Neues gelernt",
+          "tr": "yeni şeyler öğrendi"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        },
+        {
+          "de": "nur gespielt",
+          "tr": "sadece oynadı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Gute Noten machen uns besser als andere.",
+        "tr": "İyi notlar bizi başkalarından üstün kılar."
+      },
+      "correct": false
     }
   ]
 }

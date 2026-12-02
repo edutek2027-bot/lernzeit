@@ -23,9 +23,38 @@ void main() {
         final week = bundledWeek(n);
         expect(week.quiz, hasLength(8), reason: week.id);
         final q = QuizBuilder.build(week, random: Random(1));
-        expect(q, hasLength(8));
+        // The own 8 questions, filled up from Übungen and concepts to 10.
+        expect(q, hasLength(QuizBuilder.maxQuestions));
+        expect(q.map((e) => e.id), containsAll(week.quiz.map((e) => e.id)));
         expect(q.every((e) => e is MultipleChoiceExercise || e is TrueFalseExercise), isTrue);
       }
+    });
+
+    test('every week of every grade has at least 5 different quiz questions', () {
+      final files = [
+        ...Directory('assets/content/weeks').listSync(),
+        ...Directory('content/weeks').listSync(),
+      ].whereType<File>().where((f) => f.path.endsWith('.json'));
+      var count = 0;
+      final short = <String>[];
+      for (final f in files) {
+        final week = WeekTopic.fromJson(jsonDecode(f.readAsStringSync()));
+        final q = QuizBuilder.build(week, random: Random(1));
+        if (q.length < 5) short.add('${week.id}:${q.length}');
+        String text(Exercise e) => switch (e) {
+          MultipleChoiceExercise(:final prompt) => prompt.de,
+          TrueFalseExercise(:final statement) => statement.de,
+          _ => e.id,
+        };
+        expect(
+          q.map(text).toSet(),
+          hasLength(q.length),
+          reason: 'duplicate question in ${week.id}',
+        );
+        count++;
+      }
+      expect(short, isEmpty);
+      expect(count, 8 * 39);
     });
 
     test('without a quiz, questions come from Übungen and concepts', () {
@@ -73,8 +102,8 @@ void main() {
         ],
       });
       final q = QuizBuilder.build(week, random: Random(1));
-      // 1 true/false + 2 from the matching pairs + 2 from the concepts.
-      expect(q, hasLength(5));
+      // 1 true/false + 2 from the matching pairs + 2 × 2 from the concepts.
+      expect(q, hasLength(7));
       final concept = q.whereType<MultipleChoiceExercise>().firstWhere((e) => e.id == 'concept-a');
       expect(concept.prompt.de, 'Was bedeutet „Salam“?');
       expect(concept.options[concept.correct].de, 'Frieden');

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w21",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 21,
   "emoji": "🎙️",
@@ -102,6 +102,54 @@
         "tr": "Kısa bir sure öğrenmek de değerlidir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hafiz-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Hafiz / die Hafiza“?",
+        "tr": "„Hafız“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jemand, der den ganzen Koran auswendig kann.",
+          "tr": "Kur'an'ın tamamını ezbere bilen kişi."
+        },
+        {
+          "de": "Neid ist, wenn man anderen etwas nicht gönnt.",
+          "tr": "Kıskançlık, başkasının sahip olduğunu ona çok görmektir."
+        },
+        {
+          "de": "Kinderrechte sind Rechte, die jedes Kind auf der Welt hat.",
+          "tr": "Çocuk hakları, dünyadaki her çocuğun sahip olduğu haklardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hafiz-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jemand, der den ganzen Koran auswendig kann.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ın tamamını ezbere bilen kişi.“"
+      },
+      "options": [
+        {
+          "de": "der Hafiz / die Hafiza",
+          "tr": "Hafız"
+        },
+        {
+          "de": "der Neid",
+          "tr": "Kıskançlık"
+        },
+        {
+          "de": "die Kinderrechte",
+          "tr": "Çocuk hakları"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

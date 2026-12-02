@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 38,
   "emoji": "💧",
@@ -95,6 +95,54 @@
         "tr": "Hadise göre insanlar suda ortaktır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gemeingut-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Gemeingut“?",
+        "tr": "„Ortak mal“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Etwas, das allen gehört und das alle schützen müssen.",
+          "tr": "Herkese ait olan ve herkesin koruması gereken şey."
+        },
+        {
+          "de": "Fragen helfen: Wer spricht? Zu wem? Was ist die Hauptaussage? Was bedeutet es heute?",
+          "tr": "Sorular yardımcı olur: Kim konuşuyor? Kime? Ana mesaj ne? Bugün ne anlama geliyor?"
+        },
+        {
+          "de": "Jedem gerecht werden – ohne Vorteile für Verwandte.",
+          "tr": "Akrabaya ayrıcalık tanımadan herkese hakkını vermek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gemeingut-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Etwas, das allen gehört und das alle schützen müssen.“",
+        "tr": "Hangi kavram uyar? „Herkese ait olan ve herkesin koruması gereken şey.“"
+      },
+      "options": [
+        {
+          "de": "das Gemeingut",
+          "tr": "Ortak mal"
+        },
+        {
+          "de": "einen Vers erschließen",
+          "tr": "Bir ayeti anlamak"
+        },
+        {
+          "de": "die Gerechtigkeit (Adl)",
+          "tr": "Adalet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

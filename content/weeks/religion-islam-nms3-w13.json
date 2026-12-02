@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w13",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 13,
   "emoji": "🎮",
@@ -97,6 +97,95 @@
       "statement": {
         "de": "Lootboxen in Spielen können dem Glücksspiel ähneln.",
         "tr": "Oyunlardaki ganimet kutuları kumara benzeyebilir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was verbietet der Koran in 5:90?",
+        "tr": "Kur'an 5:90'da neyi yasaklar?"
+      },
+      "options": [
+        {
+          "de": "Rauschmittel und Glücksspiel",
+          "tr": "sarhoş edici içki ve kumar"
+        },
+        {
+          "de": "Sport",
+          "tr": "spor"
+        },
+        {
+          "de": "Lesen",
+          "tr": "okumak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Lootboxen können dem Glücksspiel ähneln.",
+        "tr": "Ganimet kutuları kumara benzeyebilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Wasat?",
+        "tr": "Vasat ne demektir?"
+      },
+      "options": [
+        {
+          "de": "die richtige Mitte",
+          "tr": "doğru orta yol"
+        },
+        {
+          "de": "ganz viel",
+          "tr": "çok fazla"
+        },
+        {
+          "de": "gar nichts",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was hilft gegen zu viel Bildschirmzeit?",
+        "tr": "Fazla ekran süresine karşı ne yardım eder?"
+      },
+      "options": [
+        {
+          "de": "handyfreie Zeiten",
+          "tr": "telefonsuz zamanlar"
+        },
+        {
+          "de": "nachts spielen",
+          "tr": "gece oynamak"
+        },
+        {
+          "de": "mehr Apps",
+          "tr": "daha çok uygulama"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer Probleme mit Sucht hat, soll sich Hilfe holen.",
+        "tr": "Bağımlılık sorunu olan yardım istemelidir."
       },
       "correct": true
     }

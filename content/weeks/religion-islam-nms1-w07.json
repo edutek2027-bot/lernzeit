@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w07",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 7,
   "emoji": "💚",
@@ -95,6 +95,54 @@
         "tr": "Peygamberimize salavat getirene on kat rahmet vardır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-salawat-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Salawat“?",
+        "tr": "„Salavat“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Segenswünsche für den Propheten Muhammad.",
+          "tr": "Peygamberimiz için okunan dualar."
+        },
+        {
+          "de": "Der erste Treffpunkt der Muslime in Mekka.",
+          "tr": "Müslümanların Mekke'deki ilk buluşma yeri."
+        },
+        {
+          "de": "Die Sunna ist das Vorbild des Propheten in Worten und Taten.",
+          "tr": "Sünnet, Peygamberimizin söz ve davranışlarıyla bıraktığı örnektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-salawat-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Segenswünsche für den Propheten Muhammad.“",
+        "tr": "Hangi kavram uyar? „Peygamberimiz için okunan dualar.“"
+      },
+      "options": [
+        {
+          "de": "die Salawat",
+          "tr": "Salavat"
+        },
+        {
+          "de": "das Haus al-Arqams",
+          "tr": "Erkam'ın evi"
+        },
+        {
+          "de": "die Sunna",
+          "tr": "Sünnet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w28",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 28,
   "emoji": "🌳",
@@ -95,6 +95,54 @@
         "tr": "Kötü sözler incitebilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-kalima-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das gute Wort (Kalima tayyiba)“?",
+        "tr": "„Güzel söz (kelime-i tayyibe)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein freundliches, ehrliches Wort, das Gutes bewirkt.",
+          "tr": "İyilik getiren nazik ve dürüst söz."
+        },
+        {
+          "de": "Ilm ist das Wissen. Muslime sollen ihr ganzes Leben lang lernen.",
+          "tr": "İlim bilgidir. Müslümanlar hayatları boyunca öğrenmelidir."
+        },
+        {
+          "de": "Menschen, die Allah mit seiner Botschaft geschickt hat.",
+          "tr": "Allah'ın mesajıyla gönderdiği insanlar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-kalima-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein freundliches, ehrliches Wort, das Gutes bewirkt.“",
+        "tr": "Hangi kavram uyar? „İyilik getiren nazik ve dürüst söz.“"
+      },
+      "options": [
+        {
+          "de": "das gute Wort (Kalima tayyiba)",
+          "tr": "Güzel söz (kelime-i tayyibe)"
+        },
+        {
+          "de": "das Wissen (Ilm)",
+          "tr": "İlim"
+        },
+        {
+          "de": "die Gesandten",
+          "tr": "Peygamberler"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

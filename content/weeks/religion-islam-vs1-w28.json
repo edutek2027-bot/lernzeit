@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w28",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 28,
   "emoji": "✅",
@@ -95,6 +95,54 @@
         "tr": "Peygamberimiz her zaman doğruyu söylerdi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ehrlich-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „ehrlich sein“?",
+        "tr": "„Dürüst olmak“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ehrlich sein heißt: die Wahrheit sagen.",
+          "tr": "Dürüst olmak, doğruyu söylemektir."
+        },
+        {
+          "de": "Die 112. Sure. Sie sagt, dass Allah einer ist.",
+          "tr": "112. suredir. Allah'ın bir olduğunu anlatır."
+        },
+        {
+          "de": "Ein Engel ist ein Diener Allahs aus Licht.",
+          "tr": "Melek, Allah'ın nurdan yarattığı bir kuludur."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ehrlich-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ehrlich sein heißt: die Wahrheit sagen.“",
+        "tr": "Hangi kavram uyar? „Dürüst olmak, doğruyu söylemektir.“"
+      },
+      "options": [
+        {
+          "de": "ehrlich sein",
+          "tr": "Dürüst olmak"
+        },
+        {
+          "de": "al-Ikhlas",
+          "tr": "İhlâs"
+        },
+        {
+          "de": "der Engel (Malak)",
+          "tr": "Melek"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

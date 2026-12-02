@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w13",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 13,
   "emoji": "🌍",
@@ -95,6 +95,81 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woher stammen Muslime in Österreich?",
+        "tr": "Avusturya'daki Müslümanlar nereden geliyor?"
+      },
+      "options": [
+        {
+          "de": "aus vielen Ländern",
+          "tr": "birçok ülkeden"
+        },
+        {
+          "de": "nur aus einem Land",
+          "tr": "tek bir ülkeden"
+        },
+        {
+          "de": "nur aus Asien",
+          "tr": "sadece Asya'dan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Viele Muslime sind in Österreich geboren.",
+        "tr": "Birçok Müslüman Avusturya'da doğdu."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Muslime sprechen dieselbe Sprache.",
+        "tr": "Bütün Müslümanlar aynı dili konuşur."
+      },
+      "correct": false
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was haben Muslime aus verschiedenen Kulturen gemeinsam?",
+        "tr": "Farklı kültürlerden Müslümanların ortak noktası nedir?"
+      },
+      "options": [
+        {
+          "de": "dieselben Feste",
+          "tr": "aynı bayramlar"
+        },
+        {
+          "de": "dieselben Gerichte",
+          "tr": "aynı yemekler"
+        },
+        {
+          "de": "dieselbe Herkunft",
+          "tr": "aynı köken"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Manche Österreicher haben den Islam als Erwachsene angenommen.",
+        "tr": "Bazı Avusturyalılar İslam'ı yetişkinken kabul etti."
+      },
+      "correct": true
     }
   ]
 }

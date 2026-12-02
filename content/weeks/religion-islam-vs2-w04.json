@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w04",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 4,
   "emoji": "✨",
@@ -99,6 +99,54 @@
         "tr": "Rahmân ve Rahîm isimleri besmelede geçer."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rahma-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Barmherzigkeit (Rahma)“?",
+        "tr": "„Merhamet (Rahmet)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Barmherzig sein heißt: liebevoll sein, helfen und verzeihen.",
+          "tr": "Merhametli olmak; sevgi dolu olmak, yardım etmek ve affetmek demektir."
+        },
+        {
+          "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern und einander verzeihen.",
+          "tr": "Bayram, birlikte kutladığımız ve birbirimizi affettiğimiz sevinçli bir gündür."
+        },
+        {
+          "de": "Sadaqa ist eine freiwillige gute Gabe, zum Beispiel Essen, Hilfe oder ein Lächeln.",
+          "tr": "Sadaka; yiyecek, yardım ya da bir gülümseme gibi gönülden verilen iyiliktir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rahma-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Barmherzig sein heißt: liebevoll sein, helfen und verzeihen.“",
+        "tr": "Hangi kavram uyar? „Merhametli olmak; sevgi dolu olmak, yardım etmek ve affetmek demektir.“"
+      },
+      "options": [
+        {
+          "de": "die Barmherzigkeit (Rahma)",
+          "tr": "Merhamet (Rahmet)"
+        },
+        {
+          "de": "das Fest (Bayram/Eid)",
+          "tr": "Bayram"
+        },
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 15,
   "emoji": "🎄",
@@ -99,6 +99,54 @@
         "tr": "Farklılıkları söyleyip yine de birbirimize saygı gösterebiliriz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-masih-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Masih“?",
+        "tr": "„Mesih“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Al-Masih (der Messias) ist im Koran ein Ehrentitel für Isa.",
+          "tr": "Mesih, Kur'an'da Hz. İsa için kullanılan onurlu bir unvandır."
+        },
+        {
+          "de": "Ghiba ist, über Abwesende so zu reden, wie sie es nicht möchten.",
+          "tr": "Gıybet, orada olmayan birinden hoşlanmayacağı şekilde söz etmektir."
+        },
+        {
+          "de": "Rahma ist liebevolle Zuwendung zu allen Geschöpfen.",
+          "tr": "Merhamet, bütün canlılara sevgiyle yaklaşmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-masih-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Al-Masih (der Messias) ist im Koran ein Ehrentitel für Isa.“",
+        "tr": "Hangi kavram uyar? „Mesih, Kur'an'da Hz. İsa için kullanılan onurlu bir unvandır.“"
+      },
+      "options": [
+        {
+          "de": "al-Masih",
+          "tr": "Mesih"
+        },
+        {
+          "de": "die üble Nachrede (Ghiba)",
+          "tr": "Gıybet"
+        },
+        {
+          "de": "die Barmherzigkeit (Rahma)",
+          "tr": "Merhamet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

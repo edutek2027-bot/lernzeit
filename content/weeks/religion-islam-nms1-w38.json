@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w38",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 38,
   "emoji": "🖋️",
@@ -92,6 +92,54 @@
         {
           "de": "Biologie",
           "tr": "biyoloji"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-kalligrafie-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Kalligrafie“?",
+        "tr": "„Hat sanatı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Kunst des schönen Schreibens.",
+          "tr": "Güzel yazı sanatı."
+        },
+        {
+          "de": "So heißen Judentum, Christentum und Islam, weil sie sich auf Abraham/Ibrahim berufen.",
+          "tr": "Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'e dayandıkları için böyle adlandırılır."
+        },
+        {
+          "de": "Selbstwert ist das Gefühl, als Mensch wertvoll zu sein.",
+          "tr": "Öz değer, bir insan olarak değerli olduğumu hissetmektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-kalligrafie-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Kunst des schönen Schreibens.“",
+        "tr": "Hangi kavram uyar? „Güzel yazı sanatı.“"
+      },
+      "options": [
+        {
+          "de": "die Kalligrafie",
+          "tr": "Hat sanatı"
+        },
+        {
+          "de": "abrahamitische Religionen",
+          "tr": "İbrahimî dinler"
+        },
+        {
+          "de": "der Selbstwert",
+          "tr": "Öz değer"
         }
       ],
       "correct": 0

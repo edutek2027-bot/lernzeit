@@ -19,9 +19,9 @@ enum WeekPhase {
   String progressId(WeekTopic week) => '${week.id}:$name';
 }
 
-/// Builds the questions of the quiz game: the week's own `quiz` questions,
-/// or (if there are none) questions made from its Übungen and concepts.
-/// Only single-tap questions (multiple choice, true/false) are used.
+/// Builds the questions of the quiz game: the week's own `quiz` questions
+/// first, then questions made from its Übungen and concepts – at most
+/// [maxQuestions]. Only single-tap questions (multiple choice, true/false).
 class QuizBuilder {
   QuizBuilder._();
 
@@ -29,12 +29,25 @@ class QuizBuilder {
 
   static List<Exercise> build(WeekTopic week, {Random? random}) {
     final rnd = random ?? Random();
-    final source = week.quiz.isNotEmpty ? week.quiz : _fromWeek(week);
-    final questions = [
-      for (final e in source)
-        if (e is MultipleChoiceExercise || e is TrueFalseExercise) e,
+    bool single(Exercise e) => e is MultipleChoiceExercise || e is TrueFalseExercise;
+    final own = [
+      for (final e in week.quiz)
+        if (single(e)) e,
     ]..shuffle(rnd);
-    return questions.take(maxQuestions).toList();
+    // Skip repeats: same id, or the same question as an own one.
+    String text(Exercise e) => switch (e) {
+      MultipleChoiceExercise(:final prompt) => prompt.de,
+      TrueFalseExercise(:final statement) => statement.de,
+      _ => e.id,
+    };
+    final ids = {for (final e in own) e.id};
+    final texts = {for (final e in own) text(e)};
+    final extra = [
+      for (final e in _fromWeek(week))
+        if (single(e) && ids.add(e.id) && texts.add(text(e))) e,
+    ]..shuffle(rnd);
+    final picked = [...own, ...extra].take(maxQuestions).toList()..shuffle(rnd);
+    return picked;
   }
 
   static List<Exercise> _fromWeek(WeekTopic week) {
@@ -67,6 +80,13 @@ class QuizBuilder {
     final concepts = week.materials.whereType<Concept>().toList();
     for (var i = 0; i < concepts.length; i++) {
       final c = concepts[i];
+      result.add(
+        TrueFalseExercise(
+          id: 'concept-${c.id}-tf',
+          statement: _statement(c.term, c.explanation),
+          correct: true,
+        ),
+      );
       if (concepts.length >= 2) {
         final others = [
           for (var j = 0; j < concepts.length; j++)
@@ -78,14 +98,6 @@ class QuizBuilder {
             prompt: _whatIs(c.term),
             options: [c.explanation, ...others.take(3)],
             correct: 0,
-          ),
-        );
-      } else {
-        result.add(
-          TrueFalseExercise(
-            id: 'concept-${c.id}',
-            statement: _statement(c.term, c.explanation),
-            correct: true,
           ),
         );
       }

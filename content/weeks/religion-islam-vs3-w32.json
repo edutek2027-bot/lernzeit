@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w32",
-  "version": 2,
+  "version": 4,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 32,
   "emoji": "💐",
@@ -84,6 +84,81 @@
         {
           "de": "im Meer",
           "tr": "denizde"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo liegt laut Hadith das Paradies?",
+        "tr": "Hadise göre cennet nerededir?"
+      },
+      "options": [
+        {
+          "de": "unter den Füßen der Mütter",
+          "tr": "annelerin ayakları altında"
+        },
+        {
+          "de": "auf einem Berg",
+          "tr": "bir dağda"
+        },
+        {
+          "de": "im Meer",
+          "tr": "denizde"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Mutter trug ihr Kind unter Mühen (31:14).",
+        "tr": "Anne çocuğunu zahmetle taşıdı (31:14)."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer keine Mutter mehr hat, kann nichts tun.",
+        "tr": "Annesi olmayan hiçbir şey yapamaz."
+      },
+      "correct": false
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch Pflegeeltern dürfen wir ehren.",
+        "tr": "Koruyucu ailemize de saygı gösterebiliriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was können wir für unsere Mutter tun?",
+        "tr": "Annemiz için ne yapabiliriz?"
+      },
+      "options": [
+        {
+          "de": "für sie beten und ihr helfen",
+          "tr": "dua etmek ve yardım etmek"
+        },
+        {
+          "de": "sie ignorieren",
+          "tr": "onu görmezden gelmek"
+        },
+        {
+          "de": "streiten",
+          "tr": "kavga etmek"
         }
       ],
       "correct": 0

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w18",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 18,
   "emoji": "🫂",
@@ -92,6 +92,54 @@
         {
           "de": "weggehen",
           "tr": "çekip gitmek"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-trost-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Trost“?",
+        "tr": "„Teselli“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Trost hilft, wenn jemand traurig ist.",
+          "tr": "Teselli, biri üzgün olduğunda ona iyi gelir."
+        },
+        {
+          "de": "Ilm ist das Wissen. Muslime sollen ihr ganzes Leben lang lernen.",
+          "tr": "İlim bilgidir. Müslümanlar hayatları boyunca öğrenmelidir."
+        },
+        {
+          "de": "Der erste Monat des islamischen Jahres.",
+          "tr": "Hicri yılın ilk ayı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-trost-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Trost hilft, wenn jemand traurig ist.“",
+        "tr": "Hangi kavram uyar? „Teselli, biri üzgün olduğunda ona iyi gelir.“"
+      },
+      "options": [
+        {
+          "de": "der Trost",
+          "tr": "Teselli"
+        },
+        {
+          "de": "das Wissen (Ilm)",
+          "tr": "İlim"
+        },
+        {
+          "de": "der Muharram",
+          "tr": "Muharrem"
         }
       ],
       "correct": 0

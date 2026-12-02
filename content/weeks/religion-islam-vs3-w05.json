@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w05",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 5,
   "emoji": "⏳",
@@ -95,6 +95,54 @@
         "tr": "İman güzel davranışlarda görünür."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-amal-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die gute Tat (Amal salih)“?",
+        "tr": "„Salih amel“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Handlung, die anderen und mir guttut und Allah gefällt.",
+          "tr": "Başkalarına ve bana iyi gelen, Allah'ın hoşnut olduğu davranış."
+        },
+        {
+          "de": "Jeder Mensch darf frei wählen, woran er glaubt.",
+          "tr": "Her insan neye inanacağını özgürce seçebilir."
+        },
+        {
+          "de": "Die Zakat ist die Pflichtabgabe für Bedürftige – eine der fünf Säulen.",
+          "tr": "Zekât, ihtiyaç sahiplerine verilmesi farz olan paydır; İslam'ın beş şartından biridir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-amal-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Handlung, die anderen und mir guttut und Allah gefällt.“",
+        "tr": "Hangi kavram uyar? „Başkalarına ve bana iyi gelen, Allah'ın hoşnut olduğu davranış.“"
+      },
+      "options": [
+        {
+          "de": "die gute Tat (Amal salih)",
+          "tr": "Salih amel"
+        },
+        {
+          "de": "die Glaubensfreiheit",
+          "tr": "İnanç özgürlüğü"
+        },
+        {
+          "de": "die Zakat",
+          "tr": "Zekât"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

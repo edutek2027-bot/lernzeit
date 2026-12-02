@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w27",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 27,
   "emoji": "🚪",
@@ -95,6 +95,54 @@
         "tr": "Biri tehlikedeyse yardım çağırırız."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-privat-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Private“?",
+        "tr": "„Özel alan“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Dinge, die nur eine Person selbst etwas angehen.",
+          "tr": "Yalnızca kişinin kendisini ilgilendiren şeyler."
+        },
+        {
+          "de": "Niyya ist die Absicht im Herzen, warum ich etwas tue.",
+          "tr": "Niyet, bir şeyi neden yaptığımıza dair kalbimizdeki karardır."
+        },
+        {
+          "de": "Jemand, der andere verspottet und schlecht über sie redet.",
+          "tr": "Başkalarıyla alay eden ve onları çekiştiren kişi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-privat-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Dinge, die nur eine Person selbst etwas angehen.“",
+        "tr": "Hangi kavram uyar? „Yalnızca kişinin kendisini ilgilendiren şeyler.“"
+      },
+      "options": [
+        {
+          "de": "das Private",
+          "tr": "Özel alan"
+        },
+        {
+          "de": "die Absicht (Niyya)",
+          "tr": "Niyet"
+        },
+        {
+          "de": "al-Humaza",
+          "tr": "Hümeze"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w09",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 9,
   "emoji": "📚",
@@ -102,6 +102,54 @@
         "tr": "Buhârî hadis toplamak için yolculuk etti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sahih-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „sahih“?",
+        "tr": "„Sahih“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Hadith mit verlässlicher Überlieferung.",
+          "tr": "Güvenilir yolla aktarılmış hadis."
+        },
+        {
+          "de": "Etwas Anvertrautes, auf das wir gut aufpassen müssen.",
+          "tr": "İyi korumamız gereken, bize güvenilerek bırakılan şey."
+        },
+        {
+          "de": "Die Kette der Personen, die einen Hadith weitergegeben haben.",
+          "tr": "Bir hadisi aktaran kişilerin zinciri."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sahih-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Hadith mit verlässlicher Überlieferung.“",
+        "tr": "Hangi kavram uyar? „Güvenilir yolla aktarılmış hadis.“"
+      },
+      "options": [
+        {
+          "de": "sahih",
+          "tr": "Sahih"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        },
+        {
+          "de": "der Isnad",
+          "tr": "İsnat"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

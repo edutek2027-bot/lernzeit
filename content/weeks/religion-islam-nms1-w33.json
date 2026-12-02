@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w33",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 33,
   "emoji": "🐏",
@@ -95,6 +95,54 @@
         "tr": "Kurbanlık hayvana gereksiz acı çektirilebilir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-qurban-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Opfer (Qurban)“?",
+        "tr": "„Kurban“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Qurban kommt von „nahe sein“: Das Opfer soll näher zu Allah bringen.",
+          "tr": "Kurban \"yakın olmak\"tan gelir: Kurban insanı Allah'a yaklaştırmalıdır."
+        },
+        {
+          "de": "So heißen die schönsten Namen Allahs, die seine Eigenschaften beschreiben.",
+          "tr": "Allah'ın sıfatlarını anlatan en güzel isimlerine böyle denir."
+        },
+        {
+          "de": "Qadr bedeutet Bestimmung, Wert oder Würde.",
+          "tr": "Kadir; takdir, değer ya da şeref demektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-qurban-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Qurban kommt von „nahe sein“: Das Opfer soll näher zu Allah bringen.“",
+        "tr": "Hangi kavram uyar? „Kurban \"yakın olmak\"tan gelir: Kurban insanı Allah'a yaklaştırmalıdır.“"
+      },
+      "options": [
+        {
+          "de": "das Opfer (Qurban)",
+          "tr": "Kurban"
+        },
+        {
+          "de": "al-Asma al-Husna",
+          "tr": "Esmâ-ül Hüsnâ"
+        },
+        {
+          "de": "al-Qadr",
+          "tr": "Kadir"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

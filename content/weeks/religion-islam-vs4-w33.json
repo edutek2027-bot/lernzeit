@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w33",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 33,
   "emoji": "🕋",
@@ -99,6 +99,54 @@
         "tr": "Hacer iki tepe arasında yedi kez gidip geldi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-zamzam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Zamzam-Quelle“?",
+        "tr": "„Zemzem“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Quelle in Mekka, die Allah für Hadschar und Ismail sprudeln ließ.",
+          "tr": "Allah'ın Hacer ve İsmail için Mekke'de fışkırttığı kaynak."
+        },
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        },
+        {
+          "de": "Die Chutba ist die Predigt des Imams beim Freitagsgebet.",
+          "tr": "Hutbe, cuma namazında imamın yaptığı konuşmadır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-zamzam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Quelle in Mekka, die Allah für Hadschar und Ismail sprudeln ließ.“",
+        "tr": "Hangi kavram uyar? „Allah'ın Hacer ve İsmail için Mekke'de fışkırttığı kaynak.“"
+      },
+      "options": [
+        {
+          "de": "die Zamzam-Quelle",
+          "tr": "Zemzem"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "die Chutba",
+          "tr": "Hutbe"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

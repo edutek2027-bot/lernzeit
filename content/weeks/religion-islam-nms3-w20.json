@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 20,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "Ramazan bir alışkanlığı değiştirmeye yardım edebilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hadith-qudsi-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Hadith Qudsi“?",
+        "tr": "„Kutsi hadis“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Hadith, in dem der Prophet Worte Allahs wiedergibt, die nicht Teil des Koran sind.",
+          "tr": "Peygamberimizin, Kur'an'ın parçası olmayan Allah sözlerini aktardığı hadis."
+        },
+        {
+          "de": "Die Regeln für eine richtige und schöne Koranrezitation.",
+          "tr": "Kur'an'ı doğru ve güzel okumanın kuralları."
+        },
+        {
+          "de": "Über das Gelernte nachdenken und Schlüsse ziehen.",
+          "tr": "Öğrenilenler üzerine düşünmek ve sonuç çıkarmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hadith-qudsi-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Hadith, in dem der Prophet Worte Allahs wiedergibt, die nicht Teil des Koran sind.“",
+        "tr": "Hangi kavram uyar? „Peygamberimizin, Kur'an'ın parçası olmayan Allah sözlerini aktardığı hadis.“"
+      },
+      "options": [
+        {
+          "de": "der Hadith Qudsi",
+          "tr": "Kutsi hadis"
+        },
+        {
+          "de": "der Tadschwid",
+          "tr": "Tecvit"
+        },
+        {
+          "de": "die Reflexion",
+          "tr": "Değerlendirme"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

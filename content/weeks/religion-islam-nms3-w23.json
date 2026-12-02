@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 23,
   "emoji": "✨",
@@ -102,6 +102,54 @@
         "tr": "Kadir kelimesinin birden fazla anlamı vardır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-mehrdeutig-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Mehrdeutigkeit“?",
+        "tr": "„Çok anlamlılık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Wort kann im Arabischen mehrere Bedeutungen tragen.",
+          "tr": "Arapçada bir kelime birden fazla anlam taşıyabilir."
+        },
+        {
+          "de": "Respektvolles Verhalten gegenüber anderen Menschen.",
+          "tr": "Başkalarına karşı saygılı davranış."
+        },
+        {
+          "de": "Über den eigenen Glauben sprechen und Fragen offen beantworten.",
+          "tr": "Kendi inancın hakkında konuşmak ve soruları açıkça cevaplamak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-mehrdeutig-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Wort kann im Arabischen mehrere Bedeutungen tragen.“",
+        "tr": "Hangi kavram uyar? „Arapçada bir kelime birden fazla anlam taşıyabilir.“"
+      },
+      "options": [
+        {
+          "de": "die Mehrdeutigkeit",
+          "tr": "Çok anlamlılık"
+        },
+        {
+          "de": "gute Umgangsformen (Adab)",
+          "tr": "Adap"
+        },
+        {
+          "de": "Dialog im Alltag",
+          "tr": "Günlük hayatta diyalog"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

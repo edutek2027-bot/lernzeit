@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w19",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 19,
   "emoji": "💼",
@@ -95,6 +95,54 @@
         "tr": "Bir ret değersiz olduğun anlamına gelir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-zuversicht-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Zuversicht“?",
+        "tr": "„İyimserlik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Vertrauen, dass sich ein guter Weg findet.",
+          "tr": "İyi bir yolun bulunacağına güvenmek."
+        },
+        {
+          "de": "Eine Übersetzung, die die Bedeutung des Koran in einer anderen Sprache wiedergibt.",
+          "tr": "Kur'an'ın anlamını başka bir dile aktaran tercüme."
+        },
+        {
+          "de": "Sich nicht über andere stellen – auch nicht mit der eigenen Meinung.",
+          "tr": "Kendini, görüşüyle bile olsa başkalarından üstün görmemek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-zuversicht-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Vertrauen, dass sich ein guter Weg findet.“",
+        "tr": "Hangi kavram uyar? „İyi bir yolun bulunacağına güvenmek.“"
+      },
+      "options": [
+        {
+          "de": "die Zuversicht",
+          "tr": "İyimserlik"
+        },
+        {
+          "de": "die Bedeutungsübersetzung (Meal)",
+          "tr": "Meal"
+        },
+        {
+          "de": "die Bescheidenheit (Tawadu')",
+          "tr": "Tevazu"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

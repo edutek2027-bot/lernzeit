@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w26",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 26,
   "emoji": "🍇",
@@ -99,6 +99,54 @@
         "de": "Er betete für sie und ihre Kinder.",
         "tr": "Onlar ve çocukları için dua etti."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rahma-alamin-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Barmherzigkeit für die Welten“?",
+        "tr": "„Âlemlere rahmet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "So beschreibt der Koran den Propheten Muhammad (21:107).",
+          "tr": "Kur'an Peygamberimizi böyle tanımlar (21:107)."
+        },
+        {
+          "de": "Etwas Anvertrautes, auf das wir gut aufpassen müssen.",
+          "tr": "İyi korumamız gereken, bize güvenilerek bırakılan şey."
+        },
+        {
+          "de": "Nachfolger des Propheten in der Leitung der Gemeinschaft.",
+          "tr": "Toplumun yönetiminde Peygamberimizin halefi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rahma-alamin-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „So beschreibt der Koran den Propheten Muhammad (21:107).“",
+        "tr": "Hangi kavram uyar? „Kur'an Peygamberimizi böyle tanımlar (21:107).“"
+      },
+      "options": [
+        {
+          "de": "Barmherzigkeit für die Welten",
+          "tr": "Âlemlere rahmet"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        },
+        {
+          "de": "der Kalif",
+          "tr": "Halife"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

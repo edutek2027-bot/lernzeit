@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w04",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 4,
   "emoji": "📖",
@@ -125,6 +125,100 @@
         "de": "Er wurde über 23 Jahre herabgesandt.",
         "tr": "23 yıl boyunca indirildi."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-wahy-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Offenbarung (Wahy)“?",
+        "tr": "„Vahiy“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Offenbarung heißt: Allah teilt einem Propheten seine Botschaft mit.",
+          "tr": "Vahiy, Allah'ın mesajını bir peygambere bildirmesidir."
+        },
+        {
+          "de": "Respekt heißt: den Glauben der anderen achten, auch wenn man selbst anders glaubt.",
+          "tr": "Saygı, kendimiz farklı inansak da başkalarının inancına değer vermektir."
+        },
+        {
+          "de": "Die Ansar waren die Helfer in Medina, die die Muslime aus Mekka aufnahmen.",
+          "tr": "Ensar, Mekke'den gelen Müslümanları bağırlarına basan Medineli yardımcılardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-wahy-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Offenbarung heißt: Allah teilt einem Propheten seine Botschaft mit.“",
+        "tr": "Hangi kavram uyar? „Vahiy, Allah'ın mesajını bir peygambere bildirmesidir.“"
+      },
+      "options": [
+        {
+          "de": "die Offenbarung (Wahy)",
+          "tr": "Vahiy"
+        },
+        {
+          "de": "der Respekt",
+          "tr": "Saygı"
+        },
+        {
+          "de": "die Ansar",
+          "tr": "Ensar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sure-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sure“?",
+        "tr": "„Sure“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Sure ist ein Kapitel des Koran.",
+          "tr": "Sure, Kur'an'ın bölümlerinden her biridir."
+        },
+        {
+          "de": "Eine Pflichtgabe am Ende des Ramadan für Bedürftige.",
+          "tr": "Ramazan sonunda ihtiyaç sahiplerine verilen zorunlu bağış."
+        },
+        {
+          "de": "Trost hilft, wenn jemand traurig ist.",
+          "tr": "Teselli, biri üzgün olduğunda ona iyi gelir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sure-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Sure ist ein Kapitel des Koran.“",
+        "tr": "Hangi kavram uyar? „Sure, Kur'an'ın bölümlerinden her biridir.“"
+      },
+      "options": [
+        {
+          "de": "die Sure",
+          "tr": "Sure"
+        },
+        {
+          "de": "die Zakat al-Fitr",
+          "tr": "Fitre"
+        },
+        {
+          "de": "der Trost",
+          "tr": "Teselli"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

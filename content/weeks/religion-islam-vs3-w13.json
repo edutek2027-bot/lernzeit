@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 13,
   "emoji": "🏘️",
@@ -103,6 +103,95 @@
         "de": "Der Islam lehrt, allen Nachbarn Gutes zu tun.",
         "tr": "İslam bütün komşulara iyilik etmeyi öğretir."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir sind nur zu muslimischen Nachbarn gut.",
+        "tr": "Sadece Müslüman komşulara iyi davranırız."
+      },
+      "correct": false
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tun gute Nachbarn?",
+        "tr": "İyi komşular ne yapar?"
+      },
+      "options": [
+        {
+          "de": "einander grüßen und helfen",
+          "tr": "selamlaşır ve yardımlaşır"
+        },
+        {
+          "de": "laut sein",
+          "tr": "gürültü yapar"
+        },
+        {
+          "de": "streiten",
+          "tr": "kavga eder"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer an Allah glaubt, soll seinem Nachbarn …",
+        "tr": "Allah'a inanan, komşusuna …"
+      },
+      "options": [
+        {
+          "de": "Gutes tun",
+          "tr": "iyilik etmeli"
+        },
+        {
+          "de": "aus dem Weg gehen",
+          "tr": "uzak durmalı"
+        },
+        {
+          "de": "nichts sagen",
+          "tr": "hiçbir şey söylememeli"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir können Nachbarn etwas Gekochtes bringen.",
+        "tr": "Komşulara pişirdiğimiz yemekten götürebiliriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer sind Nachbarn?",
+        "tr": "Komşular kimlerdir?"
+      },
+      "options": [
+        {
+          "de": "Menschen, die neben uns wohnen",
+          "tr": "yakınımızda oturan insanlar"
+        },
+        {
+          "de": "nur Verwandte",
+          "tr": "sadece akrabalar"
+        },
+        {
+          "de": "Tiere",
+          "tr": "hayvanlar"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

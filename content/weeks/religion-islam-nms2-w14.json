@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 14,
   "emoji": "🐈",
@@ -99,6 +99,95 @@
         "tr": "Kur'an'a göre hayvanlar da insanlar gibi topluluklardır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tat der Mann für den durstigen Hund?",
+        "tr": "Adam susuz köpek için ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Er gab ihm Wasser.",
+          "tr": "Ona su verdi."
+        },
+        {
+          "de": "Er vertrieb ihn.",
+          "tr": "Onu kovaladı."
+        },
+        {
+          "de": "Nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut 6:38 leben Tiere in Gemeinschaften.",
+        "tr": "6:38'e göre hayvanlar topluluklar hâlinde yaşar."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Eine Katze einzusperren und verhungern zu lassen, ist erlaubt.",
+        "tr": "Bir kediyi hapsedip aç bırakmak caizdir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was schützt die Umwelt?",
+        "tr": "Çevreyi ne korur?"
+      },
+      "options": [
+        {
+          "de": "Plastik vermeiden",
+          "tr": "plastikten kaçınmak"
+        },
+        {
+          "de": "Wasser verschwenden",
+          "tr": "suyu israf etmek"
+        },
+        {
+          "de": "Müll liegen lassen",
+          "tr": "çöpü bırakmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Rahma?",
+        "tr": "Rahmet nedir?"
+      },
+      "options": [
+        {
+          "de": "liebevolle Zuwendung",
+          "tr": "sevgiyle yaklaşmak"
+        },
+        {
+          "de": "Strenge",
+          "tr": "sertlik"
+        },
+        {
+          "de": "Gleichgültigkeit",
+          "tr": "ilgisizlik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

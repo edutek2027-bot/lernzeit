@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w22",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 22,
   "emoji": "📊",
@@ -95,6 +95,54 @@
         "tr": "Zekât gönüllü bir bağış değil, farzdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-umverteilung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Umverteilung“?",
+        "tr": "„Yeniden dağıtım“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Vermögen wird so verteilt, dass Bedürftige versorgt werden.",
+          "tr": "Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması."
+        },
+        {
+          "de": "Menschenrechte sind Rechte, die jedem Menschen zustehen, weil er ein Mensch ist.",
+          "tr": "İnsan hakları, her insanın insan olduğu için sahip olduğu haklardır."
+        },
+        {
+          "de": "Jemand, der den ganzen Koran auswendig kann.",
+          "tr": "Kur'an'ın tamamını ezbere bilen kişi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-umverteilung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Vermögen wird so verteilt, dass Bedürftige versorgt werden.“",
+        "tr": "Hangi kavram uyar? „Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması.“"
+      },
+      "options": [
+        {
+          "de": "die Umverteilung",
+          "tr": "Yeniden dağıtım"
+        },
+        {
+          "de": "die Menschenrechte",
+          "tr": "İnsan hakları"
+        },
+        {
+          "de": "der Hafiz / die Hafiza",
+          "tr": "Hafız"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w21",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 21,
   "emoji": "📖",
@@ -95,6 +95,54 @@
         "tr": "Hatim, Kur'an'ın tamamını okumaktır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tarawih-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Tarawih-Gebet“?",
+        "tr": "„Teravih namazı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein freiwilliges Nachtgebet im Ramadan.",
+          "tr": "Ramazan'da kılınan gönüllü gece namazı."
+        },
+        {
+          "de": "Imsak ist der Beginn des Fastens am frühen Morgen.",
+          "tr": "İmsak, orucun sabah erken başladığı vakittir."
+        },
+        {
+          "de": "Qadr bedeutet Bestimmung, Wert oder Würde.",
+          "tr": "Kadir; takdir, değer ya da şeref demektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tarawih-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein freiwilliges Nachtgebet im Ramadan.“",
+        "tr": "Hangi kavram uyar? „Ramazan'da kılınan gönüllü gece namazı.“"
+      },
+      "options": [
+        {
+          "de": "das Tarawih-Gebet",
+          "tr": "Teravih namazı"
+        },
+        {
+          "de": "Imsak",
+          "tr": "İmsak"
+        },
+        {
+          "de": "al-Qadr",
+          "tr": "Kadir"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

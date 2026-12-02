@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w05",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 5,
   "emoji": "📨",
@@ -122,6 +122,54 @@
         "tr": "Hz. Muhammed son peygamber olarak kabul edilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-khatam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Siegel der Propheten“?",
+        "tr": "„Hâtemü'l-enbiyâ“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Muhammad als letzter Prophet (33:40).",
+          "tr": "Son peygamber olarak Hz. Muhammed (33:40)."
+        },
+        {
+          "de": "Eine Methode, Konflikte durch ehrliches und respektvolles Sprechen zu lösen.",
+          "tr": "Çatışmaları dürüst ve saygılı konuşarak çözme yöntemi."
+        },
+        {
+          "de": "Ayat sind die Verse des Koran, aber auch die Zeichen Allahs in der Natur.",
+          "tr": "Ayetler hem Kur'an'ın cümleleri hem de doğadaki Allah'ın işaretleridir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-khatam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Muhammad als letzter Prophet (33:40).“",
+        "tr": "Hangi kavram uyar? „Son peygamber olarak Hz. Muhammed (33:40).“"
+      },
+      "options": [
+        {
+          "de": "das Siegel der Propheten",
+          "tr": "Hâtemü'l-enbiyâ"
+        },
+        {
+          "de": "gewaltfreie Kommunikation",
+          "tr": "Şiddetsiz iletişim"
+        },
+        {
+          "de": "die Zeichen (Ayat)",
+          "tr": "Ayetler"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

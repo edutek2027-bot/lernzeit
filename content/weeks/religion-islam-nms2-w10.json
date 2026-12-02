@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w10",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 10,
   "emoji": "🕌",
@@ -99,6 +99,54 @@
         "tr": "Açık Cami Günü'ne sadece Müslümanlar gelebilir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-iggoe-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die IGGÖ“?",
+        "tr": "„IGGÖ“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Islamische Glaubensgemeinschaft in Österreich ist die offizielle Vertretung der Muslime in Österreich.",
+          "tr": "Avusturya İslam Cemaati, Avusturya'daki Müslümanların resmî temsilcisidir."
+        },
+        {
+          "de": "Ihsan heißt, alles so gut wie möglich zu tun, im Bewusstsein, dass Allah einen sieht.",
+          "tr": "İhsan, Allah'ın bizi gördüğünün bilinciyle her şeyi en güzel şekilde yapmaktır."
+        },
+        {
+          "de": "Das siebenmalige Gehen zwischen Safa und Marwa beim Haddsch.",
+          "tr": "Hacda Safa ile Merve arasında yedi kez gidip gelmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-iggoe-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Islamische Glaubensgemeinschaft in Österreich ist die offizielle Vertretung der Muslime in Österreich.“",
+        "tr": "Hangi kavram uyar? „Avusturya İslam Cemaati, Avusturya'daki Müslümanların resmî temsilcisidir.“"
+      },
+      "options": [
+        {
+          "de": "die IGGÖ",
+          "tr": "IGGÖ"
+        },
+        {
+          "de": "der Ihsan",
+          "tr": "İhsan"
+        },
+        {
+          "de": "der Sa'i",
+          "tr": "Sa'y"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

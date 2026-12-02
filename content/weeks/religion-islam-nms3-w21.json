@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w21",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 21,
   "emoji": "🏫",
@@ -92,6 +92,54 @@
         {
           "de": "Man darf nichts sagen.",
           "tr": "Hiçbir şey söylememelidir."
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-dialog-alltag-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Dialog im Alltag“?",
+        "tr": "„Günlük hayatta diyalog“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Über den eigenen Glauben sprechen und Fragen offen beantworten.",
+          "tr": "Kendi inancın hakkında konuşmak ve soruları açıkça cevaplamak."
+        },
+        {
+          "de": "Die fünf Ziele islamischer Gebote: Leben, Glaube, Verstand, Familie und Eigentum schützen.",
+          "tr": "İslami hükümlerin beş amacı: can, din, akıl, nesil ve malı korumak."
+        },
+        {
+          "de": "Christlicher Begriff: Befreiung von Sünde durch Jesus. Im Islam: Vergebung durch Allah und eigene Umkehr.",
+          "tr": "Hristiyan kavramı: İsa aracılığıyla günahtan kurtuluş. İslam'da: Allah'ın affı ve kişinin tövbesi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dialog-alltag-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Über den eigenen Glauben sprechen und Fragen offen beantworten.“",
+        "tr": "Hangi kavram uyar? „Kendi inancın hakkında konuşmak ve soruları açıkça cevaplamak.“"
+      },
+      "options": [
+        {
+          "de": "Dialog im Alltag",
+          "tr": "Günlük hayatta diyalog"
+        },
+        {
+          "de": "die Maqasid",
+          "tr": "Makâsıd"
+        },
+        {
+          "de": "die Erlösung",
+          "tr": "Kurtuluş"
         }
       ],
       "correct": 0

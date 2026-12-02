@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w31",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 31,
   "emoji": "🌊",
@@ -100,6 +100,54 @@
         "tr": "On Emir'in birçoğu Kur'an'da da bulunur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-zehn-gebote-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Zehn Gebote“?",
+        "tr": "„On Emir“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Grundregeln, die Mose am Berg Sinai erhielt.",
+          "tr": "Musa'ya Sina Dağı'nda verilen temel kurallar."
+        },
+        {
+          "de": "Riba ist Zins oder unrechtmäßiger Gewinn aus Geldverleih und im Islam verboten.",
+          "tr": "Riba, borç verilen paradan alınan haksız kazançtır ve İslam'da yasaktır."
+        },
+        {
+          "de": "Auf Vergeltung verzichten und neu beginnen.",
+          "tr": "Misilleme yapmaktan vazgeçip yeniden başlamak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-zehn-gebote-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Grundregeln, die Mose am Berg Sinai erhielt.“",
+        "tr": "Hangi kavram uyar? „Musa'ya Sina Dağı'nda verilen temel kurallar.“"
+      },
+      "options": [
+        {
+          "de": "die Zehn Gebote",
+          "tr": "On Emir"
+        },
+        {
+          "de": "der Zins (Riba)",
+          "tr": "Faiz (riba)"
+        },
+        {
+          "de": "das Verzeihen (Afw)",
+          "tr": "Af"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

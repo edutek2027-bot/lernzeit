@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 20,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "Ramazan'da büyükler oruç tutar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ramadan-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Ramadan“?",
+        "tr": "„Ramazan“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ramadan ist der Fastenmonat der Muslime.",
+          "tr": "Ramazan, Müslümanların oruç ayıdır."
+        },
+        {
+          "de": "Die Natur ist alles, was Allah erschaffen hat: Pflanzen, Tiere, Wasser und Himmel.",
+          "tr": "Doğa, Allah'ın yarattığı her şeydir: bitkiler, hayvanlar, su ve gökyüzü."
+        },
+        {
+          "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern.",
+          "tr": "Bayram, birlikte kutladığımız sevinçli bir gündür."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ramadan-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ramadan ist der Fastenmonat der Muslime.“",
+        "tr": "Hangi kavram uyar? „Ramazan, Müslümanların oruç ayıdır.“"
+      },
+      "options": [
+        {
+          "de": "der Ramadan",
+          "tr": "Ramazan"
+        },
+        {
+          "de": "die Natur",
+          "tr": "Doğa"
+        },
+        {
+          "de": "das Fest",
+          "tr": "Bayram"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 14,
   "emoji": "💝",
@@ -117,6 +117,81 @@
       "statement": {
         "de": "Ein Lächeln kann Sadaqa sein.",
         "tr": "Gülümsemek de sadaka olabilir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist die Zakat?",
+        "tr": "Zekât nedir?"
+      },
+      "options": [
+        {
+          "de": "die Pflichtabgabe für Bedürftige",
+          "tr": "ihtiyaç sahiplerine verilen farz pay"
+        },
+        {
+          "de": "ein Fest",
+          "tr": "bir bayram"
+        },
+        {
+          "de": "ein Gebet",
+          "tr": "bir namaz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Sadaqa?",
+        "tr": "Sadaka nedir?"
+      },
+      "options": [
+        {
+          "de": "eine freiwillige gute Gabe",
+          "tr": "gönüllü bir iyilik"
+        },
+        {
+          "de": "eine Strafe",
+          "tr": "bir ceza"
+        },
+        {
+          "de": "ein Spiel",
+          "tr": "bir oyun"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch ein Lächeln kann Sadaqa sein.",
+        "tr": "Bir gülümseme de sadaka olabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kinder können keine Sadaqa geben.",
+        "tr": "Çocuklar sadaka veremez."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Zakat ist eine der fünf Säulen.",
+        "tr": "Zekât İslam'ın beş şartından biridir."
       },
       "correct": true
     }

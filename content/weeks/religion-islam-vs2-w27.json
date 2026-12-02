@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w27",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 27,
   "emoji": "🍞",
@@ -95,6 +95,54 @@
         "tr": "Sure, yetimlere iyi davranmamızı söyler."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-maun-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Ma'un“?",
+        "tr": "„Mâûn“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Al-Ma'un heißt „die kleine Hilfe“.",
+          "tr": "Mâûn \"küçük yardım\" demektir."
+        },
+        {
+          "de": "Die Nacht im Ramadan, in der der Koran zum ersten Mal herabkam.",
+          "tr": "Kur'an'ın ilk kez indiği Ramazan gecesi."
+        },
+        {
+          "de": "Der Schöpfer ist der, der alles gemacht hat. Muslime glauben, dass Allah der Schöpfer ist.",
+          "tr": "Yaratıcı, her şeyi yoktan var edendir. Müslümanlar Yaratıcının Allah olduğuna inanır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-maun-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Al-Ma'un heißt „die kleine Hilfe“.“",
+        "tr": "Hangi kavram uyar? „Mâûn \"küçük yardım\" demektir.“"
+      },
+      "options": [
+        {
+          "de": "al-Ma'un",
+          "tr": "Mâûn"
+        },
+        {
+          "de": "Laylat al-Qadr",
+          "tr": "Kadir Gecesi"
+        },
+        {
+          "de": "der Schöpfer",
+          "tr": "Yaratıcı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

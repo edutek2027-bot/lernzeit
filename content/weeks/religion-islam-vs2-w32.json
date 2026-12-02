@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w32",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 32,
   "emoji": "💐",
@@ -85,6 +85,95 @@
       "statement": {
         "de": "Wir können unseren Eltern jeden Tag danke sagen.",
         "tr": "Anne babamıza her gün teşekkür edebiliriz."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt der Koran über die Eltern?",
+        "tr": "Kur'an anne baba hakkında ne der?"
+      },
+      "options": [
+        {
+          "de": "Seid gut zu ihnen.",
+          "tr": "Onlara iyilik edin."
+        },
+        {
+          "de": "Hört nie auf sie.",
+          "tr": "Onları hiç dinlemeyin."
+        },
+        {
+          "de": "Nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir können unseren Eltern jeden Tag danke sagen.",
+        "tr": "Anne babamıza her gün teşekkür edebiliriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie zeigen wir Dank?",
+        "tr": "Teşekkürümüzü nasıl gösteririz?"
+      },
+      "options": [
+        {
+          "de": "mit Worten und Taten",
+          "tr": "sözle ve davranışla"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç"
+        },
+        {
+          "de": "nur mit Geld",
+          "tr": "sadece parayla"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was machen viele Kinder am Muttertag?",
+        "tr": "Birçok çocuk Anneler Günü'nde ne yapar?"
+      },
+      "options": [
+        {
+          "de": "ein Bild malen",
+          "tr": "resim yapar"
+        },
+        {
+          "de": "streiten",
+          "tr": "kavga eder"
+        },
+        {
+          "de": "schlafen",
+          "tr": "uyur"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir sprechen freundlich mit unseren Eltern.",
+        "tr": "Anne babamızla nazik konuşuruz."
       },
       "correct": true
     }

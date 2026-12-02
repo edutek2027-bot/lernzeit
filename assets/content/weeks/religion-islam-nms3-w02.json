@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 2,
   "emoji": "💡",
@@ -99,6 +99,95 @@
         "tr": "Soru sormak zayıf imanın göstergesidir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Frage stellt der Koran oft?",
+        "tr": "Kur'an sık sık hangi soruyu sorar?"
+      },
+      "options": [
+        {
+          "de": "„Denkt ihr denn nicht nach?“",
+          "tr": "\"Akıl erdirmez misiniz?\""
+        },
+        {
+          "de": "„Wer ist reich?“",
+          "tr": "\"Kim zengin?\""
+        },
+        {
+          "de": "„Wann ist Schule aus?“",
+          "tr": "\"Okul ne zaman biter?\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Aql?",
+        "tr": "Akıl nedir?"
+      },
+      "options": [
+        {
+          "de": "die Fähigkeit zu denken",
+          "tr": "düşünme yeteneği"
+        },
+        {
+          "de": "eine Speise",
+          "tr": "bir yemek"
+        },
+        {
+          "de": "ein Fest",
+          "tr": "bir bayram"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fragen zeigen schwachen Glauben.",
+        "tr": "Soru sormak zayıf imanın işaretidir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ohne Verstand gibt es keine religiöse Verantwortung.",
+        "tr": "Akıl olmadan dinî sorumluluk olmaz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo sind laut 3:190 Zeichen für Menschen mit Verstand?",
+        "tr": "3:190'a göre akıl sahipleri için işaretler nerededir?"
+      },
+      "options": [
+        {
+          "de": "in der Schöpfung und im Wechsel von Tag und Nacht",
+          "tr": "yaratılışta, gece ve gündüzün değişmesinde"
+        },
+        {
+          "de": "nur in Büchern",
+          "tr": "sadece kitaplarda"
+        },
+        {
+          "de": "nirgends",
+          "tr": "hiçbir yerde"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

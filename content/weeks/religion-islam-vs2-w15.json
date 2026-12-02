@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 15,
   "emoji": "🎉",
@@ -103,6 +103,54 @@
         "de": "Kinder feiern verschiedene Feste – wir respektieren einander.",
         "tr": "Çocuklar farklı bayramlar kutlar; birbirimize saygı gösteririz."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-respekt-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Respekt“?",
+        "tr": "„Saygı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Respekt heißt: andere Menschen freundlich behandeln, auch wenn sie anders sind als ich.",
+          "tr": "Saygı, bizden farklı olsalar bile başkalarına nazik davranmaktır."
+        },
+        {
+          "de": "Die Umwelt schützen heißt: Natur, Wasser und Luft sauber halten.",
+          "tr": "Çevreyi korumak; doğayı, suyu ve havayı temiz tutmaktır."
+        },
+        {
+          "de": "Sidq heißt: die Wahrheit sagen und tun, was man versprochen hat.",
+          "tr": "Sıdk; doğruyu söylemek ve sözünü tutmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-respekt-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Respekt heißt: andere Menschen freundlich behandeln, auch wenn sie anders sind als ich.“",
+        "tr": "Hangi kavram uyar? „Saygı, bizden farklı olsalar bile başkalarına nazik davranmaktır.“"
+      },
+      "options": [
+        {
+          "de": "der Respekt",
+          "tr": "Saygı"
+        },
+        {
+          "de": "die Umwelt schützen",
+          "tr": "Çevreyi korumak"
+        },
+        {
+          "de": "die Ehrlichkeit (Sidq)",
+          "tr": "Doğruluk (Sıdk)"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

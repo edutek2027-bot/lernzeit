@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w16",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 16,
   "emoji": "🛡️",
@@ -104,6 +104,54 @@
         "tr": "Peygamberimiz daha sonra böyle bir ittifakı yine kabul edeceğini söyledi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hilf-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Hilf al-Fudul“?",
+        "tr": "„Hilfu'l-Fudûl“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Bündnis in Mekka zum Schutz der Unterdrückten, an dem der junge Muhammad teilnahm.",
+          "tr": "Genç Muhammed'in de katıldığı, mazlumları korumak için Mekke'de kurulan ittifak."
+        },
+        {
+          "de": "Das körperliche und seelische Wohlergehen von Tieren.",
+          "tr": "Hayvanların bedensel ve ruhsal iyiliği."
+        },
+        {
+          "de": "Jemand, der einen Hadith weitergibt.",
+          "tr": "Bir hadisi aktaran kişi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hilf-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Bündnis in Mekka zum Schutz der Unterdrückten, an dem der junge Muhammad teilnahm.“",
+        "tr": "Hangi kavram uyar? „Genç Muhammed'in de katıldığı, mazlumları korumak için Mekke'de kurulan ittifak.“"
+      },
+      "options": [
+        {
+          "de": "der Hilf al-Fudul",
+          "tr": "Hilfu'l-Fudûl"
+        },
+        {
+          "de": "das Tierwohl",
+          "tr": "Hayvan refahı"
+        },
+        {
+          "de": "der Überlieferer (Rawi)",
+          "tr": "Râvi"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

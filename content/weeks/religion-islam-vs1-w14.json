@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 14,
   "emoji": "🤲",
@@ -104,6 +104,95 @@
         "tr": "Paylaşmak iki tarafı da mutlu eder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was teilt Ali mit Lea?",
+        "tr": "Ali, Lea ile neyi paylaşıyor?"
+      },
+      "options": [
+        {
+          "de": "sein Brot",
+          "tr": "ekmeğini"
+        },
+        {
+          "de": "seinen Ball",
+          "tr": "topunu"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah liebt Menschen, die anderen helfen.",
+        "tr": "Allah başkalarına yardım edenleri sever."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Teilen macht traurig.",
+        "tr": "Paylaşmak üzer."
+      },
+      "correct": false
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo kann ich helfen?",
+        "tr": "Nerede yardım edebilirim?"
+      },
+      "options": [
+        {
+          "de": "in der Klasse und zu Hause",
+          "tr": "sınıfta ve evde"
+        },
+        {
+          "de": "nirgends",
+          "tr": "hiçbir yerde"
+        },
+        {
+          "de": "nur im Urlaub",
+          "tr": "sadece tatilde"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt teilen?",
+        "tr": "Paylaşmak ne demektir?"
+      },
+      "options": [
+        {
+          "de": "anderen etwas geben",
+          "tr": "başkalarına bir şey vermek"
+        },
+        {
+          "de": "alles behalten",
+          "tr": "her şeyi kendine saklamak"
+        },
+        {
+          "de": "wegwerfen",
+          "tr": "atmak"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

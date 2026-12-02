@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w19",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 19,
   "emoji": "📄",
@@ -87,6 +87,95 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn etwas schwer ist, übe ich weiter.",
+        "tr": "Bir şey zorsa çalışmaya devam ederim."
+      },
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann freut sich Allah?",
+        "tr": "Allah ne zaman hoşnut olur?"
+      },
+      "options": [
+        {
+          "de": "wenn ich mich anstrenge",
+          "tr": "çaba gösterdiğimde"
+        },
+        {
+          "de": "wenn ich aufgebe",
+          "tr": "vazgeçtiğimde"
+        },
+        {
+          "de": "wenn ich streite",
+          "tr": "kavga ettiğimde"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sage ich für das Gelernte?",
+        "tr": "Öğrendiklerim için ne derim?"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Tschüss",
+          "tr": "Hoşça kal"
+        },
+        {
+          "de": "Nein",
+          "tr": "Hayır"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was kann ich nach einem halben Jahr schon?",
+        "tr": "Yarım yıl sonra neler yapabiliyorum?"
+      },
+      "options": [
+        {
+          "de": "Buchstaben und Zahlen",
+          "tr": "harfler ve sayılar"
+        },
+        {
+          "de": "Auto fahren",
+          "tr": "araba kullanmak"
+        },
+        {
+          "de": "fliegen",
+          "tr": "uçmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn etwas schwer ist, ist das in Ordnung.",
+        "tr": "Bir şey zorsa bu normaldir."
+      },
+      "correct": true
     }
   ]
 }

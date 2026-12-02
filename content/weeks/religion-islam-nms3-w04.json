@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w04",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 4,
   "emoji": "📖",
@@ -112,6 +112,100 @@
         "tr": "İbn Kesîr meşhur bir tefsir yazdı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tafsir-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Tafsir“?",
+        "tr": "„Tefsir“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Tafsir ist die wissenschaftliche Erklärung des Koran.",
+          "tr": "Tefsir, Kur'an'ın ilmî olarak açıklanmasıdır."
+        },
+        {
+          "de": "Ayat sind die Verse des Koran, aber auch die Zeichen Allahs in der Natur.",
+          "tr": "Ayetler hem Kur'an'ın cümleleri hem de doğadaki Allah'ın işaretleridir."
+        },
+        {
+          "de": "Ein Hadith, in dem der Prophet Worte Allahs wiedergibt, die nicht Teil des Koran sind.",
+          "tr": "Peygamberimizin, Kur'an'ın parçası olmayan Allah sözlerini aktardığı hadis."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tafsir-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Tafsir ist die wissenschaftliche Erklärung des Koran.“",
+        "tr": "Hangi kavram uyar? „Tefsir, Kur'an'ın ilmî olarak açıklanmasıdır.“"
+      },
+      "options": [
+        {
+          "de": "der Tafsir",
+          "tr": "Tefsir"
+        },
+        {
+          "de": "die Zeichen (Ayat)",
+          "tr": "Ayetler"
+        },
+        {
+          "de": "der Hadith Qudsi",
+          "tr": "Kutsi hadis"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nuzul-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Offenbarungsanlass“?",
+        "tr": "„Nüzul sebebi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Anlass oder die Situation, in der ein Vers offenbart wurde.",
+          "tr": "Bir ayetin indiği olay ya da durum."
+        },
+        {
+          "de": "Die Helfer in Medina, die die Auswanderer aufnahmen.",
+          "tr": "Göç edenleri kabul eden Medineli yardımcılar."
+        },
+        {
+          "de": "Dhikr ist das wiederholte Gedenken an Allah mit kurzen Lobpreisungen.",
+          "tr": "Zikir, kısa övgü sözleriyle Allah'ı tekrar tekrar anmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nuzul-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Anlass oder die Situation, in der ein Vers offenbart wurde.“",
+        "tr": "Hangi kavram uyar? „Bir ayetin indiği olay ya da durum.“"
+      },
+      "options": [
+        {
+          "de": "der Offenbarungsanlass",
+          "tr": "Nüzul sebebi"
+        },
+        {
+          "de": "die Ansar",
+          "tr": "Ensar"
+        },
+        {
+          "de": "der Dhikr",
+          "tr": "Zikir"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

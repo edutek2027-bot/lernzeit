@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w10",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 10,
   "emoji": "🕋",
@@ -95,6 +95,54 @@
         "tr": "İlk Müslümanlar birbirine yardım etti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-arqam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Haus al-Arqams“?",
+        "tr": "„Erkam'ın evi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der erste Treffpunkt der Muslime in Mekka.",
+          "tr": "Müslümanların Mekke'deki ilk buluşma yeri."
+        },
+        {
+          "de": "Die Sunna ist das Vorbild des Propheten in Worten und Taten.",
+          "tr": "Sünnet, Peygamberimizin söz ve davranışlarıyla bıraktığı örnektir."
+        },
+        {
+          "de": "Die Kunst des schönen Schreibens.",
+          "tr": "Güzel yazı sanatı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-arqam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der erste Treffpunkt der Muslime in Mekka.“",
+        "tr": "Hangi kavram uyar? „Müslümanların Mekke'deki ilk buluşma yeri.“"
+      },
+      "options": [
+        {
+          "de": "das Haus al-Arqams",
+          "tr": "Erkam'ın evi"
+        },
+        {
+          "de": "die Sunna",
+          "tr": "Sünnet"
+        },
+        {
+          "de": "die Kalligrafie",
+          "tr": "Hat sanatı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

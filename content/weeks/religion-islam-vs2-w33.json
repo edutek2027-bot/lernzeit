@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w33",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 33,
   "emoji": "🕋",
@@ -95,6 +95,54 @@
         "tr": "Allah katında bütün insanlar eşittir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-haddsch-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Haddsch“?",
+        "tr": "„Hac“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Haddsch ist die Pilgerfahrt nach Mekka.",
+          "tr": "Hac, Mekke'ye yapılan kutsal yolculuktur."
+        },
+        {
+          "de": "Die Nacht im Ramadan, in der der Koran zum ersten Mal herabkam.",
+          "tr": "Kur'an'ın ilk kez indiği Ramazan gecesi."
+        },
+        {
+          "de": "Sadaqa ist eine gute Tat oder Gabe für andere.",
+          "tr": "Sadaka, başkaları için yapılan iyilik ya da bağıştır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-haddsch-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Haddsch ist die Pilgerfahrt nach Mekka.“",
+        "tr": "Hangi kavram uyar? „Hac, Mekke'ye yapılan kutsal yolculuktur.“"
+      },
+      "options": [
+        {
+          "de": "der Haddsch",
+          "tr": "Hac"
+        },
+        {
+          "de": "Laylat al-Qadr",
+          "tr": "Kadir Gecesi"
+        },
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

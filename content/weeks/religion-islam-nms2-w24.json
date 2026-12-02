@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 24,
   "emoji": "🌐",
@@ -112,6 +112,54 @@
         "tr": "Ümmet, Müslümanların dünya çapındaki topluluğudur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-umma-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Umma“?",
+        "tr": "„Ümmet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die weltweite Gemeinschaft aller Muslime.",
+          "tr": "Bütün Müslümanların dünya çapındaki topluluğu."
+        },
+        {
+          "de": "Gute Taten und Gebete, die nicht Pflicht sind, aber Allah gefallen.",
+          "tr": "Farz olmayan ama Allah'ın hoşnut olduğu ibadet ve iyilikler."
+        },
+        {
+          "de": "Die Islamische Glaubensgemeinschaft in Österreich ist die offizielle Vertretung der Muslime in Österreich.",
+          "tr": "Avusturya İslam Cemaati, Avusturya'daki Müslümanların resmî temsilcisidir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-umma-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die weltweite Gemeinschaft aller Muslime.“",
+        "tr": "Hangi kavram uyar? „Bütün Müslümanların dünya çapındaki topluluğu.“"
+      },
+      "options": [
+        {
+          "de": "die Umma",
+          "tr": "Ümmet"
+        },
+        {
+          "de": "freiwillige Gottesdienste (Nafila)",
+          "tr": "Nafile ibadet"
+        },
+        {
+          "de": "die IGGÖ",
+          "tr": "IGGÖ"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

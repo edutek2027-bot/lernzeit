@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 37,
   "emoji": "🌊",
@@ -95,6 +95,54 @@
         "tr": "Aşure komşularla paylaşılır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-aschura-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Aschura“?",
+        "tr": "„Aşure“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        },
+        {
+          "de": "Das Streben, immer mehr zu besitzen als andere.",
+          "tr": "Başkalarından hep daha fazlasına sahip olma yarışı."
+        },
+        {
+          "de": "So nennt der Koran Juden und Christen, denen ebenfalls Schriften offenbart wurden.",
+          "tr": "Kur'an, kendilerine de kitap verilmiş olan Yahudi ve Hristiyanları böyle adlandırır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-aschura-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der 10. Tag des Monats Muharram.“",
+        "tr": "Hangi kavram uyar? „Muharrem ayının 10. günü.“"
+      },
+      "options": [
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "at-Takathur",
+          "tr": "Tekâsür"
+        },
+        {
+          "de": "die Leute der Schrift",
+          "tr": "Ehl-i kitap"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

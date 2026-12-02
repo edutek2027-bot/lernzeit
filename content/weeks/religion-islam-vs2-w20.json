@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 20,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "Oruçluyken sözlerimize de dikkat ederiz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-saum-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Fasten (Saum)“?",
+        "tr": "„Oruç“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Fasten heißt: vom Morgen bis zum Abend nichts essen und trinken.",
+          "tr": "Oruç, sabahtan akşama kadar yiyip içmemektir."
+        },
+        {
+          "de": "Der Schöpfer ist der, der alles gemacht hat. Muslime glauben, dass Allah der Schöpfer ist.",
+          "tr": "Yaratıcı, her şeyi yoktan var edendir. Müslümanlar Yaratıcının Allah olduğuna inanır."
+        },
+        {
+          "de": "Sidq heißt: die Wahrheit sagen und tun, was man versprochen hat.",
+          "tr": "Sıdk; doğruyu söylemek ve sözünü tutmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-saum-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Fasten heißt: vom Morgen bis zum Abend nichts essen und trinken.“",
+        "tr": "Hangi kavram uyar? „Oruç, sabahtan akşama kadar yiyip içmemektir.“"
+      },
+      "options": [
+        {
+          "de": "das Fasten (Saum)",
+          "tr": "Oruç"
+        },
+        {
+          "de": "der Schöpfer",
+          "tr": "Yaratıcı"
+        },
+        {
+          "de": "die Ehrlichkeit (Sidq)",
+          "tr": "Doğruluk (Sıdk)"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w16",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 16,
   "emoji": "🎯",
@@ -99,6 +99,54 @@
         "tr": "Bir işin arkasındaki niyet önemlidir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-niyya-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Absicht (Niyya)“?",
+        "tr": "„Niyet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Niyya ist die Absicht im Herzen, warum ich etwas tue.",
+          "tr": "Niyet, bir şeyi neden yaptığımıza dair kalbimizdeki karardır."
+        },
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        },
+        {
+          "de": "Haram ist, was Allah verboten hat, weil es schadet.",
+          "tr": "Haram, zarar verdiği için Allah'ın yasakladığı şeydir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-niyya-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Niyya ist die Absicht im Herzen, warum ich etwas tue.“",
+        "tr": "Hangi kavram uyar? „Niyet, bir şeyi neden yaptığımıza dair kalbimizdeki karardır.“"
+      },
+      "options": [
+        {
+          "de": "die Absicht (Niyya)",
+          "tr": "Niyet"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "haram",
+          "tr": "Haram"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

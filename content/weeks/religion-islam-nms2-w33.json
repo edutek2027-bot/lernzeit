@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w33",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 33,
   "emoji": "💧",
@@ -100,6 +100,54 @@
         "tr": "Hacer Allah'a güvendi ve kendisi de harekete geçti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sai-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Sa'i“?",
+        "tr": "„Sa'y“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das siebenmalige Gehen zwischen Safa und Marwa beim Haddsch.",
+          "tr": "Hacda Safa ile Merve arasında yedi kez gidip gelmek."
+        },
+        {
+          "de": "Innere Ruhe und Aufmerksamkeit im Gebet.",
+          "tr": "Namazda iç huzur ve dikkat."
+        },
+        {
+          "de": "Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.",
+          "tr": "Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sai-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das siebenmalige Gehen zwischen Safa und Marwa beim Haddsch.“",
+        "tr": "Hangi kavram uyar? „Hacda Safa ile Merve arasında yedi kez gidip gelmek.“"
+      },
+      "options": [
+        {
+          "de": "der Sa'i",
+          "tr": "Sa'y"
+        },
+        {
+          "de": "die Demut im Gebet (Chuschu)",
+          "tr": "Huşu"
+        },
+        {
+          "de": "der Felsendom",
+          "tr": "Kubbetü's-Sahra"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

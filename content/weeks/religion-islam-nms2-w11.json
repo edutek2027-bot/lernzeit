@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 11,
   "emoji": "💬",
@@ -99,6 +99,54 @@
         "tr": "Tartışmanın amacı birbirimizi daha iyi anlamaktır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hikma-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Weisheit (Hikma)“?",
+        "tr": "„Hikmet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Hikma heißt, das Richtige zur richtigen Zeit auf die richtige Weise zu sagen.",
+          "tr": "Hikmet, doğru sözü doğru zamanda doğru şekilde söylemektir."
+        },
+        {
+          "de": "Ihsan heißt, alles so gut wie möglich zu tun, im Bewusstsein, dass Allah einen sieht.",
+          "tr": "İhsan, Allah'ın bizi gördüğünün bilinciyle her şeyi en güzel şekilde yapmaktır."
+        },
+        {
+          "de": "Gemeinsamkeiten und Unterschiede benennen, ohne abzuwerten.",
+          "tr": "Küçümsemeden ortak ve farklı noktaları belirtmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hikma-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Hikma heißt, das Richtige zur richtigen Zeit auf die richtige Weise zu sagen.“",
+        "tr": "Hangi kavram uyar? „Hikmet, doğru sözü doğru zamanda doğru şekilde söylemektir.“"
+      },
+      "options": [
+        {
+          "de": "die Weisheit (Hikma)",
+          "tr": "Hikmet"
+        },
+        {
+          "de": "der Ihsan",
+          "tr": "İhsan"
+        },
+        {
+          "de": "der faire Vergleich",
+          "tr": "Adil karşılaştırma"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

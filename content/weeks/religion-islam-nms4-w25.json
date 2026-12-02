@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 25,
   "emoji": "🕯️",
@@ -95,6 +95,54 @@
         "tr": "Farklardan biri İsa'nın rolündedir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-auferstehung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Auferstehung“?",
+        "tr": "„Diriliş (ba's)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Wiederlebendigwerden nach dem Tod.",
+          "tr": "Ölümden sonra yeniden hayata dönmek."
+        },
+        {
+          "de": "Der Körper ist von Allah anvertraut; wir sollen ihn pflegen und nicht schädigen.",
+          "tr": "Beden Allah'ın bir emanetidir; ona iyi bakmalı ve zarar vermemeliyiz."
+        },
+        {
+          "de": "Auf Reisen werden Gebete mit vier Einheiten auf zwei verkürzt.",
+          "tr": "Yolculukta dört rekâtlı namazlar iki rekâta indirilir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-auferstehung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Wiederlebendigwerden nach dem Tod.“",
+        "tr": "Hangi kavram uyar? „Ölümden sonra yeniden hayata dönmek.“"
+      },
+      "options": [
+        {
+          "de": "die Auferstehung",
+          "tr": "Diriliş (ba's)"
+        },
+        {
+          "de": "der Körper als Amana",
+          "tr": "Emanet olarak beden"
+        },
+        {
+          "de": "das Verkürzen (Qasr)",
+          "tr": "Kasr"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

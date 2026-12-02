@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w26",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 26,
   "emoji": "⛵",
@@ -87,6 +87,95 @@
         "tr": "İnsanlar gülünce Nuh vazgeçti."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was taten die Leute, als Nuh baute?",
+        "tr": "Nuh gemiyi yaparken insanlar ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Sie lachten ihn aus.",
+          "tr": "Onunla alay ettiler."
+        },
+        {
+          "de": "Sie halfen.",
+          "tr": "Yardım ettiler."
+        },
+        {
+          "de": "Sie schliefen.",
+          "tr": "Uyudular."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nuh baute geduldig weiter.",
+        "tr": "Nuh sabırla yapmaya devam etti."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wen rettete Allah bei der Flut?",
+        "tr": "Allah tufanda kimleri kurtardı?"
+      },
+      "options": [
+        {
+          "de": "alle auf der Arche",
+          "tr": "gemidekilerin hepsini"
+        },
+        {
+          "de": "niemanden",
+          "tr": "hiç kimseyi"
+        },
+        {
+          "de": "nur die Tiere",
+          "tr": "sadece hayvanları"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was fragten die Leute spöttisch?",
+        "tr": "İnsanlar alay ederek ne sordu?"
+      },
+      "options": [
+        {
+          "de": "Ein Schiff, wo kein Meer ist?",
+          "tr": "Denizin olmadığı yerde gemi mi?"
+        },
+        {
+          "de": "Wo ist der Bäcker?",
+          "tr": "Fırıncı nerede?"
+        },
+        {
+          "de": "Wie spät ist es?",
+          "tr": "Saat kaç?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nur wenige hörten auf Nuh.",
+        "tr": "Nuh'u sadece birkaç kişi dinledi."
+      },
+      "correct": true
     }
   ]
 }

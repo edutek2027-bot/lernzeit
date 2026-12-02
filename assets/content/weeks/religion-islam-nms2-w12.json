@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 12,
   "emoji": "📵",
@@ -103,6 +103,95 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Ghiba?",
+        "tr": "Gıybet nedir?"
+      },
+      "options": [
+        {
+          "de": "schlecht über Abwesende reden",
+          "tr": "orada olmayanı çekiştirmek"
+        },
+        {
+          "de": "helfen",
+          "tr": "yardım etmek"
+        },
+        {
+          "de": "lernen",
+          "tr": "öğrenmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn etwas wahr ist, ist es keine Ghiba.",
+        "tr": "Doğruysa gıybet sayılmaz."
+      },
+      "correct": false
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was hilft bei Cybermobbing?",
+        "tr": "Siber zorbalıkta ne yardım eder?"
+      },
+      "options": [
+        {
+          "de": "Screenshots sichern und Bescheid sagen",
+          "tr": "ekran görüntüsü alıp haber vermek"
+        },
+        {
+          "de": "mitmachen",
+          "tr": "katılmak"
+        },
+        {
+          "de": "weiterleiten",
+          "tr": "başkalarına iletmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Nummer hat Rat auf Draht?",
+        "tr": "Rat auf Draht'ın numarası nedir?"
+      },
+      "options": [
+        {
+          "de": "147",
+          "tr": "147"
+        },
+        {
+          "de": "112",
+          "tr": "112"
+        },
+        {
+          "de": "911",
+          "tr": "911"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran verbietet, einander nachzuspionieren.",
+        "tr": "Kur'an birbirinin kusurunu araştırmayı yasaklar."
+      },
+      "correct": true
     }
   ]
 }

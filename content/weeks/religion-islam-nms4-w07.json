@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 7,
   "emoji": "💞",
@@ -96,6 +96,54 @@
         {
           "de": "von Macht",
           "tr": "güçten"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-grenzen-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „persönliche Grenzen“?",
+        "tr": "„Kişisel sınırlar“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Persönliche Grenzen zeigen, was für mich in Ordnung ist und was nicht.",
+          "tr": "Kişisel sınırlar, benim için neyin uygun olup neyin olmadığını gösterir."
+        },
+        {
+          "de": "„Mein Herr, mehre mir mein Wissen“ – eine Dua für alle, die lernen.",
+          "tr": "\"Rabbim, ilmimi artır\" – öğrenen herkes için bir dua."
+        },
+        {
+          "de": "Nabi: Prophet mit Offenbarung. Rasul: Gesandter mit neuer Botschaft.",
+          "tr": "Nebi: vahiy alan peygamber. Resul: yeni mesajla gönderilen elçi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-grenzen-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Persönliche Grenzen zeigen, was für mich in Ordnung ist und was nicht.“",
+        "tr": "Hangi kavram uyar? „Kişisel sınırlar, benim için neyin uygun olup neyin olmadığını gösterir.“"
+      },
+      "options": [
+        {
+          "de": "persönliche Grenzen",
+          "tr": "Kişisel sınırlar"
+        },
+        {
+          "de": "„Rabbi zidni ilma“",
+          "tr": "\"Rabbi zidnî ilmâ\""
+        },
+        {
+          "de": "Rasul und Nabi",
+          "tr": "Resul ve nebi"
         }
       ],
       "correct": 0

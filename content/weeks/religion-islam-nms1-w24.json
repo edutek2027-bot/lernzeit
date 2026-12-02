@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 24,
   "emoji": "🎉",
@@ -95,6 +95,54 @@
         "tr": "Hayırlı olan, önce selam verendir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-musalaha-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Versöhnung“?",
+        "tr": "„Barışma“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Versöhnung heißt, einen Streit beenden und neu anfangen.",
+          "tr": "Barışma, bir kırgınlığı bitirip yeniden başlamaktır."
+        },
+        {
+          "de": "Ein Dschuz ist einer der 30 Teile des Koran.",
+          "tr": "Cüz, Kur'an'ın 30 bölümünden her biridir."
+        },
+        {
+          "de": "Jeder Mensch ist von Allah geehrt und verdient Respekt.",
+          "tr": "Her insan Allah tarafından şerefli kılınmıştır ve saygıyı hak eder."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-musalaha-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Versöhnung heißt, einen Streit beenden und neu anfangen.“",
+        "tr": "Hangi kavram uyar? „Barışma, bir kırgınlığı bitirip yeniden başlamaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Versöhnung",
+          "tr": "Barışma"
+        },
+        {
+          "de": "der Dschuz",
+          "tr": "Cüz"
+        },
+        {
+          "de": "die Menschenwürde",
+          "tr": "İnsan onuru"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

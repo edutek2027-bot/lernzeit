@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 11,
   "emoji": "🌱",
@@ -99,6 +99,54 @@
         "tr": "Mîzan kavramı Rahmân Suresi'nde geçer."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-mizan-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Gleichgewicht (Mizan)“?",
+        "tr": "„Mîzan“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Mizan ist das Gleichgewicht, das Allah in die Schöpfung gelegt hat.",
+          "tr": "Mîzan, Allah'ın yaratılışa koyduğu dengedir."
+        },
+        {
+          "de": "Die Seite im Menschen, die nach sofortiger Befriedigung strebt.",
+          "tr": "İnsanda hemen tatmin olmak isteyen yön."
+        },
+        {
+          "de": "Menschen mit sehr wenig Einkommen im Vergleich zum Durchschnitt.",
+          "tr": "Ortalamaya göre çok düşük geliri olan insanlar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-mizan-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Mizan ist das Gleichgewicht, das Allah in die Schöpfung gelegt hat.“",
+        "tr": "Hangi kavram uyar? „Mîzan, Allah'ın yaratılışa koyduğu dengedir.“"
+      },
+      "options": [
+        {
+          "de": "das Gleichgewicht (Mizan)",
+          "tr": "Mîzan"
+        },
+        {
+          "de": "das Ego (Nafs)",
+          "tr": "Nefis"
+        },
+        {
+          "de": "armutsgefährdet",
+          "tr": "Yoksulluk riski altında"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

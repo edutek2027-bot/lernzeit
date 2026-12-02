@@ -28,7 +28,7 @@
   "subjectMath": "Math",
   "subjectGerman": "German",
   "subjectEnglish": "English",
-  "subjectValues": "Religion & Values",
+  "subjectValues": "Religious Education",
   "levelNumber": "Level {number}",
   "@levelNumber": {
     "placeholders": {

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w22",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 22,
   "emoji": "🌍",
@@ -95,6 +95,54 @@
         "tr": "Sadakanın en hayırlısı sağlıklıyken verilendir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-transparenz-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Transparenz“?",
+        "tr": "„Şeffaflık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Offen zeigen, wofür Geld verwendet wird.",
+          "tr": "Paranın nereye harcandığını açıkça göstermek."
+        },
+        {
+          "de": "Zur Ruhe kommen und über sich und Allah nachdenken.",
+          "tr": "Sakinleşmek; kendini ve Allah'ı düşünmek."
+        },
+        {
+          "de": "Innere Ruhe und Aufmerksamkeit im Gebet.",
+          "tr": "Namazda iç huzur ve dikkat."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-transparenz-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Offen zeigen, wofür Geld verwendet wird.“",
+        "tr": "Hangi kavram uyar? „Paranın nereye harcandığını açıkça göstermek.“"
+      },
+      "options": [
+        {
+          "de": "die Transparenz",
+          "tr": "Şeffaflık"
+        },
+        {
+          "de": "die Einkehr",
+          "tr": "İç dünyaya dönmek"
+        },
+        {
+          "de": "die Demut im Gebet (Chuschu)",
+          "tr": "Huşu"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

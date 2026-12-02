@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w27",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 27,
   "emoji": "👩‍⚕️",
@@ -102,6 +102,54 @@
         "tr": "Kadınlar erkek âlimlere de ders verdi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-stifterin-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Stifterin“?",
+        "tr": "„Vakıf kurucusu kadın“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Frau, die Vermögen für einen guten Zweck dauerhaft zur Verfügung stellt.",
+          "tr": "Malını kalıcı olarak hayırlı bir amaca adayan kadın."
+        },
+        {
+          "de": "Wörtlich „Leiter“ – der Aufstieg des Propheten.",
+          "tr": "Kelime anlamı \"merdiven\"; Peygamberimizin yükselişi."
+        },
+        {
+          "de": "Riba ist Zins oder unrechtmäßiger Gewinn aus Geldverleih und im Islam verboten.",
+          "tr": "Riba, borç verilen paradan alınan haksız kazançtır ve İslam'da yasaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-stifterin-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Frau, die Vermögen für einen guten Zweck dauerhaft zur Verfügung stellt.“",
+        "tr": "Hangi kavram uyar? „Malını kalıcı olarak hayırlı bir amaca adayan kadın.“"
+      },
+      "options": [
+        {
+          "de": "die Stifterin",
+          "tr": "Vakıf kurucusu kadın"
+        },
+        {
+          "de": "Miradsch",
+          "tr": "Miraç"
+        },
+        {
+          "de": "der Zins (Riba)",
+          "tr": "Faiz (riba)"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

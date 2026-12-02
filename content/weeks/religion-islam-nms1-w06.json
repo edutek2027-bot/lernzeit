@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w06",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 6,
   "emoji": "💐",
@@ -95,6 +95,54 @@
         "tr": "Hastayı ziyaret etmek güzel bir davranıştır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-nasiha-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der gute Rat (Nasiha)“?",
+        "tr": "„Nasihat“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein ehrlicher Rat, der dem anderen helfen soll.",
+          "tr": "Karşıdakine yardım etmek için verilen dürüst öğüt."
+        },
+        {
+          "de": "Ein freiwilliges Nachtgebet im Ramadan.",
+          "tr": "Ramazan'da kılınan gönüllü gece namazı."
+        },
+        {
+          "de": "Qurban kommt von „nahe sein“: Das Opfer soll näher zu Allah bringen.",
+          "tr": "Kurban \"yakın olmak\"tan gelir: Kurban insanı Allah'a yaklaştırmalıdır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nasiha-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein ehrlicher Rat, der dem anderen helfen soll.“",
+        "tr": "Hangi kavram uyar? „Karşıdakine yardım etmek için verilen dürüst öğüt.“"
+      },
+      "options": [
+        {
+          "de": "der gute Rat (Nasiha)",
+          "tr": "Nasihat"
+        },
+        {
+          "de": "das Tarawih-Gebet",
+          "tr": "Teravih namazı"
+        },
+        {
+          "de": "das Opfer (Qurban)",
+          "tr": "Kurban"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

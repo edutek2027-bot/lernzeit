@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w04",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 4,
   "emoji": "📖",
@@ -122,6 +122,54 @@
         "tr": "Medenî sureler çoğunlukla toplum hayatını düzenler."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-dschuz-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Dschuz“?",
+        "tr": "„Cüz“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Dschuz ist einer der 30 Teile des Koran.",
+          "tr": "Cüz, Kur'an'ın 30 bölümünden her biridir."
+        },
+        {
+          "de": "Gute Führung heißt: Verantwortung übernehmen und andere einbeziehen.",
+          "tr": "İyi liderlik, sorumluluk almak ve başkalarını sürece katmaktır."
+        },
+        {
+          "de": "Jüdisches Fest zur Erinnerung an die Befreiung aus Ägypten.",
+          "tr": "Mısır'dan kurtuluşu anan Yahudi bayramı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dschuz-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Dschuz ist einer der 30 Teile des Koran.“",
+        "tr": "Hangi kavram uyar? „Cüz, Kur'an'ın 30 bölümünden her biridir.“"
+      },
+      "options": [
+        {
+          "de": "der Dschuz",
+          "tr": "Cüz"
+        },
+        {
+          "de": "gute Führung",
+          "tr": "İyi liderlik"
+        },
+        {
+          "de": "Pessach",
+          "tr": "Pesah"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

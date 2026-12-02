@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 25,
   "emoji": "🕯️",
@@ -102,6 +102,54 @@
         "tr": "İsrailoğullarının kurtuluşu Kur'an'da da anlatılır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-pessach-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Pessach“?",
+        "tr": "„Pesah“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jüdisches Fest zur Erinnerung an die Befreiung aus Ägypten.",
+          "tr": "Mısır'dan kurtuluşu anan Yahudi bayramı."
+        },
+        {
+          "de": "Islam heißt Hingabe an Allah; das Wort ist mit „Salam“ (Frieden) verwandt.",
+          "tr": "İslam, Allah'a teslimiyet demektir; kelime \"selam\" (barış) ile akrabadır."
+        },
+        {
+          "de": "Wiederholtes, absichtliches Verletzen einer Person.",
+          "tr": "Bir kişiyi tekrar tekrar ve kasıtlı olarak incitmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-pessach-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jüdisches Fest zur Erinnerung an die Befreiung aus Ägypten.“",
+        "tr": "Hangi kavram uyar? „Mısır'dan kurtuluşu anan Yahudi bayramı.“"
+      },
+      "options": [
+        {
+          "de": "Pessach",
+          "tr": "Pesah"
+        },
+        {
+          "de": "Islam",
+          "tr": "İslam"
+        },
+        {
+          "de": "das Mobbing",
+          "tr": "Zorbalık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

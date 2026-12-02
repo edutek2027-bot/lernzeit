@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 7,
   "emoji": "🤲",
@@ -99,6 +99,54 @@
         "tr": "Biri bana yardım ettiğinde teşekkür ederim."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-alhamdulillah-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Alhamdulillah“?",
+        "tr": "„Elhamdülillah“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Mit „Alhamdulillah“ danken wir Allah.",
+          "tr": "\"Elhamdülillah\" diyerek Allah'a şükrederiz."
+        },
+        {
+          "de": "Sich versöhnen heißt: nach einem Streit wieder Freunde sein.",
+          "tr": "Barışmak, kavgadan sonra yeniden arkadaş olmaktır."
+        },
+        {
+          "de": "Die Familie sind die Menschen, die zu Hause zusammengehören und einander lieb haben.",
+          "tr": "Aile, evde bir arada yaşayan ve birbirini seven insanlardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-alhamdulillah-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Mit „Alhamdulillah“ danken wir Allah.“",
+        "tr": "Hangi kavram uyar? „\"Elhamdülillah\" diyerek Allah'a şükrederiz.“"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "sich versöhnen",
+          "tr": "Barışmak"
+        },
+        {
+          "de": "die Familie",
+          "tr": "Aile"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

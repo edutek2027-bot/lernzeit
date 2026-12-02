@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w29",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 29,
   "emoji": "🐪",
@@ -95,6 +95,54 @@
         "tr": "Yiyecek ve ev için Allah'a şükrederiz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rizq-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Versorgung (Rizq)“?",
+        "tr": "„Rızık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Alles, was Allah uns zum Leben schenkt.",
+          "tr": "Allah'ın yaşamak için bize verdiği her şey."
+        },
+        {
+          "de": "Ruhig bleiben und auf Allah vertrauen, auch wenn es schwer ist.",
+          "tr": "Zor olsa da sakin kalmak ve Allah'a güvenmek."
+        },
+        {
+          "de": "Geduld heißt: nicht aufgeben und ruhig bleiben, auch wenn etwas schwer ist.",
+          "tr": "Sabır, bir şey zor olsa bile vazgeçmemek ve sakin kalmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rizq-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Alles, was Allah uns zum Leben schenkt.“",
+        "tr": "Hangi kavram uyar? „Allah'ın yaşamak için bize verdiği her şey.“"
+      },
+      "options": [
+        {
+          "de": "die Versorgung (Rizq)",
+          "tr": "Rızık"
+        },
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        },
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -75,7 +75,7 @@ class Story {
     this.source = StorySource.bundled,
   });
 
-  /// Category of the Religion & Values subject's prophet stories.
+  /// Category of the Religious Education subject's prophet stories.
   static const prophetsCategory = 'prophets';
 
   static const maxSegments = 400;
@@ -98,7 +98,7 @@ class Story {
   final List<StorySegment> segments;
 
   /// Where the story belongs. Null: the general story library. Other values
-  /// put it in a subject area, e.g. [prophetsCategory] in Religion & Values.
+  /// put it in a subject area, e.g. [prophetsCategory] in Religious Education.
   final String? category;
   final StorySource source;
 

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w16",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 16,
   "emoji": "🎓",
@@ -99,6 +99,54 @@
         "tr": "Doğruluk gibi değerler okuldan sonra da bize eşlik eder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-dua-ilm-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „„Rabbi zidni ilma““?",
+        "tr": "„\"Rabbi zidnî ilmâ\"“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "„Mein Herr, mehre mir mein Wissen“ – eine Dua für alle, die lernen.",
+          "tr": "\"Rabbim, ilmimi artır\" – öğrenen herkes için bir dua."
+        },
+        {
+          "de": "Gesetzgebung, Regierung und Gerichte sind voneinander unabhängig.",
+          "tr": "Yasama, yürütme ve yargı birbirinden bağımsızdır."
+        },
+        {
+          "de": "Yaqin ist eine tiefe innere Gewissheit im Glauben.",
+          "tr": "Yakîn, imandaki derin iç kesinliktir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dua-ilm-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „„Mein Herr, mehre mir mein Wissen“ – eine Dua für alle, die lernen.“",
+        "tr": "Hangi kavram uyar? „\"Rabbim, ilmimi artır\" – öğrenen herkes için bir dua.“"
+      },
+      "options": [
+        {
+          "de": "„Rabbi zidni ilma“",
+          "tr": "\"Rabbi zidnî ilmâ\""
+        },
+        {
+          "de": "die Gewaltenteilung",
+          "tr": "Güçler ayrılığı"
+        },
+        {
+          "de": "die Gewissheit (Yaqin)",
+          "tr": "Yakîn"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

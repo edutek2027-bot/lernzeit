@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 2,
   "emoji": "☝️",
@@ -99,6 +99,109 @@
         "tr": "Hiçbir şey ona benzemediği için Müslümanlar Allah'ı resmetmez."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 42:11?",
+        "tr": "42:11 ne der?"
+      },
+      "options": [
+        {
+          "de": "Nichts ist ihm gleich.",
+          "tr": "Hiçbir şey onun benzeri değildir."
+        },
+        {
+          "de": "Allah ist weit weg.",
+          "tr": "Allah çok uzaktır."
+        },
+        {
+          "de": "Allah schläft.",
+          "tr": "Allah uyur."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nah ist Allah laut 50:16?",
+        "tr": "50:16'ya göre Allah ne kadar yakındır?"
+      },
+      "options": [
+        {
+          "de": "näher als die Halsschlagader",
+          "tr": "şah damarından daha yakın"
+        },
+        {
+          "de": "sehr weit weg",
+          "tr": "çok uzak"
+        },
+        {
+          "de": "nur in Mekka",
+          "tr": "sadece Mekke'de"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime machen Bilder von Allah.",
+        "tr": "Müslümanlar Allah'ı resmeder."
+      },
+      "correct": false
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Allahu akbar“?",
+        "tr": "\"Allahu ekber\" ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Allah ist größer",
+          "tr": "Allah en büyüktür"
+        },
+        {
+          "de": "Guten Morgen",
+          "tr": "Günaydın"
+        },
+        {
+          "de": "Danke",
+          "tr": "Teşekkürler"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Tanzih?",
+        "tr": "Tenzih nedir?"
+      },
+      "options": [
+        {
+          "de": "Allah ist mit nichts vergleichbar",
+          "tr": "Allah hiçbir şeye benzemez"
+        },
+        {
+          "de": "ein Gebet",
+          "tr": "bir namaz"
+        },
+        {
+          "de": "eine Reise",
+          "tr": "bir yolculuk"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

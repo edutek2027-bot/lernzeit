@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 23,
   "emoji": "🕌",
@@ -92,6 +92,54 @@
         {
           "de": "ständig chatten",
           "tr": "sürekli mesajlaşmak"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-einkehr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Einkehr“?",
+        "tr": "„İç dünyaya dönmek“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Zur Ruhe kommen und über sich und Allah nachdenken.",
+          "tr": "Sakinleşmek; kendini ve Allah'ı düşünmek."
+        },
+        {
+          "de": "Al-Masih (der Messias) ist im Koran ein Ehrentitel für Isa.",
+          "tr": "Mesih, Kur'an'da Hz. İsa için kullanılan onurlu bir unvandır."
+        },
+        {
+          "de": "Arabische Wörter bauen auf meist drei Buchstaben auf, z. B. k-t-b für Schreiben.",
+          "tr": "Arapça kelimeler çoğunlukla üç harfli bir köke dayanır; örneğin yazmak için k-t-b."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-einkehr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Zur Ruhe kommen und über sich und Allah nachdenken.“",
+        "tr": "Hangi kavram uyar? „Sakinleşmek; kendini ve Allah'ı düşünmek.“"
+      },
+      "options": [
+        {
+          "de": "die Einkehr",
+          "tr": "İç dünyaya dönmek"
+        },
+        {
+          "de": "al-Masih",
+          "tr": "Mesih"
+        },
+        {
+          "de": "die Wortwurzel",
+          "tr": "Kelime kökü"
         }
       ],
       "correct": 0

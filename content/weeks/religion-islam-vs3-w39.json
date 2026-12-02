@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w39",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 39,
   "emoji": "🎒",
@@ -87,6 +87,95 @@
         "tr": "Tatilde de iyilik yapılabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was haben wir in der 3. Klasse kennengelernt?",
+        "tr": "Üçüncü sınıfta neleri tanıdık?"
+      },
+      "options": [
+        {
+          "de": "die Säulen des Islam und viele Propheten",
+          "tr": "İslam'ın şartlarını ve birçok peygamberi"
+        },
+        {
+          "de": "nur Fußballregeln",
+          "tr": "sadece futbol kuralları"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch in den Ferien kann man Gutes tun.",
+        "tr": "Tatilde de iyilik yapılabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein guter Ferienvorsatz?",
+        "tr": "Güzel bir tatil niyeti hangisidir?"
+      },
+      "options": [
+        {
+          "de": "jeden Tag jemandem eine Freude machen",
+          "tr": "her gün birini sevindirmek"
+        },
+        {
+          "de": "nur schlafen",
+          "tr": "sadece uyumak"
+        },
+        {
+          "de": "streiten",
+          "tr": "kavga etmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir haben über das Zusammenleben mit anderen gesprochen.",
+        "tr": "Başkalarıyla birlikte yaşamayı konuştuk."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Thema hatten wir dieses Jahr?",
+        "tr": "Bu yıl hangi konuyu işledik?"
+      },
+      "options": [
+        {
+          "de": "die Glaubensgrundsätze",
+          "tr": "imanın esasları"
+        },
+        {
+          "de": "Raketenbau",
+          "tr": "roket yapımı"
+        },
+        {
+          "de": "Autorennen",
+          "tr": "araba yarışı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

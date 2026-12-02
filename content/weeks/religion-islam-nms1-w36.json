@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w36",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 36,
   "emoji": "📅",
@@ -95,6 +95,54 @@
         "tr": "Muharrem dört haram aydan biridir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-haram-monate-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die heiligen Monate“?",
+        "tr": "„Haram aylar“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Vier Monate im islamischen Jahr, in denen Frieden besonders geboten ist.",
+          "tr": "Hicri yılda barışın özellikle emredildiği dört ay."
+        },
+        {
+          "de": "Die Sunna ist das Vorbild des Propheten in Worten und Taten.",
+          "tr": "Sünnet, Peygamberimizin söz ve davranışlarıyla bıraktığı örnektir."
+        },
+        {
+          "de": "Wiederholtes, absichtliches Verletzen einer Person.",
+          "tr": "Bir kişiyi tekrar tekrar ve kasıtlı olarak incitmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-haram-monate-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Vier Monate im islamischen Jahr, in denen Frieden besonders geboten ist.“",
+        "tr": "Hangi kavram uyar? „Hicri yılda barışın özellikle emredildiği dört ay.“"
+      },
+      "options": [
+        {
+          "de": "die heiligen Monate",
+          "tr": "Haram aylar"
+        },
+        {
+          "de": "die Sunna",
+          "tr": "Sünnet"
+        },
+        {
+          "de": "das Mobbing",
+          "tr": "Zorbalık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

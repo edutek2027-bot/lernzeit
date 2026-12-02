@@ -13,7 +13,7 @@ import 'story_player_screen.dart';
 /// age, length, completion star and offline download state.
 ///
 /// With a [category] it is a subject shelf instead (e.g. the prophet stories
-/// in Religion & Values): only languages that have stories are offered, and
+/// in Religious Education): only languages that have stories are offered, and
 /// the child's own language is chosen first.
 class StoryLibraryScreen extends StatefulWidget {
   const StoryLibraryScreen({super.key, this.category, this.title, this.emoji = '📖'});

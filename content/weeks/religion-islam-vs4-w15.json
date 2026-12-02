@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 15,
   "emoji": "✨",
@@ -96,6 +96,54 @@
         {
           "de": "ein Engel",
           "tr": "bir melek"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-maryam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sure Maryam“?",
+        "tr": "„Meryem Suresi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die 19. Sure des Koran erzählt von Maryam, Isa, Yahya und anderen Propheten.",
+          "tr": "Kur'an'ın 19. suresi Meryem, İsa, Yahya ve diğer peygamberleri anlatır."
+        },
+        {
+          "de": "Das Buch, das Allah dem Propheten Dawud gab.",
+          "tr": "Allah'ın Hz. Davud'a verdiği kitap."
+        },
+        {
+          "de": "Niyya ist die Absicht im Herzen, warum ich etwas tue.",
+          "tr": "Niyet, bir şeyi neden yaptığımıza dair kalbimizdeki karardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-maryam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die 19. Sure des Koran erzählt von Maryam, Isa, Yahya und anderen Propheten.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ın 19. suresi Meryem, İsa, Yahya ve diğer peygamberleri anlatır.“"
+      },
+      "options": [
+        {
+          "de": "die Sure Maryam",
+          "tr": "Meryem Suresi"
+        },
+        {
+          "de": "die Psalmen (Zabur)",
+          "tr": "Zebur"
+        },
+        {
+          "de": "die Absicht (Niyya)",
+          "tr": "Niyet"
         }
       ],
       "correct": 0

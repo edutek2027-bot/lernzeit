@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w26",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 26,
   "emoji": "🌟",
@@ -100,6 +100,54 @@
         "tr": "Yusuf masumiyetinin ortaya çıkmasını istedi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-integritaet-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Integrität“?",
+        "tr": "„Dürüstlük (bütünlük)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Integrität heißt, nach den eigenen Werten zu handeln – auch wenn niemand zusieht.",
+          "tr": "Kimse bakmasa bile kendi değerlerine göre davranmaktır."
+        },
+        {
+          "de": "Die Verbindung von Auswanderern und Einheimischen in Medina als Geschwister.",
+          "tr": "Medine'de muhacirlerle ensarın kardeş ilan edilmesi."
+        },
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-integritaet-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Integrität heißt, nach den eigenen Werten zu handeln – auch wenn niemand zusieht.“",
+        "tr": "Hangi kavram uyar? „Kimse bakmasa bile kendi değerlerine göre davranmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Integrität",
+          "tr": "Dürüstlük (bütünlük)"
+        },
+        {
+          "de": "die Verbrüderung (Muachat)",
+          "tr": "Kardeşlik (muâhât)"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w25",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 25,
   "emoji": "📖",
@@ -85,6 +85,63 @@
       "statement": {
         "de": "Lernen ist ein Geschenk.",
         "tr": "Öğrenmek bir hediyedir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt „Iqra“?",
+        "tr": "\"İkra\" ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Lies!",
+          "tr": "Oku!"
+        },
+        {
+          "de": "Spiel!",
+          "tr": "Oyna!"
+        },
+        {
+          "de": "Schlaf!",
+          "tr": "Uyu!"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer sagte zum Propheten „Iqra“?",
+        "tr": "Peygamberimize \"İkra\" diyen kimdi?"
+      },
+      "options": [
+        {
+          "de": "der Engel Dschibril",
+          "tr": "Cebrail meleği"
+        },
+        {
+          "de": "ein König",
+          "tr": "bir kral"
+        },
+        {
+          "de": "ein Freund",
+          "tr": "bir arkadaş"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Für jeden Buchstaben aus dem Koran gibt es eine gute Belohnung.",
+        "tr": "Kur'an'dan okunan her harf için sevap vardır."
       },
       "correct": true
     }

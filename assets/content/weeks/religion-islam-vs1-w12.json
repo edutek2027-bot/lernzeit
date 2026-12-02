@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 12,
   "emoji": "⛵",
@@ -96,6 +96,95 @@
         "tr": "Nuh hayvanları da gemiye aldı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was baute Nuh?",
+        "tr": "Nuh ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "ein großes Schiff",
+          "tr": "büyük bir gemi"
+        },
+        {
+          "de": "ein Haus",
+          "tr": "bir ev"
+        },
+        {
+          "de": "eine Brücke",
+          "tr": "bir köprü"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Tiere jeder Art nahm Nuh mit?",
+        "tr": "Nuh her hayvandan kaç tane aldı?"
+      },
+      "options": [
+        {
+          "de": "ein Paar",
+          "tr": "bir çift"
+        },
+        {
+          "de": "hundert",
+          "tr": "yüz"
+        },
+        {
+          "de": "keins",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah beschützte alle auf dem Schiff.",
+        "tr": "Allah gemidekilerin hepsini korudu."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nuh sagte: Seid gut und glaubt an Allah.",
+        "tr": "Nuh \"İyi olun ve Allah'a inanın\" dedi."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was passierte lange?",
+        "tr": "Uzun süre ne oldu?"
+      },
+      "options": [
+        {
+          "de": "Es regnete.",
+          "tr": "Yağmur yağdı."
+        },
+        {
+          "de": "Es schneite.",
+          "tr": "Kar yağdı."
+        },
+        {
+          "de": "Es war heiß.",
+          "tr": "Hava sıcaktı."
+        }
+      ],
+      "correct": 0
     }
   ]
 }

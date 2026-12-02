@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 35,
   "emoji": "⛵",
@@ -100,6 +100,54 @@
         "tr": "Herkes iklimi korumaya katkıda bulunabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-vorsorge-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Vorsorge“?",
+        "tr": "„Önlem“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Heute handeln, um morgen Schaden zu vermeiden.",
+          "tr": "Yarın zarar görmemek için bugünden harekete geçmek."
+        },
+        {
+          "de": "Sulh bedeutet Versöhnung und Friedensschluss.",
+          "tr": "Sulh, barış ve uzlaşma demektir."
+        },
+        {
+          "de": "Vertrauen, dass sich ein guter Weg findet.",
+          "tr": "İyi bir yolun bulunacağına güvenmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-vorsorge-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Heute handeln, um morgen Schaden zu vermeiden.“",
+        "tr": "Hangi kavram uyar? „Yarın zarar görmemek için bugünden harekete geçmek.“"
+      },
+      "options": [
+        {
+          "de": "die Vorsorge",
+          "tr": "Önlem"
+        },
+        {
+          "de": "der Friedensschluss (Sulh)",
+          "tr": "Sulh"
+        },
+        {
+          "de": "die Zuversicht",
+          "tr": "İyimserlik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

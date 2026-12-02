@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 34,
   "emoji": "✊",
@@ -95,6 +95,54 @@
         "tr": "Irkçılığın İslam'da yeri yoktur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rassismus-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Rassismus“?",
+        "tr": "„Irkçılık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Menschen wegen Herkunft oder Hautfarbe abwerten.",
+          "tr": "İnsanları kökenleri ya da ten renkleri yüzünden aşağılamak."
+        },
+        {
+          "de": "Gemeinsamkeiten und Unterschiede benennen, ohne abzuwerten.",
+          "tr": "Küçümsemeden ortak ve farklı noktaları belirtmek."
+        },
+        {
+          "de": "Ein Hadith mit verlässlicher Überlieferung.",
+          "tr": "Güvenilir yolla aktarılmış hadis."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rassismus-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Menschen wegen Herkunft oder Hautfarbe abwerten.“",
+        "tr": "Hangi kavram uyar? „İnsanları kökenleri ya da ten renkleri yüzünden aşağılamak.“"
+      },
+      "options": [
+        {
+          "de": "der Rassismus",
+          "tr": "Irkçılık"
+        },
+        {
+          "de": "der faire Vergleich",
+          "tr": "Adil karşılaştırma"
+        },
+        {
+          "de": "sahih",
+          "tr": "Sahih"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w09",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 9,
   "emoji": "🐫",
@@ -117,6 +117,54 @@
         "tr": "Peygamberimiz yetim olarak büyüdü."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sira-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sira“?",
+        "tr": "„Siyer“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Lebensgeschichte des Propheten Muhammad.",
+          "tr": "Peygamberimizin hayat hikâyesi."
+        },
+        {
+          "de": "So heißen die schönsten Namen Allahs, die seine Eigenschaften beschreiben.",
+          "tr": "Allah'ın sıfatlarını anlatan en güzel isimlerine böyle denir."
+        },
+        {
+          "de": "Gute Führung heißt: Verantwortung übernehmen und andere einbeziehen.",
+          "tr": "İyi liderlik, sorumluluk almak ve başkalarını sürece katmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sira-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Lebensgeschichte des Propheten Muhammad.“",
+        "tr": "Hangi kavram uyar? „Peygamberimizin hayat hikâyesi.“"
+      },
+      "options": [
+        {
+          "de": "die Sira",
+          "tr": "Siyer"
+        },
+        {
+          "de": "al-Asma al-Husna",
+          "tr": "Esmâ-ül Hüsnâ"
+        },
+        {
+          "de": "gute Führung",
+          "tr": "İyi liderlik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

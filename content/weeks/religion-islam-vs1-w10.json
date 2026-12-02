@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w10",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 10,
   "emoji": "🐫",
@@ -122,6 +122,63 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie hieß die Mutter des Propheten?",
+        "tr": "Peygamberimizin annesinin adı neydi?"
+      },
+      "options": [
+        {
+          "de": "Amina",
+          "tr": "Âmine"
+        },
+        {
+          "de": "Halima",
+          "tr": "Halime"
+        },
+        {
+          "de": "Fatima",
+          "tr": "Fâtıma"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo lebte er als Baby bei Halima?",
+        "tr": "Bebekken Halime'nin yanında nerede yaşadı?"
+      },
+      "options": [
+        {
+          "de": "in der Wüste",
+          "tr": "çölde"
+        },
+        {
+          "de": "am Meer",
+          "tr": "deniz kenarında"
+        },
+        {
+          "de": "in Wien",
+          "tr": "Viyana'da"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Schon als Kind war der Prophet ehrlich und freundlich.",
+        "tr": "Peygamberimiz çocukken de dürüst ve nazikti."
+      },
+      "correct": true
     }
   ]
 }

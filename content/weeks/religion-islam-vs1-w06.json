@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w06",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 6,
   "emoji": "🌱",
@@ -99,6 +99,54 @@
         "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-bismillah-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Bismillah“?",
+        "tr": "„Bismillah“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "„Bismillah“ heißt „im Namen Allahs“.",
+          "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir."
+        },
+        {
+          "de": "Ein Engel ist ein Diener Allahs aus Licht.",
+          "tr": "Melek, Allah'ın nurdan yarattığı bir kuludur."
+        },
+        {
+          "de": "Die Moschee ist das Gotteshaus der Muslime.",
+          "tr": "Cami, Müslümanların ibadet ettiği yerdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-bismillah-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „„Bismillah“ heißt „im Namen Allahs“.“",
+        "tr": "Hangi kavram uyar? „\"Bismillah\", \"Allah'ın adıyla\" demektir.“"
+      },
+      "options": [
+        {
+          "de": "Bismillah",
+          "tr": "Bismillah"
+        },
+        {
+          "de": "der Engel (Malak)",
+          "tr": "Melek"
+        },
+        {
+          "de": "die Moschee",
+          "tr": "Cami"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

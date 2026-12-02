@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w14",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 14,
   "emoji": "🕊️",
@@ -102,6 +102,95 @@
       "statement": {
         "de": "Der Prophet war bereit, für den Frieden nachzugeben.",
         "tr": "Peygamberimiz barış için taviz vermeye hazırdı."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nannte der Koran den Vertrag von Hudaibiya?",
+        "tr": "Kur'an Hudeybiye Antlaşması'nı nasıl adlandırdı?"
+      },
+      "options": [
+        {
+          "de": "einen klaren Sieg",
+          "tr": "apaçık bir zafer"
+        },
+        {
+          "de": "eine Niederlage",
+          "tr": "bir yenilgi"
+        },
+        {
+          "de": "einen Fehler",
+          "tr": "bir hata"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "In welchem Jahr war Hudaibiya?",
+        "tr": "Hudeybiye hangi yıl oldu?"
+      },
+      "options": [
+        {
+          "de": "628",
+          "tr": "628"
+        },
+        {
+          "de": "570",
+          "tr": "570"
+        },
+        {
+          "de": "1683",
+          "tr": "1683"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet gab nach, um den Frieden zu sichern.",
+        "tr": "Peygamberimiz barışı sağlamak için taviz verdi."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet Sulh?",
+        "tr": "Sulh ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Versöhnung, Friedensschluss",
+          "tr": "barış, uzlaşma"
+        },
+        {
+          "de": "Wettkampf",
+          "tr": "yarışma"
+        },
+        {
+          "de": "Reise",
+          "tr": "yolculuk"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In den Friedensjahren lernten viele Menschen den Islam kennen.",
+        "tr": "Barış yıllarında birçok insan İslam'ı tanıdı."
       },
       "correct": true
     }

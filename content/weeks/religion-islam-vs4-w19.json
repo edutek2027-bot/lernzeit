@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w19",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 19,
   "emoji": "📄",
@@ -87,6 +87,95 @@
         "tr": "Başarısızlıktan sonra pes ederim."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tut der Gläubige, wenn es ihm gut geht?",
+        "tr": "Mümin işleri iyi gidince ne yapar?"
+      },
+      "options": [
+        {
+          "de": "Er ist dankbar.",
+          "tr": "Şükreder."
+        },
+        {
+          "de": "Er gibt an.",
+          "tr": "Böbürlenir."
+        },
+        {
+          "de": "Er lacht andere aus.",
+          "tr": "Başkalarına güler."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tut der Gläubige, wenn ihn Schweres trifft?",
+        "tr": "Mümin başına zor bir şey gelince ne yapar?"
+      },
+      "options": [
+        {
+          "de": "Er ist geduldig.",
+          "tr": "Sabreder."
+        },
+        {
+          "de": "Er gibt auf.",
+          "tr": "Vazgeçer."
+        },
+        {
+          "de": "Er wird wütend.",
+          "tr": "Öfkelenir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Misserfolg zeigt, wo ich noch wachsen kann.",
+        "tr": "Başarısızlık nerede gelişebileceğimi gösterir."
+      },
+      "correct": true
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer gute Noten hat, kann anderen helfen.",
+        "tr": "İyi notları olan başkalarına yardım edebilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt man bei Erfolg?",
+        "tr": "Başarıda ne denir?"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Ich bin der Beste",
+          "tr": "En iyisi benim"
+        },
+        {
+          "de": "Nichts",
+          "tr": "Hiçbir şey"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

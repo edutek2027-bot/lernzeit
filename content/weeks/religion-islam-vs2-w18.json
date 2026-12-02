@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w18",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 18,
   "emoji": "🐘",
@@ -95,6 +95,54 @@
         "tr": "Peygamberimiz fil yılında doğdu."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fil-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Fil“?",
+        "tr": "„Fil“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Al-Fil heißt „der Elefant“. So heißt die 105. Sure.",
+          "tr": "Fil, \"fil\" demektir. 105. surenin adıdır."
+        },
+        {
+          "de": "Der Mihrab ist die Nische, die zur Kaaba zeigt.",
+          "tr": "Mihrap, Kâbe yönünü gösteren oyuktur."
+        },
+        {
+          "de": "Nicht mitmachen, wenn etwas falsch ist – auch wenn andere es tun.",
+          "tr": "Başkaları yapsa bile yanlış bir şeye katılmamak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fil-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Al-Fil heißt „der Elefant“. So heißt die 105. Sure.“",
+        "tr": "Hangi kavram uyar? „Fil, \"fil\" demektir. 105. surenin adıdır.“"
+      },
+      "options": [
+        {
+          "de": "al-Fil",
+          "tr": "Fil"
+        },
+        {
+          "de": "der Mihrab",
+          "tr": "Mihrap"
+        },
+        {
+          "de": "Nein sagen",
+          "tr": "Hayır demek"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

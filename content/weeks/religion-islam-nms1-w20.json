@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 20,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "Öz denetim ders çalışırken de yardımcı olur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-empathie-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Empathie“?",
+        "tr": "„Empati“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Empathie heißt: sich in andere hineinversetzen können.",
+          "tr": "Empati, kendini başkalarının yerine koyabilmektir."
+        },
+        {
+          "de": "So heißen Judentum, Christentum und Islam, weil sie sich auf Abraham/Ibrahim berufen.",
+          "tr": "Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'e dayandıkları için böyle adlandırılır."
+        },
+        {
+          "de": "Versöhnung heißt, einen Streit beenden und neu anfangen.",
+          "tr": "Barışma, bir kırgınlığı bitirip yeniden başlamaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-empathie-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Empathie heißt: sich in andere hineinversetzen können.“",
+        "tr": "Hangi kavram uyar? „Empati, kendini başkalarının yerine koyabilmektir.“"
+      },
+      "options": [
+        {
+          "de": "die Empathie",
+          "tr": "Empati"
+        },
+        {
+          "de": "abrahamitische Religionen",
+          "tr": "İbrahimî dinler"
+        },
+        {
+          "de": "die Versöhnung",
+          "tr": "Barışma"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

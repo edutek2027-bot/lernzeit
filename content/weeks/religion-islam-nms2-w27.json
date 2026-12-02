@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w27",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 27,
   "emoji": "👩",
@@ -112,6 +112,54 @@
         "tr": "Sahabeler Âişe'ye danışırdı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gelehrte-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gelehrte“?",
+        "tr": "„Kadın âlim“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Frau mit großem religiösem Wissen, die andere lehrt.",
+          "tr": "Büyük dinî bilgiye sahip ve başkalarına öğreten kadın."
+        },
+        {
+          "de": "Das siebenmalige Gehen zwischen Safa und Marwa beim Haddsch.",
+          "tr": "Hacda Safa ile Merve arasında yedi kez gidip gelmek."
+        },
+        {
+          "de": "Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.",
+          "tr": "Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gelehrte-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Frau mit großem religiösem Wissen, die andere lehrt.“",
+        "tr": "Hangi kavram uyar? „Büyük dinî bilgiye sahip ve başkalarına öğreten kadın.“"
+      },
+      "options": [
+        {
+          "de": "die Gelehrte",
+          "tr": "Kadın âlim"
+        },
+        {
+          "de": "der Sa'i",
+          "tr": "Sa'y"
+        },
+        {
+          "de": "der Felsendom",
+          "tr": "Kubbetü's-Sahra"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w37",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 37,
   "emoji": "🏠",
@@ -112,6 +112,54 @@
         "tr": "Ehl-i beyt sevgisi Sünnîleri ve Şiîleri birleştirir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ahl-al-bait-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Ahl al-Bait“?",
+        "tr": "„Ehl-i beyt“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Familie des Propheten Muhammad.",
+          "tr": "Peygamberimiz Hz. Muhammed'in ailesi."
+        },
+        {
+          "de": "Die Seite im Menschen, die nach sofortiger Befriedigung strebt.",
+          "tr": "İnsanda hemen tatmin olmak isteyen yön."
+        },
+        {
+          "de": "Der Beginn eines neuen Lebensabschnitts.",
+          "tr": "Hayatta yeni bir dönemin başlangıcı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ahl-al-bait-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Familie des Propheten Muhammad.“",
+        "tr": "Hangi kavram uyar? „Peygamberimiz Hz. Muhammed'in ailesi.“"
+      },
+      "options": [
+        {
+          "de": "Ahl al-Bait",
+          "tr": "Ehl-i beyt"
+        },
+        {
+          "de": "das Ego (Nafs)",
+          "tr": "Nefis"
+        },
+        {
+          "de": "der Aufbruch",
+          "tr": "Yola çıkış"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

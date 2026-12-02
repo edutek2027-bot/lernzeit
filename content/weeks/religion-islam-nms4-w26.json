@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w26",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 26,
   "emoji": "🙇",
@@ -95,6 +95,54 @@
         "tr": "Tevazu dinlemeyi de içerir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tawadu-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Bescheidenheit (Tawadu')“?",
+        "tr": "„Tevazu“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sich nicht über andere stellen – auch nicht mit der eigenen Meinung.",
+          "tr": "Kendini, görüşüyle bile olsa başkalarından üstün görmemek."
+        },
+        {
+          "de": "Das Gefühl, allein und nicht verbunden zu sein.",
+          "tr": "Yalnız ve bağlantısız hissetmek."
+        },
+        {
+          "de": "Nach Mekka und Medina ist die al-Aqsa-Moschee die drittheiligste Stätte im Islam.",
+          "tr": "Mekke ve Medine'den sonra Mescid-i Aksa İslam'ın üçüncü kutsal mekânıdır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tawadu-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sich nicht über andere stellen – auch nicht mit der eigenen Meinung.“",
+        "tr": "Hangi kavram uyar? „Kendini, görüşüyle bile olsa başkalarından üstün görmemek.“"
+      },
+      "options": [
+        {
+          "de": "die Bescheidenheit (Tawadu')",
+          "tr": "Tevazu"
+        },
+        {
+          "de": "die Einsamkeit",
+          "tr": "Yalnızlık"
+        },
+        {
+          "de": "die drittheiligste Moschee",
+          "tr": "Üçüncü kutsal mescit"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

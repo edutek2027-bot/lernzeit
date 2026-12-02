@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w35",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 35,
   "emoji": "😊",
@@ -95,6 +95,54 @@
         "tr": "Halinden memnun insanlar şükreder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-qanaa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Zufriedenheit (Qana'a)“?",
+        "tr": "„Kanaat“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Mit dem zufrieden sein, was man hat.",
+          "tr": "Sahip olduklarıyla yetinmek."
+        },
+        {
+          "de": "Islah heißt: Streit beenden und Menschen wieder versöhnen.",
+          "tr": "Islah, kavgayı bitirmek ve insanları yeniden barıştırmaktır."
+        },
+        {
+          "de": "Eine Pflichtgabe am Ende des Ramadan für Bedürftige.",
+          "tr": "Ramazan sonunda ihtiyaç sahiplerine verilen zorunlu bağış."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-qanaa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Mit dem zufrieden sein, was man hat.“",
+        "tr": "Hangi kavram uyar? „Sahip olduklarıyla yetinmek.“"
+      },
+      "options": [
+        {
+          "de": "die Zufriedenheit (Qana'a)",
+          "tr": "Kanaat"
+        },
+        {
+          "de": "Frieden stiften (Islah)",
+          "tr": "Islah"
+        },
+        {
+          "de": "die Zakat al-Fitr",
+          "tr": "Fitre"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

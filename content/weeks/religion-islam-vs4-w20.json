@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 20,
   "emoji": "🌙",
@@ -92,6 +92,54 @@
         {
           "de": "nichts trinken, obwohl man krank ist",
           "tr": "hasta olduğu hâlde su içmemek"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-wille-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Willenskraft“?",
+        "tr": "„İrade“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Willenskraft heißt: Nein sagen können, auch wenn man etwas gerne möchte.",
+          "tr": "İrade, bir şeyi çok istesek bile \"hayır\" diyebilmektir."
+        },
+        {
+          "de": "Ein Gebet, das nicht Pflicht ist, aber Allah gefällt.",
+          "tr": "Farz olmayan ama Allah'ın hoşnut olduğu namaz."
+        },
+        {
+          "de": "Sidq heißt: die Wahrheit sagen und ehrlich handeln.",
+          "tr": "Sıdk; doğruyu söylemek ve dürüst davranmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-wille-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Willenskraft heißt: Nein sagen können, auch wenn man etwas gerne möchte.“",
+        "tr": "Hangi kavram uyar? „İrade, bir şeyi çok istesek bile \"hayır\" diyebilmektir.“"
+      },
+      "options": [
+        {
+          "de": "die Willenskraft",
+          "tr": "İrade"
+        },
+        {
+          "de": "das freiwillige Gebet (Nafila)",
+          "tr": "Nafile namaz"
+        },
+        {
+          "de": "die Ehrlichkeit (Sidq)",
+          "tr": "Doğruluk (Sıdk)"
         }
       ],
       "correct": 0

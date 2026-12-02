@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w10",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 10,
   "emoji": "⚖️",
@@ -95,6 +95,54 @@
         "tr": "Hadise göre din zorlaştırılmalıdır."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-wasat-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Mitte (Wasat)“?",
+        "tr": "„Orta yol (vasat)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Wasat heißt Ausgewogenheit: das richtige Maß in Glauben und Leben.",
+          "tr": "Vasat, inançta ve hayatta doğru ölçü, yani dengedir."
+        },
+        {
+          "de": "Yaqin ist eine tiefe innere Gewissheit im Glauben.",
+          "tr": "Yakîn, imandaki derin iç kesinliktir."
+        },
+        {
+          "de": "Auf Reisen werden Gebete mit vier Einheiten auf zwei verkürzt.",
+          "tr": "Yolculukta dört rekâtlı namazlar iki rekâta indirilir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-wasat-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Wasat heißt Ausgewogenheit: das richtige Maß in Glauben und Leben.“",
+        "tr": "Hangi kavram uyar? „Vasat, inançta ve hayatta doğru ölçü, yani dengedir.“"
+      },
+      "options": [
+        {
+          "de": "die Mitte (Wasat)",
+          "tr": "Orta yol (vasat)"
+        },
+        {
+          "de": "die Gewissheit (Yaqin)",
+          "tr": "Yakîn"
+        },
+        {
+          "de": "das Verkürzen (Qasr)",
+          "tr": "Kasr"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w30",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 30,
   "emoji": "🐈",
@@ -85,6 +85,81 @@
       "statement": {
         "de": "Tiere brauchen Futter und Wasser.",
         "tr": "Hayvanların yeme ve suya ihtiyacı vardır."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tat der Prophet mit der schlafenden Katze?",
+        "tr": "Peygamberimiz uyuyan kediye ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Er ließ sie schlafen.",
+          "tr": "Uyumasına izin verdi."
+        },
+        {
+          "de": "Er weckte sie.",
+          "tr": "Onu uyandırdı."
+        },
+        {
+          "de": "Er schimpfte.",
+          "tr": "Azarladı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Tiere brauchen Futter und Wasser.",
+        "tr": "Hayvanların yeme ve suya ihtiyacı vardır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir dürfen Tieren wehtun.",
+        "tr": "Hayvanların canını yakabiliriz."
+      },
+      "correct": false
+    },
+    {
+      "id": "x1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo schlief die Katze?",
+        "tr": "Kedi nerede uyuyordu?"
+      },
+      "options": [
+        {
+          "de": "auf dem Mantel des Propheten",
+          "tr": "Peygamberimizin hırkasında"
+        },
+        {
+          "de": "im Auto",
+          "tr": "arabada"
+        },
+        {
+          "de": "im Baum",
+          "tr": "ağaçta"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir sind lieb zu Tieren.",
+        "tr": "Hayvanlara iyi davranırız."
       },
       "correct": true
     }

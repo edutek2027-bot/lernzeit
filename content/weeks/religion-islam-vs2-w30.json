@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w30",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 30,
   "emoji": "🐦",
@@ -87,6 +87,63 @@
         "tr": "Allah adamın iyiliğinden hoşnut oldu."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gab der Mann dem durstigen Hund?",
+        "tr": "Adam susuz köpeğe ne verdi?"
+      },
+      "options": [
+        {
+          "de": "Wasser",
+          "tr": "su"
+        },
+        {
+          "de": "einen Ball",
+          "tr": "top"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah freute sich über die gute Tat.",
+        "tr": "Allah bu iyilikten hoşnut oldu."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie können wir Vögeln im Winter helfen?",
+        "tr": "Kışın kuşlara nasıl yardım edebiliriz?"
+      },
+      "options": [
+        {
+          "de": "Futter geben",
+          "tr": "yem vermek"
+        },
+        {
+          "de": "sie verjagen",
+          "tr": "onları kovalamak"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

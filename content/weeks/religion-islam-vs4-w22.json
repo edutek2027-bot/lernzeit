@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w22",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 22,
   "emoji": "📦",
@@ -95,6 +95,54 @@
         "tr": "Peygamberimiz Ramazan'da özellikle cömertti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-grosszuegig-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Großzügigkeit“?",
+        "tr": "„Cömertlik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Großzügig ist, wer gern gibt und teilt.",
+          "tr": "Cömert, seve seve veren ve paylaşan kişidir."
+        },
+        {
+          "de": "Kinderrechte sind Rechte, die jedes Kind auf der Welt hat.",
+          "tr": "Çocuk hakları, dünyadaki her çocuğun sahip olduğu haklardır."
+        },
+        {
+          "de": "Heimat ist der Ort, an dem man sich zu Hause fühlt.",
+          "tr": "Yurt, insanın kendini evinde hissettiği yerdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-grosszuegig-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Großzügig ist, wer gern gibt und teilt.“",
+        "tr": "Hangi kavram uyar? „Cömert, seve seve veren ve paylaşan kişidir.“"
+      },
+      "options": [
+        {
+          "de": "die Großzügigkeit",
+          "tr": "Cömertlik"
+        },
+        {
+          "de": "die Kinderrechte",
+          "tr": "Çocuk hakları"
+        },
+        {
+          "de": "die Heimat",
+          "tr": "Yurt"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

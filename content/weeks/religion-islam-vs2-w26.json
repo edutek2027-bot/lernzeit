@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w26",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 26,
   "emoji": "🗣️",
@@ -95,6 +95,54 @@
         "tr": "Başkalarına fikirleri yüzünden güleriz."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sanft-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sanftheit“?",
+        "tr": "„Yumuşaklık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Freundlich und ruhig miteinander umgehen.",
+          "tr": "Birbirine nazik ve sakin davranmak."
+        },
+        {
+          "de": "Dankbar sein heißt: merken, was man Gutes hat, und danke sagen.",
+          "tr": "Şükretmek; sahip olduğumuz güzellikleri fark edip teşekkür etmektir."
+        },
+        {
+          "de": "Ruhig bleiben und auf Allah vertrauen, auch wenn es schwer ist.",
+          "tr": "Zor olsa da sakin kalmak ve Allah'a güvenmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sanft-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Freundlich und ruhig miteinander umgehen.“",
+        "tr": "Hangi kavram uyar? „Birbirine nazik ve sakin davranmak.“"
+      },
+      "options": [
+        {
+          "de": "die Sanftheit",
+          "tr": "Yumuşaklık"
+        },
+        {
+          "de": "die Dankbarkeit (Schukr)",
+          "tr": "Şükür"
+        },
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

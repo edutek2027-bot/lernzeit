@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w21",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 21,
   "emoji": "🍽️",
@@ -98,6 +98,63 @@
         "de": "Kinder müssen noch nicht fasten.",
         "tr": "Çocukların henüz oruç tutması gerekmez."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie heißt das Essen am frühen Morgen?",
+        "tr": "Sabah erkenden yenen yemeğe ne denir?"
+      },
+      "options": [
+        {
+          "de": "Sahur",
+          "tr": "Sahur"
+        },
+        {
+          "de": "Iftar",
+          "tr": "İftar"
+        },
+        {
+          "de": "Jause",
+          "tr": "Beslenme"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Womit bricht man oft das Fasten?",
+        "tr": "Oruç çoğu zaman neyle açılır?"
+      },
+      "options": [
+        {
+          "de": "mit einer Dattel und Wasser",
+          "tr": "hurma ve suyla"
+        },
+        {
+          "de": "mit Eis",
+          "tr": "dondurmayla"
+        },
+        {
+          "de": "mit Kaffee",
+          "tr": "kahveyle"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kleine Kinder müssen schon fasten.",
+        "tr": "Küçük çocuklar oruç tutmak zorundadır."
+      },
+      "correct": false
     }
   ]
 }

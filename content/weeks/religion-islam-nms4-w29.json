@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w29",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 29,
   "emoji": "💳",
@@ -95,6 +95,54 @@
         "tr": "25:67'ye göre iyi insanlar harcarken orta yolu tutar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-budget-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Budget-Plan“?",
+        "tr": "„Bütçe planı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Überblick über Einnahmen und Ausgaben.",
+          "tr": "Gelir ve giderlere genel bakış."
+        },
+        {
+          "de": "„Mein Herr, mehre mir mein Wissen“ – eine Dua für alle, die lernen.",
+          "tr": "\"Rabbim, ilmimi artır\" – öğrenen herkes için bir dua."
+        },
+        {
+          "de": "Yaqin ist eine tiefe innere Gewissheit im Glauben.",
+          "tr": "Yakîn, imandaki derin iç kesinliktir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-budget-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Überblick über Einnahmen und Ausgaben.“",
+        "tr": "Hangi kavram uyar? „Gelir ve giderlere genel bakış.“"
+      },
+      "options": [
+        {
+          "de": "der Budget-Plan",
+          "tr": "Bütçe planı"
+        },
+        {
+          "de": "„Rabbi zidni ilma“",
+          "tr": "\"Rabbi zidnî ilmâ\""
+        },
+        {
+          "de": "die Gewissheit (Yaqin)",
+          "tr": "Yakîn"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

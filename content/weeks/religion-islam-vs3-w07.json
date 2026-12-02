@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w07",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 7,
   "emoji": "📜",
@@ -95,6 +95,54 @@
         "tr": "Bütün peygamberler aynı mesajı getirdi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gesandte-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gesandten“?",
+        "tr": "„Peygamberler“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Menschen, die Allah mit seiner Botschaft geschickt hat.",
+          "tr": "Allah'ın mesajıyla gönderdiği insanlar."
+        },
+        {
+          "de": "Eine Sure ist ein Kapitel des Koran.",
+          "tr": "Sure, Kur'an'ın bölümlerinden her biridir."
+        },
+        {
+          "de": "Die 97. Sure des Koran über die Nacht der Bestimmung.",
+          "tr": "Kur'an'ın Kadir Gecesi'ni anlatan 97. suresi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gesandte-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Menschen, die Allah mit seiner Botschaft geschickt hat.“",
+        "tr": "Hangi kavram uyar? „Allah'ın mesajıyla gönderdiği insanlar.“"
+      },
+      "options": [
+        {
+          "de": "die Gesandten",
+          "tr": "Peygamberler"
+        },
+        {
+          "de": "die Sure",
+          "tr": "Sure"
+        },
+        {
+          "de": "die Sure al-Qadr",
+          "tr": "Kadir Suresi"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

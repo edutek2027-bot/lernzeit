@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 8,
   "emoji": "🌳",
@@ -108,6 +108,54 @@
         "de": "Er übernahm Verantwortung und bereute.",
         "tr": "Sorumluluk aldı ve pişman oldu."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-wuerde-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Menschenwürde“?",
+        "tr": "„İnsan onuru“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jeder Mensch ist von Allah geehrt und verdient Respekt.",
+          "tr": "Her insan Allah tarafından şerefli kılınmıştır ve saygıyı hak eder."
+        },
+        {
+          "de": "Jüdisches Fest zur Erinnerung an die Befreiung aus Ägypten.",
+          "tr": "Mısır'dan kurtuluşu anan Yahudi bayramı."
+        },
+        {
+          "de": "Frauen und Männer haben vor Allah die gleiche Würde und den gleichen Wert.",
+          "tr": "Kadın ve erkek Allah katında aynı onura ve değere sahiptir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-wuerde-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jeder Mensch ist von Allah geehrt und verdient Respekt.“",
+        "tr": "Hangi kavram uyar? „Her insan Allah tarafından şerefli kılınmıştır ve saygıyı hak eder.“"
+      },
+      "options": [
+        {
+          "de": "die Menschenwürde",
+          "tr": "İnsan onuru"
+        },
+        {
+          "de": "Pessach",
+          "tr": "Pesah"
+        },
+        {
+          "de": "die Gleichwürdigkeit",
+          "tr": "Eşit onur"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

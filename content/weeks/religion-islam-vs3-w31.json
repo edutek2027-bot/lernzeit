@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w31",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 31,
   "emoji": "🌿",
@@ -95,6 +95,54 @@
         "tr": "Hastaları ziyaret etmek güzel bir davranıştır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-krankenbesuch-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Krankenbesuch“?",
+        "tr": "„Hasta ziyareti“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Kranke zu besuchen ist im Islam eine gute Tat.",
+          "tr": "Hastaları ziyaret etmek İslam'da güzel bir davranıştır."
+        },
+        {
+          "de": "Der Islam macht Ausnahmen, damit niemand Schaden nimmt.",
+          "tr": "İslam, kimse zarar görmesin diye istisnalar tanır."
+        },
+        {
+          "de": "Eine Pflichtgabe am Ende des Ramadan für Bedürftige.",
+          "tr": "Ramazan sonunda ihtiyaç sahiplerine verilen zorunlu bağış."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-krankenbesuch-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Kranke zu besuchen ist im Islam eine gute Tat.“",
+        "tr": "Hangi kavram uyar? „Hastaları ziyaret etmek İslam'da güzel bir davranıştır.“"
+      },
+      "options": [
+        {
+          "de": "der Krankenbesuch",
+          "tr": "Hasta ziyareti"
+        },
+        {
+          "de": "die Erleichterung",
+          "tr": "Kolaylık"
+        },
+        {
+          "de": "die Zakat al-Fitr",
+          "tr": "Fitre"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

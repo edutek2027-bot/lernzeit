@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 8,
   "emoji": "🌟",
@@ -124,6 +124,54 @@
         {
           "de": "China",
           "tr": "Çin"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sabr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Geduld (Sabr)“?",
+        "tr": "„Sabır“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Geduld heißt: in schweren Zeiten ruhig bleiben und auf Allah vertrauen.",
+          "tr": "Sabır, zor zamanlarda sakin kalıp Allah'a güvenmektir."
+        },
+        {
+          "de": "Die Zakat ist die Pflichtabgabe für Bedürftige – eine der fünf Säulen.",
+          "tr": "Zekât, ihtiyaç sahiplerine verilmesi farz olan paydır; İslam'ın beş şartından biridir."
+        },
+        {
+          "de": "Der erste Monat des islamischen Jahres.",
+          "tr": "Hicri yılın ilk ayı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sabr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Geduld heißt: in schweren Zeiten ruhig bleiben und auf Allah vertrauen.“",
+        "tr": "Hangi kavram uyar? „Sabır, zor zamanlarda sakin kalıp Allah'a güvenmektir.“"
+      },
+      "options": [
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        },
+        {
+          "de": "die Zakat",
+          "tr": "Zekât"
+        },
+        {
+          "de": "der Muharram",
+          "tr": "Muharrem"
         }
       ],
       "correct": 0

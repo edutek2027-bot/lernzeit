@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 15,
   "emoji": "🎉",
@@ -99,6 +99,54 @@
         "tr": "Başkaları farklı bayramlar kutlasa da onlara nazik davranırız."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fest-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Fest“?",
+        "tr": "„Bayram“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern.",
+          "tr": "Bayram, birlikte kutladığımız sevinçli bir gündür."
+        },
+        {
+          "de": "Das Minarett ist der Turm einer Moschee.",
+          "tr": "Minare, caminin kulesidir."
+        },
+        {
+          "de": "Die erste Sure. Sie heißt „die Eröffnende“.",
+          "tr": "İlk suredir. Adı \"açan\" demektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fest-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern.“",
+        "tr": "Hangi kavram uyar? „Bayram, birlikte kutladığımız sevinçli bir gündür.“"
+      },
+      "options": [
+        {
+          "de": "das Fest",
+          "tr": "Bayram"
+        },
+        {
+          "de": "das Minarett",
+          "tr": "Minare"
+        },
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

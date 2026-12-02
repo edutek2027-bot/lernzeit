@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w10",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 10,
   "emoji": "🧠",
@@ -119,6 +119,100 @@
         "tr": "Hayattaki şeylerin çoğu helaldir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-halal-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „halal“?",
+        "tr": "„Helal“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Halal ist, was erlaubt und gut ist.",
+          "tr": "Helal, izin verilen ve iyi olandır."
+        },
+        {
+          "de": "Vers 2:255, einer der bekanntesten Verse des Koran.",
+          "tr": "2:255. ayet; Kur'an'ın en bilinen ayetlerinden biri."
+        },
+        {
+          "de": "Eine Rakaa ist eine Gebetseinheit aus Stehen, Verbeugen und Niederwerfen.",
+          "tr": "Rekât; kıyam, rükû ve secdeden oluşan namaz birimidir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-halal-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Halal ist, was erlaubt und gut ist.“",
+        "tr": "Hangi kavram uyar? „Helal, izin verilen ve iyi olandır.“"
+      },
+      "options": [
+        {
+          "de": "halal",
+          "tr": "Helal"
+        },
+        {
+          "de": "Ayat al-Kursi",
+          "tr": "Âyetü'l-Kürsî"
+        },
+        {
+          "de": "die Rakaa",
+          "tr": "Rekât"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-haram-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „haram“?",
+        "tr": "„Haram“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Haram ist, was Allah verboten hat, weil es schadet.",
+          "tr": "Haram, zarar verdiği için Allah'ın yasakladığı şeydir."
+        },
+        {
+          "de": "Die Quelle in Mekka, die Allah für Hadschar und Ismail sprudeln ließ.",
+          "tr": "Allah'ın Hacer ve İsmail için Mekke'de fışkırttığı kaynak."
+        },
+        {
+          "de": "Sein Bestes tun und auf Allah vertrauen.",
+          "tr": "Elinden geleni yapıp Allah'a güvenmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-haram-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Haram ist, was Allah verboten hat, weil es schadet.“",
+        "tr": "Hangi kavram uyar? „Haram, zarar verdiği için Allah'ın yasakladığı şeydir.“"
+      },
+      "options": [
+        {
+          "de": "haram",
+          "tr": "Haram"
+        },
+        {
+          "de": "die Zamzam-Quelle",
+          "tr": "Zemzem"
+        },
+        {
+          "de": "das Gottvertrauen (Tawakkul)",
+          "tr": "Tevekkül"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

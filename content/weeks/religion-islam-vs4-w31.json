@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w31",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 31,
   "emoji": "🫀",
@@ -95,6 +95,54 @@
         "tr": "Biri bana dokunmak isterse \"hayır\" diyebilirim."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-schutz-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Selbstschutz“?",
+        "tr": "„Kendini koruma“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Selbstschutz heißt: auf meine Gefühle hören und mir Hilfe holen.",
+          "tr": "Kendini koruma, duygularını dinlemek ve yardım istemektir."
+        },
+        {
+          "de": "Itikaf ist das Verweilen in der Moschee zum Gebet und Nachdenken.",
+          "tr": "İtikâf, ibadet ve tefekkür için camide kalmaktır."
+        },
+        {
+          "de": "Ein Gebet, das nicht Pflicht ist, aber Allah gefällt.",
+          "tr": "Farz olmayan ama Allah'ın hoşnut olduğu namaz."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-schutz-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Selbstschutz heißt: auf meine Gefühle hören und mir Hilfe holen.“",
+        "tr": "Hangi kavram uyar? „Kendini koruma, duygularını dinlemek ve yardım istemektir.“"
+      },
+      "options": [
+        {
+          "de": "Selbstschutz",
+          "tr": "Kendini koruma"
+        },
+        {
+          "de": "der Itikaf",
+          "tr": "İtikâf"
+        },
+        {
+          "de": "das freiwillige Gebet (Nafila)",
+          "tr": "Nafile namaz"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

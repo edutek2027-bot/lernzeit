@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 9,
   "emoji": "🌊",
@@ -104,6 +104,54 @@
         "tr": "Allah Musa için denizde bir yol açtı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gerechtigkeit-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gerechtigkeit (Adl)“?",
+        "tr": "„Adalet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gerecht sein heißt: alle fair behandeln und niemandem Unrecht tun.",
+          "tr": "Adaletli olmak, herkese hakkını vermek ve kimseye haksızlık etmemektir."
+        },
+        {
+          "de": "Kranke zu besuchen ist im Islam eine gute Tat.",
+          "tr": "Hastaları ziyaret etmek İslam'da güzel bir davranıştır."
+        },
+        {
+          "de": "Offenbarung heißt: Allah teilt einem Propheten seine Botschaft mit.",
+          "tr": "Vahiy, Allah'ın mesajını bir peygambere bildirmesidir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gerechtigkeit-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gerecht sein heißt: alle fair behandeln und niemandem Unrecht tun.“",
+        "tr": "Hangi kavram uyar? „Adaletli olmak, herkese hakkını vermek ve kimseye haksızlık etmemektir.“"
+      },
+      "options": [
+        {
+          "de": "die Gerechtigkeit (Adl)",
+          "tr": "Adalet"
+        },
+        {
+          "de": "der Krankenbesuch",
+          "tr": "Hasta ziyareti"
+        },
+        {
+          "de": "die Offenbarung (Wahy)",
+          "tr": "Vahiy"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

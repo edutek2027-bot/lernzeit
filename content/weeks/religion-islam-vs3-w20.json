@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 20,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "Müslümanlardan önceki insanlar da oruç tuttu."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-taqwa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Gottesbewusstsein (Taqwa)“?",
+        "tr": "„Takva“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Taqwa heißt: immer daran denken, dass Allah uns sieht.",
+          "tr": "Takva, Allah'ın bizi gördüğünü her zaman hatırlamaktır."
+        },
+        {
+          "de": "Sadaqa ist eine freiwillige gute Gabe oder Tat.",
+          "tr": "Sadaka, gönüllü olarak yapılan iyilik ya da bağıştır."
+        },
+        {
+          "de": "Gern geben und teilen.",
+          "tr": "Seve seve vermek ve paylaşmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-taqwa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Taqwa heißt: immer daran denken, dass Allah uns sieht.“",
+        "tr": "Hangi kavram uyar? „Takva, Allah'ın bizi gördüğünü her zaman hatırlamaktır.“"
+      },
+      "options": [
+        {
+          "de": "das Gottesbewusstsein (Taqwa)",
+          "tr": "Takva"
+        },
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        },
+        {
+          "de": "die Großzügigkeit",
+          "tr": "Cömertlik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

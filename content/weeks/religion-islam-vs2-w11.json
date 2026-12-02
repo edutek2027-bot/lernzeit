@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 11,
   "emoji": "🥪",
@@ -101,6 +101,54 @@
         {
           "de": "Nichts tun",
           "tr": "Hiçbir şey yapmam"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sadaqa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sadaqa“?",
+        "tr": "„Sadaka“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sadaqa ist eine freiwillige gute Gabe, zum Beispiel Essen, Hilfe oder ein Lächeln.",
+          "tr": "Sadaka; yiyecek, yardım ya da bir gülümseme gibi gönülden verilen iyiliktir."
+        },
+        {
+          "de": "„Alhamdulillah“ heißt „Gott sei Dank“. Wir sagen es, wenn wir dankbar sind.",
+          "tr": "\"Elhamdülillah\", \"Hamd Allah'a mahsustur\" demektir. Şükrettiğimizde söyleriz."
+        },
+        {
+          "de": "Nicht mitmachen, wenn etwas falsch ist – auch wenn andere es tun.",
+          "tr": "Başkaları yapsa bile yanlış bir şeye katılmamak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sadaqa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sadaqa ist eine freiwillige gute Gabe, zum Beispiel Essen, Hilfe oder ein Lächeln.“",
+        "tr": "Hangi kavram uyar? „Sadaka; yiyecek, yardım ya da bir gülümseme gibi gönülden verilen iyiliktir.“"
+      },
+      "options": [
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        },
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Nein sagen",
+          "tr": "Hayır demek"
         }
       ],
       "correct": 0

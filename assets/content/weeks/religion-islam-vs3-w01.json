@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 1,
   "emoji": "🎒",
@@ -108,6 +108,95 @@
         "de": "Man lernt das ganze Leben lang.",
         "tr": "İnsan hayatı boyunca öğrenir."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was war das erste offenbarte Wort?",
+        "tr": "İlk inen kelime neydi?"
+      },
+      "options": [
+        {
+          "de": "Iqra – Lies!",
+          "tr": "İkra – Oku!"
+        },
+        {
+          "de": "Salam",
+          "tr": "Selam"
+        },
+        {
+          "de": "Amin",
+          "tr": "Âmin"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Islam ist Lernen sehr wichtig.",
+        "tr": "İslam'da öğrenmek çok önemlidir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Ilm?",
+        "tr": "İlim ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Wissen",
+          "tr": "bilgi"
+        },
+        {
+          "de": "Spiel",
+          "tr": "oyun"
+        },
+        {
+          "de": "Essen",
+          "tr": "yemek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime sollen nur als Kinder lernen.",
+        "tr": "Müslümanlar sadece çocukken öğrenmelidir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie lernen wir in der Klasse?",
+        "tr": "Sınıfta nasıl öğreniriz?"
+      },
+      "options": [
+        {
+          "de": "gemeinsam und hilfsbereit",
+          "tr": "birlikte ve yardımlaşarak"
+        },
+        {
+          "de": "jeder gegen jeden",
+          "tr": "herkes birbirine karşı"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

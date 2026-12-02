@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 23,
   "emoji": "✨",
@@ -95,6 +95,54 @@
         "tr": "97. sureye göre bu gece sabaha kadar esenliktir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-qadr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Qadr“?",
+        "tr": "„Kadir“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Qadr bedeutet Bestimmung, Wert oder Würde.",
+          "tr": "Kadir; takdir, değer ya da şeref demektir."
+        },
+        {
+          "de": "Ganz bei der anderen Person sein und zeigen, dass man verstanden hat.",
+          "tr": "Tamamen karşıdakine odaklanmak ve anladığını göstermek."
+        },
+        {
+          "de": "Jeder Mensch ist von Allah geehrt und verdient Respekt.",
+          "tr": "Her insan Allah tarafından şerefli kılınmıştır ve saygıyı hak eder."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-qadr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Qadr bedeutet Bestimmung, Wert oder Würde.“",
+        "tr": "Hangi kavram uyar? „Kadir; takdir, değer ya da şeref demektir.“"
+      },
+      "options": [
+        {
+          "de": "al-Qadr",
+          "tr": "Kadir"
+        },
+        {
+          "de": "aktives Zuhören",
+          "tr": "Etkin dinleme"
+        },
+        {
+          "de": "die Menschenwürde",
+          "tr": "İnsan onuru"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

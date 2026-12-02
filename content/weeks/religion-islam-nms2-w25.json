@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 25,
   "emoji": "📜",
@@ -95,6 +95,54 @@
         "tr": "Adil bir karşılaştırmada diğer din küçümsenir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-vergleich-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der faire Vergleich“?",
+        "tr": "„Adil karşılaştırma“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gemeinsamkeiten und Unterschiede benennen, ohne abzuwerten.",
+          "tr": "Küçümsemeden ortak ve farklı noktaları belirtmek."
+        },
+        {
+          "de": "Der Negus war der christliche König von Abessinien, der die Muslime schützte.",
+          "tr": "Necâşî, Müslümanları koruyan Habeşistan'ın Hristiyan hükümdarıydı."
+        },
+        {
+          "de": "Das siebenmalige Gehen zwischen Safa und Marwa beim Haddsch.",
+          "tr": "Hacda Safa ile Merve arasında yedi kez gidip gelmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-vergleich-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gemeinsamkeiten und Unterschiede benennen, ohne abzuwerten.“",
+        "tr": "Hangi kavram uyar? „Küçümsemeden ortak ve farklı noktaları belirtmek.“"
+      },
+      "options": [
+        {
+          "de": "der faire Vergleich",
+          "tr": "Adil karşılaştırma"
+        },
+        {
+          "de": "der Negus",
+          "tr": "Necâşî"
+        },
+        {
+          "de": "der Sa'i",
+          "tr": "Sa'y"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

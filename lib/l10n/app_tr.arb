@@ -14,7 +14,7 @@
   "subjectMath": "Matematik",
   "subjectGerman": "Almanca",
   "subjectEnglish": "İngilizce",
-  "subjectValues": "Din ve Ahlak",
+  "subjectValues": "Din Dersi",
   "levelNumber": "Seviye {number}",
   "lockedHint": "Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.",
   "levelMath1": "10'a kadar sayma ve toplama",

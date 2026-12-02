@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w10",
-  "version": 3,
+  "version": 4,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 10,
   "emoji": "🐋",
@@ -85,6 +85,63 @@
       "statement": {
         "de": "Auch Propheten kannten Sorge und Angst.",
         "tr": "Peygamberler de endişe ve korkuyu bilirdi."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum ging Yunus fort?",
+        "tr": "Yunus neden gitti?"
+      },
+      "options": [
+        {
+          "de": "weil er ungeduldig wurde",
+          "tr": "sabırsızlandığı için"
+        },
+        {
+          "de": "weil er Urlaub wollte",
+          "tr": "tatil istediği için"
+        },
+        {
+          "de": "weil er krank war",
+          "tr": "hasta olduğu için"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was betete Yunus?",
+        "tr": "Yunus nasıl dua etti?"
+      },
+      "options": [
+        {
+          "de": "„Es gibt keinen Gott außer dir.“",
+          "tr": "\"Senden başka ilah yoktur.\""
+        },
+        {
+          "de": "„Ich bin der Beste.“",
+          "tr": "\"En iyisi benim.\""
+        },
+        {
+          "de": "Er betete nicht.",
+          "tr": "Dua etmedi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn wir Angst haben, dürfen wir mit Vertrauten sprechen.",
+        "tr": "Korktuğumuzda güvendiğimiz biriyle konuşabiliriz."
       },
       "correct": true
     }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 1,
   "emoji": "🧭",
@@ -116,6 +116,95 @@
         "tr": "Dürüst çalışmak da ibadet olabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Prophet war Schmied?",
+        "tr": "Hangi peygamber demirciydi?"
+      },
+      "options": [
+        {
+          "de": "Dawud",
+          "tr": "Davud"
+        },
+        {
+          "de": "Nuh",
+          "tr": "Nuh"
+        },
+        {
+          "de": "Yunus",
+          "tr": "Yunus"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Speise ist laut Hadith die beste?",
+        "tr": "Hadise göre en hayırlı yiyecek hangisidir?"
+      },
+      "options": [
+        {
+          "de": "die durch eigene Arbeit verdiente",
+          "tr": "kendi emeğiyle kazanılan"
+        },
+        {
+          "de": "die teuerste",
+          "tr": "en pahalı olan"
+        },
+        {
+          "de": "die geschenkte",
+          "tr": "hediye edilen"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ehrliche Arbeit mit guter Absicht kann Ibada sein.",
+        "tr": "İyi niyetle yapılan dürüst iş ibadet olabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Frage hilft bei der Berufswahl?",
+        "tr": "Meslek seçiminde hangi soru yardımcı olur?"
+      },
+      "options": [
+        {
+          "de": "Was kann ich gut?",
+          "tr": "Neyi iyi yapabilirim?"
+        },
+        {
+          "de": "Was ist am bequemsten?",
+          "tr": "En rahatı hangisi?"
+        },
+        {
+          "de": "Was machen alle?",
+          "tr": "Herkes ne yapıyor?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ibada ist nur Gebet und Fasten.",
+        "tr": "İbadet sadece namaz ve oruçtur."
+      },
+      "correct": false
     }
   ]
 }

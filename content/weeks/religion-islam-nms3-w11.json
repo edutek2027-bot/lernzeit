@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w11",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 11,
   "emoji": "🌐",
@@ -99,6 +99,54 @@
         "tr": "17:70'teki onur sadece Müslümanlar içindir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-menschenrechte-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Menschenrechte“?",
+        "tr": "„İnsan hakları“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Menschenrechte sind Rechte, die jedem Menschen zustehen, weil er ein Mensch ist.",
+          "tr": "İnsan hakları, her insanın insan olduğu için sahip olduğu haklardır."
+        },
+        {
+          "de": "Wörtlich „Leiter“ – der Aufstieg des Propheten.",
+          "tr": "Kelime anlamı \"merdiven\"; Peygamberimizin yükselişi."
+        },
+        {
+          "de": "Achira ist das ewige Leben nach dem Tod.",
+          "tr": "Ahiret, ölümden sonraki sonsuz hayattır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-menschenrechte-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Menschenrechte sind Rechte, die jedem Menschen zustehen, weil er ein Mensch ist.“",
+        "tr": "Hangi kavram uyar? „İnsan hakları, her insanın insan olduğu için sahip olduğu haklardır.“"
+      },
+      "options": [
+        {
+          "de": "die Menschenrechte",
+          "tr": "İnsan hakları"
+        },
+        {
+          "de": "Miradsch",
+          "tr": "Miraç"
+        },
+        {
+          "de": "das Jenseits (Achira)",
+          "tr": "Ahiret"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 24,
   "emoji": "🎉",
@@ -95,6 +95,54 @@
         "tr": "Bayram günlerinde bazı insanlar yalnızdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-einsamkeit-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Einsamkeit“?",
+        "tr": "„Yalnızlık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Gefühl, allein und nicht verbunden zu sein.",
+          "tr": "Yalnız ve bağlantısız hissetmek."
+        },
+        {
+          "de": "Eine erlaubte Ausnahme von einer religiösen Pflicht in besonderen Situationen.",
+          "tr": "Özel durumlarda dinî bir yükümlülükten izin verilen istisna."
+        },
+        {
+          "de": "Mizan ist das Gleichgewicht, das Allah in die Schöpfung gelegt hat.",
+          "tr": "Mîzan, Allah'ın yaratılışa koyduğu dengedir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-einsamkeit-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Gefühl, allein und nicht verbunden zu sein.“",
+        "tr": "Hangi kavram uyar? „Yalnız ve bağlantısız hissetmek.“"
+      },
+      "options": [
+        {
+          "de": "die Einsamkeit",
+          "tr": "Yalnızlık"
+        },
+        {
+          "de": "die Erleichterung (Rukhsa)",
+          "tr": "Ruhsat"
+        },
+        {
+          "de": "das Gleichgewicht (Mizan)",
+          "tr": "Mîzan"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

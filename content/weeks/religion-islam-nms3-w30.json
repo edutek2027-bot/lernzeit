@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w30",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 30,
   "emoji": "🎙️",
@@ -112,6 +112,54 @@
         "tr": "Peygamberimiz Kur'an'ı güzel okumayı tavsiye etti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tadschwid-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Tadschwid“?",
+        "tr": "„Tecvit“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Regeln für eine richtige und schöne Koranrezitation.",
+          "tr": "Kur'an'ı doğru ve güzel okumanın kuralları."
+        },
+        {
+          "de": "Jemand, der einen Hadith weitergibt.",
+          "tr": "Bir hadisi aktaran kişi."
+        },
+        {
+          "de": "Ayat sind die Verse des Koran, aber auch die Zeichen Allahs in der Natur.",
+          "tr": "Ayetler hem Kur'an'ın cümleleri hem de doğadaki Allah'ın işaretleridir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tadschwid-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Regeln für eine richtige und schöne Koranrezitation.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ı doğru ve güzel okumanın kuralları.“"
+      },
+      "options": [
+        {
+          "de": "der Tadschwid",
+          "tr": "Tecvit"
+        },
+        {
+          "de": "der Überlieferer (Rawi)",
+          "tr": "Râvi"
+        },
+        {
+          "de": "die Zeichen (Ayat)",
+          "tr": "Ayetler"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

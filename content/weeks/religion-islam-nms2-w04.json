@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w04",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 4,
   "emoji": "🌙",
@@ -108,6 +108,54 @@
         "de": "Er blieb geduldig und betete sogar für seine Gegner.",
         "tr": "Sabırlı kaldı ve düşmanları için bile dua etti."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-negus-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Negus“?",
+        "tr": "„Necâşî“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Negus war der christliche König von Abessinien, der die Muslime schützte.",
+          "tr": "Necâşî, Müslümanları koruyan Habeşistan'ın Hristiyan hükümdarıydı."
+        },
+        {
+          "de": "Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.",
+          "tr": "Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı."
+        },
+        {
+          "de": "Fragen helfen: Wer spricht? Zu wem? Was ist die Hauptaussage? Was bedeutet es heute?",
+          "tr": "Sorular yardımcı olur: Kim konuşuyor? Kime? Ana mesaj ne? Bugün ne anlama geliyor?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-negus-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Negus war der christliche König von Abessinien, der die Muslime schützte.“",
+        "tr": "Hangi kavram uyar? „Necâşî, Müslümanları koruyan Habeşistan'ın Hristiyan hükümdarıydı.“"
+      },
+      "options": [
+        {
+          "de": "der Negus",
+          "tr": "Necâşî"
+        },
+        {
+          "de": "der Felsendom",
+          "tr": "Kubbetü's-Sahra"
+        },
+        {
+          "de": "einen Vers erschließen",
+          "tr": "Bir ayeti anlamak"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w16",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 16,
   "emoji": "🧬",
@@ -95,6 +95,54 @@
         "tr": "Hadise göre zarar verilmemelidir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-amana-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Amana“?",
+        "tr": "„Emanet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Etwas Anvertrautes, auf das wir gut aufpassen müssen.",
+          "tr": "İyi korumamız gereken, bize güvenilerek bırakılan şey."
+        },
+        {
+          "de": "Innere Ruhe und Aufmerksamkeit im Gebet.",
+          "tr": "Namazda iç huzur ve dikkat."
+        },
+        {
+          "de": "Sidq bedeutet, in Worten und Taten wahrhaftig zu sein.",
+          "tr": "Sıdk, söz ve davranışta doğru olmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-amana-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Etwas Anvertrautes, auf das wir gut aufpassen müssen.“",
+        "tr": "Hangi kavram uyar? „İyi korumamız gereken, bize güvenilerek bırakılan şey.“"
+      },
+      "options": [
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        },
+        {
+          "de": "die Demut im Gebet (Chuschu)",
+          "tr": "Huşu"
+        },
+        {
+          "de": "die Wahrhaftigkeit (Sidq)",
+          "tr": "Sıdk"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

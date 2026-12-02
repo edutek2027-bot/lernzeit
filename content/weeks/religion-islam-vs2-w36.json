@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w36",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 36,
   "emoji": "❤️",
@@ -95,6 +95,54 @@
         "tr": "Peygamberimiz gibi nazik olmak ona olan sevgimizi gösterir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-salawat-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Segenswünsche (Salawat)“?",
+        "tr": "„Salavat“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Wir bitten Allah um Segen für den Propheten.",
+          "tr": "Allah'tan Peygamberimize rahmet dileriz."
+        },
+        {
+          "de": "„Alhamdulillah“ heißt „Gott sei Dank“. Wir sagen es, wenn wir dankbar sind.",
+          "tr": "\"Elhamdülillah\", \"Hamd Allah'a mahsustur\" demektir. Şükrettiğimizde söyleriz."
+        },
+        {
+          "de": "Der Schöpfer ist der, der alles gemacht hat. Muslime glauben, dass Allah der Schöpfer ist.",
+          "tr": "Yaratıcı, her şeyi yoktan var edendir. Müslümanlar Yaratıcının Allah olduğuna inanır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-salawat-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Wir bitten Allah um Segen für den Propheten.“",
+        "tr": "Hangi kavram uyar? „Allah'tan Peygamberimize rahmet dileriz.“"
+      },
+      "options": [
+        {
+          "de": "die Segenswünsche (Salawat)",
+          "tr": "Salavat"
+        },
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "der Schöpfer",
+          "tr": "Yaratıcı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

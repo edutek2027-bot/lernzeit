@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w10",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 10,
   "emoji": "🤍",
@@ -108,6 +108,54 @@
         "de": "Ehrlichkeit zählt immer – auch wenn niemand zusieht.",
         "tr": "Dürüstlük her zaman önemlidir; kimse görmese bile."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sidq-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Ehrlichkeit (Sidq)“?",
+        "tr": "„Doğruluk (Sıdk)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sidq heißt: die Wahrheit sagen und tun, was man versprochen hat.",
+          "tr": "Sıdk; doğruyu söylemek ve sözünü tutmaktır."
+        },
+        {
+          "de": "Der Schöpfer ist der, der alles gemacht hat. Muslime glauben, dass Allah der Schöpfer ist.",
+          "tr": "Yaratıcı, her şeyi yoktan var edendir. Müslümanlar Yaratıcının Allah olduğuna inanır."
+        },
+        {
+          "de": "Zwei schöne Namen Allahs aus der Bismillah: der Allerbarmer und der Barmherzige.",
+          "tr": "Besmeledeki iki güzel isim: çok merhametli ve çok esirgeyen."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sidq-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sidq heißt: die Wahrheit sagen und tun, was man versprochen hat.“",
+        "tr": "Hangi kavram uyar? „Sıdk; doğruyu söylemek ve sözünü tutmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Ehrlichkeit (Sidq)",
+          "tr": "Doğruluk (Sıdk)"
+        },
+        {
+          "de": "der Schöpfer",
+          "tr": "Yaratıcı"
+        },
+        {
+          "de": "ar-Rahman, ar-Rahim",
+          "tr": "er-Rahmân, er-Rahîm"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

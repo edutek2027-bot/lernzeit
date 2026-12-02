@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w15",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 15,
   "emoji": "🎄",
@@ -116,6 +116,54 @@
         "tr": "60:8'e göre Müslümanlar farklı dinlerden insanlara iyilik ve adaletle davranmalıdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-eid-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Fest (Eid)“?",
+        "tr": "„Bayram (Iyd)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eid ist das arabische Wort für Fest. Muslime feiern zwei große Eids.",
+          "tr": "Iyd, bayram anlamına gelen Arapça kelimedir. Müslümanlar iki büyük bayram kutlar."
+        },
+        {
+          "de": "Ibada umfasst Gebet und Fasten, aber auch jede gute Tat mit guter Absicht.",
+          "tr": "İbadet; namaz ve orucu, ama aynı zamanda iyi niyetle yapılan her güzel işi kapsar."
+        },
+        {
+          "de": "Nabi: Prophet mit Offenbarung. Rasul: Gesandter mit neuer Botschaft.",
+          "tr": "Nebi: vahiy alan peygamber. Resul: yeni mesajla gönderilen elçi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-eid-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eid ist das arabische Wort für Fest. Muslime feiern zwei große Eids.“",
+        "tr": "Hangi kavram uyar? „Iyd, bayram anlamına gelen Arapça kelimedir. Müslümanlar iki büyük bayram kutlar.“"
+      },
+      "options": [
+        {
+          "de": "das Fest (Eid)",
+          "tr": "Bayram (Iyd)"
+        },
+        {
+          "de": "der Gottesdienst (Ibada)",
+          "tr": "İbadet"
+        },
+        {
+          "de": "Rasul und Nabi",
+          "tr": "Resul ve nebi"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

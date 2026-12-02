@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 24,
   "emoji": "🍬",
@@ -92,6 +92,54 @@
         {
           "de": "in die Schule gehen",
           "tr": "okula gitmek"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-bayram-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Fest (Bayram/Eid)“?",
+        "tr": "„Bayram“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern und einander verzeihen.",
+          "tr": "Bayram, birlikte kutladığımız ve birbirimizi affettiğimiz sevinçli bir gündür."
+        },
+        {
+          "de": "Die Freunde und Gefährten des Propheten.",
+          "tr": "Peygamberimizin arkadaşları."
+        },
+        {
+          "de": "As-Sami ist einer der schönen Namen Allahs: Allah hört alles.",
+          "tr": "es-Semî, Allah'ın güzel isimlerinden biridir: Allah her şeyi işitir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-bayram-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern und einander verzeihen.“",
+        "tr": "Hangi kavram uyar? „Bayram, birlikte kutladığımız ve birbirimizi affettiğimiz sevinçli bir gündür.“"
+      },
+      "options": [
+        {
+          "de": "das Fest (Bayram/Eid)",
+          "tr": "Bayram"
+        },
+        {
+          "de": "die Sahaba",
+          "tr": "Sahabe"
+        },
+        {
+          "de": "as-Sami – Der Allhörende",
+          "tr": "es-Semî – her şeyi işiten"
         }
       ],
       "correct": 0

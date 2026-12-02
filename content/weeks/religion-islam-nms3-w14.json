@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 14,
   "emoji": "🙌",
@@ -99,6 +99,95 @@
         "tr": "Tarihte vakıflar hayvanlar için kurumlar da finanse etti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer sind laut Hadith die besten Menschen?",
+        "tr": "Hadise göre en hayırlı insanlar kimlerdir?"
+      },
+      "options": [
+        {
+          "de": "die anderen am meisten nützen",
+          "tr": "insanlara en faydalı olanlar"
+        },
+        {
+          "de": "die Reichsten",
+          "tr": "en zenginler"
+        },
+        {
+          "de": "die Berühmtesten",
+          "tr": "en ünlüler"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Waqf?",
+        "tr": "Vakıf nedir?"
+      },
+      "options": [
+        {
+          "de": "ein Vermögen für einen guten Zweck",
+          "tr": "hayır için ayrılmış mal"
+        },
+        {
+          "de": "ein Gebäude ohne Zweck",
+          "tr": "amaçsız bir bina"
+        },
+        {
+          "de": "eine Steuer",
+          "tr": "bir vergi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Stiftungen finanzierten auch Tierheime.",
+        "tr": "Vakıflar hayvan barınaklarını da finanse etti."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nur große Aktionen zählen.",
+        "tr": "Sadece büyük etkinlikler önemlidir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Beispiel für Ehrenamt?",
+        "tr": "Hangisi gönüllülüğe örnektir?"
+      },
+      "options": [
+        {
+          "de": "Vorlesen für Kinder",
+          "tr": "çocuklara kitap okumak"
+        },
+        {
+          "de": "Zuhause schlafen",
+          "tr": "evde uyumak"
+        },
+        {
+          "de": "Müll wegwerfen",
+          "tr": "çöp atmak"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

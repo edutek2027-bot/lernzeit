@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w34",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 34,
   "emoji": "🗳️",
@@ -95,6 +95,54 @@
         "tr": "Avusturya'da 16 yaşından itibaren oy kullanılabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-partizipation-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Partizipation“?",
+        "tr": "„Katılım“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sich an Entscheidungen in der Gesellschaft beteiligen.",
+          "tr": "Toplumdaki kararlara katılmak."
+        },
+        {
+          "de": "Das Gefühl, allein und nicht verbunden zu sein.",
+          "tr": "Yalnız ve bağlantısız hissetmek."
+        },
+        {
+          "de": "Wasat heißt Ausgewogenheit: das richtige Maß in Glauben und Leben.",
+          "tr": "Vasat, inançta ve hayatta doğru ölçü, yani dengedir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-partizipation-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sich an Entscheidungen in der Gesellschaft beteiligen.“",
+        "tr": "Hangi kavram uyar? „Toplumdaki kararlara katılmak.“"
+      },
+      "options": [
+        {
+          "de": "die Partizipation",
+          "tr": "Katılım"
+        },
+        {
+          "de": "die Einsamkeit",
+          "tr": "Yalnızlık"
+        },
+        {
+          "de": "die Mitte (Wasat)",
+          "tr": "Orta yol (vasat)"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

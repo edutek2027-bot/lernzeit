@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w33",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 33,
   "emoji": "🐑",
@@ -92,6 +92,54 @@
         {
           "de": "keins",
           "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-opferfest-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Opferfest“?",
+        "tr": "„Kurban Bayramı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Opferfest ist ein Fest, an dem Muslime mit Bedürftigen teilen.",
+          "tr": "Kurban Bayramı, Müslümanların ihtiyaç sahipleriyle paylaştığı bir bayramdır."
+        },
+        {
+          "de": "Sich versöhnen heißt: nach einem Streit wieder Freunde sein.",
+          "tr": "Barışmak, kavgadan sonra yeniden arkadaş olmaktır."
+        },
+        {
+          "de": "Sauberkeit heißt: Körper, Kleidung und Ort sauber halten.",
+          "tr": "Temizlik; vücudumuzu, kıyafetimizi ve yaşadığımız yeri temiz tutmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-opferfest-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Opferfest ist ein Fest, an dem Muslime mit Bedürftigen teilen.“",
+        "tr": "Hangi kavram uyar? „Kurban Bayramı, Müslümanların ihtiyaç sahipleriyle paylaştığı bir bayramdır.“"
+      },
+      "options": [
+        {
+          "de": "das Opferfest",
+          "tr": "Kurban Bayramı"
+        },
+        {
+          "de": "sich versöhnen",
+          "tr": "Barışmak"
+        },
+        {
+          "de": "die Sauberkeit",
+          "tr": "Temizlik"
         }
       ],
       "correct": 0

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w19",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 19,
   "emoji": "📄",
@@ -87,6 +87,95 @@
         "tr": "Notlar bir insan hakkında her şeyi söyler."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worauf schaut Allah?",
+        "tr": "Allah neye bakar?"
+      },
+      "options": [
+        {
+          "de": "auf Herzen und Taten",
+          "tr": "kalplere ve amellere"
+        },
+        {
+          "de": "auf Kleidung",
+          "tr": "kıyafetlere"
+        },
+        {
+          "de": "auf Noten",
+          "tr": "notlara"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Noten sagen alles über einen Menschen.",
+        "tr": "Notlar bir insan hakkında her şeyi söyler."
+      },
+      "correct": false
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tue ich bei einer schlechten Note?",
+        "tr": "Kötü bir not alınca ne yaparım?"
+      },
+      "options": [
+        {
+          "de": "überlegen, was ich besser üben kann",
+          "tr": "neyi daha iyi çalışabileceğimi düşünürüm"
+        },
+        {
+          "de": "aufgeben",
+          "tr": "vazgeçerim"
+        },
+        {
+          "de": "andere beschuldigen",
+          "tr": "başkalarını suçlarım"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ich darf mir Hilfe holen, wenn etwas schwer ist.",
+        "tr": "Bir şey zorsa yardım isteyebilirim."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was steht im Zeugnis?",
+        "tr": "Karnede ne yazar?"
+      },
+      "options": [
+        {
+          "de": "Noten",
+          "tr": "notlar"
+        },
+        {
+          "de": "Rezepte",
+          "tr": "yemek tarifleri"
+        },
+        {
+          "de": "Witze",
+          "tr": "fıkralar"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

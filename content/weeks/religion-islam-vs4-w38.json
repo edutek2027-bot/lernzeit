@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w38",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 38,
   "emoji": "🤝",
@@ -99,6 +99,54 @@
         "tr": "Dinimiz hakkındaki soruları sakin ve nazik bir şekilde cevaplarız."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-freundschaft-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Freundschaft“?",
+        "tr": "„Arkadaşlık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Freundschaft heißt: einander mögen, helfen und respektieren.",
+          "tr": "Arkadaşlık; birbirini sevmek, yardım etmek ve saygı göstermektir."
+        },
+        {
+          "de": "Der Imam leitet das gemeinsame Gebet.",
+          "tr": "İmam, cemaatle kılınan namazı kıldırır."
+        },
+        {
+          "de": "Amana ist etwas, das uns anvertraut wurde und auf das wir gut aufpassen.",
+          "tr": "Emanet, bize güvenilerek bırakılan ve iyi korumamız gereken şeydir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-freundschaft-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Freundschaft heißt: einander mögen, helfen und respektieren.“",
+        "tr": "Hangi kavram uyar? „Arkadaşlık; birbirini sevmek, yardım etmek ve saygı göstermektir.“"
+      },
+      "options": [
+        {
+          "de": "die Freundschaft",
+          "tr": "Arkadaşlık"
+        },
+        {
+          "de": "der Imam",
+          "tr": "İmam"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

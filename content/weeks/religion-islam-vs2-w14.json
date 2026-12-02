@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 14,
   "emoji": "🕋",
@@ -135,6 +135,95 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nannten die Menschen Muhammad?",
+        "tr": "İnsanlar Muhammed'e ne derdi?"
+      },
+      "options": [
+        {
+          "de": "al-Amin",
+          "tr": "el-Emin"
+        },
+        {
+          "de": "den Starken",
+          "tr": "güçlü"
+        },
+        {
+          "de": "den Reichen",
+          "tr": "zengin"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet al-Amin?",
+        "tr": "el-Emin ne demektir?"
+      },
+      "options": [
+        {
+          "de": "der Vertrauenswürdige",
+          "tr": "güvenilir"
+        },
+        {
+          "de": "der Schnelle",
+          "tr": "hızlı"
+        },
+        {
+          "de": "der Große",
+          "tr": "büyük"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet wurde in Mekka geboren.",
+        "tr": "Peygamberimiz Mekke'de doğdu."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie trugen alle den schwarzen Stein?",
+        "tr": "Siyah taşı herkes nasıl taşıdı?"
+      },
+      "options": [
+        {
+          "de": "gemeinsam auf einem Tuch",
+          "tr": "bir örtüyle birlikte"
+        },
+        {
+          "de": "mit einem Auto",
+          "tr": "bir arabayla"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç taşımadılar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime beten in Richtung der Kaaba.",
+        "tr": "Müslümanlar Kâbe'ye dönerek namaz kılar."
+      },
+      "correct": true
     }
   ]
 }

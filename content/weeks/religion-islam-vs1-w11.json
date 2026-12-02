@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 11,
   "emoji": "🕌",
@@ -109,6 +109,100 @@
         {
           "de": "Leuchtturm",
           "tr": "deniz feneri"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-moschee-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Moschee“?",
+        "tr": "„Cami“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Moschee ist das Gotteshaus der Muslime.",
+          "tr": "Cami, Müslümanların ibadet ettiği yerdir."
+        },
+        {
+          "de": "Salam heißt Frieden. Mit dem Salam wünschen wir einander Frieden.",
+          "tr": "Selam barış demektir. Selam vererek birbirimize barış dileriz."
+        },
+        {
+          "de": "Ich darf Nein sagen, wenn sich etwas nicht gut anfühlt.",
+          "tr": "Bir şey bana iyi gelmezse \"hayır\" diyebilirim."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-moschee-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Moschee ist das Gotteshaus der Muslime.“",
+        "tr": "Hangi kavram uyar? „Cami, Müslümanların ibadet ettiği yerdir.“"
+      },
+      "options": [
+        {
+          "de": "die Moschee",
+          "tr": "Cami"
+        },
+        {
+          "de": "der Salam",
+          "tr": "Selam"
+        },
+        {
+          "de": "Nein sagen",
+          "tr": "Hayır demek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-minarett-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Minarett“?",
+        "tr": "„Minare“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Minarett ist der Turm einer Moschee.",
+          "tr": "Minare, caminin kulesidir."
+        },
+        {
+          "de": "Die erste Sure. Sie heißt „die Eröffnende“.",
+          "tr": "İlk suredir. Adı \"açan\" demektir."
+        },
+        {
+          "de": "Ich darf Nein sagen, wenn sich etwas nicht gut anfühlt.",
+          "tr": "Bir şey bana iyi gelmezse \"hayır\" diyebilirim."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-minarett-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Minarett ist der Turm einer Moschee.“",
+        "tr": "Hangi kavram uyar? „Minare, caminin kulesidir.“"
+      },
+      "options": [
+        {
+          "de": "das Minarett",
+          "tr": "Minare"
+        },
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        },
+        {
+          "de": "Nein sagen",
+          "tr": "Hayır demek"
         }
       ],
       "correct": 0

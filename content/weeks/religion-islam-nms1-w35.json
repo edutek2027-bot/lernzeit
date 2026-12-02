@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 35,
   "emoji": "🗨️",
@@ -95,6 +95,54 @@
         "tr": "Etkin dinlemenin bir parçası göz temasıdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-zuhoeren-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „aktives Zuhören“?",
+        "tr": "„Etkin dinleme“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ganz bei der anderen Person sein und zeigen, dass man verstanden hat.",
+          "tr": "Tamamen karşıdakine odaklanmak ve anladığını göstermek."
+        },
+        {
+          "de": "Die 19. Sure des Koran, benannt nach Maryam.",
+          "tr": "Kur'an'ın 19. suresi; adını Meryem'den alır."
+        },
+        {
+          "de": "Gruppendruck ist, wenn andere uns drängen, etwas zu tun, das wir eigentlich nicht wollen.",
+          "tr": "Grup baskısı, başkalarının bizi aslında istemediğimiz bir şeyi yapmaya zorlamasıdır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-zuhoeren-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ganz bei der anderen Person sein und zeigen, dass man verstanden hat.“",
+        "tr": "Hangi kavram uyar? „Tamamen karşıdakine odaklanmak ve anladığını göstermek.“"
+      },
+      "options": [
+        {
+          "de": "aktives Zuhören",
+          "tr": "Etkin dinleme"
+        },
+        {
+          "de": "die Sure Maryam",
+          "tr": "Meryem Suresi"
+        },
+        {
+          "de": "der Gruppendruck",
+          "tr": "Grup baskısı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

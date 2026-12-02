@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w16",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 16,
   "emoji": "⏰",
@@ -137,6 +137,54 @@
         {
           "de": "Asr",
           "tr": "ikindi namazı"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-adhan-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Adhan“?",
+        "tr": "„Ezan“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Adhan ist der Gebetsruf. Er sagt: Es ist Zeit zum Beten.",
+          "tr": "Ezan namaza çağrıdır. Namaz vaktinin geldiğini bildirir."
+        },
+        {
+          "de": "Die 97. Sure des Koran über die Nacht der Bestimmung.",
+          "tr": "Kur'an'ın Kadir Gecesi'ni anlatan 97. suresi."
+        },
+        {
+          "de": "Der Islam macht Ausnahmen, damit niemand Schaden nimmt.",
+          "tr": "İslam, kimse zarar görmesin diye istisnalar tanır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-adhan-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Adhan ist der Gebetsruf. Er sagt: Es ist Zeit zum Beten.“",
+        "tr": "Hangi kavram uyar? „Ezan namaza çağrıdır. Namaz vaktinin geldiğini bildirir.“"
+      },
+      "options": [
+        {
+          "de": "der Adhan",
+          "tr": "Ezan"
+        },
+        {
+          "de": "die Sure al-Qadr",
+          "tr": "Kadir Suresi"
+        },
+        {
+          "de": "die Erleichterung",
+          "tr": "Kolaylık"
         }
       ],
       "correct": 0

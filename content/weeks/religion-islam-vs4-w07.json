@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 7,
   "emoji": "🧎",
@@ -127,6 +127,54 @@
         {
           "de": "Amin",
           "tr": "Âmin"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rakaa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Rakaa“?",
+        "tr": "„Rekât“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Rakaa ist eine Gebetseinheit aus Stehen, Verbeugen und Niederwerfen.",
+          "tr": "Rekât; kıyam, rükû ve secdeden oluşan namaz birimidir."
+        },
+        {
+          "de": "Jemand, der den ganzen Koran auswendig kann.",
+          "tr": "Kur'an'ın tamamını ezbere bilen kişi."
+        },
+        {
+          "de": "Selbstschutz heißt: auf meine Gefühle hören und mir Hilfe holen.",
+          "tr": "Kendini koruma, duygularını dinlemek ve yardım istemektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rakaa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Rakaa ist eine Gebetseinheit aus Stehen, Verbeugen und Niederwerfen.“",
+        "tr": "Hangi kavram uyar? „Rekât; kıyam, rükû ve secdeden oluşan namaz birimidir.“"
+      },
+      "options": [
+        {
+          "de": "die Rakaa",
+          "tr": "Rekât"
+        },
+        {
+          "de": "der Hafiz / die Hafiza",
+          "tr": "Hafız"
+        },
+        {
+          "de": "Selbstschutz",
+          "tr": "Kendini koruma"
         }
       ],
       "correct": 0

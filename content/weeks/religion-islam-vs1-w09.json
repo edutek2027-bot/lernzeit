@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 9,
   "emoji": "🧼",
@@ -104,6 +104,54 @@
         "tr": "Her gün dişlerimizi fırçalarız."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sauberkeit-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sauberkeit“?",
+        "tr": "„Temizlik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sauberkeit heißt: Körper, Kleidung und Ort sauber halten.",
+          "tr": "Temizlik; vücudumuzu, kıyafetimizi ve yaşadığımız yeri temiz tutmaktır."
+        },
+        {
+          "de": "Dua heißt: mit Allah sprechen und ihn um etwas bitten.",
+          "tr": "Dua, Allah ile konuşmak ve ondan bir şey istemektir."
+        },
+        {
+          "de": "Die Familie sind die Menschen, die zu Hause zusammengehören und einander lieb haben.",
+          "tr": "Aile, evde bir arada yaşayan ve birbirini seven insanlardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sauberkeit-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sauberkeit heißt: Körper, Kleidung und Ort sauber halten.“",
+        "tr": "Hangi kavram uyar? „Temizlik; vücudumuzu, kıyafetimizi ve yaşadığımız yeri temiz tutmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Sauberkeit",
+          "tr": "Temizlik"
+        },
+        {
+          "de": "die Dua",
+          "tr": "Dua"
+        },
+        {
+          "de": "die Familie",
+          "tr": "Aile"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

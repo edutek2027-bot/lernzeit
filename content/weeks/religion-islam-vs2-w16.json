@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w16",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 16,
   "emoji": "🌹",
@@ -102,6 +102,54 @@
         "tr": "Kadınlar ve erkekler öğrenip iyilik yapabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-vorbild-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Vorbild“?",
+        "tr": "„Örnek insan“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Mensch, von dem wir Gutes lernen.",
+          "tr": "Kendisinden güzel şeyler öğrendiğimiz kişi."
+        },
+        {
+          "de": "Freundlich und ruhig miteinander umgehen.",
+          "tr": "Birbirine nazik ve sakin davranmak."
+        },
+        {
+          "de": "Der Mihrab ist die Nische, die zur Kaaba zeigt.",
+          "tr": "Mihrap, Kâbe yönünü gösteren oyuktur."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-vorbild-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Mensch, von dem wir Gutes lernen.“",
+        "tr": "Hangi kavram uyar? „Kendisinden güzel şeyler öğrendiğimiz kişi.“"
+      },
+      "options": [
+        {
+          "de": "das Vorbild",
+          "tr": "Örnek insan"
+        },
+        {
+          "de": "die Sanftheit",
+          "tr": "Yumuşaklık"
+        },
+        {
+          "de": "der Mihrab",
+          "tr": "Mihrap"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

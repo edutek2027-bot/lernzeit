@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w22",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 22,
   "emoji": "🥣",
@@ -85,6 +85,95 @@
       "statement": {
         "de": "Teilen macht beide froh.",
         "tr": "Paylaşmak iki tarafı da sevindirir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bringt Elif zur Nachbarin?",
+        "tr": "Elif komşusuna ne götürüyor?"
+      },
+      "options": [
+        {
+          "de": "einen Teller Suppe",
+          "tr": "bir tabak çorba"
+        },
+        {
+          "de": "einen Ball",
+          "tr": "bir top"
+        },
+        {
+          "de": "ein Buch",
+          "tr": "bir kitap"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Teilen macht beide froh.",
+        "tr": "Paylaşmak iki tarafı da sevindirir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was teilen Muslime im Ramadan?",
+        "tr": "Müslümanlar Ramazan'da neleri paylaşır?"
+      },
+      "options": [
+        {
+          "de": "Essen, Kleidung und Zeit",
+          "tr": "yemek, kıyafet ve zaman"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        },
+        {
+          "de": "nur Spielzeug",
+          "tr": "sadece oyuncak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer kocht die Suppe für den Iftar?",
+        "tr": "İftar çorbasını kim pişiriyor?"
+      },
+      "options": [
+        {
+          "de": "Mama",
+          "tr": "annem"
+        },
+        {
+          "de": "die Nachbarin",
+          "tr": "komşu"
+        },
+        {
+          "de": "Elif",
+          "tr": "Elif"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Nachbarin freut sich über das Essen.",
+        "tr": "Komşu yemeğe çok seviniyor."
       },
       "correct": true
     }

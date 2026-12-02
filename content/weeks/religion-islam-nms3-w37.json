@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w37",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 37,
   "emoji": "🪣",
@@ -100,6 +100,54 @@
         "tr": "Musa karşılık beklemeden yardım etti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-zivilcourage-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Zivilcourage“?",
+        "tr": "„Sivil cesaret“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Den Mut haben, im Alltag für andere einzustehen.",
+          "tr": "Günlük hayatta başkaları için sorumluluk alma cesareti."
+        },
+        {
+          "de": "Die Regeln für eine richtige und schöne Koranrezitation.",
+          "tr": "Kur'an'ı doğru ve güzel okumanın kuralları."
+        },
+        {
+          "de": "Innere Ruhe, die Allah ins Herz legt.",
+          "tr": "Allah'ın kalbe verdiği iç huzur."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-zivilcourage-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Den Mut haben, im Alltag für andere einzustehen.“",
+        "tr": "Hangi kavram uyar? „Günlük hayatta başkaları için sorumluluk alma cesareti.“"
+      },
+      "options": [
+        {
+          "de": "die Zivilcourage",
+          "tr": "Sivil cesaret"
+        },
+        {
+          "de": "der Tadschwid",
+          "tr": "Tecvit"
+        },
+        {
+          "de": "die Gelassenheit (Sakina)",
+          "tr": "Sükûnet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

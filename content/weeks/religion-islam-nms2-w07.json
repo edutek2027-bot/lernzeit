@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w07",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 7,
   "emoji": "⚖️",
@@ -122,6 +122,54 @@
         "tr": "Günlük hayattaki çoğu şey serbesttir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ahkam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die fünf Kategorien (Ahkam)“?",
+        "tr": "„Beş hüküm“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Fard, Mustahab, Mubah, Makruh, Haram.",
+          "tr": "Farz, müstehap, mübah, mekruh, haram."
+        },
+        {
+          "de": "Etwas, das allen gehört und das alle schützen müssen.",
+          "tr": "Herkese ait olan ve herkesin koruması gereken şey."
+        },
+        {
+          "de": "Fragen helfen: Wer spricht? Zu wem? Was ist die Hauptaussage? Was bedeutet es heute?",
+          "tr": "Sorular yardımcı olur: Kim konuşuyor? Kime? Ana mesaj ne? Bugün ne anlama geliyor?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ahkam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Fard, Mustahab, Mubah, Makruh, Haram.“",
+        "tr": "Hangi kavram uyar? „Farz, müstehap, mübah, mekruh, haram.“"
+      },
+      "options": [
+        {
+          "de": "die fünf Kategorien (Ahkam)",
+          "tr": "Beş hüküm"
+        },
+        {
+          "de": "das Gemeingut",
+          "tr": "Ortak mal"
+        },
+        {
+          "de": "einen Vers erschließen",
+          "tr": "Bir ayeti anlamak"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

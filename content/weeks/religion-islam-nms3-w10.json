@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w10",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 10,
   "emoji": "📿",
@@ -116,6 +116,54 @@
         "tr": "Dua her dilde yapılabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-dhikr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Dhikr“?",
+        "tr": "„Zikir“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Dhikr ist das wiederholte Gedenken an Allah mit kurzen Lobpreisungen.",
+          "tr": "Zikir, kısa övgü sözleriyle Allah'ı tekrar tekrar anmaktır."
+        },
+        {
+          "de": "Das körperliche und seelische Wohlergehen von Tieren.",
+          "tr": "Hayvanların bedensel ve ruhsal iyiliği."
+        },
+        {
+          "de": "Vermögen wird so verteilt, dass Bedürftige versorgt werden.",
+          "tr": "Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dhikr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Dhikr ist das wiederholte Gedenken an Allah mit kurzen Lobpreisungen.“",
+        "tr": "Hangi kavram uyar? „Zikir, kısa övgü sözleriyle Allah'ı tekrar tekrar anmaktır.“"
+      },
+      "options": [
+        {
+          "de": "der Dhikr",
+          "tr": "Zikir"
+        },
+        {
+          "de": "das Tierwohl",
+          "tr": "Hayvan refahı"
+        },
+        {
+          "de": "die Umverteilung",
+          "tr": "Yeniden dağıtım"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

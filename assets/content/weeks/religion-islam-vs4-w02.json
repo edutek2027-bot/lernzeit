@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 2,
   "emoji": "☝️",
@@ -103,6 +103,95 @@
         "de": "Nichts ist Allah gleich.",
         "tr": "Hiçbir şey Allah'a denk değildir."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist der Tawhid?",
+        "tr": "Tevhit nedir?"
+      },
+      "options": [
+        {
+          "de": "der Glaube an den einen Gott",
+          "tr": "tek Allah'a inanç"
+        },
+        {
+          "de": "ein Gebet",
+          "tr": "bir namaz"
+        },
+        {
+          "de": "ein Fest",
+          "tr": "bir bayram"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Etwas in der Welt ist Allah gleich.",
+        "tr": "Dünyada Allah'a denk bir şey vardır."
+      },
+      "correct": false
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Die Sure al-Ikhlas ist so viel wert wie …",
+        "tr": "İhlâs Suresi neye denktir?"
+      },
+      "options": [
+        {
+          "de": "ein Drittel des Koran",
+          "tr": "Kur'an'ın üçte birine"
+        },
+        {
+          "de": "ein Buchstabe",
+          "tr": "bir harfe"
+        },
+        {
+          "de": "ein Tag",
+          "tr": "bir güne"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah hat nicht gezeugt und ist nicht gezeugt worden.",
+        "tr": "Allah doğurmamış ve doğmamıştır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Sure handelt vom Tawhid?",
+        "tr": "Hangi sure tevhidi anlatır?"
+      },
+      "options": [
+        {
+          "de": "al-Ikhlas",
+          "tr": "İhlâs"
+        },
+        {
+          "de": "al-Fil",
+          "tr": "Fil"
+        },
+        {
+          "de": "Quraisch",
+          "tr": "Kureyş"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

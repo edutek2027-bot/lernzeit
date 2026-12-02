@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 8,
   "emoji": "🌍",
@@ -104,6 +104,54 @@
         "tr": "İçtenlikle pişman olana Allah affeder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tawba-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Reue (Tawba)“?",
+        "tr": "„Tövbe“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Tawba heißt: einen Fehler bereuen und Allah um Verzeihung bitten.",
+          "tr": "Tövbe; bir hatadan pişman olup Allah'tan af dilemektir."
+        },
+        {
+          "de": "Geduld heißt: nicht aufgeben und ruhig bleiben, auch wenn etwas schwer ist.",
+          "tr": "Sabır, bir şey zor olsa bile vazgeçmemek ve sakin kalmaktır."
+        },
+        {
+          "de": "Wir bitten Allah um Segen für den Propheten.",
+          "tr": "Allah'tan Peygamberimize rahmet dileriz."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tawba-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Tawba heißt: einen Fehler bereuen und Allah um Verzeihung bitten.“",
+        "tr": "Hangi kavram uyar? „Tövbe; bir hatadan pişman olup Allah'tan af dilemektir.“"
+      },
+      "options": [
+        {
+          "de": "die Reue (Tawba)",
+          "tr": "Tövbe"
+        },
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        },
+        {
+          "de": "die Segenswünsche (Salawat)",
+          "tr": "Salavat"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

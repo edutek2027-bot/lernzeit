@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w37",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 37,
   "emoji": "🌙",
@@ -102,6 +102,54 @@
         "tr": "Nafile oruç farzdır."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-nafila-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „freiwillige Gottesdienste (Nafila)“?",
+        "tr": "„Nafile ibadet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gute Taten und Gebete, die nicht Pflicht sind, aber Allah gefallen.",
+          "tr": "Farz olmayan ama Allah'ın hoşnut olduğu ibadet ve iyilikler."
+        },
+        {
+          "de": "Ein Grundsatz: Religiöse Pflichten sollen niemandem gesundheitlich schaden.",
+          "tr": "İlke: Dinî görevler kimsenin sağlığına zarar vermemelidir."
+        },
+        {
+          "de": "Fard, Mustahab, Mubah, Makruh, Haram.",
+          "tr": "Farz, müstehap, mübah, mekruh, haram."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nafila-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gute Taten und Gebete, die nicht Pflicht sind, aber Allah gefallen.“",
+        "tr": "Hangi kavram uyar? „Farz olmayan ama Allah'ın hoşnut olduğu ibadet ve iyilikler.“"
+      },
+      "options": [
+        {
+          "de": "freiwillige Gottesdienste (Nafila)",
+          "tr": "Nafile ibadet"
+        },
+        {
+          "de": "„Kein Schaden“",
+          "tr": "\"Zarar yoktur\""
+        },
+        {
+          "de": "die fünf Kategorien (Ahkam)",
+          "tr": "Beş hüküm"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

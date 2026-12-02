@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 38,
   "emoji": "🤝",
@@ -95,6 +95,54 @@
         "tr": "Arabuluculukta sürekli birbirimizin sözünü keseriz."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-islah-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Frieden stiften (Islah)“?",
+        "tr": "„Islah“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Islah heißt: Streit beenden und Menschen wieder versöhnen.",
+          "tr": "Islah, kavgayı bitirmek ve insanları yeniden barıştırmaktır."
+        },
+        {
+          "de": "Respekt heißt: den Glauben der anderen achten, auch wenn man selbst anders glaubt.",
+          "tr": "Saygı, kendimiz farklı inansak da başkalarının inancına değer vermektir."
+        },
+        {
+          "de": "Trost hilft, wenn jemand traurig ist.",
+          "tr": "Teselli, biri üzgün olduğunda ona iyi gelir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-islah-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Islah heißt: Streit beenden und Menschen wieder versöhnen.“",
+        "tr": "Hangi kavram uyar? „Islah, kavgayı bitirmek ve insanları yeniden barıştırmaktır.“"
+      },
+      "options": [
+        {
+          "de": "Frieden stiften (Islah)",
+          "tr": "Islah"
+        },
+        {
+          "de": "der Respekt",
+          "tr": "Saygı"
+        },
+        {
+          "de": "der Trost",
+          "tr": "Teselli"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

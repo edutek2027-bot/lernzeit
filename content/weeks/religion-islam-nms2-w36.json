@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w36",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 36,
   "emoji": "🏛️",
@@ -122,6 +122,54 @@
         "tr": "İlk halife Ebû Bekir'di."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-kalif-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Kalif“?",
+        "tr": "„Halife“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Nachfolger des Propheten in der Leitung der Gemeinschaft.",
+          "tr": "Toplumun yönetiminde Peygamberimizin halefi."
+        },
+        {
+          "de": "Geschöpfe aus Licht, die Allah dienen.",
+          "tr": "Allah'a hizmet eden, nurdan yaratılmış varlıklar."
+        },
+        {
+          "de": "Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.",
+          "tr": "Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-kalif-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Nachfolger des Propheten in der Leitung der Gemeinschaft.“",
+        "tr": "Hangi kavram uyar? „Toplumun yönetiminde Peygamberimizin halefi.“"
+      },
+      "options": [
+        {
+          "de": "der Kalif",
+          "tr": "Halife"
+        },
+        {
+          "de": "die Engel (Malaika)",
+          "tr": "Melekler"
+        },
+        {
+          "de": "der Felsendom",
+          "tr": "Kubbetü's-Sahra"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

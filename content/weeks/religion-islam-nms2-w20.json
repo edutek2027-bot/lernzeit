@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 20,
   "emoji": "🩺",
@@ -95,6 +95,54 @@
         "tr": "Oruç yüzünden hastalanacak kişi yine de oruç tutmalıdır."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-darar-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „„Kein Schaden““?",
+        "tr": "„\"Zarar yoktur\"“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Grundsatz: Religiöse Pflichten sollen niemandem gesundheitlich schaden.",
+          "tr": "İlke: Dinî görevler kimsenin sağlığına zarar vermemelidir."
+        },
+        {
+          "de": "Ein Hadith mit verlässlicher Überlieferung.",
+          "tr": "Güvenilir yolla aktarılmış hadis."
+        },
+        {
+          "de": "Gute Taten und Gebete, die nicht Pflicht sind, aber Allah gefallen.",
+          "tr": "Farz olmayan ama Allah'ın hoşnut olduğu ibadet ve iyilikler."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-darar-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Grundsatz: Religiöse Pflichten sollen niemandem gesundheitlich schaden.“",
+        "tr": "Hangi kavram uyar? „İlke: Dinî görevler kimsenin sağlığına zarar vermemelidir.“"
+      },
+      "options": [
+        {
+          "de": "„Kein Schaden“",
+          "tr": "\"Zarar yoktur\""
+        },
+        {
+          "de": "sahih",
+          "tr": "Sahih"
+        },
+        {
+          "de": "freiwillige Gottesdienste (Nafila)",
+          "tr": "Nafile ibadet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

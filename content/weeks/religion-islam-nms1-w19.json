@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w19",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 19,
   "emoji": "📄",
@@ -95,6 +95,54 @@
         "tr": "Kur'an'a göre Allah kimseye gücünün üstünde yük yüklemez."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-selbstwert-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Selbstwert“?",
+        "tr": "„Öz değer“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Selbstwert ist das Gefühl, als Mensch wertvoll zu sein.",
+          "tr": "Öz değer, bir insan olarak değerli olduğumu hissetmektir."
+        },
+        {
+          "de": "Kleine gute Taten regelmäßig tun.",
+          "tr": "Küçük iyilikleri düzenli olarak yapmak."
+        },
+        {
+          "de": "Die 19. Sure des Koran, benannt nach Maryam.",
+          "tr": "Kur'an'ın 19. suresi; adını Meryem'den alır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-selbstwert-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Selbstwert ist das Gefühl, als Mensch wertvoll zu sein.“",
+        "tr": "Hangi kavram uyar? „Öz değer, bir insan olarak değerli olduğumu hissetmektir.“"
+      },
+      "options": [
+        {
+          "de": "der Selbstwert",
+          "tr": "Öz değer"
+        },
+        {
+          "de": "die Beständigkeit",
+          "tr": "Süreklilik"
+        },
+        {
+          "de": "die Sure Maryam",
+          "tr": "Meryem Suresi"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

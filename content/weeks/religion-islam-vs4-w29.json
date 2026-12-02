@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w29",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 29,
   "emoji": "📜",
@@ -95,6 +95,54 @@
         "tr": "Davud yiyeceğini kendi emeğiyle kazandı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-zabur-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Psalmen (Zabur)“?",
+        "tr": "„Zebur“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Buch, das Allah dem Propheten Dawud gab.",
+          "tr": "Allah'ın Hz. Davud'a verdiği kitap."
+        },
+        {
+          "de": "Ein freiwilliges Gebet in der Nacht.",
+          "tr": "Gece kılınan nafile namaz."
+        },
+        {
+          "de": "Die Quelle in Mekka, die Allah für Hadschar und Ismail sprudeln ließ.",
+          "tr": "Allah'ın Hacer ve İsmail için Mekke'de fışkırttığı kaynak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-zabur-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Buch, das Allah dem Propheten Dawud gab.“",
+        "tr": "Hangi kavram uyar? „Allah'ın Hz. Davud'a verdiği kitap.“"
+      },
+      "options": [
+        {
+          "de": "die Psalmen (Zabur)",
+          "tr": "Zebur"
+        },
+        {
+          "de": "das Nachtgebet (Tahadschud)",
+          "tr": "Teheccüd"
+        },
+        {
+          "de": "die Zamzam-Quelle",
+          "tr": "Zemzem"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

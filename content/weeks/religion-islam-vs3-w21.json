@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w21",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 21,
   "emoji": "🧒",
@@ -112,6 +112,54 @@
         "tr": "Allah insanlar için kolaylık ister."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-leicht-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Erleichterung“?",
+        "tr": "„Kolaylık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Islam macht Ausnahmen, damit niemand Schaden nimmt.",
+          "tr": "İslam, kimse zarar görmesin diye istisnalar tanır."
+        },
+        {
+          "de": "Sadaqa ist eine freiwillige gute Gabe oder Tat.",
+          "tr": "Sadaka, gönüllü olarak yapılan iyilik ya da bağıştır."
+        },
+        {
+          "de": "Eine wichtige Moschee in Jerusalem; dorthin führte die Nachtreise.",
+          "tr": "Kudüs'te önemli bir mescit; gece yolculuğu oraya oldu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-leicht-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Islam macht Ausnahmen, damit niemand Schaden nimmt.“",
+        "tr": "Hangi kavram uyar? „İslam, kimse zarar görmesin diye istisnalar tanır.“"
+      },
+      "options": [
+        {
+          "de": "die Erleichterung",
+          "tr": "Kolaylık"
+        },
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        },
+        {
+          "de": "die al-Aqsa-Moschee",
+          "tr": "Mescid-i Aksa"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

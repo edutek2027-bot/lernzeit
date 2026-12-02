@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w31",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 31,
   "emoji": "🤲",
@@ -95,6 +95,54 @@
         "tr": "Fâtiha'yı her namazda okuruz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fatiha-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Fatiha“?",
+        "tr": "„Fâtiha“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die erste Sure. Sie heißt „die Eröffnende“.",
+          "tr": "İlk suredir. Adı \"açan\" demektir."
+        },
+        {
+          "de": "Dua heißt: mit Allah sprechen und ihn um etwas bitten.",
+          "tr": "Dua, Allah ile konuşmak ve ondan bir şey istemektir."
+        },
+        {
+          "de": "Sich versöhnen heißt: nach einem Streit wieder Freunde sein.",
+          "tr": "Barışmak, kavgadan sonra yeniden arkadaş olmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fatiha-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die erste Sure. Sie heißt „die Eröffnende“.“",
+        "tr": "Hangi kavram uyar? „İlk suredir. Adı \"açan\" demektir.“"
+      },
+      "options": [
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        },
+        {
+          "de": "die Dua",
+          "tr": "Dua"
+        },
+        {
+          "de": "sich versöhnen",
+          "tr": "Barışmak"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

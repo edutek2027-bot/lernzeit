@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w39",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 39,
   "emoji": "🎒",
@@ -99,6 +99,54 @@
         "de": "Offene Fragen laden zum Weiterdenken ein.",
         "tr": "Cevapsız sorular düşünmeye davet eder."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-reflexion-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Reflexion“?",
+        "tr": "„Değerlendirme“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Über das Gelernte nachdenken und Schlüsse ziehen.",
+          "tr": "Öğrenilenler üzerine düşünmek ve sonuç çıkarmak."
+        },
+        {
+          "de": "Wasat heißt, das richtige Maß zu finden und Übertreibungen zu vermeiden.",
+          "tr": "Vasat, doğru ölçüyü bulmak ve aşırılıklardan kaçınmaktır."
+        },
+        {
+          "de": "Menschenrechte sind Rechte, die jedem Menschen zustehen, weil er ein Mensch ist.",
+          "tr": "İnsan hakları, her insanın insan olduğu için sahip olduğu haklardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-reflexion-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Über das Gelernte nachdenken und Schlüsse ziehen.“",
+        "tr": "Hangi kavram uyar? „Öğrenilenler üzerine düşünmek ve sonuç çıkarmak.“"
+      },
+      "options": [
+        {
+          "de": "die Reflexion",
+          "tr": "Değerlendirme"
+        },
+        {
+          "de": "die Mitte (Wasat)",
+          "tr": "Orta yol (vasat)"
+        },
+        {
+          "de": "die Menschenrechte",
+          "tr": "İnsan hakları"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 18,
   "emoji": "🌙",
@@ -112,6 +112,54 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-imsak-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Imsak“?",
+        "tr": "„İmsak“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Imsak ist der Beginn des Fastens am frühen Morgen.",
+          "tr": "İmsak, orucun sabah erken başladığı vakittir."
+        },
+        {
+          "de": "Identität ist alles, was mich als Person ausmacht.",
+          "tr": "Kimlik, beni ben yapan her şeydir."
+        },
+        {
+          "de": "So heißen Judentum, Christentum und Islam, weil sie sich auf Abraham/Ibrahim berufen.",
+          "tr": "Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'e dayandıkları için böyle adlandırılır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-imsak-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Imsak ist der Beginn des Fastens am frühen Morgen.“",
+        "tr": "Hangi kavram uyar? „İmsak, orucun sabah erken başladığı vakittir.“"
+      },
+      "options": [
+        {
+          "de": "Imsak",
+          "tr": "İmsak"
+        },
+        {
+          "de": "die Identität",
+          "tr": "Kimlik"
+        },
+        {
+          "de": "abrahamitische Religionen",
+          "tr": "İbrahimî dinler"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

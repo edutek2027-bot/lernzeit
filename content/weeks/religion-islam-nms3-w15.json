@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 15,
   "emoji": "🤝",
@@ -99,6 +99,54 @@
         "tr": "Peygamberimiz Necranlı Hristiyanların mescidinde ibadet etmesine izin verdi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-dialog-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der interreligiöse Dialog“?",
+        "tr": "„Dinler arası diyalog“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein respektvolles Gespräch zwischen Menschen verschiedener Religionen.",
+          "tr": "Farklı dinlerden insanlar arasında saygılı bir konuşma."
+        },
+        {
+          "de": "Wasat heißt, das richtige Maß zu finden und Übertreibungen zu vermeiden.",
+          "tr": "Vasat, doğru ölçüyü bulmak ve aşırılıklardan kaçınmaktır."
+        },
+        {
+          "de": "Jeder Mensch darf seine Religion frei wählen, ausüben oder auch keine haben.",
+          "tr": "Her insan dinini özgürce seçebilir, yaşayabilir ya da hiçbir dine inanmayabilir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dialog-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein respektvolles Gespräch zwischen Menschen verschiedener Religionen.“",
+        "tr": "Hangi kavram uyar? „Farklı dinlerden insanlar arasında saygılı bir konuşma.“"
+      },
+      "options": [
+        {
+          "de": "der interreligiöse Dialog",
+          "tr": "Dinler arası diyalog"
+        },
+        {
+          "de": "die Mitte (Wasat)",
+          "tr": "Orta yol (vasat)"
+        },
+        {
+          "de": "die Religionsfreiheit",
+          "tr": "Din özgürlüğü"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

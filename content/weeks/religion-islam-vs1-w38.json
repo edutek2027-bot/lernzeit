@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 38,
   "emoji": "🚦",
@@ -95,6 +95,54 @@
         "tr": "Bir şey bana tuhaf gelirse bir büyüğüme anlatırım."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-nein-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Nein sagen“?",
+        "tr": "„Hayır demek“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ich darf Nein sagen, wenn sich etwas nicht gut anfühlt.",
+          "tr": "Bir şey bana iyi gelmezse \"hayır\" diyebilirim."
+        },
+        {
+          "de": "Ramadan ist der Fastenmonat der Muslime.",
+          "tr": "Ramazan, Müslümanların oruç ayıdır."
+        },
+        {
+          "de": "Der Koran ist das heilige Buch mit Allahs Worten.",
+          "tr": "Kur'an, Allah'ın sözlerini içeren kutsal kitaptır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nein-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ich darf Nein sagen, wenn sich etwas nicht gut anfühlt.“",
+        "tr": "Hangi kavram uyar? „Bir şey bana iyi gelmezse \"hayır\" diyebilirim.“"
+      },
+      "options": [
+        {
+          "de": "Nein sagen",
+          "tr": "Hayır demek"
+        },
+        {
+          "de": "der Ramadan",
+          "tr": "Ramazan"
+        },
+        {
+          "de": "der Koran",
+          "tr": "Kur'an"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

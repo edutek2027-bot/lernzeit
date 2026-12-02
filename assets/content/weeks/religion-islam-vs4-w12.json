@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w12",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 12,
   "emoji": "🕌",
@@ -112,6 +112,95 @@
         "tr": "Namazdan sonra dua edilebilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie heißen die Pflichtgebete?",
+        "tr": "Zorunlu namazlara ne denir?"
+      },
+      "options": [
+        {
+          "de": "Fard",
+          "tr": "Farz"
+        },
+        {
+          "de": "Nawafil",
+          "tr": "Nafile"
+        },
+        {
+          "de": "Dua",
+          "tr": "Dua"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie heißen freiwillige Gebete?",
+        "tr": "Gönüllü namazlara ne denir?"
+      },
+      "options": [
+        {
+          "de": "Nawafil",
+          "tr": "Nafile"
+        },
+        {
+          "de": "Fard",
+          "tr": "Farz"
+        },
+        {
+          "de": "Zakat",
+          "tr": "Zekât"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie oft sagt man nach dem Gebet Subhanallah?",
+        "tr": "Namazdan sonra kaç kez Sübhanallah denir?"
+      },
+      "options": [
+        {
+          "de": "33-mal",
+          "tr": "33 kez"
+        },
+        {
+          "de": "einmal",
+          "tr": "bir kez"
+        },
+        {
+          "de": "1000-mal",
+          "tr": "1000 kez"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Sunna-Gebete betete der Prophet zusätzlich.",
+        "tr": "Sünnet namazlarını Peygamberimiz ayrıca kılardı."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nach dem Gebet darf man keine Du'a machen.",
+        "tr": "Namazdan sonra dua edilmez."
+      },
+      "correct": false
     }
   ]
 }

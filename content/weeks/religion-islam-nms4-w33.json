@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w33",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 33,
   "emoji": "🐏",
@@ -100,6 +100,54 @@
         "tr": "Kitab-ı Mukaddes de İbrahim'in kurban kıssasını anlatır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hingabe-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Hingabe“?",
+        "tr": "„Teslimiyet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sich ganz Allah anvertrauen.",
+          "tr": "Kendini tamamen Allah'a bırakmak."
+        },
+        {
+          "de": "Das Gesetz, das die Rechte und Pflichten der islamischen Religionsgemeinschaft in Österreich regelt (1912, erneuert 2015).",
+          "tr": "Avusturya'daki İslam dinî topluluğunun hak ve görevlerini düzenleyen yasa (1912, 2015'te yenilendi)."
+        },
+        {
+          "de": "Orientierung auf dem richtigen Weg.",
+          "tr": "Doğru yolda yön bulmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hingabe-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sich ganz Allah anvertrauen.“",
+        "tr": "Hangi kavram uyar? „Kendini tamamen Allah'a bırakmak.“"
+      },
+      "options": [
+        {
+          "de": "die Hingabe",
+          "tr": "Teslimiyet"
+        },
+        {
+          "de": "das Islamgesetz",
+          "tr": "İslam Yasası"
+        },
+        {
+          "de": "die Rechtleitung (Huda)",
+          "tr": "Hidayet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

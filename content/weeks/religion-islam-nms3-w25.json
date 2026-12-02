@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 25,
   "emoji": "✝️",
@@ -95,6 +95,54 @@
         "tr": "Farklılıkları açıkça söyleyip yine de saygılı olabiliriz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-erloesung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Erlösung“?",
+        "tr": "„Kurtuluş“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Christlicher Begriff: Befreiung von Sünde durch Jesus. Im Islam: Vergebung durch Allah und eigene Umkehr.",
+          "tr": "Hristiyan kavramı: İsa aracılığıyla günahtan kurtuluş. İslam'da: Allah'ın affı ve kişinin tövbesi."
+        },
+        {
+          "de": "Gegenseitige Beratung bei gemeinsamen Angelegenheiten.",
+          "tr": "Ortak işlerde karşılıklı danışma."
+        },
+        {
+          "de": "Vermögen wird so verteilt, dass Bedürftige versorgt werden.",
+          "tr": "Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-erloesung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Christlicher Begriff: Befreiung von Sünde durch Jesus. Im Islam: Vergebung durch Allah und eigene Umkehr.“",
+        "tr": "Hangi kavram uyar? „Hristiyan kavramı: İsa aracılığıyla günahtan kurtuluş. İslam'da: Allah'ın affı ve kişinin tövbesi.“"
+      },
+      "options": [
+        {
+          "de": "die Erlösung",
+          "tr": "Kurtuluş"
+        },
+        {
+          "de": "die Schura",
+          "tr": "Şûra"
+        },
+        {
+          "de": "die Umverteilung",
+          "tr": "Yeniden dağıtım"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

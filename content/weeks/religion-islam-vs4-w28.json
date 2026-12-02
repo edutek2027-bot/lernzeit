@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w28",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 28,
   "emoji": "💚",
@@ -95,6 +95,54 @@
         "tr": "Kıskançlık iyiliklere zarar verir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-neid-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Neid“?",
+        "tr": "„Kıskançlık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Neid ist, wenn man anderen etwas nicht gönnt.",
+          "tr": "Kıskançlık, başkasının sahip olduğunu ona çok görmektir."
+        },
+        {
+          "de": "Amana ist etwas, das uns anvertraut wurde und auf das wir gut aufpassen.",
+          "tr": "Emanet, bize güvenilerek bırakılan ve iyi korumamız gereken şeydir."
+        },
+        {
+          "de": "Gerechtigkeit heißt: alle fair behandeln, auch Freunde und Familie.",
+          "tr": "Adalet, arkadaşlar ve aile dahil herkese hakkaniyetle davranmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-neid-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Neid ist, wenn man anderen etwas nicht gönnt.“",
+        "tr": "Hangi kavram uyar? „Kıskançlık, başkasının sahip olduğunu ona çok görmektir.“"
+      },
+      "options": [
+        {
+          "de": "der Neid",
+          "tr": "Kıskançlık"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        },
+        {
+          "de": "die Gerechtigkeit",
+          "tr": "Adalet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

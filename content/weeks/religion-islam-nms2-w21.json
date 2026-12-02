@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w21",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 21,
   "emoji": "📖",
@@ -112,6 +112,54 @@
         "tr": "2:185'e göre Allah insanlara zorluk ister."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-erschliessen-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „einen Vers erschließen“?",
+        "tr": "„Bir ayeti anlamak“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Fragen helfen: Wer spricht? Zu wem? Was ist die Hauptaussage? Was bedeutet es heute?",
+          "tr": "Sorular yardımcı olur: Kim konuşuyor? Kime? Ana mesaj ne? Bugün ne anlama geliyor?"
+        },
+        {
+          "de": "Innere Ruhe und Aufmerksamkeit im Gebet.",
+          "tr": "Namazda iç huzur ve dikkat."
+        },
+        {
+          "de": "Der Negus war der christliche König von Abessinien, der die Muslime schützte.",
+          "tr": "Necâşî, Müslümanları koruyan Habeşistan'ın Hristiyan hükümdarıydı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-erschliessen-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Fragen helfen: Wer spricht? Zu wem? Was ist die Hauptaussage? Was bedeutet es heute?“",
+        "tr": "Hangi kavram uyar? „Sorular yardımcı olur: Kim konuşuyor? Kime? Ana mesaj ne? Bugün ne anlama geliyor?“"
+      },
+      "options": [
+        {
+          "de": "einen Vers erschließen",
+          "tr": "Bir ayeti anlamak"
+        },
+        {
+          "de": "die Demut im Gebet (Chuschu)",
+          "tr": "Huşu"
+        },
+        {
+          "de": "der Negus",
+          "tr": "Necâşî"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

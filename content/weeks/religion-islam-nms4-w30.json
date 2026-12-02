@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w30",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 30,
   "emoji": "🌧️",
@@ -95,6 +95,54 @@
         "tr": "Hava kirliliği asit yağmuruna yol açabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-saurer-regen-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der saure Regen“?",
+        "tr": "„Asit yağmuru“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Regen, der durch Luftverschmutzung schädlich wird.",
+          "tr": "Hava kirliliği nedeniyle zararlı hâle gelen yağmur."
+        },
+        {
+          "de": "Gesetzgebung, Regierung und Gerichte sind voneinander unabhängig.",
+          "tr": "Yasama, yürütme ve yargı birbirinden bağımsızdır."
+        },
+        {
+          "de": "Privatsphäre ist der persönliche Bereich, den andere ohne Erlaubnis nicht betreten dürfen.",
+          "tr": "Mahremiyet, başkalarının izinsiz giremeyeceği kişisel alandır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-saurer-regen-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Regen, der durch Luftverschmutzung schädlich wird.“",
+        "tr": "Hangi kavram uyar? „Hava kirliliği nedeniyle zararlı hâle gelen yağmur.“"
+      },
+      "options": [
+        {
+          "de": "der saure Regen",
+          "tr": "Asit yağmuru"
+        },
+        {
+          "de": "die Gewaltenteilung",
+          "tr": "Güçler ayrılığı"
+        },
+        {
+          "de": "die Privatsphäre",
+          "tr": "Mahremiyet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

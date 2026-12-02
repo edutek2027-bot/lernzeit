@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w18",
-  "version": 3,
+  "version": 4,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 18,
   "emoji": "⛰️",
@@ -95,6 +95,54 @@
         "tr": "Ülü'l-azm beş peygamberdir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ulul-azm-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Ulul-Azm“?",
+        "tr": "„Ülü'l-azm“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die fünf Gesandten mit besonderer Standhaftigkeit.",
+          "tr": "Özel bir sebata sahip beş peygamber."
+        },
+        {
+          "de": "Ein Überblick über Einnahmen und Ausgaben.",
+          "tr": "Gelir ve giderlere genel bakış."
+        },
+        {
+          "de": "Die Familie des Propheten Muhammad.",
+          "tr": "Peygamberimiz Hz. Muhammed'in ailesi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ulul-azm-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die fünf Gesandten mit besonderer Standhaftigkeit.“",
+        "tr": "Hangi kavram uyar? „Özel bir sebata sahip beş peygamber.“"
+      },
+      "options": [
+        {
+          "de": "Ulul-Azm",
+          "tr": "Ülü'l-azm"
+        },
+        {
+          "de": "der Budget-Plan",
+          "tr": "Bütçe planı"
+        },
+        {
+          "de": "Ahl al-Bait",
+          "tr": "Ehl-i beyt"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

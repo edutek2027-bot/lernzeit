@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 13,
   "emoji": "🐋",
@@ -108,6 +108,95 @@
         "de": "Allah hört uns überall – auch im Bauch eines Fisches.",
         "tr": "Allah bizi her yerde işitir; balığın karnında bile."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer verschluckte Yunus?",
+        "tr": "Yunus'u kim yuttu?"
+      },
+      "options": [
+        {
+          "de": "ein großer Fisch",
+          "tr": "büyük bir balık"
+        },
+        {
+          "de": "ein Löwe",
+          "tr": "bir aslan"
+        },
+        {
+          "de": "ein Vogel",
+          "tr": "bir kuş"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Yunus betete im Bauch des Fisches.",
+        "tr": "Yunus balığın karnında dua etti."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt as-Sami?",
+        "tr": "es-Semî ne demektir?"
+      },
+      "options": [
+        {
+          "de": "der Allhörende",
+          "tr": "her şeyi işiten"
+        },
+        {
+          "de": "der Starke",
+          "tr": "güçlü"
+        },
+        {
+          "de": "der Reiche",
+          "tr": "zengin"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah hörte Yunus nicht.",
+        "tr": "Allah Yunus'u duymadı."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin brachte der Fisch Yunus?",
+        "tr": "Balık Yunus'u nereye bıraktı?"
+      },
+      "options": [
+        {
+          "de": "ans Ufer",
+          "tr": "kıyıya"
+        },
+        {
+          "de": "auf eine Insel aus Gold",
+          "tr": "altın bir adaya"
+        },
+        {
+          "de": "in eine Höhle",
+          "tr": "bir mağaraya"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

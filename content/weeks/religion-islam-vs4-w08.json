@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 8,
   "emoji": "🌱",
@@ -104,6 +104,54 @@
         "tr": "Hatice mallarını Muhammed'e emanet etti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sidq-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Ehrlichkeit (Sidq)“?",
+        "tr": "„Doğruluk (Sıdk)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sidq heißt: die Wahrheit sagen und ehrlich handeln.",
+          "tr": "Sıdk; doğruyu söylemek ve dürüst davranmaktır."
+        },
+        {
+          "de": "Itikaf ist das Verweilen in der Moschee zum Gebet und Nachdenken.",
+          "tr": "İtikâf, ibadet ve tefekkür için camide kalmaktır."
+        },
+        {
+          "de": "Dinge, die nur eine Person selbst etwas angehen.",
+          "tr": "Yalnızca kişinin kendisini ilgilendiren şeyler."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sidq-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sidq heißt: die Wahrheit sagen und ehrlich handeln.“",
+        "tr": "Hangi kavram uyar? „Sıdk; doğruyu söylemek ve dürüst davranmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Ehrlichkeit (Sidq)",
+          "tr": "Doğruluk (Sıdk)"
+        },
+        {
+          "de": "der Itikaf",
+          "tr": "İtikâf"
+        },
+        {
+          "de": "das Private",
+          "tr": "Özel alan"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

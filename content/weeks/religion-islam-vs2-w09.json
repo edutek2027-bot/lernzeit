@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 9,
   "emoji": "🌷",
@@ -108,6 +108,54 @@
         "de": "Allah machte das Feuer kühl und sicher.",
         "tr": "Allah ateşi serin ve güvenli yaptı."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tawakkul-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Vertrauen (Tawakkul)“?",
+        "tr": "„Tevekkül“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Tawakkul heißt: sein Bestes geben und auf Allah vertrauen.",
+          "tr": "Tevekkül; elimizden geleni yapıp Allah'a güvenmektir."
+        },
+        {
+          "de": "Mit „As-salamu alaikum“ wünschen wir einem anderen Menschen Frieden. Die Antwort lautet „Wa alaikum as-salam“.",
+          "tr": "\"Esselâmu aleyküm\" diyerek karşımızdakine esenlik dileriz. Cevabı \"Ve aleyküm selam\"dır."
+        },
+        {
+          "de": "Die Qibla ist die Richtung zur Kaaba in Mekka. In diese Richtung beten Muslime.",
+          "tr": "Kıble, Mekke'deki Kâbe'nin yönüdür. Müslümanlar bu yöne dönerek namaz kılar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tawakkul-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Tawakkul heißt: sein Bestes geben und auf Allah vertrauen.“",
+        "tr": "Hangi kavram uyar? „Tevekkül; elimizden geleni yapıp Allah'a güvenmektir.“"
+      },
+      "options": [
+        {
+          "de": "das Vertrauen (Tawakkul)",
+          "tr": "Tevekkül"
+        },
+        {
+          "de": "der Salam (Friedensgruß)",
+          "tr": "Selam"
+        },
+        {
+          "de": "die Qibla",
+          "tr": "Kıble"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

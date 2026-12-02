@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 37,
   "emoji": "🌊",
@@ -95,6 +95,54 @@
         "tr": "Aşure çoğu zaman komşularla paylaşılır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-aschura-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Aschura“?",
+        "tr": "„Aşure“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Gedenktag im ersten islamischen Monat.",
+          "tr": "Hicri yılın ilk ayındaki bir anma günü."
+        },
+        {
+          "de": "Alles, was Allah uns zum Leben schenkt.",
+          "tr": "Allah'ın yaşamak için bize verdiği her şey."
+        },
+        {
+          "de": "„Bismillah“ heißt „Im Namen Allahs“. Damit beginnen wir gute Dinge.",
+          "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir. Güzel işlere onunla başlarız."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-aschura-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Gedenktag im ersten islamischen Monat.“",
+        "tr": "Hangi kavram uyar? „Hicri yılın ilk ayındaki bir anma günü.“"
+      },
+      "options": [
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "die Versorgung (Rizq)",
+          "tr": "Rızık"
+        },
+        {
+          "de": "die Bismillah",
+          "tr": "Besmele"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

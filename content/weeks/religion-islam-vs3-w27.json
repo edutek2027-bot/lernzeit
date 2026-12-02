@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w27",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 27,
   "emoji": "🤝",
@@ -95,6 +95,54 @@
         "tr": "Dinde zorlama yoktur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-glaubensfreiheit-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Glaubensfreiheit“?",
+        "tr": "„İnanç özgürlüğü“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jeder Mensch darf frei wählen, woran er glaubt.",
+          "tr": "Her insan neye inanacağını özgürce seçebilir."
+        },
+        {
+          "de": "Islah heißt: Streit beenden und Menschen wieder versöhnen.",
+          "tr": "Islah, kavgayı bitirmek ve insanları yeniden barıştırmaktır."
+        },
+        {
+          "de": "Gerecht sein heißt: alle fair behandeln und niemandem Unrecht tun.",
+          "tr": "Adaletli olmak, herkese hakkını vermek ve kimseye haksızlık etmemektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-glaubensfreiheit-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jeder Mensch darf frei wählen, woran er glaubt.“",
+        "tr": "Hangi kavram uyar? „Her insan neye inanacağını özgürce seçebilir.“"
+      },
+      "options": [
+        {
+          "de": "die Glaubensfreiheit",
+          "tr": "İnanç özgürlüğü"
+        },
+        {
+          "de": "Frieden stiften (Islah)",
+          "tr": "Islah"
+        },
+        {
+          "de": "die Gerechtigkeit (Adl)",
+          "tr": "Adalet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

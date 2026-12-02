@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 24,
   "emoji": "🕊️",
@@ -95,6 +95,54 @@
         "tr": "Affetmek her haksızlığı onaylamak demektir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-afw-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Verzeihen (Afw)“?",
+        "tr": "„Af“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Auf Vergeltung verzichten und neu beginnen.",
+          "tr": "Misilleme yapmaktan vazgeçip yeniden başlamak."
+        },
+        {
+          "de": "Grundregeln, die Mose am Berg Sinai erhielt.",
+          "tr": "Musa'ya Sina Dağı'nda verilen temel kurallar."
+        },
+        {
+          "de": "Den Mut haben, im Alltag für andere einzustehen.",
+          "tr": "Günlük hayatta başkaları için sorumluluk alma cesareti."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-afw-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Auf Vergeltung verzichten und neu beginnen.“",
+        "tr": "Hangi kavram uyar? „Misilleme yapmaktan vazgeçip yeniden başlamak.“"
+      },
+      "options": [
+        {
+          "de": "das Verzeihen (Afw)",
+          "tr": "Af"
+        },
+        {
+          "de": "die Zehn Gebote",
+          "tr": "On Emir"
+        },
+        {
+          "de": "die Zivilcourage",
+          "tr": "Sivil cesaret"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

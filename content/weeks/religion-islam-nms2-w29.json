@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w29",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 29,
   "emoji": "🛍️",
@@ -95,6 +95,54 @@
         "tr": "7:31'e göre Allah israf edenleri sevmez."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-konsum-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Konsum“?",
+        "tr": "„Tüketim“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Kaufen und Verbrauchen von Waren.",
+          "tr": "Mal satın almak ve kullanmak."
+        },
+        {
+          "de": "Sidq bedeutet, in Worten und Taten wahrhaftig zu sein.",
+          "tr": "Sıdk, söz ve davranışta doğru olmaktır."
+        },
+        {
+          "de": "Fard, Mustahab, Mubah, Makruh, Haram.",
+          "tr": "Farz, müstehap, mübah, mekruh, haram."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-konsum-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Kaufen und Verbrauchen von Waren.“",
+        "tr": "Hangi kavram uyar? „Mal satın almak ve kullanmak.“"
+      },
+      "options": [
+        {
+          "de": "der Konsum",
+          "tr": "Tüketim"
+        },
+        {
+          "de": "die Wahrhaftigkeit (Sidq)",
+          "tr": "Sıdk"
+        },
+        {
+          "de": "die fünf Kategorien (Ahkam)",
+          "tr": "Beş hüküm"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

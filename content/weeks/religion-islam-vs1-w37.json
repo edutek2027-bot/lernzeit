@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w37",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 37,
   "emoji": "🍽️",
@@ -102,6 +102,63 @@
       "statement": {
         "de": "Halal heißt: erlaubt und gut.",
         "tr": "Helal, izin verilen ve temiz olan demektir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Mit welcher Hand essen wir?",
+        "tr": "Hangi elimizle yeriz?"
+      },
+      "options": [
+        {
+          "de": "mit der rechten Hand",
+          "tr": "sağ elle"
+        },
+        {
+          "de": "mit dem Fuß",
+          "tr": "ayakla"
+        },
+        {
+          "de": "egal",
+          "tr": "fark etmez"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt halal?",
+        "tr": "Helal ne demektir?"
+      },
+      "options": [
+        {
+          "de": "erlaubt und gut",
+          "tr": "izin verilen ve temiz"
+        },
+        {
+          "de": "verboten",
+          "tr": "yasak"
+        },
+        {
+          "de": "sehr scharf",
+          "tr": "çok acı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Vor dem Essen waschen wir die Hände.",
+        "tr": "Yemekten önce ellerimizi yıkarız."
       },
       "correct": true
     }

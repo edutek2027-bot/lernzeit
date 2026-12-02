@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w22",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 22,
   "emoji": "✨",
@@ -95,6 +95,54 @@
         "tr": "O gece tan yeri ağarana kadar esenlik vardır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sure-qadr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sure al-Qadr“?",
+        "tr": "„Kadir Suresi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die 97. Sure des Koran über die Nacht der Bestimmung.",
+          "tr": "Kur'an'ın Kadir Gecesi'ni anlatan 97. suresi."
+        },
+        {
+          "de": "Eine Sure ist ein Kapitel des Koran.",
+          "tr": "Sure, Kur'an'ın bölümlerinden her biridir."
+        },
+        {
+          "de": "Jeder Mensch darf frei wählen, woran er glaubt.",
+          "tr": "Her insan neye inanacağını özgürce seçebilir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sure-qadr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die 97. Sure des Koran über die Nacht der Bestimmung.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ın Kadir Gecesi'ni anlatan 97. suresi.“"
+      },
+      "options": [
+        {
+          "de": "die Sure al-Qadr",
+          "tr": "Kadir Suresi"
+        },
+        {
+          "de": "die Sure",
+          "tr": "Sure"
+        },
+        {
+          "de": "die Glaubensfreiheit",
+          "tr": "İnanç özgürlüğü"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

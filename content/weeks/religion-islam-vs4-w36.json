@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w36",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 36,
   "emoji": "🪦",
@@ -95,6 +95,54 @@
         "tr": "Müslümanlar vefat edenler için dua eder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-takathur-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „at-Takathur“?",
+        "tr": "„Tekâsür“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Streben, immer mehr zu besitzen als andere.",
+          "tr": "Başkalarından hep daha fazlasına sahip olma yarışı."
+        },
+        {
+          "de": "Ein freiwilliges Gebet in der Nacht.",
+          "tr": "Gece kılınan nafile namaz."
+        },
+        {
+          "de": "Hoffnung ist das Vertrauen, dass am Ende Gutes kommt.",
+          "tr": "Umut, sonunda iyi şeyler olacağına duyulan güvendir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-takathur-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Streben, immer mehr zu besitzen als andere.“",
+        "tr": "Hangi kavram uyar? „Başkalarından hep daha fazlasına sahip olma yarışı.“"
+      },
+      "options": [
+        {
+          "de": "at-Takathur",
+          "tr": "Tekâsür"
+        },
+        {
+          "de": "das Nachtgebet (Tahadschud)",
+          "tr": "Teheccüd"
+        },
+        {
+          "de": "die Hoffnung",
+          "tr": "Umut"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

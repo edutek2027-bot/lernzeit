@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w17",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 17,
   "emoji": "🕍",
@@ -95,6 +95,54 @@
         "tr": "Bir yer birden fazla din için kutsal olabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-drittheilig-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die drittheiligste Moschee“?",
+        "tr": "„Üçüncü kutsal mescit“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Nach Mekka und Medina ist die al-Aqsa-Moschee die drittheiligste Stätte im Islam.",
+          "tr": "Mekke ve Medine'den sonra Mescid-i Aksa İslam'ın üçüncü kutsal mekânıdır."
+        },
+        {
+          "de": "Eine Übersetzung, die die Bedeutung des Koran in einer anderen Sprache wiedergibt.",
+          "tr": "Kur'an'ın anlamını başka bir dile aktaran tercüme."
+        },
+        {
+          "de": "Das Gesetz, das die Rechte und Pflichten der islamischen Religionsgemeinschaft in Österreich regelt (1912, erneuert 2015).",
+          "tr": "Avusturya'daki İslam dinî topluluğunun hak ve görevlerini düzenleyen yasa (1912, 2015'te yenilendi)."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-drittheilig-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Nach Mekka und Medina ist die al-Aqsa-Moschee die drittheiligste Stätte im Islam.“",
+        "tr": "Hangi kavram uyar? „Mekke ve Medine'den sonra Mescid-i Aksa İslam'ın üçüncü kutsal mekânıdır.“"
+      },
+      "options": [
+        {
+          "de": "die drittheiligste Moschee",
+          "tr": "Üçüncü kutsal mescit"
+        },
+        {
+          "de": "die Bedeutungsübersetzung (Meal)",
+          "tr": "Meal"
+        },
+        {
+          "de": "das Islamgesetz",
+          "tr": "İslam Yasası"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

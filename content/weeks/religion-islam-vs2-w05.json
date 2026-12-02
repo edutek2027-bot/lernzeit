@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w05",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 5,
   "emoji": "🤲",
@@ -108,6 +108,54 @@
         "de": "Alle können dankbar sein – auch Kinder.",
         "tr": "Herkes şükredebilir; çocuklar da."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-schukr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Dankbarkeit (Schukr)“?",
+        "tr": "„Şükür“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Dankbar sein heißt: merken, was man Gutes hat, und danke sagen.",
+          "tr": "Şükretmek; sahip olduğumuz güzellikleri fark edip teşekkür etmektir."
+        },
+        {
+          "de": "Freundlich und ruhig miteinander umgehen.",
+          "tr": "Birbirine nazik ve sakin davranmak."
+        },
+        {
+          "de": "Alles, was Allah uns zum Leben schenkt.",
+          "tr": "Allah'ın yaşamak için bize verdiği her şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-schukr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Dankbar sein heißt: merken, was man Gutes hat, und danke sagen.“",
+        "tr": "Hangi kavram uyar? „Şükretmek; sahip olduğumuz güzellikleri fark edip teşekkür etmektir.“"
+      },
+      "options": [
+        {
+          "de": "die Dankbarkeit (Schukr)",
+          "tr": "Şükür"
+        },
+        {
+          "de": "die Sanftheit",
+          "tr": "Yumuşaklık"
+        },
+        {
+          "de": "die Versorgung (Rizq)",
+          "tr": "Rızık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

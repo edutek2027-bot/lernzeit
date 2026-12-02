@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w39",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 39,
   "emoji": "☀️",
@@ -87,6 +87,95 @@
         "tr": "Tatilde aileye ve arkadaşlara zaman ayırırız."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worüber haben wir gelernt?",
+        "tr": "Ne hakkında öğrendik?"
+      },
+      "options": [
+        {
+          "de": "über Propheten, Ramadan und Feste",
+          "tr": "peygamberler, Ramazan ve bayramlar"
+        },
+        {
+          "de": "über Dinosaurier",
+          "tr": "dinozorlar"
+        },
+        {
+          "de": "über Computer",
+          "tr": "bilgisayarlar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In den Ferien haben wir Zeit für Familie und Freunde.",
+        "tr": "Tatilde aileye ve arkadaşlara zaman ayırırız."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wen bitten wir Allah zu beschützen?",
+        "tr": "Allah'tan kimleri korumasını isteriz?"
+      },
+      "options": [
+        {
+          "de": "alle, die wir lieben",
+          "tr": "sevdiğimiz herkesi"
+        },
+        {
+          "de": "niemanden",
+          "tr": "hiç kimseyi"
+        },
+        {
+          "de": "nur uns selbst",
+          "tr": "sadece kendimizi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir haben über gute Taten gelernt.",
+        "tr": "Güzel davranışları öğrendik."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was kommt nach dem Schuljahr?",
+        "tr": "Okul yılından sonra ne gelir?"
+      },
+      "options": [
+        {
+          "de": "die Ferien",
+          "tr": "tatil"
+        },
+        {
+          "de": "ein neuer Test",
+          "tr": "yeni bir sınav"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

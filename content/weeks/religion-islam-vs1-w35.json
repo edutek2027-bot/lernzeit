@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w35",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 35,
   "emoji": "🧒",
@@ -87,6 +87,63 @@
         "tr": "Kızlar ve erkekler aynı güzel eğitimi almalıdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet grüßte die Kinder auf der Straße.",
+        "tr": "Peygamberimiz sokakta çocuklara selam verirdi."
+      },
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was taten die Enkel beim Gebet?",
+        "tr": "Torunlar namazda ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Sie kletterten auf seinen Rücken.",
+          "tr": "Sırtına çıktılar."
+        },
+        {
+          "de": "Sie schliefen.",
+          "tr": "Uyudular."
+        },
+        {
+          "de": "Sie sangen.",
+          "tr": "Şarkı söylediler."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer soll die beste Erziehung bekommen?",
+        "tr": "En güzel eğitimi kim almalı?"
+      },
+      "options": [
+        {
+          "de": "Mädchen und Jungen",
+          "tr": "kızlar ve erkekler"
+        },
+        {
+          "de": "nur Jungen",
+          "tr": "sadece erkekler"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

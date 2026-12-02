@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 8,
   "emoji": "🤝",
@@ -99,6 +99,54 @@
         "tr": "İyi bir arkadaş beni teselli eder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-versoehnen-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „sich versöhnen“?",
+        "tr": "„Barışmak“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sich versöhnen heißt: nach einem Streit wieder Freunde sein.",
+          "tr": "Barışmak, kavgadan sonra yeniden arkadaş olmaktır."
+        },
+        {
+          "de": "Die Natur ist alles, was Allah erschaffen hat: Pflanzen, Tiere, Wasser und Himmel.",
+          "tr": "Doğa, Allah'ın yarattığı her şeydir: bitkiler, hayvanlar, su ve gökyüzü."
+        },
+        {
+          "de": "Die Familie sind die Menschen, die zu Hause zusammengehören und einander lieb haben.",
+          "tr": "Aile, evde bir arada yaşayan ve birbirini seven insanlardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-versoehnen-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sich versöhnen heißt: nach einem Streit wieder Freunde sein.“",
+        "tr": "Hangi kavram uyar? „Barışmak, kavgadan sonra yeniden arkadaş olmaktır.“"
+      },
+      "options": [
+        {
+          "de": "sich versöhnen",
+          "tr": "Barışmak"
+        },
+        {
+          "de": "die Natur",
+          "tr": "Doğa"
+        },
+        {
+          "de": "die Familie",
+          "tr": "Aile"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

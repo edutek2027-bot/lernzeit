@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w34",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 34,
   "emoji": "🎁",
@@ -95,6 +95,54 @@
         "tr": "Cömert olan bununla gösteriş yapar."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-karam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Großzügigkeit“?",
+        "tr": "„Cömertlik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gern geben und teilen.",
+          "tr": "Seve seve vermek ve paylaşmak."
+        },
+        {
+          "de": "Der Ort, an dem ich lebe und mich zu Hause fühle.",
+          "tr": "Yaşadığım ve kendimi evimde hissettiğim yer."
+        },
+        {
+          "de": "Israf heißt: mehr verbrauchen, als man braucht. Der Islam verbietet Verschwendung.",
+          "tr": "İsraf, ihtiyaçtan fazlasını harcamaktır. İslam israfı yasaklar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-karam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gern geben und teilen.“",
+        "tr": "Hangi kavram uyar? „Seve seve vermek ve paylaşmak.“"
+      },
+      "options": [
+        {
+          "de": "die Großzügigkeit",
+          "tr": "Cömertlik"
+        },
+        {
+          "de": "die Heimat",
+          "tr": "Yurt"
+        },
+        {
+          "de": "die Verschwendung (Israf)",
+          "tr": "İsraf"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

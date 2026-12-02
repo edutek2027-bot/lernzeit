@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 25,
   "emoji": "🕯️",
@@ -95,6 +95,54 @@
         "tr": "Farklı inansak da birbirimize saygı gösterebiliriz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-isa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Prophet Isa“?",
+        "tr": "„Hz. İsa“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Isa ist im Islam ein Prophet, dem Allah das Evangelium gab.",
+          "tr": "Hz. İsa, İslam'da Allah'ın İncil'i verdiği bir peygamberdir."
+        },
+        {
+          "de": "Jeder Mensch darf frei wählen, woran er glaubt.",
+          "tr": "Her insan neye inanacağını özgürce seçebilir."
+        },
+        {
+          "de": "Mit dem zufrieden sein, was man hat.",
+          "tr": "Sahip olduklarıyla yetinmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-isa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Isa ist im Islam ein Prophet, dem Allah das Evangelium gab.“",
+        "tr": "Hangi kavram uyar? „Hz. İsa, İslam'da Allah'ın İncil'i verdiği bir peygamberdir.“"
+      },
+      "options": [
+        {
+          "de": "der Prophet Isa",
+          "tr": "Hz. İsa"
+        },
+        {
+          "de": "die Glaubensfreiheit",
+          "tr": "İnanç özgürlüğü"
+        },
+        {
+          "de": "die Zufriedenheit (Qana'a)",
+          "tr": "Kanaat"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

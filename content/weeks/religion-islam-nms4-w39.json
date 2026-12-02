@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w39",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 39,
   "emoji": "🎓",
@@ -95,6 +95,54 @@
         "tr": "2:201 duası dünyada ve ahirette iyilik ister."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-dank-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Dank“?",
+        "tr": "„Teşekkür“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Anerkennen, was andere für uns getan haben.",
+          "tr": "Başkalarının bizim için yaptıklarını takdir etmek."
+        },
+        {
+          "de": "Der Körper ist von Allah anvertraut; wir sollen ihn pflegen und nicht schädigen.",
+          "tr": "Beden Allah'ın bir emanetidir; ona iyi bakmalı ve zarar vermemeliyiz."
+        },
+        {
+          "de": "Das Gefühl, allein und nicht verbunden zu sein.",
+          "tr": "Yalnız ve bağlantısız hissetmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dank-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Anerkennen, was andere für uns getan haben.“",
+        "tr": "Hangi kavram uyar? „Başkalarının bizim için yaptıklarını takdir etmek.“"
+      },
+      "options": [
+        {
+          "de": "der Dank",
+          "tr": "Teşekkür"
+        },
+        {
+          "de": "der Körper als Amana",
+          "tr": "Emanet olarak beden"
+        },
+        {
+          "de": "die Einsamkeit",
+          "tr": "Yalnızlık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

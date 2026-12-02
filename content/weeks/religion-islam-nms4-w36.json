@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w36",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 36,
   "emoji": "🚪",
@@ -95,6 +95,54 @@
         "tr": "İyi planlama ve tevekkül bir aradadır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-aufbruch-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Aufbruch“?",
+        "tr": "„Yola çıkış“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Beginn eines neuen Lebensabschnitts.",
+          "tr": "Hayatta yeni bir dönemin başlangıcı."
+        },
+        {
+          "de": "Eine Übersetzung, die die Bedeutung des Koran in einer anderen Sprache wiedergibt.",
+          "tr": "Kur'an'ın anlamını başka bir dile aktaran tercüme."
+        },
+        {
+          "de": "Die Familie des Propheten Muhammad.",
+          "tr": "Peygamberimiz Hz. Muhammed'in ailesi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-aufbruch-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Beginn eines neuen Lebensabschnitts.“",
+        "tr": "Hangi kavram uyar? „Hayatta yeni bir dönemin başlangıcı.“"
+      },
+      "options": [
+        {
+          "de": "der Aufbruch",
+          "tr": "Yola çıkış"
+        },
+        {
+          "de": "die Bedeutungsübersetzung (Meal)",
+          "tr": "Meal"
+        },
+        {
+          "de": "Ahl al-Bait",
+          "tr": "Ehl-i beyt"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 12,
   "emoji": "📱",
@@ -99,6 +99,81 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fotos von anderen darf man ohne Zustimmung posten.",
+        "tr": "Başkalarının fotoğrafları izinsiz paylaşılabilir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört laut Hadith zum guten Islam?",
+        "tr": "Hadise göre güzel Müslümanlığa ne dahildir?"
+      },
+      "options": [
+        {
+          "de": "lassen, was einen nichts angeht",
+          "tr": "kişiyi ilgilendirmeyeni bırakmak"
+        },
+        {
+          "de": "alles über andere wissen",
+          "tr": "başkaları hakkında her şeyi bilmek"
+        },
+        {
+          "de": "immer online sein",
+          "tr": "hep çevrimiçi olmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Privatsphäre?",
+        "tr": "Mahremiyet nedir?"
+      },
+      "options": [
+        {
+          "de": "der persönliche Bereich",
+          "tr": "kişisel alan"
+        },
+        {
+          "de": "ein Spiel",
+          "tr": "bir oyun"
+        },
+        {
+          "de": "ein Passwort-Generator",
+          "tr": "bir şifre üreticisi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch die Zeit ist eine Amana.",
+        "tr": "Zaman da bir emanettir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran verbietet, anderen nachzuspionieren (49:12).",
+        "tr": "Kur'an başkalarının kusurlarını araştırmayı yasaklar (49:12)."
+      },
+      "correct": true
     }
   ]
 }

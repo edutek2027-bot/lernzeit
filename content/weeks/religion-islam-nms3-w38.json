@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w38",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 38,
   "emoji": "👥",
@@ -112,6 +112,54 @@
         "tr": "Kadınlar da önemli hadis râvileriydi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rawi-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Überlieferer (Rawi)“?",
+        "tr": "„Râvi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jemand, der einen Hadith weitergibt.",
+          "tr": "Bir hadisi aktaran kişi."
+        },
+        {
+          "de": "Aql ist die Fähigkeit zu denken, zu verstehen und zu unterscheiden.",
+          "tr": "Akıl, düşünme, anlama ve ayırt etme yeteneğidir."
+        },
+        {
+          "de": "Die Regeln für eine richtige und schöne Koranrezitation.",
+          "tr": "Kur'an'ı doğru ve güzel okumanın kuralları."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rawi-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jemand, der einen Hadith weitergibt.“",
+        "tr": "Hangi kavram uyar? „Bir hadisi aktaran kişi.“"
+      },
+      "options": [
+        {
+          "de": "der Überlieferer (Rawi)",
+          "tr": "Râvi"
+        },
+        {
+          "de": "der Verstand (Aql)",
+          "tr": "Akıl"
+        },
+        {
+          "de": "der Tadschwid",
+          "tr": "Tecvit"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

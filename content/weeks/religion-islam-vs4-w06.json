@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w06",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 6,
   "emoji": "🕌",
@@ -112,6 +112,100 @@
         "tr": "Cemaatle namazda herkes saflarda yan yana durur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-chutba-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Chutba“?",
+        "tr": "„Hutbe“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Chutba ist die Predigt des Imams beim Freitagsgebet.",
+          "tr": "Hutbe, cuma namazında imamın yaptığı konuşmadır."
+        },
+        {
+          "de": "Ein freiwilliges Gebet in der Nacht.",
+          "tr": "Gece kılınan nafile namaz."
+        },
+        {
+          "de": "Dinge, die nur eine Person selbst etwas angehen.",
+          "tr": "Yalnızca kişinin kendisini ilgilendiren şeyler."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-chutba-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Chutba ist die Predigt des Imams beim Freitagsgebet.“",
+        "tr": "Hangi kavram uyar? „Hutbe, cuma namazında imamın yaptığı konuşmadır.“"
+      },
+      "options": [
+        {
+          "de": "die Chutba",
+          "tr": "Hutbe"
+        },
+        {
+          "de": "das Nachtgebet (Tahadschud)",
+          "tr": "Teheccüd"
+        },
+        {
+          "de": "das Private",
+          "tr": "Özel alan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-imam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Imam“?",
+        "tr": "„İmam“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Imam leitet das gemeinsame Gebet.",
+          "tr": "İmam, cemaatle kılınan namazı kıldırır."
+        },
+        {
+          "de": "Neid ist, wenn man anderen etwas nicht gönnt.",
+          "tr": "Kıskançlık, başkasının sahip olduğunu ona çok görmektir."
+        },
+        {
+          "de": "Das Buch, das Allah dem Propheten Dawud gab.",
+          "tr": "Allah'ın Hz. Davud'a verdiği kitap."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-imam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Imam leitet das gemeinsame Gebet.“",
+        "tr": "Hangi kavram uyar? „İmam, cemaatle kılınan namazı kıldırır.“"
+      },
+      "options": [
+        {
+          "de": "der Imam",
+          "tr": "İmam"
+        },
+        {
+          "de": "der Neid",
+          "tr": "Kıskançlık"
+        },
+        {
+          "de": "die Psalmen (Zabur)",
+          "tr": "Zebur"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

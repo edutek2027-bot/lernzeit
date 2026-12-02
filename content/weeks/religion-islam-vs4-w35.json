@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 35,
   "emoji": "🌉",
@@ -95,6 +95,54 @@
         "tr": "Tevekkül, hiçbir şey yapmadan beklemektir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tawakkul-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Gottvertrauen (Tawakkul)“?",
+        "tr": "„Tevekkül“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sein Bestes tun und auf Allah vertrauen.",
+          "tr": "Elinden geleni yapıp Allah'a güvenmek."
+        },
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        },
+        {
+          "de": "Das Buch, das Allah dem Propheten Dawud gab.",
+          "tr": "Allah'ın Hz. Davud'a verdiği kitap."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tawakkul-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sein Bestes tun und auf Allah vertrauen.“",
+        "tr": "Hangi kavram uyar? „Elinden geleni yapıp Allah'a güvenmek.“"
+      },
+      "options": [
+        {
+          "de": "das Gottvertrauen (Tawakkul)",
+          "tr": "Tevekkül"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "die Psalmen (Zabur)",
+          "tr": "Zebur"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 34,
   "emoji": "🏠",
@@ -84,6 +84,63 @@
       "type": "trueFalse",
       "statement": {
         "de": "Wir sind freundlich zu Gästen.",
+        "tr": "Misafirlere nazik davranırız."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was brachte Ibrahim den Gästen?",
+        "tr": "İbrahim misafirlere ne getirdi?"
+      },
+      "options": [
+        {
+          "de": "gutes Essen",
+          "tr": "güzel yemek"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        },
+        {
+          "de": "Spielzeug",
+          "tr": "oyuncak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Womit grüßte Ibrahim die Gäste?",
+        "tr": "İbrahim misafirleri nasıl selamladı?"
+      },
+      "options": [
+        {
+          "de": "mit „Salam“",
+          "tr": "\"Selam\" diyerek"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç"
+        },
+        {
+          "de": "mit einem Lied",
+          "tr": "bir şarkıyla"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zu Gästen sind wir freundlich.",
         "tr": "Misafirlere nazik davranırız."
       },
       "correct": true

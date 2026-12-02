@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 11,
   "emoji": "🌍",
@@ -112,6 +112,100 @@
         "tr": "Ağaç dikmek güzel bir iştir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-khalifa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Khalifa“?",
+        "tr": "„Halife“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Khalifa heißt hier: Der Mensch ist verantwortlich für die Erde und soll sie bewahren.",
+          "tr": "Halife burada şu anlama gelir: İnsan dünyadan sorumludur ve onu korumalıdır."
+        },
+        {
+          "de": "Die 97. Sure des Koran über die Nacht der Bestimmung.",
+          "tr": "Kur'an'ın Kadir Gecesi'ni anlatan 97. suresi."
+        },
+        {
+          "de": "Vertrauen heißt: sich auf jemanden verlassen können.",
+          "tr": "Güven, birine dayanabilmektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-khalifa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Khalifa heißt hier: Der Mensch ist verantwortlich für die Erde und soll sie bewahren.“",
+        "tr": "Hangi kavram uyar? „Halife burada şu anlama gelir: İnsan dünyadan sorumludur ve onu korumalıdır.“"
+      },
+      "options": [
+        {
+          "de": "der Khalifa",
+          "tr": "Halife"
+        },
+        {
+          "de": "die Sure al-Qadr",
+          "tr": "Kadir Suresi"
+        },
+        {
+          "de": "das Vertrauen",
+          "tr": "Güven"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-israf-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Verschwendung (Israf)“?",
+        "tr": "„İsraf“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Israf heißt: mehr verbrauchen, als man braucht. Der Islam verbietet Verschwendung.",
+          "tr": "İsraf, ihtiyaçtan fazlasını harcamaktır. İslam israfı yasaklar."
+        },
+        {
+          "de": "Vertrauen heißt: sich auf jemanden verlassen können.",
+          "tr": "Güven, birine dayanabilmektir."
+        },
+        {
+          "de": "Nachbarn sind die Menschen, die neben uns wohnen.",
+          "tr": "Komşular yakınımızda oturan insanlardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-israf-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Israf heißt: mehr verbrauchen, als man braucht. Der Islam verbietet Verschwendung.“",
+        "tr": "Hangi kavram uyar? „İsraf, ihtiyaçtan fazlasını harcamaktır. İslam israfı yasaklar.“"
+      },
+      "options": [
+        {
+          "de": "die Verschwendung (Israf)",
+          "tr": "İsraf"
+        },
+        {
+          "de": "das Vertrauen",
+          "tr": "Güven"
+        },
+        {
+          "de": "der Nachbar / die Nachbarin",
+          "tr": "Komşu"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

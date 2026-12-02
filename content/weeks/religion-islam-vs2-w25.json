@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 25,
   "emoji": "🌱",
@@ -87,6 +87,63 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was passiert im Frühling mit den Bäumen?",
+        "tr": "İlkbaharda ağaçlara ne olur?"
+      },
+      "options": [
+        {
+          "de": "Sie bekommen neue Blätter.",
+          "tr": "Yeni yapraklar açar."
+        },
+        {
+          "de": "Sie fallen um.",
+          "tr": "Devrilir."
+        },
+        {
+          "de": "Nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Fest feiern Christen im Frühling?",
+        "tr": "Hristiyanlar ilkbaharda hangi bayramı kutlar?"
+      },
+      "options": [
+        {
+          "de": "Ostern",
+          "tr": "Paskalya"
+        },
+        {
+          "de": "Weihnachten",
+          "tr": "Noel"
+        },
+        {
+          "de": "Ramadanfest",
+          "tr": "Ramazan Bayramı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah macht die Erde nach dem Winter wieder lebendig.",
+        "tr": "Allah kıştan sonra toprağı yeniden canlandırır."
+      },
+      "correct": true
     }
   ]
 }

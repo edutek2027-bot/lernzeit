@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 14,
   "emoji": "🧒",
@@ -97,6 +97,95 @@
       "statement": {
         "de": "Kinder dürfen Hilfe holen, wenn sie schlecht behandelt werden.",
         "tr": "Kötü davranılan çocuklar yardım isteyebilir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches ist ein Kinderrecht?",
+        "tr": "Hangisi bir çocuk hakkıdır?"
+      },
+      "options": [
+        {
+          "de": "das Recht auf Spiel",
+          "tr": "oyun hakkı"
+        },
+        {
+          "de": "das Recht, Auto zu fahren",
+          "tr": "araba kullanma hakkı"
+        },
+        {
+          "de": "das Recht, nie zu schlafen",
+          "tr": "hiç uyumama hakkı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Niemand darf Kinder schlagen.",
+        "tr": "Kimse çocuklara vuramaz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo bekommen Kinder in Österreich Hilfe?",
+        "tr": "Avusturya'da çocuklar nereden yardım alabilir?"
+      },
+      "options": [
+        {
+          "de": "bei Rat auf Draht (147)",
+          "tr": "Rat auf Draht'tan (147)"
+        },
+        {
+          "de": "nirgends",
+          "tr": "hiçbir yerden"
+        },
+        {
+          "de": "nur im Fernsehen",
+          "tr": "sadece televizyondan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wen küsste der Prophet liebevoll?",
+        "tr": "Peygamberimiz kimleri sevgiyle öperdi?"
+      },
+      "options": [
+        {
+          "de": "seine Enkel Hasan und Husain",
+          "tr": "torunları Hasan ve Hüseyin'i"
+        },
+        {
+          "de": "niemanden",
+          "tr": "hiç kimseyi"
+        },
+        {
+          "de": "nur Erwachsene",
+          "tr": "sadece yetişkinleri"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Islam haben Kinder ein Recht auf einen schönen Namen.",
+        "tr": "İslam'da çocukların güzel bir isim hakkı vardır."
       },
       "correct": true
     }

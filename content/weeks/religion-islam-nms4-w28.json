@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w28",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 28,
   "emoji": "🕌",
@@ -112,6 +112,54 @@
         "tr": "Viyana'da minareli bir cami vardır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-kuppel-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Kuppel“?",
+        "tr": "„Kubbe“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein rundes Dach, das viele Moscheen krönt.",
+          "tr": "Birçok camiyi taçlandıran yuvarlak çatı."
+        },
+        {
+          "de": "Privatsphäre ist der persönliche Bereich, den andere ohne Erlaubnis nicht betreten dürfen.",
+          "tr": "Mahremiyet, başkalarının izinsiz giremeyeceği kişisel alandır."
+        },
+        {
+          "de": "Regen, der durch Luftverschmutzung schädlich wird.",
+          "tr": "Hava kirliliği nedeniyle zararlı hâle gelen yağmur."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-kuppel-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein rundes Dach, das viele Moscheen krönt.“",
+        "tr": "Hangi kavram uyar? „Birçok camiyi taçlandıran yuvarlak çatı.“"
+      },
+      "options": [
+        {
+          "de": "die Kuppel",
+          "tr": "Kubbe"
+        },
+        {
+          "de": "die Privatsphäre",
+          "tr": "Mahremiyet"
+        },
+        {
+          "de": "der saure Regen",
+          "tr": "Asit yağmuru"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

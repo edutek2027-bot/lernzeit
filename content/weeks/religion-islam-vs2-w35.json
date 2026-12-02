@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 35,
   "emoji": "🕌",
@@ -112,6 +112,54 @@
         "tr": "Camide ayakkabılarımızı çıkarmayız."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-mihrab-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Mihrab“?",
+        "tr": "„Mihrap“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Mihrab ist die Nische, die zur Kaaba zeigt.",
+          "tr": "Mihrap, Kâbe yönünü gösteren oyuktur."
+        },
+        {
+          "de": "Ein Gedenktag im ersten islamischen Monat.",
+          "tr": "Hicri yılın ilk ayındaki bir anma günü."
+        },
+        {
+          "de": "Die Freunde und Gefährten des Propheten.",
+          "tr": "Peygamberimizin arkadaşları."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-mihrab-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Mihrab ist die Nische, die zur Kaaba zeigt.“",
+        "tr": "Hangi kavram uyar? „Mihrap, Kâbe yönünü gösteren oyuktur.“"
+      },
+      "options": [
+        {
+          "de": "der Mihrab",
+          "tr": "Mihrap"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "die Sahaba",
+          "tr": "Sahabe"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

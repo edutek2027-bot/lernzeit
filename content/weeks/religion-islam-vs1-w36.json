@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w36",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 36,
   "emoji": "🧎",
@@ -95,6 +95,54 @@
         "tr": "Namazın sonunda sağa ve sola selam veririz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sudschud-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Niederwerfung (Sudschud)“?",
+        "tr": "„Secde“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Bei der Niederwerfung berührt die Stirn den Boden.",
+          "tr": "Secdede alnımız yere değer."
+        },
+        {
+          "de": "Sich versöhnen heißt: nach einem Streit wieder Freunde sein.",
+          "tr": "Barışmak, kavgadan sonra yeniden arkadaş olmaktır."
+        },
+        {
+          "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern.",
+          "tr": "Bayram, birlikte kutladığımız sevinçli bir gündür."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sudschud-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Bei der Niederwerfung berührt die Stirn den Boden.“",
+        "tr": "Hangi kavram uyar? „Secdede alnımız yere değer.“"
+      },
+      "options": [
+        {
+          "de": "die Niederwerfung (Sudschud)",
+          "tr": "Secde"
+        },
+        {
+          "de": "sich versöhnen",
+          "tr": "Barışmak"
+        },
+        {
+          "de": "das Fest",
+          "tr": "Bayram"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

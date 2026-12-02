@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w33",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 33,
   "emoji": "🐏",
@@ -96,6 +96,54 @@
         {
           "de": "überall",
           "tr": "her yerde"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tierwohl-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Tierwohl“?",
+        "tr": "„Hayvan refahı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das körperliche und seelische Wohlergehen von Tieren.",
+          "tr": "Hayvanların bedensel ve ruhsal iyiliği."
+        },
+        {
+          "de": "Taqwa ist das ständige Bewusstsein von Allah, das vor Unrecht schützt.",
+          "tr": "Takva, insanı haksızlıktan koruyan sürekli Allah bilincidir."
+        },
+        {
+          "de": "Riba ist Zins oder unrechtmäßiger Gewinn aus Geldverleih und im Islam verboten.",
+          "tr": "Riba, borç verilen paradan alınan haksız kazançtır ve İslam'da yasaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tierwohl-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das körperliche und seelische Wohlergehen von Tieren.“",
+        "tr": "Hangi kavram uyar? „Hayvanların bedensel ve ruhsal iyiliği.“"
+      },
+      "options": [
+        {
+          "de": "das Tierwohl",
+          "tr": "Hayvan refahı"
+        },
+        {
+          "de": "die Taqwa",
+          "tr": "Takva"
+        },
+        {
+          "de": "der Zins (Riba)",
+          "tr": "Faiz (riba)"
         }
       ],
       "correct": 0

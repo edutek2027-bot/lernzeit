@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 18,
   "emoji": "⚖️",
@@ -95,6 +95,54 @@
         "tr": "Peygamberimiz ailesi için kurallarda istisna yapardı."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-adl-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gerechtigkeit“?",
+        "tr": "„Adalet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gerechtigkeit heißt: alle fair behandeln, auch Freunde und Familie.",
+          "tr": "Adalet, arkadaşlar ve aile dahil herkese hakkaniyetle davranmaktır."
+        },
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        },
+        {
+          "de": "Amana ist etwas, das uns anvertraut wurde und auf das wir gut aufpassen.",
+          "tr": "Emanet, bize güvenilerek bırakılan ve iyi korumamız gereken şeydir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-adl-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gerechtigkeit heißt: alle fair behandeln, auch Freunde und Familie.“",
+        "tr": "Hangi kavram uyar? „Adalet, arkadaşlar ve aile dahil herkese hakkaniyetle davranmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Gerechtigkeit",
+          "tr": "Adalet"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

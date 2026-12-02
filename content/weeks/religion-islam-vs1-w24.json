@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 24,
   "emoji": "🎉",
@@ -95,6 +95,54 @@
         "tr": "Bayramda aileyi ziyaret ederiz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-eid-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Eid Mubarak“?",
+        "tr": "„Bayramınız mübarek olsun“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "So wünschen sich Muslime ein gesegnetes Fest.",
+          "tr": "Müslümanlar bayramda birbirlerine böyle iyi dilekte bulunur."
+        },
+        {
+          "de": "Die erste Sure. Sie heißt „die Eröffnende“.",
+          "tr": "İlk suredir. Adı \"açan\" demektir."
+        },
+        {
+          "de": "Ramadan ist der Fastenmonat der Muslime.",
+          "tr": "Ramazan, Müslümanların oruç ayıdır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-eid-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „So wünschen sich Muslime ein gesegnetes Fest.“",
+        "tr": "Hangi kavram uyar? „Müslümanlar bayramda birbirlerine böyle iyi dilekte bulunur.“"
+      },
+      "options": [
+        {
+          "de": "Eid Mubarak",
+          "tr": "Bayramınız mübarek olsun"
+        },
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        },
+        {
+          "de": "der Ramadan",
+          "tr": "Ramazan"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

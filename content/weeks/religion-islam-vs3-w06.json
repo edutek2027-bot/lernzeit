@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w06",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 6,
   "emoji": "🇦🇹",
@@ -102,6 +102,54 @@
         "tr": "Bir millet diğerinden üstündür."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-heimat-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Heimat“?",
+        "tr": "„Yurt“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Ort, an dem ich lebe und mich zu Hause fühle.",
+          "tr": "Yaşadığım ve kendimi evimde hissettiğim yer."
+        },
+        {
+          "de": "Isa ist im Islam ein Prophet, dem Allah das Evangelium gab.",
+          "tr": "Hz. İsa, İslam'da Allah'ın İncil'i verdiği bir peygamberdir."
+        },
+        {
+          "de": "Mit dem zufrieden sein, was man hat.",
+          "tr": "Sahip olduklarıyla yetinmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-heimat-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Ort, an dem ich lebe und mich zu Hause fühle.“",
+        "tr": "Hangi kavram uyar? „Yaşadığım ve kendimi evimde hissettiğim yer.“"
+      },
+      "options": [
+        {
+          "de": "die Heimat",
+          "tr": "Yurt"
+        },
+        {
+          "de": "der Prophet Isa",
+          "tr": "Hz. İsa"
+        },
+        {
+          "de": "die Zufriedenheit (Qana'a)",
+          "tr": "Kanaat"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

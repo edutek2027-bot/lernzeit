@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w39",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 39,
   "emoji": "☀️",
@@ -87,6 +87,95 @@
         "tr": "Tatilde dinlenebiliriz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In den Ferien ruhen wir uns aus.",
+        "tr": "Tatilde dinleniriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worüber haben wir gelernt?",
+        "tr": "Ne hakkında öğrendik?"
+      },
+      "options": [
+        {
+          "de": "über Allah und die Propheten",
+          "tr": "Allah ve peygamberler hakkında"
+        },
+        {
+          "de": "über Autos",
+          "tr": "arabalar hakkında"
+        },
+        {
+          "de": "über Raketen",
+          "tr": "roketler hakkında"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worum bitten wir Allah für die Ferien?",
+        "tr": "Tatil için Allah'tan ne isteriz?"
+      },
+      "options": [
+        {
+          "de": "um Schutz",
+          "tr": "korunmayı"
+        },
+        {
+          "de": "um Hausaufgaben",
+          "tr": "ödevi"
+        },
+        {
+          "de": "um Streit",
+          "tr": "kavgayı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das erste Schuljahr ist vorbei.",
+        "tr": "Birinci sınıf bitti."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was machen wir in den Ferien?",
+        "tr": "Tatilde ne yaparız?"
+      },
+      "options": [
+        {
+          "de": "spielen und Familie besuchen",
+          "tr": "oynarız ve aileyi ziyaret ederiz"
+        },
+        {
+          "de": "nur Hausübungen",
+          "tr": "sadece ödev"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

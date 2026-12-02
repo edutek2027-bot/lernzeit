@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 34,
   "emoji": "🗳️",
@@ -95,6 +95,54 @@
         "tr": "Peygamberimiz sık sık arkadaşlarıyla istişare ederdi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-schura-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Schura“?",
+        "tr": "„Şûra“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gegenseitige Beratung bei gemeinsamen Angelegenheiten.",
+          "tr": "Ortak işlerde karşılıklı danışma."
+        },
+        {
+          "de": "Aql ist die Fähigkeit zu denken, zu verstehen und zu unterscheiden.",
+          "tr": "Akıl, düşünme, anlama ve ayırt etme yeteneğidir."
+        },
+        {
+          "de": "Die Helfer in Medina, die die Auswanderer aufnahmen.",
+          "tr": "Göç edenleri kabul eden Medineli yardımcılar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-schura-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gegenseitige Beratung bei gemeinsamen Angelegenheiten.“",
+        "tr": "Hangi kavram uyar? „Ortak işlerde karşılıklı danışma.“"
+      },
+      "options": [
+        {
+          "de": "die Schura",
+          "tr": "Şûra"
+        },
+        {
+          "de": "der Verstand (Aql)",
+          "tr": "Akıl"
+        },
+        {
+          "de": "die Ansar",
+          "tr": "Ensar"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

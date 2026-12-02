@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 13,
   "emoji": "👵",
@@ -99,6 +99,95 @@
         "tr": "Yaşlıların hikâyelerinden öğrenebiliriz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was soll man laut Koran nicht einmal zu alten Eltern sagen?",
+        "tr": "Kur'an'a göre yaşlı anne babaya ne bile denmemeli?"
+      },
+      "options": [
+        {
+          "de": "„Uff“",
+          "tr": "\"Öf\""
+        },
+        {
+          "de": "„Danke“",
+          "tr": "\"Teşekkürler\""
+        },
+        {
+          "de": "„Hallo“",
+          "tr": "\"Merhaba\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Von älteren Menschen können wir viel lernen.",
+        "tr": "Yaşlılardan çok şey öğrenebiliriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie können wir Älteren helfen?",
+        "tr": "Yaşlılara nasıl yardım edebiliriz?"
+      },
+      "options": [
+        {
+          "de": "beim Einkaufen helfen",
+          "tr": "alışverişte yardım etmek"
+        },
+        {
+          "de": "sie auslachen",
+          "tr": "onlara gülmek"
+        },
+        {
+          "de": "sie nie besuchen",
+          "tr": "onları hiç ziyaret etmemek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer die Älteren nicht ehrt, handelt wie der Prophet.",
+        "tr": "Büyüklere saygı göstermeyen Peygamberimiz gibi davranır."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Birr al-Walidain?",
+        "tr": "Anne babaya iyilik ne demektir?"
+      },
+      "options": [
+        {
+          "de": "den Eltern Gutes tun",
+          "tr": "anne babaya iyi davranmak"
+        },
+        {
+          "de": "fasten",
+          "tr": "oruç tutmak"
+        },
+        {
+          "de": "reisen",
+          "tr": "yolculuk etmek"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

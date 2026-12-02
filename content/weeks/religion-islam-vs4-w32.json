@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w32",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 32,
   "emoji": "💐",
@@ -85,6 +85,63 @@
       "statement": {
         "de": "Im Haushalt helfen ist eine Art, Eltern zu ehren.",
         "tr": "Ev işlerine yardım etmek anne babaya saygının bir yoludur."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worum bittet die Dua in 17:24?",
+        "tr": "17:24'teki dua ne ister?"
+      },
+      "options": [
+        {
+          "de": "um Allahs Erbarmen für die Eltern",
+          "tr": "anne babaya Allah'ın merhametini"
+        },
+        {
+          "de": "um Geld",
+          "tr": "para"
+        },
+        {
+          "de": "um Ruhm",
+          "tr": "şöhret"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zum Ehren der Eltern?",
+        "tr": "Anne babaya saygıya ne dahildir?"
+      },
+      "options": [
+        {
+          "de": "im Haushalt helfen",
+          "tr": "ev işlerine yardım etmek"
+        },
+        {
+          "de": "Türen knallen",
+          "tr": "kapıları çarpmak"
+        },
+        {
+          "de": "nicht zuhören",
+          "tr": "dinlememek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man kann auch für die Eltern beten.",
+        "tr": "Anne baba için dua da edilebilir."
       },
       "correct": true
     }

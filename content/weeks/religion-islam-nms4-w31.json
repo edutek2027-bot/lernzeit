@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w31",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 31,
   "emoji": "🧎",
@@ -95,6 +95,54 @@
         "tr": "Hadise göre din kolaydır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-qasr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Verkürzen (Qasr)“?",
+        "tr": "„Kasr“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Auf Reisen werden Gebete mit vier Einheiten auf zwei verkürzt.",
+          "tr": "Yolculukta dört rekâtlı namazlar iki rekâta indirilir."
+        },
+        {
+          "de": "Die gegenseitige Verantwortung von Jung und Alt.",
+          "tr": "Gençlerle yaşlıların birbirine karşı sorumluluğu."
+        },
+        {
+          "de": "Sich an Entscheidungen in der Gesellschaft beteiligen.",
+          "tr": "Toplumdaki kararlara katılmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-qasr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Auf Reisen werden Gebete mit vier Einheiten auf zwei verkürzt.“",
+        "tr": "Hangi kavram uyar? „Yolculukta dört rekâtlı namazlar iki rekâta indirilir.“"
+      },
+      "options": [
+        {
+          "de": "das Verkürzen (Qasr)",
+          "tr": "Kasr"
+        },
+        {
+          "de": "der Generationenvertrag",
+          "tr": "Kuşaklar arası sözleşme"
+        },
+        {
+          "de": "die Partizipation",
+          "tr": "Katılım"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

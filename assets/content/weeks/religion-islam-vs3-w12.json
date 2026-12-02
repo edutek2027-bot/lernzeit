@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 12,
   "emoji": "🕊️",
@@ -147,6 +147,95 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin ging der Prophet bei der Hidschra?",
+        "tr": "Peygamberimiz hicrette nereye gitti?"
+      },
+      "options": [
+        {
+          "de": "nach Medina",
+          "tr": "Medine'ye"
+        },
+        {
+          "de": "nach Wien",
+          "tr": "Viyana'ya"
+        },
+        {
+          "de": "nach Rom",
+          "tr": "Roma'ya"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Mit wem reiste der Prophet?",
+        "tr": "Peygamberimiz kiminle yolculuk etti?"
+      },
+      "options": [
+        {
+          "de": "mit Abu Bakr",
+          "tr": "Ebû Bekir ile"
+        },
+        {
+          "de": "mit Abu Lahab",
+          "tr": "Ebû Leheb ile"
+        },
+        {
+          "de": "allein",
+          "tr": "yalnız"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "In welchem Jahr war die Hidschra?",
+        "tr": "Hicret hangi yıl oldu?"
+      },
+      "options": [
+        {
+          "de": "622",
+          "tr": "622"
+        },
+        {
+          "de": "1912",
+          "tr": "1912"
+        },
+        {
+          "de": "2000",
+          "tr": "2000"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Menschen in Medina empfingen die Muslime mit Freude.",
+        "tr": "Medineliler Müslümanları sevinçle karşıladı."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mit der Hidschra beginnt der islamische Kalender.",
+        "tr": "Hicri takvim hicretle başlar."
+      },
+      "correct": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 17,
   "emoji": "🌌",
@@ -95,6 +95,54 @@
         "tr": "Kudüs Müslümanların ilk kıblesiydi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-erste-qibla-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die erste Qibla“?",
+        "tr": "„İlk kıble“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Bevor Muslime zur Kaaba beteten, beteten sie in Richtung Jerusalem.",
+          "tr": "Müslümanlar Kâbe'ye yönelmeden önce Kudüs'e yönelerek namaz kılardı."
+        },
+        {
+          "de": "Qadr bedeutet Bestimmung, Wert oder Würde.",
+          "tr": "Kadir; takdir, değer ya da şeref demektir."
+        },
+        {
+          "de": "Islam heißt Hingabe an Allah; das Wort ist mit „Salam“ (Frieden) verwandt.",
+          "tr": "İslam, Allah'a teslimiyet demektir; kelime \"selam\" (barış) ile akrabadır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-erste-qibla-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Bevor Muslime zur Kaaba beteten, beteten sie in Richtung Jerusalem.“",
+        "tr": "Hangi kavram uyar? „Müslümanlar Kâbe'ye yönelmeden önce Kudüs'e yönelerek namaz kılardı.“"
+      },
+      "options": [
+        {
+          "de": "die erste Qibla",
+          "tr": "İlk kıble"
+        },
+        {
+          "de": "al-Qadr",
+          "tr": "Kadir"
+        },
+        {
+          "de": "Islam",
+          "tr": "İslam"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

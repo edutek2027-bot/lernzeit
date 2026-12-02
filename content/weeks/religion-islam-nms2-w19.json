@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w19",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 19,
   "emoji": "🔄",
@@ -95,6 +95,54 @@
         "tr": "Hadise göre içtenlikle çabalayıp yanılan yine de sevap alır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ruecksmeldung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Rückmeldung“?",
+        "tr": "„Geri bildirim“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Information darüber, was gut lief und was ich verbessern kann.",
+          "tr": "Neyin iyi gittiğine ve neyi geliştirebileceğime dair bilgi."
+        },
+        {
+          "de": "Innere Ruhe und Aufmerksamkeit im Gebet.",
+          "tr": "Namazda iç huzur ve dikkat."
+        },
+        {
+          "de": "Zur Ruhe kommen und über sich und Allah nachdenken.",
+          "tr": "Sakinleşmek; kendini ve Allah'ı düşünmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ruecksmeldung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Information darüber, was gut lief und was ich verbessern kann.“",
+        "tr": "Hangi kavram uyar? „Neyin iyi gittiğine ve neyi geliştirebileceğime dair bilgi.“"
+      },
+      "options": [
+        {
+          "de": "die Rückmeldung",
+          "tr": "Geri bildirim"
+        },
+        {
+          "de": "die Demut im Gebet (Chuschu)",
+          "tr": "Huşu"
+        },
+        {
+          "de": "die Einkehr",
+          "tr": "İç dünyaya dönmek"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

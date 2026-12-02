@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 17,
   "emoji": "🌌",
@@ -95,6 +95,54 @@
         "tr": "Yolculuğun nasıl olduğundan daha önemlisi mesajıdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-miradsch-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Miradsch“?",
+        "tr": "„Miraç“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Wörtlich „Leiter“ – der Aufstieg des Propheten.",
+          "tr": "Kelime anlamı \"merdiven\"; Peygamberimizin yükselişi."
+        },
+        {
+          "de": "Christlicher Begriff: Befreiung von Sünde durch Jesus. Im Islam: Vergebung durch Allah und eigene Umkehr.",
+          "tr": "Hristiyan kavramı: İsa aracılığıyla günahtan kurtuluş. İslam'da: Allah'ın affı ve kişinin tövbesi."
+        },
+        {
+          "de": "Den Mut haben, im Alltag für andere einzustehen.",
+          "tr": "Günlük hayatta başkaları için sorumluluk alma cesareti."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-miradsch-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Wörtlich „Leiter“ – der Aufstieg des Propheten.“",
+        "tr": "Hangi kavram uyar? „Kelime anlamı \"merdiven\"; Peygamberimizin yükselişi.“"
+      },
+      "options": [
+        {
+          "de": "Miradsch",
+          "tr": "Miraç"
+        },
+        {
+          "de": "die Erlösung",
+          "tr": "Kurtuluş"
+        },
+        {
+          "de": "die Zivilcourage",
+          "tr": "Sivil cesaret"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

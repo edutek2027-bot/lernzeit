@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 25,
   "emoji": "🕯️",
@@ -95,6 +95,54 @@
         "tr": "Müslümanlar İsa'ya peygamber olarak saygı duyar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hoffnung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Hoffnung“?",
+        "tr": "„Umut“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Hoffnung ist das Vertrauen, dass am Ende Gutes kommt.",
+          "tr": "Umut, sonunda iyi şeyler olacağına duyulan güvendir."
+        },
+        {
+          "de": "Allah hat jeden Menschen wertvoll und besonders erschaffen.",
+          "tr": "Allah her insanı değerli ve özel yarattı."
+        },
+        {
+          "de": "Jemand, der andere verspottet und schlecht über sie redet.",
+          "tr": "Başkalarıyla alay eden ve onları çekiştiren kişi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hoffnung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Hoffnung ist das Vertrauen, dass am Ende Gutes kommt.“",
+        "tr": "Hangi kavram uyar? „Umut, sonunda iyi şeyler olacağına duyulan güvendir.“"
+      },
+      "options": [
+        {
+          "de": "die Hoffnung",
+          "tr": "Umut"
+        },
+        {
+          "de": "die schönste Gestalt",
+          "tr": "En güzel biçim"
+        },
+        {
+          "de": "al-Humaza",
+          "tr": "Hümeze"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

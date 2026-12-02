@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w26",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 26,
   "emoji": "☀️",
@@ -95,6 +95,54 @@
         "tr": "Sure, yardım isteyeni geri çevirmememizi söyler."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-duha-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „ad-Duha“?",
+        "tr": "„Duha“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ad-Duha ist das helle Morgenlicht.",
+          "tr": "Duha, kuşluk vaktinin aydınlığıdır."
+        },
+        {
+          "de": "Amana ist etwas, das uns anvertraut wurde und auf das wir gut aufpassen.",
+          "tr": "Emanet, bize güvenilerek bırakılan ve iyi korumamız gereken şeydir."
+        },
+        {
+          "de": "Hoffnung ist das Vertrauen, dass am Ende Gutes kommt.",
+          "tr": "Umut, sonunda iyi şeyler olacağına duyulan güvendir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-duha-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ad-Duha ist das helle Morgenlicht.“",
+        "tr": "Hangi kavram uyar? „Duha, kuşluk vaktinin aydınlığıdır.“"
+      },
+      "options": [
+        {
+          "de": "ad-Duha",
+          "tr": "Duha"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        },
+        {
+          "de": "die Hoffnung",
+          "tr": "Umut"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

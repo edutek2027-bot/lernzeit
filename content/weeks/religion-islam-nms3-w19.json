@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w19",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 19,
   "emoji": "🧘",
@@ -95,6 +95,54 @@
         "tr": "Stres uzun sürerse okul psikoloğuna başvurulabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gelassenheit-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gelassenheit (Sakina)“?",
+        "tr": "„Sükûnet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Innere Ruhe, die Allah ins Herz legt.",
+          "tr": "Allah'ın kalbe verdiği iç huzur."
+        },
+        {
+          "de": "Wasat heißt, das richtige Maß zu finden und Übertreibungen zu vermeiden.",
+          "tr": "Vasat, doğru ölçüyü bulmak ve aşırılıklardan kaçınmaktır."
+        },
+        {
+          "de": "Das körperliche und seelische Wohlergehen von Tieren.",
+          "tr": "Hayvanların bedensel ve ruhsal iyiliği."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gelassenheit-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Innere Ruhe, die Allah ins Herz legt.“",
+        "tr": "Hangi kavram uyar? „Allah'ın kalbe verdiği iç huzur.“"
+      },
+      "options": [
+        {
+          "de": "die Gelassenheit (Sakina)",
+          "tr": "Sükûnet"
+        },
+        {
+          "de": "die Mitte (Wasat)",
+          "tr": "Orta yol (vasat)"
+        },
+        {
+          "de": "das Tierwohl",
+          "tr": "Hayvan refahı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

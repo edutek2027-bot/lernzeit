@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 35,
   "emoji": "🗨️",
@@ -95,6 +95,54 @@
         "tr": "41:34'e göre düşman dosta dönüşebilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gfk-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „gewaltfreie Kommunikation“?",
+        "tr": "„Şiddetsiz iletişim“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Methode, Konflikte durch ehrliches und respektvolles Sprechen zu lösen.",
+          "tr": "Çatışmaları dürüst ve saygılı konuşarak çözme yöntemi."
+        },
+        {
+          "de": "Tafsir ist die wissenschaftliche Erklärung des Koran.",
+          "tr": "Tefsir, Kur'an'ın ilmî olarak açıklanmasıdır."
+        },
+        {
+          "de": "Grundregeln, die Mose am Berg Sinai erhielt.",
+          "tr": "Musa'ya Sina Dağı'nda verilen temel kurallar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gfk-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Methode, Konflikte durch ehrliches und respektvolles Sprechen zu lösen.“",
+        "tr": "Hangi kavram uyar? „Çatışmaları dürüst ve saygılı konuşarak çözme yöntemi.“"
+      },
+      "options": [
+        {
+          "de": "gewaltfreie Kommunikation",
+          "tr": "Şiddetsiz iletişim"
+        },
+        {
+          "de": "der Tafsir",
+          "tr": "Tefsir"
+        },
+        {
+          "de": "die Zehn Gebote",
+          "tr": "On Emir"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 38,
   "emoji": "🧭",
@@ -95,6 +95,54 @@
         "tr": "İman büyüyebilir ve sorular içerebilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-credo-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Credo“?",
+        "tr": "„İnanç beyanı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein persönliches Bekenntnis dessen, was man glaubt.",
+          "tr": "İnsanın neye inandığını kişisel olarak dile getirmesi."
+        },
+        {
+          "de": "Der Körper ist von Allah anvertraut; wir sollen ihn pflegen und nicht schädigen.",
+          "tr": "Beden Allah'ın bir emanetidir; ona iyi bakmalı ve zarar vermemeliyiz."
+        },
+        {
+          "de": "Die Seite im Menschen, die nach sofortiger Befriedigung strebt.",
+          "tr": "İnsanda hemen tatmin olmak isteyen yön."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-credo-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein persönliches Bekenntnis dessen, was man glaubt.“",
+        "tr": "Hangi kavram uyar? „İnsanın neye inandığını kişisel olarak dile getirmesi.“"
+      },
+      "options": [
+        {
+          "de": "das Credo",
+          "tr": "İnanç beyanı"
+        },
+        {
+          "de": "der Körper als Amana",
+          "tr": "Emanet olarak beden"
+        },
+        {
+          "de": "das Ego (Nafs)",
+          "tr": "Nefis"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

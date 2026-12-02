@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 15,
   "emoji": "🕯️",
@@ -127,6 +127,54 @@
         {
           "de": "Yunus",
           "tr": "Yunus"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-abrahamitisch-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „abrahamitische Religionen“?",
+        "tr": "„İbrahimî dinler“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "So heißen Judentum, Christentum und Islam, weil sie sich auf Abraham/Ibrahim berufen.",
+          "tr": "Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'e dayandıkları için böyle adlandırılır."
+        },
+        {
+          "de": "Kleine Zeichen über oder unter Buchstaben für kurze Vokale.",
+          "tr": "Kısa ünlüler için harflerin üstüne ya da altına konan küçük işaretler."
+        },
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-abrahamitisch-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „So heißen Judentum, Christentum und Islam, weil sie sich auf Abraham/Ibrahim berufen.“",
+        "tr": "Hangi kavram uyar? „Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'e dayandıkları için böyle adlandırılır.“"
+      },
+      "options": [
+        {
+          "de": "abrahamitische Religionen",
+          "tr": "İbrahimî dinler"
+        },
+        {
+          "de": "die Vokalzeichen (Harakat)",
+          "tr": "Harekeler"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
         }
       ],
       "correct": 0

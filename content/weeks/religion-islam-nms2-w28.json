@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w28",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 28,
   "emoji": "🔬",
@@ -112,6 +112,54 @@
         "tr": "İnternetteki her hadis gerçektir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-isnad-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Isnad“?",
+        "tr": "„İsnat“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Kette der Personen, die einen Hadith weitergegeben haben.",
+          "tr": "Bir hadisi aktaran kişilerin zinciri."
+        },
+        {
+          "de": "Die Kunst des schönen Schreibens.",
+          "tr": "Güzel yazı sanatı."
+        },
+        {
+          "de": "Sidq bedeutet, in Worten und Taten wahrhaftig zu sein.",
+          "tr": "Sıdk, söz ve davranışta doğru olmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-isnad-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Kette der Personen, die einen Hadith weitergegeben haben.“",
+        "tr": "Hangi kavram uyar? „Bir hadisi aktaran kişilerin zinciri.“"
+      },
+      "options": [
+        {
+          "de": "der Isnad",
+          "tr": "İsnat"
+        },
+        {
+          "de": "die Kalligrafie",
+          "tr": "Hat sanatı"
+        },
+        {
+          "de": "die Wahrhaftigkeit (Sidq)",
+          "tr": "Sıdk"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w39",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 39,
   "emoji": "🎒",
@@ -95,6 +95,54 @@
         "tr": "Güzel bir niyet somut olarak planlanabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-vorbild-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Vorbild“?",
+        "tr": "„Örnek insan“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Mensch, dessen Verhalten uns inspiriert.",
+          "tr": "Davranışlarıyla bize ilham veren insan."
+        },
+        {
+          "de": "Eine Ich-Botschaft beschreibt eigene Gefühle, ohne den anderen anzugreifen.",
+          "tr": "Ben dili, karşıdakini suçlamadan kendi duygularımızı anlatmaktır."
+        },
+        {
+          "de": "Eine Information darüber, was gut lief und was ich verbessern kann.",
+          "tr": "Neyin iyi gittiğine ve neyi geliştirebileceğime dair bilgi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-vorbild-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Mensch, dessen Verhalten uns inspiriert.“",
+        "tr": "Hangi kavram uyar? „Davranışlarıyla bize ilham veren insan.“"
+      },
+      "options": [
+        {
+          "de": "das Vorbild",
+          "tr": "Örnek insan"
+        },
+        {
+          "de": "die Ich-Botschaft",
+          "tr": "Ben dili"
+        },
+        {
+          "de": "die Rückmeldung",
+          "tr": "Geri bildirim"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

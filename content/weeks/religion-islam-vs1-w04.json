@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w04",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 4,
   "emoji": "🌳",
@@ -125,6 +125,54 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-natur-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Natur“?",
+        "tr": "„Doğa“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Natur ist alles, was Allah erschaffen hat: Pflanzen, Tiere, Wasser und Himmel.",
+          "tr": "Doğa, Allah'ın yarattığı her şeydir: bitkiler, hayvanlar, su ve gökyüzü."
+        },
+        {
+          "de": "Sauberkeit heißt: Körper, Kleidung und Ort sauber halten.",
+          "tr": "Temizlik; vücudumuzu, kıyafetimizi ve yaşadığımız yeri temiz tutmaktır."
+        },
+        {
+          "de": "„Bismillah“ heißt „im Namen Allahs“.",
+          "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-natur-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Natur ist alles, was Allah erschaffen hat: Pflanzen, Tiere, Wasser und Himmel.“",
+        "tr": "Hangi kavram uyar? „Doğa, Allah'ın yarattığı her şeydir: bitkiler, hayvanlar, su ve gökyüzü.“"
+      },
+      "options": [
+        {
+          "de": "die Natur",
+          "tr": "Doğa"
+        },
+        {
+          "de": "die Sauberkeit",
+          "tr": "Temizlik"
+        },
+        {
+          "de": "Bismillah",
+          "tr": "Bismillah"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

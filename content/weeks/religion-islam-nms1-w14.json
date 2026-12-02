@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 14,
   "emoji": "⚖️",
@@ -116,6 +116,95 @@
         "tr": "İyi işler için kadın ve erkek aynı karşılığı alır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woraus hat Allah die Menschen laut 4:1 erschaffen?",
+        "tr": "4:1'e göre Allah insanları neyden yarattı?"
+      },
+      "options": [
+        {
+          "de": "aus einer einzigen Seele",
+          "tr": "tek bir nefisten"
+        },
+        {
+          "de": "aus Licht",
+          "tr": "nurdan"
+        },
+        {
+          "de": "aus Gold",
+          "tr": "altından"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Für gute Taten erhalten Frauen und Männer dieselbe Belohnung.",
+        "tr": "İyi işler için kadın ve erkek aynı karşılığı alır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer gründete eine der ältesten Universitäten?",
+        "tr": "En eski üniversitelerden birini kim kurdu?"
+      },
+      "options": [
+        {
+          "de": "Fatima al-Fihri",
+          "tr": "Fâtıma el-Fihrî"
+        },
+        {
+          "de": "Abu Lahab",
+          "tr": "Ebû Leheb"
+        },
+        {
+          "de": "Pharao",
+          "tr": "Firavun"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer war eine bedeutende Gelehrte?",
+        "tr": "Önemli bir âlim kimdi?"
+      },
+      "options": [
+        {
+          "de": "Aischa",
+          "tr": "Âişe"
+        },
+        {
+          "de": "Hadschar",
+          "tr": "Hacer"
+        },
+        {
+          "de": "Maryam",
+          "tr": "Meryem"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man darf andere wegen ihres Geschlechts ausschließen.",
+        "tr": "Başkaları cinsiyeti yüzünden dışlanabilir."
+      },
+      "correct": false
     }
   ]
 }

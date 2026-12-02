@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 18,
   "emoji": "🧩",
@@ -95,6 +95,54 @@
         "tr": "Kader, çaba göstermemek için bir bahanedir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-qadar-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Vorherbestimmung (Qadar)“?",
+        "tr": "„Kader“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Glaube, dass alles mit Allahs Wissen und Willen geschieht.",
+          "tr": "Her şeyin Allah'ın bilgisi ve dilemesiyle olduğuna inanmak."
+        },
+        {
+          "de": "Aql ist die Fähigkeit zu denken, zu verstehen und zu unterscheiden.",
+          "tr": "Akıl, düşünme, anlama ve ayırt etme yeteneğidir."
+        },
+        {
+          "de": "Grundregeln, die Mose am Berg Sinai erhielt.",
+          "tr": "Musa'ya Sina Dağı'nda verilen temel kurallar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-qadar-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Glaube, dass alles mit Allahs Wissen und Willen geschieht.“",
+        "tr": "Hangi kavram uyar? „Her şeyin Allah'ın bilgisi ve dilemesiyle olduğuna inanmak.“"
+      },
+      "options": [
+        {
+          "de": "die Vorherbestimmung (Qadar)",
+          "tr": "Kader"
+        },
+        {
+          "de": "der Verstand (Aql)",
+          "tr": "Akıl"
+        },
+        {
+          "de": "die Zehn Gebote",
+          "tr": "On Emir"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

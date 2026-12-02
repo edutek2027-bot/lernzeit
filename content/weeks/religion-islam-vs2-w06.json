@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w06",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 6,
   "emoji": "💧",
@@ -96,6 +96,54 @@
         {
           "de": "das Gesicht",
           "tr": "yüzümüzü"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-wudu-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Wudu“?",
+        "tr": "„Abdest“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Wudu ist die Waschung vor dem Gebet.",
+          "tr": "Abdest, namazdan önce yapılan temizliktir."
+        },
+        {
+          "de": "Tawakkul heißt: sein Bestes geben und auf Allah vertrauen.",
+          "tr": "Tevekkül; elimizden geleni yapıp Allah'a güvenmektir."
+        },
+        {
+          "de": "„Bismillah“ heißt „Im Namen Allahs“. Damit beginnen wir gute Dinge.",
+          "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir. Güzel işlere onunla başlarız."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-wudu-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Wudu ist die Waschung vor dem Gebet.“",
+        "tr": "Hangi kavram uyar? „Abdest, namazdan önce yapılan temizliktir.“"
+      },
+      "options": [
+        {
+          "de": "die Wudu",
+          "tr": "Abdest"
+        },
+        {
+          "de": "das Vertrauen (Tawakkul)",
+          "tr": "Tevekkül"
+        },
+        {
+          "de": "die Bismillah",
+          "tr": "Besmele"
         }
       ],
       "correct": 0

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 17,
   "emoji": "🌌",
@@ -102,6 +102,54 @@
         "tr": "Beş vakit namaz bu gece hediye edildi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-aqsa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die al-Aqsa-Moschee“?",
+        "tr": "„Mescid-i Aksa“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine wichtige Moschee in Jerusalem; dorthin führte die Nachtreise.",
+          "tr": "Kudüs'te önemli bir mescit; gece yolculuğu oraya oldu."
+        },
+        {
+          "de": "Mit dem zufrieden sein, was man hat.",
+          "tr": "Sahip olduklarıyla yetinmek."
+        },
+        {
+          "de": "Eine Handlung, die anderen und mir guttut und Allah gefällt.",
+          "tr": "Başkalarına ve bana iyi gelen, Allah'ın hoşnut olduğu davranış."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-aqsa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine wichtige Moschee in Jerusalem; dorthin führte die Nachtreise.“",
+        "tr": "Hangi kavram uyar? „Kudüs'te önemli bir mescit; gece yolculuğu oraya oldu.“"
+      },
+      "options": [
+        {
+          "de": "die al-Aqsa-Moschee",
+          "tr": "Mescid-i Aksa"
+        },
+        {
+          "de": "die Zufriedenheit (Qana'a)",
+          "tr": "Kanaat"
+        },
+        {
+          "de": "die gute Tat (Amal salih)",
+          "tr": "Salih amel"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w32",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 32,
   "emoji": "🌱",
@@ -95,6 +95,54 @@
         "tr": "Karşı çıkarken bile anne babaya iyi davranmak gerekir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-selbststaendig-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Selbstständigkeit“?",
+        "tr": "„Bağımsızlık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eigene Entscheidungen treffen und Verantwortung dafür übernehmen.",
+          "tr": "Kendi kararlarını vermek ve sorumluluğunu almak."
+        },
+        {
+          "de": "Ayat sind die Verse des Koran, aber auch die Zeichen Allahs in der Natur.",
+          "tr": "Ayetler hem Kur'an'ın cümleleri hem de doğadaki Allah'ın işaretleridir."
+        },
+        {
+          "de": "Zahlen, die etwas über eine Gruppe aussagen.",
+          "tr": "Bir grup hakkında bilgi veren rakamlar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-selbststaendig-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eigene Entscheidungen treffen und Verantwortung dafür übernehmen.“",
+        "tr": "Hangi kavram uyar? „Kendi kararlarını vermek ve sorumluluğunu almak.“"
+      },
+      "options": [
+        {
+          "de": "die Selbstständigkeit",
+          "tr": "Bağımsızlık"
+        },
+        {
+          "de": "die Zeichen (Ayat)",
+          "tr": "Ayetler"
+        },
+        {
+          "de": "die Statistik",
+          "tr": "İstatistik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

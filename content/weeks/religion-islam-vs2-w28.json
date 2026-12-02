@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w28",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 28,
   "emoji": "📖",
@@ -95,6 +95,54 @@
         "tr": "Müslümanlar Fâtiha'yı her namazda okur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fatiha-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Fatiha“?",
+        "tr": "„Fâtiha“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die erste Sure des Koran mit sieben Versen.",
+          "tr": "Kur'an'ın yedi ayetlik ilk suresi."
+        },
+        {
+          "de": "Tawba heißt: einen Fehler bereuen und Allah um Verzeihung bitten.",
+          "tr": "Tövbe; bir hatadan pişman olup Allah'tan af dilemektir."
+        },
+        {
+          "de": "Fasten heißt: vom Morgen bis zum Abend nichts essen und trinken.",
+          "tr": "Oruç, sabahtan akşama kadar yiyip içmemektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fatiha-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die erste Sure des Koran mit sieben Versen.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ın yedi ayetlik ilk suresi.“"
+      },
+      "options": [
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        },
+        {
+          "de": "die Reue (Tawba)",
+          "tr": "Tövbe"
+        },
+        {
+          "de": "das Fasten (Saum)",
+          "tr": "Oruç"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

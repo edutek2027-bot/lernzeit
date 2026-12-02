@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w16",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 16,
   "emoji": "🌴",
@@ -95,6 +95,54 @@
         "tr": "Hristiyanlar da Meryem'e ve İsa'ya saygı gösterir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-maryam-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sure Maryam“?",
+        "tr": "„Meryem Suresi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die 19. Sure des Koran, benannt nach Maryam.",
+          "tr": "Kur'an'ın 19. suresi; adını Meryem'den alır."
+        },
+        {
+          "de": "Versöhnung heißt, einen Streit beenden und neu anfangen.",
+          "tr": "Barışma, bir kırgınlığı bitirip yeniden başlamaktır."
+        },
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-maryam-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die 19. Sure des Koran, benannt nach Maryam.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ın 19. suresi; adını Meryem'den alır.“"
+      },
+      "options": [
+        {
+          "de": "die Sure Maryam",
+          "tr": "Meryem Suresi"
+        },
+        {
+          "de": "die Versöhnung",
+          "tr": "Barışma"
+        },
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

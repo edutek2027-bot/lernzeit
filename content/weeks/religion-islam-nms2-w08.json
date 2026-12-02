@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 8,
   "emoji": "👑",
@@ -104,6 +104,54 @@
         "tr": "Süleyman küçük hayvanlara bile dikkat etti."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-schukr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Dankbarkeit (Schukr)“?",
+        "tr": "„Şükür“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Schukr heißt, Gaben zu erkennen und sie im Sinne Allahs zu nutzen.",
+          "tr": "Şükür, nimetleri fark edip onları Allah'ın razı olacağı şekilde kullanmaktır."
+        },
+        {
+          "de": "Fragen helfen: Wer spricht? Zu wem? Was ist die Hauptaussage? Was bedeutet es heute?",
+          "tr": "Sorular yardımcı olur: Kim konuşuyor? Kime? Ana mesaj ne? Bugün ne anlama geliyor?"
+        },
+        {
+          "de": "Die Islamische Glaubensgemeinschaft in Österreich ist die offizielle Vertretung der Muslime in Österreich.",
+          "tr": "Avusturya İslam Cemaati, Avusturya'daki Müslümanların resmî temsilcisidir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-schukr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Schukr heißt, Gaben zu erkennen und sie im Sinne Allahs zu nutzen.“",
+        "tr": "Hangi kavram uyar? „Şükür, nimetleri fark edip onları Allah'ın razı olacağı şekilde kullanmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Dankbarkeit (Schukr)",
+          "tr": "Şükür"
+        },
+        {
+          "de": "einen Vers erschließen",
+          "tr": "Bir ayeti anlamak"
+        },
+        {
+          "de": "die IGGÖ",
+          "tr": "IGGÖ"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

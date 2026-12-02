@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w27",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 27,
   "emoji": "☝️",
@@ -95,6 +95,54 @@
         "tr": "Müslümanlar İhlâs'ı namazda sık sık okur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ikhlas-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Ikhlas“?",
+        "tr": "„İhlâs“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die 112. Sure. Sie sagt, dass Allah einer ist.",
+          "tr": "112. suredir. Allah'ın bir olduğunu anlatır."
+        },
+        {
+          "de": "Ich darf Nein sagen, wenn sich etwas nicht gut anfühlt.",
+          "tr": "Bir şey bana iyi gelmezse \"hayır\" diyebilirim."
+        },
+        {
+          "de": "Das Opferfest ist ein Fest, an dem Muslime mit Bedürftigen teilen.",
+          "tr": "Kurban Bayramı, Müslümanların ihtiyaç sahipleriyle paylaştığı bir bayramdır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ikhlas-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die 112. Sure. Sie sagt, dass Allah einer ist.“",
+        "tr": "Hangi kavram uyar? „112. suredir. Allah'ın bir olduğunu anlatır.“"
+      },
+      "options": [
+        {
+          "de": "al-Ikhlas",
+          "tr": "İhlâs"
+        },
+        {
+          "de": "Nein sagen",
+          "tr": "Hayır demek"
+        },
+        {
+          "de": "das Opferfest",
+          "tr": "Kurban Bayramı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

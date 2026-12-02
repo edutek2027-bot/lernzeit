@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 9,
   "emoji": "🌍",
@@ -100,6 +100,54 @@
         {
           "de": "Halima",
           "tr": "Halime"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gleichheit-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gleichwertigkeit“?",
+        "tr": "„Eşitlik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Alle Menschen haben die gleiche Würde – egal welche Hautfarbe, Sprache oder Herkunft.",
+          "tr": "Ten rengi, dili ya da kökeni ne olursa olsun bütün insanlar aynı onura sahiptir."
+        },
+        {
+          "de": "Das gemeinsame Gebet am Morgen des Festtags.",
+          "tr": "Bayram sabahı cemaatle kılınan namaz."
+        },
+        {
+          "de": "So nennt der Koran Juden und Christen, denen ebenfalls Schriften offenbart wurden.",
+          "tr": "Kur'an, kendilerine de kitap verilmiş olan Yahudi ve Hristiyanları böyle adlandırır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gleichheit-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Alle Menschen haben die gleiche Würde – egal welche Hautfarbe, Sprache oder Herkunft.“",
+        "tr": "Hangi kavram uyar? „Ten rengi, dili ya da kökeni ne olursa olsun bütün insanlar aynı onura sahiptir.“"
+      },
+      "options": [
+        {
+          "de": "die Gleichwertigkeit",
+          "tr": "Eşitlik"
+        },
+        {
+          "de": "das Festgebet",
+          "tr": "Bayram namazı"
+        },
+        {
+          "de": "die Leute der Schrift",
+          "tr": "Ehl-i kitap"
         }
       ],
       "correct": 0

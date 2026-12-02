@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 23,
   "emoji": "📖",
@@ -92,6 +92,54 @@
         {
           "de": "in den Mülleimer",
           "tr": "çöp kutusuna"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-koran-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Koran“?",
+        "tr": "„Kur'an“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Koran ist das heilige Buch mit Allahs Worten.",
+          "tr": "Kur'an, Allah'ın sözlerini içeren kutsal kitaptır."
+        },
+        {
+          "de": "Mit „Alhamdulillah“ danken wir Allah.",
+          "tr": "\"Elhamdülillah\" diyerek Allah'a şükrederiz."
+        },
+        {
+          "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern.",
+          "tr": "Bayram, birlikte kutladığımız sevinçli bir gündür."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-koran-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Koran ist das heilige Buch mit Allahs Worten.“",
+        "tr": "Hangi kavram uyar? „Kur'an, Allah'ın sözlerini içeren kutsal kitaptır.“"
+      },
+      "options": [
+        {
+          "de": "der Koran",
+          "tr": "Kur'an"
+        },
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "das Fest",
+          "tr": "Bayram"
         }
       ],
       "correct": 0

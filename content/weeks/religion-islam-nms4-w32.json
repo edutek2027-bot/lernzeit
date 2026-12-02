@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w32",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 32,
   "emoji": "👴",
@@ -95,6 +95,54 @@
         "tr": "Yaşlıların öğrenebileceğimiz birçok tecrübesi vardır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-generationen-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Generationenvertrag“?",
+        "tr": "„Kuşaklar arası sözleşme“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die gegenseitige Verantwortung von Jung und Alt.",
+          "tr": "Gençlerle yaşlıların birbirine karşı sorumluluğu."
+        },
+        {
+          "de": "Ein persönliches Bekenntnis dessen, was man glaubt.",
+          "tr": "İnsanın neye inandığını kişisel olarak dile getirmesi."
+        },
+        {
+          "de": "Privatsphäre ist der persönliche Bereich, den andere ohne Erlaubnis nicht betreten dürfen.",
+          "tr": "Mahremiyet, başkalarının izinsiz giremeyeceği kişisel alandır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-generationen-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die gegenseitige Verantwortung von Jung und Alt.“",
+        "tr": "Hangi kavram uyar? „Gençlerle yaşlıların birbirine karşı sorumluluğu.“"
+      },
+      "options": [
+        {
+          "de": "der Generationenvertrag",
+          "tr": "Kuşaklar arası sözleşme"
+        },
+        {
+          "de": "das Credo",
+          "tr": "İnanç beyanı"
+        },
+        {
+          "de": "die Privatsphäre",
+          "tr": "Mahremiyet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

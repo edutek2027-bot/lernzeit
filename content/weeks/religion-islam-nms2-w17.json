@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 17,
   "emoji": "🕌",
@@ -112,6 +112,54 @@
         "tr": "Ömer Kudüs'teki Hristiyanlara güvence verdi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-felsendom-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Felsendom“?",
+        "tr": "„Kubbetü's-Sahra“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.",
+          "tr": "Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı."
+        },
+        {
+          "de": "Eine Frau mit großem religiösem Wissen, die andere lehrt.",
+          "tr": "Büyük dinî bilgiye sahip ve başkalarına öğreten kadın."
+        },
+        {
+          "de": "Eine Information darüber, was gut lief und was ich verbessern kann.",
+          "tr": "Neyin iyi gittiğine ve neyi geliştirebileceğime dair bilgi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-felsendom-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.“",
+        "tr": "Hangi kavram uyar? „Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı.“"
+      },
+      "options": [
+        {
+          "de": "der Felsendom",
+          "tr": "Kubbetü's-Sahra"
+        },
+        {
+          "de": "die Gelehrte",
+          "tr": "Kadın âlim"
+        },
+        {
+          "de": "die Rückmeldung",
+          "tr": "Geri bildirim"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

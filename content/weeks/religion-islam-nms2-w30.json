@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w30",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 30,
   "emoji": "🧎",
@@ -95,6 +95,54 @@
         "tr": "Dikkatin dağılması insanidir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-chuschu-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Demut im Gebet (Chuschu)“?",
+        "tr": "„Huşu“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Innere Ruhe und Aufmerksamkeit im Gebet.",
+          "tr": "Namazda iç huzur ve dikkat."
+        },
+        {
+          "de": "Die Kette der Personen, die einen Hadith weitergegeben haben.",
+          "tr": "Bir hadisi aktaran kişilerin zinciri."
+        },
+        {
+          "de": "Die weltweite Gemeinschaft aller Muslime.",
+          "tr": "Bütün Müslümanların dünya çapındaki topluluğu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-chuschu-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Innere Ruhe und Aufmerksamkeit im Gebet.“",
+        "tr": "Hangi kavram uyar? „Namazda iç huzur ve dikkat.“"
+      },
+      "options": [
+        {
+          "de": "die Demut im Gebet (Chuschu)",
+          "tr": "Huşu"
+        },
+        {
+          "de": "der Isnad",
+          "tr": "İsnat"
+        },
+        {
+          "de": "die Umma",
+          "tr": "Ümmet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

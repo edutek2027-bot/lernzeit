@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w05",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 5,
   "emoji": "🏛️",
@@ -119,6 +119,100 @@
         "tr": "Medine Sözleşmesi'ne göre her topluluk kendi dinini yaşayabilirdi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-verfassung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Verfassung von Medina“?",
+        "tr": "„Medine Sözleşmesi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Vertrag zwischen Muslimen, Juden und anderen Gruppen in Medina über Rechte und Pflichten.",
+          "tr": "Medine'deki Müslümanlar, Yahudiler ve diğer gruplar arasında hak ve görevleri belirleyen anlaşma."
+        },
+        {
+          "de": "Jedem gerecht werden – ohne Vorteile für Verwandte.",
+          "tr": "Akrabaya ayrıcalık tanımadan herkese hakkını vermek."
+        },
+        {
+          "de": "Geschöpfe aus Licht, die Allah dienen.",
+          "tr": "Allah'a hizmet eden, nurdan yaratılmış varlıklar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-verfassung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Vertrag zwischen Muslimen, Juden und anderen Gruppen in Medina über Rechte und Pflichten.“",
+        "tr": "Hangi kavram uyar? „Medine'deki Müslümanlar, Yahudiler ve diğer gruplar arasında hak ve görevleri belirleyen anlaşma.“"
+      },
+      "options": [
+        {
+          "de": "die Verfassung von Medina",
+          "tr": "Medine Sözleşmesi"
+        },
+        {
+          "de": "die Gerechtigkeit (Adl)",
+          "tr": "Adalet"
+        },
+        {
+          "de": "die Engel (Malaika)",
+          "tr": "Melekler"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-muhadschirun-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Muhadschirun“?",
+        "tr": "„Muhacirler“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "So heißen die Muslime, die von Mekka nach Medina ausgewandert sind.",
+          "tr": "Mekke'den Medine'ye göç eden Müslümanlara denir."
+        },
+        {
+          "de": "Etwas, das allen gehört und das alle schützen müssen.",
+          "tr": "Herkese ait olan ve herkesin koruması gereken şey."
+        },
+        {
+          "de": "Zur Ruhe kommen und über sich und Allah nachdenken.",
+          "tr": "Sakinleşmek; kendini ve Allah'ı düşünmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-muhadschirun-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „So heißen die Muslime, die von Mekka nach Medina ausgewandert sind.“",
+        "tr": "Hangi kavram uyar? „Mekke'den Medine'ye göç eden Müslümanlara denir.“"
+      },
+      "options": [
+        {
+          "de": "die Muhadschirun",
+          "tr": "Muhacirler"
+        },
+        {
+          "de": "das Gemeingut",
+          "tr": "Ortak mal"
+        },
+        {
+          "de": "die Einkehr",
+          "tr": "İç dünyaya dönmek"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

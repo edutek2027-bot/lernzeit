@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 38,
   "emoji": "🌍",
@@ -95,6 +95,54 @@
         "tr": "Işığı her zaman açık bırakırız."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-umwelt-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Umwelt schützen“?",
+        "tr": "„Çevreyi korumak“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Umwelt schützen heißt: Natur, Wasser und Luft sauber halten.",
+          "tr": "Çevreyi korumak; doğayı, suyu ve havayı temiz tutmaktır."
+        },
+        {
+          "de": "Sadaqa ist eine gute Tat oder Gabe für andere.",
+          "tr": "Sadaka, başkaları için yapılan iyilik ya da bağıştır."
+        },
+        {
+          "de": "Geduld heißt: nicht aufgeben und ruhig bleiben, auch wenn etwas schwer ist.",
+          "tr": "Sabır, bir şey zor olsa bile vazgeçmemek ve sakin kalmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-umwelt-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Umwelt schützen heißt: Natur, Wasser und Luft sauber halten.“",
+        "tr": "Hangi kavram uyar? „Çevreyi korumak; doğayı, suyu ve havayı temiz tutmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Umwelt schützen",
+          "tr": "Çevreyi korumak"
+        },
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        },
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

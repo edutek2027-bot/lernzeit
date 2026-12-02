@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 15,
   "emoji": "🕯️",
@@ -136,6 +136,54 @@
         {
           "de": "ohne Grund",
           "tr": "sebepsiz"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-respekt-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Respekt“?",
+        "tr": "„Saygı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Respekt heißt: den Glauben der anderen achten, auch wenn man selbst anders glaubt.",
+          "tr": "Saygı, kendimiz farklı inansak da başkalarının inancına değer vermektir."
+        },
+        {
+          "de": "Eine Handlung, die anderen und mir guttut und Allah gefällt.",
+          "tr": "Başkalarına ve bana iyi gelen, Allah'ın hoşnut olduğu davranış."
+        },
+        {
+          "de": "Nachbarn sind die Menschen, die neben uns wohnen.",
+          "tr": "Komşular yakınımızda oturan insanlardır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-respekt-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Respekt heißt: den Glauben der anderen achten, auch wenn man selbst anders glaubt.“",
+        "tr": "Hangi kavram uyar? „Saygı, kendimiz farklı inansak da başkalarının inancına değer vermektir.“"
+      },
+      "options": [
+        {
+          "de": "der Respekt",
+          "tr": "Saygı"
+        },
+        {
+          "de": "die gute Tat (Amal salih)",
+          "tr": "Salih amel"
+        },
+        {
+          "de": "der Nachbar / die Nachbarin",
+          "tr": "Komşu"
         }
       ],
       "correct": 0

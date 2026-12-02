@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 12,
   "emoji": "🤝",
@@ -99,6 +99,95 @@
         "tr": "Gerçek arkadaşlar \"hayır\"a saygı duyar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Mit wem verglich der Prophet einen guten Freund?",
+        "tr": "Peygamberimiz iyi arkadaşı kime benzetti?"
+      },
+      "options": [
+        {
+          "de": "mit einem Parfümverkäufer",
+          "tr": "misk satıcısına"
+        },
+        {
+          "de": "mit einem Schmied",
+          "tr": "demirciye"
+        },
+        {
+          "de": "mit einem Fischer",
+          "tr": "balıkçıya"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Freunde beeinflussen uns.",
+        "tr": "Arkadaşlar bizi etkiler."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Gruppendruck?",
+        "tr": "Grup baskısı nedir?"
+      },
+      "options": [
+        {
+          "de": "wenn andere uns zu etwas drängen",
+          "tr": "başkalarının bizi bir şeye zorlaması"
+        },
+        {
+          "de": "ein Sport",
+          "tr": "bir spor"
+        },
+        {
+          "de": "eine Schulnote",
+          "tr": "bir not"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Echte Freunde respektieren ein „Nein“.",
+        "tr": "Gerçek arkadaşlar \"hayır\"a saygı duyar."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was braucht ein klares „Nein“?",
+        "tr": "Net bir \"hayır\" ne ister?"
+      },
+      "options": [
+        {
+          "de": "Mut",
+          "tr": "cesaret"
+        },
+        {
+          "de": "Geld",
+          "tr": "para"
+        },
+        {
+          "de": "Glück",
+          "tr": "şans"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

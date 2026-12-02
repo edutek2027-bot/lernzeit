@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w16",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 16,
   "emoji": "👼",
@@ -95,6 +95,54 @@
         "tr": "Melekler her insana eşlik eder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-malak-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Engel (Malak)“?",
+        "tr": "„Melek“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Engel ist ein Diener Allahs aus Licht.",
+          "tr": "Melek, Allah'ın nurdan yarattığı bir kuludur."
+        },
+        {
+          "de": "Das Opferfest ist ein Fest, an dem Muslime mit Bedürftigen teilen.",
+          "tr": "Kurban Bayramı, Müslümanların ihtiyaç sahipleriyle paylaştığı bir bayramdır."
+        },
+        {
+          "de": "Ramadan ist der Fastenmonat der Muslime.",
+          "tr": "Ramazan, Müslümanların oruç ayıdır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-malak-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Engel ist ein Diener Allahs aus Licht.“",
+        "tr": "Hangi kavram uyar? „Melek, Allah'ın nurdan yarattığı bir kuludur.“"
+      },
+      "options": [
+        {
+          "de": "der Engel (Malak)",
+          "tr": "Melek"
+        },
+        {
+          "de": "das Opferfest",
+          "tr": "Kurban Bayramı"
+        },
+        {
+          "de": "der Ramadan",
+          "tr": "Ramazan"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

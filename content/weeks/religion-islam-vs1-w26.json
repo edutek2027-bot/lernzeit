@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w26",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 26,
   "emoji": "🧺",
@@ -87,6 +87,95 @@
         "tr": "Musa yeniden annesine kavuştu."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin legte die Mutter Musa?",
+        "tr": "Annesi Musa'yı nereye koydu?"
+      },
+      "options": [
+        {
+          "de": "in ein Körbchen auf dem Fluss",
+          "tr": "nehirdeki bir sepete"
+        },
+        {
+          "de": "in ein Auto",
+          "tr": "bir arabaya"
+        },
+        {
+          "de": "auf einen Baum",
+          "tr": "bir ağaca"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Musa kam wieder zu seiner Mutter zurück.",
+        "tr": "Musa yeniden annesine kavuştu."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer passte auf Musa auf?",
+        "tr": "Musa'yı kim korudu?"
+      },
+      "options": [
+        {
+          "de": "Allah",
+          "tr": "Allah"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        },
+        {
+          "de": "der böse König",
+          "tr": "kötü kral"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Musas Mutter hatte Angst.",
+        "tr": "Musa'nın annesi korkuyordu."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer fand das Körbchen?",
+        "tr": "Sepeti kim buldu?"
+      },
+      "options": [
+        {
+          "de": "eine freundliche Frau",
+          "tr": "iyi kalpli bir kadın"
+        },
+        {
+          "de": "ein Fisch",
+          "tr": "bir balık"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

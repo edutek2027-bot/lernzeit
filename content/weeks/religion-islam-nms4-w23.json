@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 23,
   "emoji": "✨",
@@ -95,6 +95,54 @@
         "tr": "Her insanın Kur'an ile kendi ilişkisi olabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-huda-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Rechtleitung (Huda)“?",
+        "tr": "„Hidayet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Orientierung auf dem richtigen Weg.",
+          "tr": "Doğru yolda yön bulmak."
+        },
+        {
+          "de": "Die Familie des Propheten Muhammad.",
+          "tr": "Peygamberimiz Hz. Muhammed'in ailesi."
+        },
+        {
+          "de": "Nach Mekka und Medina ist die al-Aqsa-Moschee die drittheiligste Stätte im Islam.",
+          "tr": "Mekke ve Medine'den sonra Mescid-i Aksa İslam'ın üçüncü kutsal mekânıdır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-huda-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Orientierung auf dem richtigen Weg.“",
+        "tr": "Hangi kavram uyar? „Doğru yolda yön bulmak.“"
+      },
+      "options": [
+        {
+          "de": "die Rechtleitung (Huda)",
+          "tr": "Hidayet"
+        },
+        {
+          "de": "Ahl al-Bait",
+          "tr": "Ehl-i beyt"
+        },
+        {
+          "de": "die drittheiligste Moschee",
+          "tr": "Üçüncü kutsal mescit"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

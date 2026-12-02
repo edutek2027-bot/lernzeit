@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w28",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 28,
   "emoji": "🐾",
@@ -95,6 +95,54 @@
         "tr": "6:38'e göre hayvanlar topluluk hâlinde yaşar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-artgerecht-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „artgerechte Haltung“?",
+        "tr": "„Doğaya uygun bakım“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Tiere so halten, wie es ihrer Natur entspricht.",
+          "tr": "Hayvanlara doğalarına uygun şekilde bakmak."
+        },
+        {
+          "de": "Ganz bei der anderen Person sein und zeigen, dass man verstanden hat.",
+          "tr": "Tamamen karşıdakine odaklanmak ve anladığını göstermek."
+        },
+        {
+          "de": "Ein Hadith ist ein überlieferter Bericht über Worte oder Taten des Propheten.",
+          "tr": "Hadis, Peygamberimizin söz ya da davranışlarını aktaran rivayettir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-artgerecht-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Tiere so halten, wie es ihrer Natur entspricht.“",
+        "tr": "Hangi kavram uyar? „Hayvanlara doğalarına uygun şekilde bakmak.“"
+      },
+      "options": [
+        {
+          "de": "artgerechte Haltung",
+          "tr": "Doğaya uygun bakım"
+        },
+        {
+          "de": "aktives Zuhören",
+          "tr": "Etkin dinleme"
+        },
+        {
+          "de": "der Hadith",
+          "tr": "Hadis"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

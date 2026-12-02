@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w21",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 21,
   "emoji": "⚽",
@@ -92,6 +92,54 @@
         {
           "de": "nichts trinken, auch nachts nicht",
           "tr": "gece bile hiç su içmemek"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-rukhsa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Erleichterung (Rukhsa)“?",
+        "tr": "„Ruhsat“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine erlaubte Ausnahme von einer religiösen Pflicht in besonderen Situationen.",
+          "tr": "Özel durumlarda dinî bir yükümlülükten izin verilen istisna."
+        },
+        {
+          "de": "Sich nicht über andere stellen – auch nicht mit der eigenen Meinung.",
+          "tr": "Kendini, görüşüyle bile olsa başkalarından üstün görmemek."
+        },
+        {
+          "de": "Die fünf Gesandten mit besonderer Standhaftigkeit.",
+          "tr": "Özel bir sebata sahip beş peygamber."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-rukhsa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine erlaubte Ausnahme von einer religiösen Pflicht in besonderen Situationen.“",
+        "tr": "Hangi kavram uyar? „Özel durumlarda dinî bir yükümlülükten izin verilen istisna.“"
+      },
+      "options": [
+        {
+          "de": "die Erleichterung (Rukhsa)",
+          "tr": "Ruhsat"
+        },
+        {
+          "de": "die Bescheidenheit (Tawadu')",
+          "tr": "Tevazu"
+        },
+        {
+          "de": "Ulul-Azm",
+          "tr": "Ülü'l-azm"
         }
       ],
       "correct": 0

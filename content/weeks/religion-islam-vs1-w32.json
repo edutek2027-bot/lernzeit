@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w32",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 32,
   "emoji": "💐",
@@ -87,6 +87,95 @@
         "tr": "Annemi sevindirebilirim."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wen nannte der Prophet dreimal?",
+        "tr": "Peygamberimiz üç kez kimi söyledi?"
+      },
+      "options": [
+        {
+          "de": "die Mutter",
+          "tr": "anneyi"
+        },
+        {
+          "de": "den Lehrer",
+          "tr": "öğretmeni"
+        },
+        {
+          "de": "den Nachbarn",
+          "tr": "komşuyu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie kann ich Mama eine Freude machen?",
+        "tr": "Annemi nasıl sevindirebilirim?"
+      },
+      "options": [
+        {
+          "de": "ein Bild malen",
+          "tr": "resim yapmak"
+        },
+        {
+          "de": "streiten",
+          "tr": "kavga etmek"
+        },
+        {
+          "de": "weglaufen",
+          "tr": "kaçmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mama tröstet mich und hilft mir.",
+        "tr": "Annem beni teselli eder ve bana yardım eder."
+      },
+      "correct": true
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ich kann Mama einfach umarmen.",
+        "tr": "Anneme sarılabilirim."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie oft sagte der Prophet „deine Mutter“?",
+        "tr": "Peygamberimiz kaç kez \"annen\" dedi?"
+      },
+      "options": [
+        {
+          "de": "dreimal",
+          "tr": "üç kez"
+        },
+        {
+          "de": "einmal",
+          "tr": "bir kez"
+        },
+        {
+          "de": "nie",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

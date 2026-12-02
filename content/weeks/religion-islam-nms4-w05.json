@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w05",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 5,
   "emoji": "🇦🇹",
@@ -116,6 +116,54 @@
         "tr": "Avusturya İslam'ı Avrupa'nın birçok ülkesinden daha erken tanıdı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-islamgesetz-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Islamgesetz“?",
+        "tr": "„İslam Yasası“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das Gesetz, das die Rechte und Pflichten der islamischen Religionsgemeinschaft in Österreich regelt (1912, erneuert 2015).",
+          "tr": "Avusturya'daki İslam dinî topluluğunun hak ve görevlerini düzenleyen yasa (1912, 2015'te yenilendi)."
+        },
+        {
+          "de": "Nabi: Prophet mit Offenbarung. Rasul: Gesandter mit neuer Botschaft.",
+          "tr": "Nebi: vahiy alan peygamber. Resul: yeni mesajla gönderilen elçi."
+        },
+        {
+          "de": "Ein Überblick über Einnahmen und Ausgaben.",
+          "tr": "Gelir ve giderlere genel bakış."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-islamgesetz-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das Gesetz, das die Rechte und Pflichten der islamischen Religionsgemeinschaft in Österreich regelt (1912, erneuert 2015).“",
+        "tr": "Hangi kavram uyar? „Avusturya'daki İslam dinî topluluğunun hak ve görevlerini düzenleyen yasa (1912, 2015'te yenilendi).“"
+      },
+      "options": [
+        {
+          "de": "das Islamgesetz",
+          "tr": "İslam Yasası"
+        },
+        {
+          "de": "Rasul und Nabi",
+          "tr": "Resul ve nebi"
+        },
+        {
+          "de": "der Budget-Plan",
+          "tr": "Bütçe planı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

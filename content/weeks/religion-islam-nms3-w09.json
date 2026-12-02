@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 9,
   "emoji": "🕯️",
@@ -100,6 +100,54 @@
         {
           "de": "Masch'allah",
           "tr": "Maşallah"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-achira-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Jenseits (Achira)“?",
+        "tr": "„Ahiret“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Achira ist das ewige Leben nach dem Tod.",
+          "tr": "Ahiret, ölümden sonraki sonsuz hayattır."
+        },
+        {
+          "de": "Vermögen wird so verteilt, dass Bedürftige versorgt werden.",
+          "tr": "Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması."
+        },
+        {
+          "de": "Dhikr ist das wiederholte Gedenken an Allah mit kurzen Lobpreisungen.",
+          "tr": "Zikir, kısa övgü sözleriyle Allah'ı tekrar tekrar anmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-achira-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Achira ist das ewige Leben nach dem Tod.“",
+        "tr": "Hangi kavram uyar? „Ahiret, ölümden sonraki sonsuz hayattır.“"
+      },
+      "options": [
+        {
+          "de": "das Jenseits (Achira)",
+          "tr": "Ahiret"
+        },
+        {
+          "de": "die Umverteilung",
+          "tr": "Yeniden dağıtım"
+        },
+        {
+          "de": "der Dhikr",
+          "tr": "Zikir"
         }
       ],
       "correct": 0

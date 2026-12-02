@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w22",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 22,
   "emoji": "💰",
@@ -95,6 +95,54 @@
         "tr": "Zekât aynı zamanda arınma demektir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-nisab-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Nisab“?",
+        "tr": "„Nisap“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Vermögensgrenze, ab der Zakat Pflicht ist.",
+          "tr": "Zekâtın farz olduğu mal sınırı."
+        },
+        {
+          "de": "Eine Falschmeldung ist eine Nachricht, die nicht stimmt, aber wie eine echte aussieht.",
+          "tr": "Yalan haber, gerçek gibi görünen ama doğru olmayan haberdir."
+        },
+        {
+          "de": "Qadr bedeutet Bestimmung, Wert oder Würde.",
+          "tr": "Kadir; takdir, değer ya da şeref demektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nisab-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Vermögensgrenze, ab der Zakat Pflicht ist.“",
+        "tr": "Hangi kavram uyar? „Zekâtın farz olduğu mal sınırı.“"
+      },
+      "options": [
+        {
+          "de": "der Nisab",
+          "tr": "Nisap"
+        },
+        {
+          "de": "die Falschmeldung",
+          "tr": "Yalan haber"
+        },
+        {
+          "de": "al-Qadr",
+          "tr": "Kadir"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

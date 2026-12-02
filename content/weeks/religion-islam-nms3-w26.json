@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w26",
-  "version": 3,
+  "version": 4,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 26,
   "emoji": "📊",
@@ -95,6 +95,54 @@
         "tr": "İstatistiklerde kaynak önemlidir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-statistik-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Statistik“?",
+        "tr": "„İstatistik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Zahlen, die etwas über eine Gruppe aussagen.",
+          "tr": "Bir grup hakkında bilgi veren rakamlar."
+        },
+        {
+          "de": "Der Glaube, dass alles mit Allahs Wissen und Willen geschieht.",
+          "tr": "Her şeyin Allah'ın bilgisi ve dilemesiyle olduğuna inanmak."
+        },
+        {
+          "de": "Vermögen wird so verteilt, dass Bedürftige versorgt werden.",
+          "tr": "Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-statistik-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Zahlen, die etwas über eine Gruppe aussagen.“",
+        "tr": "Hangi kavram uyar? „Bir grup hakkında bilgi veren rakamlar.“"
+      },
+      "options": [
+        {
+          "de": "die Statistik",
+          "tr": "İstatistik"
+        },
+        {
+          "de": "die Vorherbestimmung (Qadar)",
+          "tr": "Kader"
+        },
+        {
+          "de": "die Umverteilung",
+          "tr": "Yeniden dağıtım"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

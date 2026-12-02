@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 23,
   "emoji": "🌾",
@@ -95,6 +95,54 @@
         "tr": "Fitre her aile üyesi için verilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fitr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Zakat al-Fitr“?",
+        "tr": "„Fitre“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Pflichtgabe am Ende des Ramadan für Bedürftige.",
+          "tr": "Ramazan sonunda ihtiyaç sahiplerine verilen zorunlu bağış."
+        },
+        {
+          "de": "Eine Sure ist ein Kapitel des Koran.",
+          "tr": "Sure, Kur'an'ın bölümlerinden her biridir."
+        },
+        {
+          "de": "Eine wichtige Moschee in Jerusalem; dorthin führte die Nachtreise.",
+          "tr": "Kudüs'te önemli bir mescit; gece yolculuğu oraya oldu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fitr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Pflichtgabe am Ende des Ramadan für Bedürftige.“",
+        "tr": "Hangi kavram uyar? „Ramazan sonunda ihtiyaç sahiplerine verilen zorunlu bağış.“"
+      },
+      "options": [
+        {
+          "de": "die Zakat al-Fitr",
+          "tr": "Fitre"
+        },
+        {
+          "de": "die Sure",
+          "tr": "Sure"
+        },
+        {
+          "de": "die al-Aqsa-Moschee",
+          "tr": "Mescid-i Aksa"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

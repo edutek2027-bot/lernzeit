@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w29",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 29,
   "emoji": "🛑",
@@ -95,6 +95,54 @@
         "tr": "Kur'an birbirimizle alay etmeyi yasaklar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-mobbing-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Mobbing“?",
+        "tr": "„Zorbalık“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Wiederholtes, absichtliches Verletzen einer Person.",
+          "tr": "Bir kişiyi tekrar tekrar ve kasıtlı olarak incitmek."
+        },
+        {
+          "de": "Identität ist alles, was mich als Person ausmacht.",
+          "tr": "Kimlik, beni ben yapan her şeydir."
+        },
+        {
+          "de": "So heißen die schönsten Namen Allahs, die seine Eigenschaften beschreiben.",
+          "tr": "Allah'ın sıfatlarını anlatan en güzel isimlerine böyle denir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-mobbing-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Wiederholtes, absichtliches Verletzen einer Person.“",
+        "tr": "Hangi kavram uyar? „Bir kişiyi tekrar tekrar ve kasıtlı olarak incitmek.“"
+      },
+      "options": [
+        {
+          "de": "das Mobbing",
+          "tr": "Zorbalık"
+        },
+        {
+          "de": "die Identität",
+          "tr": "Kimlik"
+        },
+        {
+          "de": "al-Asma al-Husna",
+          "tr": "Esmâ-ül Hüsnâ"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

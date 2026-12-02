@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 3,
   "emoji": "🌌",
@@ -106,6 +106,95 @@
         "tr": "Ayet kelimesi doğadaki işaretleri de ifade eder."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Frage stellt die Naturwissenschaft?",
+        "tr": "Bilim hangi soruyu sorar?"
+      },
+      "options": [
+        {
+          "de": "Wie funktioniert die Welt?",
+          "tr": "Dünya nasıl işler?"
+        },
+        {
+          "de": "Wozu lebe ich?",
+          "tr": "Ne için yaşıyorum?"
+        },
+        {
+          "de": "Wer ist mein Gott?",
+          "tr": "Rabbim kim?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Frage stellt die Religion?",
+        "tr": "Din hangi soruyu sorar?"
+      },
+      "options": [
+        {
+          "de": "Warum gibt es die Welt?",
+          "tr": "Dünya neden var?"
+        },
+        {
+          "de": "Wie schwer ist ein Atom?",
+          "tr": "Bir atom ne kadar ağır?"
+        },
+        {
+          "de": "Wie schnell ist Licht?",
+          "tr": "Işık ne kadar hızlı?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet Ayat?",
+        "tr": "Ayet ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Verse und Zeichen",
+          "tr": "ayetler ve işaretler"
+        },
+        {
+          "de": "Zahlen",
+          "tr": "sayılar"
+        },
+        {
+          "de": "Farben",
+          "tr": "renkler"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Viele muslimische Forschende staunen über die Ordnung der Schöpfung.",
+        "tr": "Birçok Müslüman bilim insanı yaratılıştaki düzene hayran kalır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Naturwissenschaft und Religion beantworten genau dieselben Fragen.",
+        "tr": "Bilim ve din tamamen aynı soruları cevaplar."
+      },
+      "correct": false
     }
   ]
 }

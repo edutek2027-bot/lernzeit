@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 3,
   "emoji": "👨‍👩‍👧",
@@ -104,6 +104,95 @@
         "tr": "Bütün aileler tıpatıp aynıdır."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Familien sind gleich groß.",
+        "tr": "Bütün aileler aynı büyüklüktedir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo liegt laut Hadith das Paradies?",
+        "tr": "Hadise göre cennet nerededir?"
+      },
+      "options": [
+        {
+          "de": "unter den Füßen der Mütter",
+          "tr": "annelerin ayakları altında"
+        },
+        {
+          "de": "im Kinderzimmer",
+          "tr": "çocuk odasında"
+        },
+        {
+          "de": "auf dem Dach",
+          "tr": "çatıda"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie kann ich zu Hause helfen?",
+        "tr": "Evde nasıl yardım edebilirim?"
+      },
+      "options": [
+        {
+          "de": "den Tisch decken",
+          "tr": "sofrayı kurmak"
+        },
+        {
+          "de": "Spielzeug herumwerfen",
+          "tr": "oyuncakları etrafa atmak"
+        },
+        {
+          "de": "streiten",
+          "tr": "kavga etmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In der Familie sorgen wir füreinander.",
+        "tr": "Ailede birbirimize göz kulak oluruz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine Familie?",
+        "tr": "Aile nedir?"
+      },
+      "options": [
+        {
+          "de": "Menschen, die einander lieb haben",
+          "tr": "birbirini seven insanlar"
+        },
+        {
+          "de": "ein Spiel",
+          "tr": "bir oyun"
+        },
+        {
+          "de": "ein Haus",
+          "tr": "bir ev"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

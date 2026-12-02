@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 17,
   "emoji": "👂",
@@ -92,6 +92,54 @@
         {
           "de": "nie",
           "tr": "hiçbir zaman"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-dua-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Dua“?",
+        "tr": "„Dua“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Dua heißt: mit Allah sprechen und ihn um etwas bitten.",
+          "tr": "Dua, Allah ile konuşmak ve ondan bir şey istemektir."
+        },
+        {
+          "de": "Salam heißt Frieden. Mit dem Salam wünschen wir einander Frieden.",
+          "tr": "Selam barış demektir. Selam vererek birbirimize barış dileriz."
+        },
+        {
+          "de": "Allah ist der Schöpfer. Er hat alles erschaffen – auch mich.",
+          "tr": "Allah Yaratıcı'dır. Her şeyi o yarattı; beni de."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dua-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Dua heißt: mit Allah sprechen und ihn um etwas bitten.“",
+        "tr": "Hangi kavram uyar? „Dua, Allah ile konuşmak ve ondan bir şey istemektir.“"
+      },
+      "options": [
+        {
+          "de": "die Dua",
+          "tr": "Dua"
+        },
+        {
+          "de": "der Salam",
+          "tr": "Selam"
+        },
+        {
+          "de": "der Schöpfer",
+          "tr": "Yaratıcı"
         }
       ],
       "correct": 0

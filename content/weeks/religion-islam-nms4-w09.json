@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w09",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 9,
   "emoji": "🧱",
@@ -99,6 +99,54 @@
         "tr": "Irkçılık, antisemitizm ve İslam düşmanlığının hepsi yanlıştır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-vorurteil-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Vorurteil“?",
+        "tr": "„Ön yargı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Vorurteil ist eine Meinung über Menschen ohne echtes Wissen über sie.",
+          "tr": "Ön yargı, insanlar hakkında onları gerçekten tanımadan sahip olunan fikirdir."
+        },
+        {
+          "de": "Gesetzgebung, Regierung und Gerichte sind voneinander unabhängig.",
+          "tr": "Yasama, yürütme ve yargı birbirinden bağımsızdır."
+        },
+        {
+          "de": "Sich nicht über andere stellen – auch nicht mit der eigenen Meinung.",
+          "tr": "Kendini, görüşüyle bile olsa başkalarından üstün görmemek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-vorurteil-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Vorurteil ist eine Meinung über Menschen ohne echtes Wissen über sie.“",
+        "tr": "Hangi kavram uyar? „Ön yargı, insanlar hakkında onları gerçekten tanımadan sahip olunan fikirdir.“"
+      },
+      "options": [
+        {
+          "de": "das Vorurteil",
+          "tr": "Ön yargı"
+        },
+        {
+          "de": "die Gewaltenteilung",
+          "tr": "Güçler ayrılığı"
+        },
+        {
+          "de": "die Bescheidenheit (Tawadu')",
+          "tr": "Tevazu"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

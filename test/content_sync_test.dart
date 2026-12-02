@@ -115,7 +115,7 @@ void main() {
     expect(server.requests, ['${base}manifest.json'], reason: 'nothing else is downloaded');
   });
 
-  test('prophet stories live in Religion & Values, per school stage', () async {
+  test('prophet stories live in Religious Education, per school stage', () async {
     await service().sync();
     Future<List<String>> shelf(AgeLevel level) async => [
       for (final s in await stories.stories(category: Story.prophetsCategory, level: level)) s.id,

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 34,
   "emoji": "🇦🇹",
@@ -92,6 +92,54 @@
         {
           "de": "Sie wohnen alle in Wien.",
           "tr": "Hepsi Viyana'da yaşar."
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-heimat-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Heimat“?",
+        "tr": "„Yurt“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Heimat ist der Ort, an dem man sich zu Hause fühlt.",
+          "tr": "Yurt, insanın kendini evinde hissettiği yerdir."
+        },
+        {
+          "de": "Allah hat jeden Menschen wertvoll und besonders erschaffen.",
+          "tr": "Allah her insanı değerli ve özel yarattı."
+        },
+        {
+          "de": "Eine Rakaa ist eine Gebetseinheit aus Stehen, Verbeugen und Niederwerfen.",
+          "tr": "Rekât; kıyam, rükû ve secdeden oluşan namaz birimidir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-heimat-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Heimat ist der Ort, an dem man sich zu Hause fühlt.“",
+        "tr": "Hangi kavram uyar? „Yurt, insanın kendini evinde hissettiği yerdir.“"
+      },
+      "options": [
+        {
+          "de": "die Heimat",
+          "tr": "Yurt"
+        },
+        {
+          "de": "die schönste Gestalt",
+          "tr": "En güzel biçim"
+        },
+        {
+          "de": "die Rakaa",
+          "tr": "Rekât"
         }
       ],
       "correct": 0

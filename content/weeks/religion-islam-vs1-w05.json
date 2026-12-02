@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w05",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 5,
   "emoji": "🍎",
@@ -94,6 +94,95 @@
       "statement": {
         "de": "Früchte brauchen Sonne und Regen zum Wachsen.",
         "tr": "Meyvelerin büyümesi için güneş ve yağmur gerekir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was wird im Herbst bunt?",
+        "tr": "Sonbaharda ne rengârenk olur?"
+      },
+      "options": [
+        {
+          "de": "die Blätter",
+          "tr": "yapraklar"
+        },
+        {
+          "de": "der Schnee",
+          "tr": "kar"
+        },
+        {
+          "de": "die Steine",
+          "tr": "taşlar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen wir nach dem Essen?",
+        "tr": "Yemekten sonra ne deriz?"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Hallo",
+          "tr": "Merhaba"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah lässt die Früchte mit Sonne und Regen wachsen.",
+        "tr": "Allah meyveleri güneş ve yağmurla büyütür."
+      },
+      "correct": true
+    },
+    {
+      "id": "x1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Früchte sind im Herbst reif?",
+        "tr": "Sonbaharda hangi meyveler olgunlaşır?"
+      },
+      "options": [
+        {
+          "de": "Äpfel und Birnen",
+          "tr": "elma ve armut"
+        },
+        {
+          "de": "Schneebälle",
+          "tr": "kartopu"
+        },
+        {
+          "de": "Steine",
+          "tr": "taşlar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Vor dem Essen sagen wir „Bismillah“.",
+        "tr": "Yemekten önce \"Bismillah\" deriz."
       },
       "correct": true
     }

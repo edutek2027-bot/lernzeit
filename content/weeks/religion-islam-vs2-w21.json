@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w21",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 21,
   "emoji": "🍲",
@@ -87,6 +87,95 @@
         "tr": "İftara Müslüman olmayanlar da davet edilebilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Womit brach der Prophet das Fasten?",
+        "tr": "Peygamberimiz orucunu neyle açardı?"
+      },
+      "options": [
+        {
+          "de": "mit Datteln und Wasser",
+          "tr": "hurma ve suyla"
+        },
+        {
+          "de": "mit Pizza",
+          "tr": "pizzayla"
+        },
+        {
+          "de": "mit Kuchen",
+          "tr": "pastayla"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann beginnt der Iftar?",
+        "tr": "İftar ne zaman başlar?"
+      },
+      "options": [
+        {
+          "de": "wenn die Sonne untergeht",
+          "tr": "güneş batınca"
+        },
+        {
+          "de": "zu Mittag",
+          "tr": "öğlen"
+        },
+        {
+          "de": "um Mitternacht",
+          "tr": "gece yarısı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zum Iftar kann man auch Nichtmuslime einladen.",
+        "tr": "İftara Müslüman olmayanlar da davet edilebilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Iftar warten alle, bis die Sonne untergeht.",
+        "tr": "İftarda herkes güneşin batmasını bekler."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ertönt, bevor man das Fasten bricht?",
+        "tr": "Oruç açılmadan önce ne duyulur?"
+      },
+      "options": [
+        {
+          "de": "der Gebetsruf",
+          "tr": "ezan"
+        },
+        {
+          "de": "eine Glocke",
+          "tr": "bir zil"
+        },
+        {
+          "de": "Musik",
+          "tr": "müzik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

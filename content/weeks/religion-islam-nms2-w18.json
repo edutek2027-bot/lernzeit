@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w18",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 18,
   "emoji": "👼",
@@ -112,6 +112,54 @@
         "tr": "Melekler nurdan yaratılmıştır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-malaika-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Engel (Malaika)“?",
+        "tr": "„Melekler“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Geschöpfe aus Licht, die Allah dienen.",
+          "tr": "Allah'a hizmet eden, nurdan yaratılmış varlıklar."
+        },
+        {
+          "de": "Nachfolger des Propheten in der Leitung der Gemeinschaft.",
+          "tr": "Toplumun yönetiminde Peygamberimizin halefi."
+        },
+        {
+          "de": "Etwas Anvertrautes, auf das wir gut aufpassen müssen.",
+          "tr": "İyi korumamız gereken, bize güvenilerek bırakılan şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-malaika-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Geschöpfe aus Licht, die Allah dienen.“",
+        "tr": "Hangi kavram uyar? „Allah'a hizmet eden, nurdan yaratılmış varlıklar.“"
+      },
+      "options": [
+        {
+          "de": "die Engel (Malaika)",
+          "tr": "Melekler"
+        },
+        {
+          "de": "der Kalif",
+          "tr": "Halife"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 13,
   "emoji": "💬",
@@ -120,6 +120,95 @@
         "de": "Wir sagen immer die Wahrheit.",
         "tr": "Her zaman doğruyu söyleriz."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Zauberwort?",
+        "tr": "Hangisi sihirli bir sözdür?"
+      },
+      "options": [
+        {
+          "de": "Danke",
+          "tr": "Teşekkürler"
+        },
+        {
+          "de": "Weg da!",
+          "tr": "Çekil!"
+        },
+        {
+          "de": "Nein!",
+          "tr": "Hayır!"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein gutes Wort ist eine gute Tat.",
+        "tr": "Güzel söz güzel bir iştir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Lügen ist in Ordnung.",
+        "tr": "Yalan söylemek sorun değildir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagst du, wenn du einen Fehler gemacht hast?",
+        "tr": "Hata yaptığında ne dersin?"
+      },
+      "options": [
+        {
+          "de": "Entschuldigung",
+          "tr": "Özür dilerim"
+        },
+        {
+          "de": "Selber schuld",
+          "tr": "Kendi suçun"
+        },
+        {
+          "de": "Gar nichts",
+          "tr": "Hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Ein schönes Wort ist wie …",
+        "tr": "Güzel bir söz … gibidir."
+      },
+      "options": [
+        {
+          "de": "ein Geschenk",
+          "tr": "bir hediye"
+        },
+        {
+          "de": "ein Stein",
+          "tr": "bir taş"
+        },
+        {
+          "de": "Regen",
+          "tr": "yağmur"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

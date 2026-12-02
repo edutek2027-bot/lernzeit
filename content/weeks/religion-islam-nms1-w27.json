@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w27",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 27,
   "emoji": "🌊",
@@ -100,6 +100,54 @@
         "tr": "İyi liderlik her şeyi tek başına yapmaktır."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fuehrung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „gute Führung“?",
+        "tr": "„İyi liderlik“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gute Führung heißt: Verantwortung übernehmen und andere einbeziehen.",
+          "tr": "İyi liderlik, sorumluluk almak ve başkalarını sürece katmaktır."
+        },
+        {
+          "de": "Segenswünsche für den Propheten Muhammad.",
+          "tr": "Peygamberimiz için okunan dualar."
+        },
+        {
+          "de": "Vier Monate im islamischen Jahr, in denen Frieden besonders geboten ist.",
+          "tr": "Hicri yılda barışın özellikle emredildiği dört ay."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fuehrung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gute Führung heißt: Verantwortung übernehmen und andere einbeziehen.“",
+        "tr": "Hangi kavram uyar? „İyi liderlik, sorumluluk almak ve başkalarını sürece katmaktır.“"
+      },
+      "options": [
+        {
+          "de": "gute Führung",
+          "tr": "İyi liderlik"
+        },
+        {
+          "de": "die Salawat",
+          "tr": "Salavat"
+        },
+        {
+          "de": "die heiligen Monate",
+          "tr": "Haram aylar"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w06",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 6,
   "emoji": "📜",
@@ -95,6 +95,54 @@
         "tr": "Kur'an hem sözlü hem yazılı olarak aktarıldı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hafiz-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Hafiz / die Hafiza“?",
+        "tr": "„Hafız“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jemand, der den ganzen Koran auswendig kann.",
+          "tr": "Kur'an'ın tamamını ezbere bilen kişi."
+        },
+        {
+          "de": "Eigene Entscheidungen treffen und Verantwortung dafür übernehmen.",
+          "tr": "Kendi kararlarını vermek ve sorumluluğunu almak."
+        },
+        {
+          "de": "Ein Wort kann im Arabischen mehrere Bedeutungen tragen.",
+          "tr": "Arapçada bir kelime birden fazla anlam taşıyabilir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hafiz-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jemand, der den ganzen Koran auswendig kann.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ın tamamını ezbere bilen kişi.“"
+      },
+      "options": [
+        {
+          "de": "der Hafiz / die Hafiza",
+          "tr": "Hafız"
+        },
+        {
+          "de": "die Selbstständigkeit",
+          "tr": "Bağımsızlık"
+        },
+        {
+          "de": "die Mehrdeutigkeit",
+          "tr": "Çok anlamlılık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w22",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 22,
   "emoji": "🎁",
@@ -92,6 +92,54 @@
         {
           "de": "Müll liegen lassen",
           "tr": "çöpü yerde bırakmak"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sadaqa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sadaqa“?",
+        "tr": "„Sadaka“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Sadaqa ist eine gute Tat oder Gabe für andere.",
+          "tr": "Sadaka, başkaları için yapılan iyilik ya da bağıştır."
+        },
+        {
+          "de": "Ein Mensch, von dem wir Gutes lernen.",
+          "tr": "Kendisinden güzel şeyler öğrendiğimiz kişi."
+        },
+        {
+          "de": "Alles, was Allah erschaffen hat: Himmel, Erde, Tiere, Pflanzen und Menschen.",
+          "tr": "Allah'ın yarattığı her şey: gök, yer, hayvanlar, bitkiler ve insanlar."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sadaqa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Sadaqa ist eine gute Tat oder Gabe für andere.“",
+        "tr": "Hangi kavram uyar? „Sadaka, başkaları için yapılan iyilik ya da bağıştır.“"
+      },
+      "options": [
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        },
+        {
+          "de": "das Vorbild",
+          "tr": "Örnek insan"
+        },
+        {
+          "de": "die Schöpfung",
+          "tr": "Yaratılış"
         }
       ],
       "correct": 0

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w32",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 32,
   "emoji": "💐",
@@ -92,6 +92,54 @@
         {
           "de": "schreien",
           "tr": "bağırarak"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-kompromiss-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Kompromiss“?",
+        "tr": "„Uzlaşma“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Lösung, bei der beide Seiten etwas nachgeben.",
+          "tr": "İki tarafın da biraz taviz verdiği çözüm."
+        },
+        {
+          "de": "Qadr bedeutet Bestimmung, Wert oder Würde.",
+          "tr": "Kadir; takdir, değer ya da şeref demektir."
+        },
+        {
+          "de": "Ein Dschuz ist einer der 30 Teile des Koran.",
+          "tr": "Cüz, Kur'an'ın 30 bölümünden her biridir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-kompromiss-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Lösung, bei der beide Seiten etwas nachgeben.“",
+        "tr": "Hangi kavram uyar? „İki tarafın da biraz taviz verdiği çözüm.“"
+      },
+      "options": [
+        {
+          "de": "der Kompromiss",
+          "tr": "Uzlaşma"
+        },
+        {
+          "de": "al-Qadr",
+          "tr": "Kadir"
+        },
+        {
+          "de": "der Dschuz",
+          "tr": "Cüz"
         }
       ],
       "correct": 0

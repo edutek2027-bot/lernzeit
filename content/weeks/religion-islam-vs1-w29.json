@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w29",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 29,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "İki koruyucu sure vardır: Felak ve Nâs."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-schutz-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Schutz suchen“?",
+        "tr": "„Sığınmak“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Allah um Schutz bitten, wenn ich Angst habe oder schlafen gehe.",
+          "tr": "Korktuğumda ya da yatarken Allah'tan korunma istemek."
+        },
+        {
+          "de": "Das Opferfest ist ein Fest, an dem Muslime mit Bedürftigen teilen.",
+          "tr": "Kurban Bayramı, Müslümanların ihtiyaç sahipleriyle paylaştığı bir bayramdır."
+        },
+        {
+          "de": "Die Moschee ist das Gotteshaus der Muslime.",
+          "tr": "Cami, Müslümanların ibadet ettiği yerdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-schutz-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Allah um Schutz bitten, wenn ich Angst habe oder schlafen gehe.“",
+        "tr": "Hangi kavram uyar? „Korktuğumda ya da yatarken Allah'tan korunma istemek.“"
+      },
+      "options": [
+        {
+          "de": "Schutz suchen",
+          "tr": "Sığınmak"
+        },
+        {
+          "de": "das Opferfest",
+          "tr": "Kurban Bayramı"
+        },
+        {
+          "de": "die Moschee",
+          "tr": "Cami"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

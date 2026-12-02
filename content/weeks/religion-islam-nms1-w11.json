@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 11,
   "emoji": "📱",
@@ -99,6 +99,54 @@
         "tr": "İnternette yazan her şey doğrudur."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fake-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Falschmeldung“?",
+        "tr": "„Yalan haber“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Eine Falschmeldung ist eine Nachricht, die nicht stimmt, aber wie eine echte aussieht.",
+          "tr": "Yalan haber, gerçek gibi görünen ama doğru olmayan haberdir."
+        },
+        {
+          "de": "Die Sunna ist das Vorbild des Propheten in Worten und Taten.",
+          "tr": "Sünnet, Peygamberimizin söz ve davranışlarıyla bıraktığı örnektir."
+        },
+        {
+          "de": "Empathie heißt: sich in andere hineinversetzen können.",
+          "tr": "Empati, kendini başkalarının yerine koyabilmektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fake-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Eine Falschmeldung ist eine Nachricht, die nicht stimmt, aber wie eine echte aussieht.“",
+        "tr": "Hangi kavram uyar? „Yalan haber, gerçek gibi görünen ama doğru olmayan haberdir.“"
+      },
+      "options": [
+        {
+          "de": "die Falschmeldung",
+          "tr": "Yalan haber"
+        },
+        {
+          "de": "die Sunna",
+          "tr": "Sünnet"
+        },
+        {
+          "de": "die Empathie",
+          "tr": "Empati"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

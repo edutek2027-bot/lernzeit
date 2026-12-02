@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w36",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 36,
   "emoji": "📅",
@@ -112,6 +112,54 @@
         "tr": "Takvimin hicretle başlamasını Ömer istedi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-muharram-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Muharram“?",
+        "tr": "„Muharrem“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der erste Monat des islamischen Jahres.",
+          "tr": "Hicri yılın ilk ayı."
+        },
+        {
+          "de": "Eine wichtige Moschee in Jerusalem; dorthin führte die Nachtreise.",
+          "tr": "Kudüs'te önemli bir mescit; gece yolculuğu oraya oldu."
+        },
+        {
+          "de": "Isa ist im Islam ein Prophet, dem Allah das Evangelium gab.",
+          "tr": "Hz. İsa, İslam'da Allah'ın İncil'i verdiği bir peygamberdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-muharram-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der erste Monat des islamischen Jahres.“",
+        "tr": "Hangi kavram uyar? „Hicri yılın ilk ayı.“"
+      },
+      "options": [
+        {
+          "de": "der Muharram",
+          "tr": "Muharrem"
+        },
+        {
+          "de": "die al-Aqsa-Moschee",
+          "tr": "Mescid-i Aksa"
+        },
+        {
+          "de": "der Prophet Isa",
+          "tr": "Hz. İsa"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

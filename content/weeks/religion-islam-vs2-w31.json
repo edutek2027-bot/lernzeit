@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w31",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 31,
   "emoji": "🌿",
@@ -95,6 +95,54 @@
         "tr": "Hasta insanları ziyaret edip teselli edebiliriz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sabr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Geduld (Sabr)“?",
+        "tr": "„Sabır“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ruhig bleiben und auf Allah vertrauen, auch wenn es schwer ist.",
+          "tr": "Zor olsa da sakin kalmak ve Allah'a güvenmek."
+        },
+        {
+          "de": "Fasten heißt: vom Morgen bis zum Abend nichts essen und trinken.",
+          "tr": "Oruç, sabahtan akşama kadar yiyip içmemektir."
+        },
+        {
+          "de": "Die erste Sure des Koran mit sieben Versen.",
+          "tr": "Kur'an'ın yedi ayetlik ilk suresi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sabr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ruhig bleiben und auf Allah vertrauen, auch wenn es schwer ist.“",
+        "tr": "Hangi kavram uyar? „Zor olsa da sakin kalmak ve Allah'a güvenmek.“"
+      },
+      "options": [
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        },
+        {
+          "de": "das Fasten (Saum)",
+          "tr": "Oruç"
+        },
+        {
+          "de": "al-Fatiha",
+          "tr": "Fâtiha"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

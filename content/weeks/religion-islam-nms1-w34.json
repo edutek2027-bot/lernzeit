@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 34,
   "emoji": "🐋",
@@ -87,6 +87,63 @@
         "tr": "Bu kıssa Allah'ın ikinci şans verdiğini gösterir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Menschen glaubten, als Yunus zurückkehrte?",
+        "tr": "Yunus döndüğünde kaç kişi iman etti?"
+      },
+      "options": [
+        {
+          "de": "über hunderttausend",
+          "tr": "yüz binden fazla"
+        },
+        {
+          "de": "zehn",
+          "tr": "on"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das Volk von Yunus bereute rechtzeitig und wurde gerettet.",
+        "tr": "Yunus'un kavmi zamanında pişman olup kurtuldu."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was zeigt die Geschichte?",
+        "tr": "Bu kıssa neyi gösterir?"
+      },
+      "options": [
+        {
+          "de": "Allah gibt zweite Chancen.",
+          "tr": "Allah ikinci şans verir."
+        },
+        {
+          "de": "Fehler sind nie verzeihbar.",
+          "tr": "Hatalar asla affedilmez."
+        },
+        {
+          "de": "Reisen ist gefährlich.",
+          "tr": "Yolculuk tehlikelidir."
+        }
+      ],
+      "correct": 0
     }
   ]
 }

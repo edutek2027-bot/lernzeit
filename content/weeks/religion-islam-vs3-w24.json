@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 24,
   "emoji": "🎉",
@@ -92,6 +92,54 @@
         {
           "de": "allein bleiben",
           "tr": "yalnız kalmak"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sila-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Silat ar-Rahim“?",
+        "tr": "„Sıla-i rahim“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Silat ar-Rahim heißt: die Verbindung zur Verwandtschaft pflegen.",
+          "tr": "Sıla-i rahim, akrabalarla bağı sürdürmektir."
+        },
+        {
+          "de": "Taqwa heißt: immer daran denken, dass Allah uns sieht.",
+          "tr": "Takva, Allah'ın bizi gördüğünü her zaman hatırlamaktır."
+        },
+        {
+          "de": "Kranke zu besuchen ist im Islam eine gute Tat.",
+          "tr": "Hastaları ziyaret etmek İslam'da güzel bir davranıştır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sila-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Silat ar-Rahim heißt: die Verbindung zur Verwandtschaft pflegen.“",
+        "tr": "Hangi kavram uyar? „Sıla-i rahim, akrabalarla bağı sürdürmektir.“"
+      },
+      "options": [
+        {
+          "de": "Silat ar-Rahim",
+          "tr": "Sıla-i rahim"
+        },
+        {
+          "de": "das Gottesbewusstsein (Taqwa)",
+          "tr": "Takva"
+        },
+        {
+          "de": "der Krankenbesuch",
+          "tr": "Hasta ziyareti"
         }
       ],
       "correct": 0

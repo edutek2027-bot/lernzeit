@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w29",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 29,
   "emoji": "🗣️",
@@ -92,6 +92,54 @@
         {
           "de": "weglaufen",
           "tr": "kaçmak"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-vertrauen-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Vertrauen“?",
+        "tr": "„Güven“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Vertrauen heißt: sich auf jemanden verlassen können.",
+          "tr": "Güven, birine dayanabilmektir."
+        },
+        {
+          "de": "Gerecht sein heißt: alle fair behandeln und niemandem Unrecht tun.",
+          "tr": "Adaletli olmak, herkese hakkını vermek ve kimseye haksızlık etmemektir."
+        },
+        {
+          "de": "Der Islam macht Ausnahmen, damit niemand Schaden nimmt.",
+          "tr": "İslam, kimse zarar görmesin diye istisnalar tanır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-vertrauen-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Vertrauen heißt: sich auf jemanden verlassen können.“",
+        "tr": "Hangi kavram uyar? „Güven, birine dayanabilmektir.“"
+      },
+      "options": [
+        {
+          "de": "das Vertrauen",
+          "tr": "Güven"
+        },
+        {
+          "de": "die Gerechtigkeit (Adl)",
+          "tr": "Adalet"
+        },
+        {
+          "de": "die Erleichterung",
+          "tr": "Kolaylık"
         }
       ],
       "correct": 0

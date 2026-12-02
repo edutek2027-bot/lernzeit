@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w04",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 4,
   "emoji": "🌌",
@@ -95,6 +95,54 @@
         "tr": "Birçok kişi Âyetü'l-Kürsî'yi uyumadan önce okur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-kursi-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Ayat al-Kursi“?",
+        "tr": "„Âyetü'l-Kürsî“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Vers 2:255, einer der bekanntesten Verse des Koran.",
+          "tr": "2:255. ayet; Kur'an'ın en bilinen ayetlerinden biri."
+        },
+        {
+          "de": "Der Imam leitet das gemeinsame Gebet.",
+          "tr": "İmam, cemaatle kılınan namazı kıldırır."
+        },
+        {
+          "de": "Alle Menschen haben die gleiche Würde – egal welche Hautfarbe, Sprache oder Herkunft.",
+          "tr": "Ten rengi, dili ya da kökeni ne olursa olsun bütün insanlar aynı onura sahiptir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-kursi-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Vers 2:255, einer der bekanntesten Verse des Koran.“",
+        "tr": "Hangi kavram uyar? „2:255. ayet; Kur'an'ın en bilinen ayetlerinden biri.“"
+      },
+      "options": [
+        {
+          "de": "Ayat al-Kursi",
+          "tr": "Âyetü'l-Kürsî"
+        },
+        {
+          "de": "der Imam",
+          "tr": "İmam"
+        },
+        {
+          "de": "die Gleichwertigkeit",
+          "tr": "Eşitlik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

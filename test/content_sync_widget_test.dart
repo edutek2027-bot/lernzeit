@@ -72,7 +72,9 @@ void main() {
     expect(find.textContaining('İnternet bağlantısı yok'), findsOneWidget);
   });
 
-  testWidgets('prophet stories open from Religion & Values; music can be toggled', (tester) async {
+  testWidgets('prophet stories open from Religious Education; music can be toggled', (
+    tester,
+  ) async {
     final server = FakeServer();
     final app = await TestApp.start(tester, prefs: prefs, client: server.client);
     await tester.runAsync(() => app.services.contentSync.sync());

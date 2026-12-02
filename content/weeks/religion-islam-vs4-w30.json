@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w30",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 30,
   "emoji": "🤐",
@@ -95,6 +95,54 @@
         "tr": "Başkalarını çekiştirmek sorun değildir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-humaza-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „al-Humaza“?",
+        "tr": "„Hümeze“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jemand, der andere verspottet und schlecht über sie redet.",
+          "tr": "Başkalarıyla alay eden ve onları çekiştiren kişi."
+        },
+        {
+          "de": "So nennt der Koran Juden und Christen, denen ebenfalls Schriften offenbart wurden.",
+          "tr": "Kur'an, kendilerine de kitap verilmiş olan Yahudi ve Hristiyanları böyle adlandırır."
+        },
+        {
+          "de": "Das Streben, immer mehr zu besitzen als andere.",
+          "tr": "Başkalarından hep daha fazlasına sahip olma yarışı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-humaza-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jemand, der andere verspottet und schlecht über sie redet.“",
+        "tr": "Hangi kavram uyar? „Başkalarıyla alay eden ve onları çekiştiren kişi.“"
+      },
+      "options": [
+        {
+          "de": "al-Humaza",
+          "tr": "Hümeze"
+        },
+        {
+          "de": "die Leute der Schrift",
+          "tr": "Ehl-i kitap"
+        },
+        {
+          "de": "at-Takathur",
+          "tr": "Tekâsür"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

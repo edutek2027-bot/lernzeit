@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 13,
   "emoji": "👨‍👩‍👦",
@@ -99,6 +99,81 @@
         "tr": "Hadise göre herkes kendisine emanet edilenlerden sorumludur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine Ich-Botschaft?",
+        "tr": "Ben dili nedir?"
+      },
+      "options": [
+        {
+          "de": "„Ich bin traurig, wenn …“",
+          "tr": "\"… olunca üzülüyorum\""
+        },
+        {
+          "de": "„Du bist schuld!“",
+          "tr": "\"Senin suçun!\""
+        },
+        {
+          "de": "„Ihr versteht nichts!“",
+          "tr": "\"Siz hiçbir şey anlamıyorsunuz!\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Jeder ist verantwortlich für die ihm Anvertrauten.",
+        "tr": "Herkes kendisine emanet edilenlerden sorumludur."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was geben Eltern ihren Kindern?",
+        "tr": "Anne babalar çocuklarına ne verir?"
+      },
+      "options": [
+        {
+          "de": "Liebe, Schutz und Bildung",
+          "tr": "sevgi, koruma ve eğitim"
+        },
+        {
+          "de": "nur Geld",
+          "tr": "sadece para"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Bei Streit hilft es, in Ruhe zu reden.",
+        "tr": "Anlaşmazlıkta sakin konuşmak yardımcı olur."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kinder dürfen nie eine eigene Meinung haben.",
+        "tr": "Çocukların asla kendi fikri olamaz."
+      },
+      "correct": false
     }
   ]
 }

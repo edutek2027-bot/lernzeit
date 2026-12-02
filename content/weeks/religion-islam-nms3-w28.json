@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w28",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 28,
   "emoji": "🤝",
@@ -112,6 +112,54 @@
         "tr": "Hucurât Suresi gıybete izin verir."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-adab-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „gute Umgangsformen (Adab)“?",
+        "tr": "„Adap“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Respektvolles Verhalten gegenüber anderen Menschen.",
+          "tr": "Başkalarına karşı saygılı davranış."
+        },
+        {
+          "de": "Auf Vergeltung verzichten und neu beginnen.",
+          "tr": "Misilleme yapmaktan vazgeçip yeniden başlamak."
+        },
+        {
+          "de": "Riba ist Zins oder unrechtmäßiger Gewinn aus Geldverleih und im Islam verboten.",
+          "tr": "Riba, borç verilen paradan alınan haksız kazançtır ve İslam'da yasaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-adab-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Respektvolles Verhalten gegenüber anderen Menschen.“",
+        "tr": "Hangi kavram uyar? „Başkalarına karşı saygılı davranış.“"
+      },
+      "options": [
+        {
+          "de": "gute Umgangsformen (Adab)",
+          "tr": "Adap"
+        },
+        {
+          "de": "das Verzeihen (Afw)",
+          "tr": "Af"
+        },
+        {
+          "de": "der Zins (Riba)",
+          "tr": "Faiz (riba)"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

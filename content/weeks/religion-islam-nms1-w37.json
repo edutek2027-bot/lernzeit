@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w37",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 37,
   "emoji": "🍮",
@@ -95,6 +95,54 @@
         "tr": "Aşure çoğu zaman komşularla paylaşılır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-aschura-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Aschura“?",
+        "tr": "„Aşure“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der 10. Tag des Monats Muharram.",
+          "tr": "Muharrem ayının 10. günü."
+        },
+        {
+          "de": "Qurban kommt von „nahe sein“: Das Opfer soll näher zu Allah bringen.",
+          "tr": "Kurban \"yakın olmak\"tan gelir: Kurban insanı Allah'a yaklaştırmalıdır."
+        },
+        {
+          "de": "Viele Kulturen in einer Gemeinschaft.",
+          "tr": "Bir topluluk içinde birçok kültür."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-aschura-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der 10. Tag des Monats Muharram.“",
+        "tr": "Hangi kavram uyar? „Muharrem ayının 10. günü.“"
+      },
+      "options": [
+        {
+          "de": "Aschura",
+          "tr": "Aşure"
+        },
+        {
+          "de": "das Opfer (Qurban)",
+          "tr": "Kurban"
+        },
+        {
+          "de": "die Vielfalt",
+          "tr": "Çeşitlilik"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

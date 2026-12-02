@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w34",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 34,
   "emoji": "✋",
@@ -95,6 +95,54 @@
         "tr": "Herkes kendi yaptığından sorumludur."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-nein-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Nein sagen“?",
+        "tr": "„Hayır demek“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Nicht mitmachen, wenn etwas falsch ist – auch wenn andere es tun.",
+          "tr": "Başkaları yapsa bile yanlış bir şeye katılmamak."
+        },
+        {
+          "de": "Tawba heißt: einen Fehler bereuen und Allah um Verzeihung bitten.",
+          "tr": "Tövbe; bir hatadan pişman olup Allah'tan af dilemektir."
+        },
+        {
+          "de": "Die Nacht im Ramadan, in der der Koran zum ersten Mal herabkam.",
+          "tr": "Kur'an'ın ilk kez indiği Ramazan gecesi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nein-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Nicht mitmachen, wenn etwas falsch ist – auch wenn andere es tun.“",
+        "tr": "Hangi kavram uyar? „Başkaları yapsa bile yanlış bir şeye katılmamak.“"
+      },
+      "options": [
+        {
+          "de": "Nein sagen",
+          "tr": "Hayır demek"
+        },
+        {
+          "de": "die Reue (Tawba)",
+          "tr": "Tövbe"
+        },
+        {
+          "de": "Laylat al-Qadr",
+          "tr": "Kadir Gecesi"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

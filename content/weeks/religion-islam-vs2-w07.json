@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 7,
   "emoji": "🕌",
@@ -143,6 +143,100 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-qibla-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Qibla“?",
+        "tr": "„Kıble“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Qibla ist die Richtung zur Kaaba in Mekka. In diese Richtung beten Muslime.",
+          "tr": "Kıble, Mekke'deki Kâbe'nin yönüdür. Müslümanlar bu yöne dönerek namaz kılar."
+        },
+        {
+          "de": "Fasten heißt: vom Morgen bis zum Abend nichts essen und trinken.",
+          "tr": "Oruç, sabahtan akşama kadar yiyip içmemektir."
+        },
+        {
+          "de": "Ruhig bleiben und auf Allah vertrauen, auch wenn es schwer ist.",
+          "tr": "Zor olsa da sakin kalmak ve Allah'a güvenmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-qibla-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Qibla ist die Richtung zur Kaaba in Mekka. In diese Richtung beten Muslime.“",
+        "tr": "Hangi kavram uyar? „Kıble, Mekke'deki Kâbe'nin yönüdür. Müslümanlar bu yöne dönerek namaz kılar.“"
+      },
+      "options": [
+        {
+          "de": "die Qibla",
+          "tr": "Kıble"
+        },
+        {
+          "de": "das Fasten (Saum)",
+          "tr": "Oruç"
+        },
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dua-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Dua“?",
+        "tr": "„Dua“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Dua ist ein Bittgebet mit eigenen Worten.",
+          "tr": "Dua, Allah'a kendi sözlerimizle yalvarmaktır."
+        },
+        {
+          "de": "Sadaqa ist eine gute Tat oder Gabe für andere.",
+          "tr": "Sadaka, başkaları için yapılan iyilik ya da bağıştır."
+        },
+        {
+          "de": "Mit „As-salamu alaikum“ wünschen wir einem anderen Menschen Frieden. Die Antwort lautet „Wa alaikum as-salam“.",
+          "tr": "\"Esselâmu aleyküm\" diyerek karşımızdakine esenlik dileriz. Cevabı \"Ve aleyküm selam\"dır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-dua-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Dua ist ein Bittgebet mit eigenen Worten.“",
+        "tr": "Hangi kavram uyar? „Dua, Allah'a kendi sözlerimizle yalvarmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Dua",
+          "tr": "Dua"
+        },
+        {
+          "de": "die Sadaqa",
+          "tr": "Sadaka"
+        },
+        {
+          "de": "der Salam (Friedensgruß)",
+          "tr": "Selam"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

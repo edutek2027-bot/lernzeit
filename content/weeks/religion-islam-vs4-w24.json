@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w24",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 24,
   "emoji": "🎉",
@@ -92,6 +92,54 @@
         {
           "de": "an niemanden",
           "tr": "hiç kimseyi"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-festgebet-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Festgebet“?",
+        "tr": "„Bayram namazı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Das gemeinsame Gebet am Morgen des Festtags.",
+          "tr": "Bayram sabahı cemaatle kılınan namaz."
+        },
+        {
+          "de": "Gerechtigkeit heißt: alle fair behandeln, auch Freunde und Familie.",
+          "tr": "Adalet, arkadaşlar ve aile dahil herkese hakkaniyetle davranmaktır."
+        },
+        {
+          "de": "Vers 2:255, einer der bekanntesten Verse des Koran.",
+          "tr": "2:255. ayet; Kur'an'ın en bilinen ayetlerinden biri."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-festgebet-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Das gemeinsame Gebet am Morgen des Festtags.“",
+        "tr": "Hangi kavram uyar? „Bayram sabahı cemaatle kılınan namaz.“"
+      },
+      "options": [
+        {
+          "de": "das Festgebet",
+          "tr": "Bayram namazı"
+        },
+        {
+          "de": "die Gerechtigkeit",
+          "tr": "Adalet"
+        },
+        {
+          "de": "Ayat al-Kursi",
+          "tr": "Âyetü'l-Kürsî"
         }
       ],
       "correct": 0

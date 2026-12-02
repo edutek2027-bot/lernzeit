@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 23,
   "emoji": "✨",
@@ -95,6 +95,54 @@
         "tr": "Kur'an ilk kez bu gece indi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-qadr-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Laylat al-Qadr“?",
+        "tr": "„Kadir Gecesi“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Nacht im Ramadan, in der der Koran zum ersten Mal herabkam.",
+          "tr": "Kur'an'ın ilk kez indiği Ramazan gecesi."
+        },
+        {
+          "de": "Haddsch ist die Pilgerfahrt nach Mekka.",
+          "tr": "Hac, Mekke'ye yapılan kutsal yolculuktur."
+        },
+        {
+          "de": "Geduld heißt: nicht aufgeben und ruhig bleiben, auch wenn etwas schwer ist.",
+          "tr": "Sabır, bir şey zor olsa bile vazgeçmemek ve sakin kalmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-qadr-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Nacht im Ramadan, in der der Koran zum ersten Mal herabkam.“",
+        "tr": "Hangi kavram uyar? „Kur'an'ın ilk kez indiği Ramazan gecesi.“"
+      },
+      "options": [
+        {
+          "de": "Laylat al-Qadr",
+          "tr": "Kadir Gecesi"
+        },
+        {
+          "de": "der Haddsch",
+          "tr": "Hac"
+        },
+        {
+          "de": "die Geduld (Sabr)",
+          "tr": "Sabır"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

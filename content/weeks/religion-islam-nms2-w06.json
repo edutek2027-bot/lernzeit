@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w06",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 6,
   "emoji": "🪜",
@@ -95,6 +95,54 @@
         "tr": "Alkol ve uyuşturucu akla zarar verir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tadridsch-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die schrittweise Offenbarung“?",
+        "tr": "„Tedricî iniş“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Der Koran wurde in Abschnitten über viele Jahre offenbart.",
+          "tr": "Kur'an uzun yıllar boyunca bölüm bölüm indirildi."
+        },
+        {
+          "de": "Sidq bedeutet, in Worten und Taten wahrhaftig zu sein.",
+          "tr": "Sıdk, söz ve davranışta doğru olmaktır."
+        },
+        {
+          "de": "Das Kaufen und Verbrauchen von Waren.",
+          "tr": "Mal satın almak ve kullanmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tadridsch-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Der Koran wurde in Abschnitten über viele Jahre offenbart.“",
+        "tr": "Hangi kavram uyar? „Kur'an uzun yıllar boyunca bölüm bölüm indirildi.“"
+      },
+      "options": [
+        {
+          "de": "die schrittweise Offenbarung",
+          "tr": "Tedricî iniş"
+        },
+        {
+          "de": "die Wahrhaftigkeit (Sidq)",
+          "tr": "Sıdk"
+        },
+        {
+          "de": "der Konsum",
+          "tr": "Tüketim"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

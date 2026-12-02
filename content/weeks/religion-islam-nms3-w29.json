@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w29",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 29,
   "emoji": "❤️",
@@ -92,6 +92,54 @@
         {
           "de": "ein Fest",
           "tr": "bir bayram"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-fatwa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Fatwa“?",
+        "tr": "„Fetva“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein religiöses Rechtsgutachten von einer Gelehrten oder einem Gelehrten.",
+          "tr": "Bir âlimin verdiği dinî hukuki görüş."
+        },
+        {
+          "de": "Der Anlass oder die Situation, in der ein Vers offenbart wurde.",
+          "tr": "Bir ayetin indiği olay ya da durum."
+        },
+        {
+          "de": "Eine Frau, die Vermögen für einen guten Zweck dauerhaft zur Verfügung stellt.",
+          "tr": "Malını kalıcı olarak hayırlı bir amaca adayan kadın."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-fatwa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein religiöses Rechtsgutachten von einer Gelehrten oder einem Gelehrten.“",
+        "tr": "Hangi kavram uyar? „Bir âlimin verdiği dinî hukuki görüş.“"
+      },
+      "options": [
+        {
+          "de": "die Fatwa",
+          "tr": "Fetva"
+        },
+        {
+          "de": "der Offenbarungsanlass",
+          "tr": "Nüzul sebebi"
+        },
+        {
+          "de": "die Stifterin",
+          "tr": "Vakıf kurucusu kadın"
         }
       ],
       "correct": 0

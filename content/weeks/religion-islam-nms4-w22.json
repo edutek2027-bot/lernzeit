@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w22",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 22,
   "emoji": "🏚️",
@@ -95,6 +95,54 @@
         "tr": "Yoksulluk çoğu zaman görünmezdir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-armutsgefaehrdet-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „armutsgefährdet“?",
+        "tr": "„Yoksulluk riski altında“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Menschen mit sehr wenig Einkommen im Vergleich zum Durchschnitt.",
+          "tr": "Ortalamaya göre çok düşük geliri olan insanlar."
+        },
+        {
+          "de": "Ohne freie Zustimmung beider Partner gibt es keine gültige Ehe.",
+          "tr": "İki tarafın özgür rızası olmadan geçerli bir evlilik olmaz."
+        },
+        {
+          "de": "Die Familie des Propheten Muhammad.",
+          "tr": "Peygamberimiz Hz. Muhammed'in ailesi."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-armutsgefaehrdet-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Menschen mit sehr wenig Einkommen im Vergleich zum Durchschnitt.“",
+        "tr": "Hangi kavram uyar? „Ortalamaya göre çok düşük geliri olan insanlar.“"
+      },
+      "options": [
+        {
+          "de": "armutsgefährdet",
+          "tr": "Yoksulluk riski altında"
+        },
+        {
+          "de": "die Zustimmung",
+          "tr": "Rıza"
+        },
+        {
+          "de": "Ahl al-Bait",
+          "tr": "Ehl-i beyt"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

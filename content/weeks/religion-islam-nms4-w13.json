@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 13,
   "emoji": "🫀",
@@ -99,6 +99,95 @@
         "tr": "Sosyal medyadaki görüntüler çoğu zaman düzenlenmiştir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagte der Prophet zu dem, der zu viel fastete?",
+        "tr": "Peygamberimiz çok oruç tutana ne dedi?"
+      },
+      "options": [
+        {
+          "de": "Dein Körper hat ein Recht auf dich.",
+          "tr": "Bedeninin senin üzerinde hakkı var."
+        },
+        {
+          "de": "Faste noch mehr.",
+          "tr": "Daha da çok tut."
+        },
+        {
+          "de": "Schlaf ist unwichtig.",
+          "tr": "Uyku önemsizdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Sportarten empfahl der Prophet?",
+        "tr": "Peygamberimiz hangi sporları tavsiye etti?"
+      },
+      "options": [
+        {
+          "de": "Laufen, Reiten, Schwimmen",
+          "tr": "koşu, binicilik, yüzme"
+        },
+        {
+          "de": "Autorennen",
+          "tr": "araba yarışı"
+        },
+        {
+          "de": "keine",
+          "tr": "hiçbirini"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Bilder in sozialen Medien sind oft bearbeitet.",
+        "tr": "Sosyal medyadaki görüntüler çoğu zaman düzenlenmiştir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer sich ständig vergleicht, wird zufriedener.",
+        "tr": "Sürekli kendini karşılaştıran daha mutlu olur."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 95:4?",
+        "tr": "95:4 ne der?"
+      },
+      "options": [
+        {
+          "de": "Wir haben den Menschen in schönster Gestalt erschaffen.",
+          "tr": "İnsanı en güzel biçimde yarattık."
+        },
+        {
+          "de": "Der Mensch ist wertlos.",
+          "tr": "İnsan değersizdir."
+        },
+        {
+          "de": "Nur schöne Menschen zählen.",
+          "tr": "Sadece güzel insanlar önemlidir."
+        }
+      ],
+      "correct": 0
     }
   ]
 }

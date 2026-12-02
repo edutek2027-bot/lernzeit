@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w32",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 32,
   "emoji": "🐪",
@@ -95,6 +95,54 @@
         "tr": "Adalet kişinin kendi ailesi için de geçerlidir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-adl-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gerechtigkeit (Adl)“?",
+        "tr": "„Adalet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Jedem gerecht werden – ohne Vorteile für Verwandte.",
+          "tr": "Akrabaya ayrıcalık tanımadan herkese hakkını vermek."
+        },
+        {
+          "de": "Gute Taten und Gebete, die nicht Pflicht sind, aber Allah gefallen.",
+          "tr": "Farz olmayan ama Allah'ın hoşnut olduğu ibadet ve iyilikler."
+        },
+        {
+          "de": "Ihsan heißt, alles so gut wie möglich zu tun, im Bewusstsein, dass Allah einen sieht.",
+          "tr": "İhsan, Allah'ın bizi gördüğünün bilinciyle her şeyi en güzel şekilde yapmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-adl-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Jedem gerecht werden – ohne Vorteile für Verwandte.“",
+        "tr": "Hangi kavram uyar? „Akrabaya ayrıcalık tanımadan herkese hakkını vermek.“"
+      },
+      "options": [
+        {
+          "de": "die Gerechtigkeit (Adl)",
+          "tr": "Adalet"
+        },
+        {
+          "de": "freiwillige Gottesdienste (Nafila)",
+          "tr": "Nafile ibadet"
+        },
+        {
+          "de": "der Ihsan",
+          "tr": "İhsan"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

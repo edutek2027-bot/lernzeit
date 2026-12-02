@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w27",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 27,
   "emoji": "🏛️",
@@ -95,6 +95,54 @@
         "tr": "Avusturya devleti dinler karşısında tarafsızdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-gewaltenteilung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Gewaltenteilung“?",
+        "tr": "„Güçler ayrılığı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Gesetzgebung, Regierung und Gerichte sind voneinander unabhängig.",
+          "tr": "Yasama, yürütme ve yargı birbirinden bağımsızdır."
+        },
+        {
+          "de": "„Mein Herr, mehre mir mein Wissen“ – eine Dua für alle, die lernen.",
+          "tr": "\"Rabbim, ilmimi artır\" – öğrenen herkes için bir dua."
+        },
+        {
+          "de": "Das Gefühl, allein und nicht verbunden zu sein.",
+          "tr": "Yalnız ve bağlantısız hissetmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-gewaltenteilung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Gesetzgebung, Regierung und Gerichte sind voneinander unabhängig.“",
+        "tr": "Hangi kavram uyar? „Yasama, yürütme ve yargı birbirinden bağımsızdır.“"
+      },
+      "options": [
+        {
+          "de": "die Gewaltenteilung",
+          "tr": "Güçler ayrılığı"
+        },
+        {
+          "de": "„Rabbi zidni ilma“",
+          "tr": "\"Rabbi zidnî ilmâ\""
+        },
+        {
+          "de": "die Einsamkeit",
+          "tr": "Yalnızlık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

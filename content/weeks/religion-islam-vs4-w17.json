@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w17",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 17,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "Gece namazı çocuklar için farzdır."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-tahadschud-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Nachtgebet (Tahadschud)“?",
+        "tr": "„Teheccüd“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein freiwilliges Gebet in der Nacht.",
+          "tr": "Gece kılınan nafile namaz."
+        },
+        {
+          "de": "Amana ist etwas, das uns anvertraut wurde und auf das wir gut aufpassen.",
+          "tr": "Emanet, bize güvenilerek bırakılan ve iyi korumamız gereken şeydir."
+        },
+        {
+          "de": "Freundschaft heißt: einander mögen, helfen und respektieren.",
+          "tr": "Arkadaşlık; birbirini sevmek, yardım etmek ve saygı göstermektir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-tahadschud-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein freiwilliges Gebet in der Nacht.“",
+        "tr": "Hangi kavram uyar? „Gece kılınan nafile namaz.“"
+      },
+      "options": [
+        {
+          "de": "das Nachtgebet (Tahadschud)",
+          "tr": "Teheccüd"
+        },
+        {
+          "de": "die Amana",
+          "tr": "Emanet"
+        },
+        {
+          "de": "die Freundschaft",
+          "tr": "Arkadaşlık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

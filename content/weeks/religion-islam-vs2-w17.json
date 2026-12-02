@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w17",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 17,
   "emoji": "💬",
@@ -95,6 +95,54 @@
         "tr": "Kur'an ve hadis İslam'ın önemli kaynaklarıdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sahaba-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sahaba“?",
+        "tr": "„Sahabe“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Freunde und Gefährten des Propheten.",
+          "tr": "Peygamberimizin arkadaşları."
+        },
+        {
+          "de": "Haddsch ist die Pilgerfahrt nach Mekka.",
+          "tr": "Hac, Mekke'ye yapılan kutsal yolculuktur."
+        },
+        {
+          "de": "Mit „As-salamu alaikum“ wünschen wir einem anderen Menschen Frieden. Die Antwort lautet „Wa alaikum as-salam“.",
+          "tr": "\"Esselâmu aleyküm\" diyerek karşımızdakine esenlik dileriz. Cevabı \"Ve aleyküm selam\"dır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sahaba-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Freunde und Gefährten des Propheten.“",
+        "tr": "Hangi kavram uyar? „Peygamberimizin arkadaşları.“"
+      },
+      "options": [
+        {
+          "de": "die Sahaba",
+          "tr": "Sahabe"
+        },
+        {
+          "de": "der Haddsch",
+          "tr": "Hac"
+        },
+        {
+          "de": "der Salam (Friedensgruß)",
+          "tr": "Selam"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

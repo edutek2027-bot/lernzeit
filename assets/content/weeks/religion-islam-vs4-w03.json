@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 3,
   "emoji": "📚",
@@ -126,6 +126,109 @@
         "tr": "Kur'an son ilahi kitaptır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Buch erhielt Musa?",
+        "tr": "Musa'ya hangi kitap verildi?"
+      },
+      "options": [
+        {
+          "de": "die Tora",
+          "tr": "Tevrat"
+        },
+        {
+          "de": "den Koran",
+          "tr": "Kur'an"
+        },
+        {
+          "de": "die Psalmen",
+          "tr": "Zebur"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Buch erhielt Dawud?",
+        "tr": "Davud'a hangi kitap verildi?"
+      },
+      "options": [
+        {
+          "de": "die Psalmen (Zabur)",
+          "tr": "Zebur"
+        },
+        {
+          "de": "das Evangelium",
+          "tr": "İncil"
+        },
+        {
+          "de": "die Tora",
+          "tr": "Tevrat"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wem wurde das Evangelium gegeben?",
+        "tr": "İncil kime verildi?"
+      },
+      "options": [
+        {
+          "de": "Isa",
+          "tr": "İsa"
+        },
+        {
+          "de": "Nuh",
+          "tr": "Nuh"
+        },
+        {
+          "de": "Yunus",
+          "tr": "Yunus"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran ist die letzte Offenbarung.",
+        "tr": "Kur'an son ilahi kitaptır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nennt der Koran Juden und Christen?",
+        "tr": "Kur'an Yahudi ve Hristiyanlara ne der?"
+      },
+      "options": [
+        {
+          "de": "Leute der Schrift",
+          "tr": "Ehl-i kitap"
+        },
+        {
+          "de": "Fremde",
+          "tr": "yabancılar"
+        },
+        {
+          "de": "Händler",
+          "tr": "tüccarlar"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

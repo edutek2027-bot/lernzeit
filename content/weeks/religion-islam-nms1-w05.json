@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w05",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 5,
   "emoji": "📜",
@@ -129,6 +129,100 @@
         "tr": "Hadise göre kendim için istediğimi başkaları için de istemeliyim."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-sunna-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sunna“?",
+        "tr": "„Sünnet“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Sunna ist das Vorbild des Propheten in Worten und Taten.",
+          "tr": "Sünnet, Peygamberimizin söz ve davranışlarıyla bıraktığı örnektir."
+        },
+        {
+          "de": "Ganz bei der anderen Person sein und zeigen, dass man verstanden hat.",
+          "tr": "Tamamen karşıdakine odaklanmak ve anladığını göstermek."
+        },
+        {
+          "de": "Eine Falschmeldung ist eine Nachricht, die nicht stimmt, aber wie eine echte aussieht.",
+          "tr": "Yalan haber, gerçek gibi görünen ama doğru olmayan haberdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-sunna-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Sunna ist das Vorbild des Propheten in Worten und Taten.“",
+        "tr": "Hangi kavram uyar? „Sünnet, Peygamberimizin söz ve davranışlarıyla bıraktığı örnektir.“"
+      },
+      "options": [
+        {
+          "de": "die Sunna",
+          "tr": "Sünnet"
+        },
+        {
+          "de": "aktives Zuhören",
+          "tr": "Etkin dinleme"
+        },
+        {
+          "de": "die Falschmeldung",
+          "tr": "Yalan haber"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hadith-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Hadith“?",
+        "tr": "„Hadis“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ein Hadith ist ein überlieferter Bericht über Worte oder Taten des Propheten.",
+          "tr": "Hadis, Peygamberimizin söz ya da davranışlarını aktaran rivayettir."
+        },
+        {
+          "de": "Bevor Muslime zur Kaaba beteten, beteten sie in Richtung Jerusalem.",
+          "tr": "Müslümanlar Kâbe'ye yönelmeden önce Kudüs'e yönelerek namaz kılardı."
+        },
+        {
+          "de": "Jeder Mensch ist von Allah geehrt und verdient Respekt.",
+          "tr": "Her insan Allah tarafından şerefli kılınmıştır ve saygıyı hak eder."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hadith-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ein Hadith ist ein überlieferter Bericht über Worte oder Taten des Propheten.“",
+        "tr": "Hangi kavram uyar? „Hadis, Peygamberimizin söz ya da davranışlarını aktaran rivayettir.“"
+      },
+      "options": [
+        {
+          "de": "der Hadith",
+          "tr": "Hadis"
+        },
+        {
+          "de": "die erste Qibla",
+          "tr": "İlk kıble"
+        },
+        {
+          "de": "die Menschenwürde",
+          "tr": "İnsan onuru"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w31",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 31,
   "emoji": "🔤",
@@ -112,6 +112,54 @@
         "tr": "Besmelede Rahmân kelimesi geçer."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-wurzel-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Wortwurzel“?",
+        "tr": "„Kelime kökü“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Arabische Wörter bauen auf meist drei Buchstaben auf, z. B. k-t-b für Schreiben.",
+          "tr": "Arapça kelimeler çoğunlukla üç harfli bir köke dayanır; örneğin yazmak için k-t-b."
+        },
+        {
+          "de": "Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.",
+          "tr": "Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı."
+        },
+        {
+          "de": "Die weltweite Gemeinschaft aller Muslime.",
+          "tr": "Bütün Müslümanların dünya çapındaki topluluğu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-wurzel-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Arabische Wörter bauen auf meist drei Buchstaben auf, z. B. k-t-b für Schreiben.“",
+        "tr": "Hangi kavram uyar? „Arapça kelimeler çoğunlukla üç harfli bir köke dayanır; örneğin yazmak için k-t-b.“"
+      },
+      "options": [
+        {
+          "de": "die Wortwurzel",
+          "tr": "Kelime kökü"
+        },
+        {
+          "de": "der Felsendom",
+          "tr": "Kubbetü's-Sahra"
+        },
+        {
+          "de": "die Umma",
+          "tr": "Ümmet"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

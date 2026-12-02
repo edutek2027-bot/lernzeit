@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w33",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 33,
   "emoji": "🐏",
@@ -87,6 +87,95 @@
         "tr": "Allah insan kurbanı istemedi."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was schickte Allah statt Ismail?",
+        "tr": "Allah İsmail'in yerine ne gönderdi?"
+      },
+      "options": [
+        {
+          "de": "einen Widder",
+          "tr": "bir koç"
+        },
+        {
+          "de": "einen Engel",
+          "tr": "bir melek"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah wollte kein Menschenopfer.",
+        "tr": "Allah insan kurbanı istemedi."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Mit wem teilen Muslime beim Opferfest?",
+        "tr": "Müslümanlar Kurban Bayramı'nda kimlerle paylaşır?"
+      },
+      "options": [
+        {
+          "de": "mit Verwandten, Nachbarn und Armen",
+          "tr": "akrabalar, komşular ve yoksullarla"
+        },
+        {
+          "de": "mit niemandem",
+          "tr": "hiç kimseyle"
+        },
+        {
+          "de": "nur mit Freunden",
+          "tr": "sadece arkadaşlarla"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ibrahim und Ismail vertrauten Allah.",
+        "tr": "İbrahim ve İsmail Allah'a güvendi."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woran erinnern sich Muslime beim Opferfest?",
+        "tr": "Müslümanlar Kurban Bayramı'nda neyi hatırlar?"
+      },
+      "options": [
+        {
+          "de": "an Ibrahim und Ismail",
+          "tr": "İbrahim ve İsmail'i"
+        },
+        {
+          "de": "an Nuh",
+          "tr": "Nuh'u"
+        },
+        {
+          "de": "an den Ramadan",
+          "tr": "Ramazan'ı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

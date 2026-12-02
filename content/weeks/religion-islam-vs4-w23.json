@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w23",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 23,
   "emoji": "🌃",
@@ -95,6 +95,54 @@
         "tr": "İtikâfta camide vakit geçirilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-itikaf-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „der Itikaf“?",
+        "tr": "„İtikâf“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Itikaf ist das Verweilen in der Moschee zum Gebet und Nachdenken.",
+          "tr": "İtikâf, ibadet ve tefekkür için camide kalmaktır."
+        },
+        {
+          "de": "Eine Rakaa ist eine Gebetseinheit aus Stehen, Verbeugen und Niederwerfen.",
+          "tr": "Rekât; kıyam, rükû ve secdeden oluşan namaz birimidir."
+        },
+        {
+          "de": "Heimat ist der Ort, an dem man sich zu Hause fühlt.",
+          "tr": "Yurt, insanın kendini evinde hissettiği yerdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-itikaf-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Itikaf ist das Verweilen in der Moschee zum Gebet und Nachdenken.“",
+        "tr": "Hangi kavram uyar? „İtikâf, ibadet ve tefekkür için camide kalmaktır.“"
+      },
+      "options": [
+        {
+          "de": "der Itikaf",
+          "tr": "İtikâf"
+        },
+        {
+          "de": "die Rakaa",
+          "tr": "Rekât"
+        },
+        {
+          "de": "die Heimat",
+          "tr": "Yurt"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

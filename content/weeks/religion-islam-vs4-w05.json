@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w05",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 5,
   "emoji": "🫒",
@@ -95,6 +95,54 @@
         "tr": "Her insan değerlidir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-taqwim-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die schönste Gestalt“?",
+        "tr": "„En güzel biçim“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Allah hat jeden Menschen wertvoll und besonders erschaffen.",
+          "tr": "Allah her insanı değerli ve özel yarattı."
+        },
+        {
+          "de": "Ein Gebet, das nicht Pflicht ist, aber Allah gefällt.",
+          "tr": "Farz olmayan ama Allah'ın hoşnut olduğu namaz."
+        },
+        {
+          "de": "Das gemeinsame Gebet am Morgen des Festtags.",
+          "tr": "Bayram sabahı cemaatle kılınan namaz."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-taqwim-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Allah hat jeden Menschen wertvoll und besonders erschaffen.“",
+        "tr": "Hangi kavram uyar? „Allah her insanı değerli ve özel yarattı.“"
+      },
+      "options": [
+        {
+          "de": "die schönste Gestalt",
+          "tr": "En güzel biçim"
+        },
+        {
+          "de": "das freiwillige Gebet (Nafila)",
+          "tr": "Nafile namaz"
+        },
+        {
+          "de": "das Festgebet",
+          "tr": "Bayram namazı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

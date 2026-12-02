@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w39",
-  "version": 1,
+  "version": 3,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 39,
   "emoji": "🎓",
@@ -87,6 +87,95 @@
         "tr": "Öğretmenlerimize ve arkadaşlarımıza teşekkür ederiz."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet die Dua 20:25–26?",
+        "tr": "20:25–26 duası ne anlama gelir?"
+      },
+      "options": [
+        {
+          "de": "Allah möge meine Aufgabe erleichtern",
+          "tr": "Allah işimi kolaylaştırsın"
+        },
+        {
+          "de": "Allah möge mich berühmt machen",
+          "tr": "Allah beni ünlü yapsın"
+        },
+        {
+          "de": "Allah möge die Ferien verlängern",
+          "tr": "Allah tatili uzatsın"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir danken unseren Lehrkräften und Freunden.",
+        "tr": "Öğretmenlerimize ve arkadaşlarımıza teşekkür ederiz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin geht es nach der Volksschule?",
+        "tr": "İlkokuldan sonra nereye gidilir?"
+      },
+      "options": [
+        {
+          "de": "in die Mittelschule",
+          "tr": "ortaokula"
+        },
+        {
+          "de": "in den Kindergarten",
+          "tr": "anaokuluna"
+        },
+        {
+          "de": "nirgendwohin",
+          "tr": "hiçbir yere"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In der Volksschule haben wir lesen und schreiben gelernt.",
+        "tr": "İlkokulda okumayı ve yazmayı öğrendik."
+      },
+      "correct": true
+    },
+    {
+      "id": "x2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wem danken wir zum Abschied?",
+        "tr": "Vedada kime teşekkür ederiz?"
+      },
+      "options": [
+        {
+          "de": "Lehrkräften und Freunden",
+          "tr": "öğretmenlere ve arkadaşlara"
+        },
+        {
+          "de": "niemandem",
+          "tr": "hiç kimseye"
+        },
+        {
+          "de": "nur uns selbst",
+          "tr": "sadece kendimize"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

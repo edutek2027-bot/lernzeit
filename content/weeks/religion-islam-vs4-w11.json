@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 11,
   "emoji": "😤",
@@ -99,6 +99,54 @@
         "tr": "Öfkeye karşı tavsiyelerden biri oturmaktır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-hilm-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Sanftmut (Hilm)“?",
+        "tr": "„Hilim“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Hilm heißt: ruhig und geduldig bleiben, auch wenn man sich ärgert.",
+          "tr": "Hilim, kızgın olsak bile sakin ve sabırlı kalmaktır."
+        },
+        {
+          "de": "Das Buch, das Allah dem Propheten Dawud gab.",
+          "tr": "Allah'ın Hz. Davud'a verdiği kitap."
+        },
+        {
+          "de": "Die Chutba ist die Predigt des Imams beim Freitagsgebet.",
+          "tr": "Hutbe, cuma namazında imamın yaptığı konuşmadır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-hilm-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Hilm heißt: ruhig und geduldig bleiben, auch wenn man sich ärgert.“",
+        "tr": "Hangi kavram uyar? „Hilim, kızgın olsak bile sakin ve sabırlı kalmaktır.“"
+      },
+      "options": [
+        {
+          "de": "die Sanftmut (Hilm)",
+          "tr": "Hilim"
+        },
+        {
+          "de": "die Psalmen (Zabur)",
+          "tr": "Zebur"
+        },
+        {
+          "de": "die Chutba",
+          "tr": "Hutbe"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

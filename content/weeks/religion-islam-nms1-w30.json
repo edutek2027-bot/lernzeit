@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w30",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 30,
   "emoji": "🏘️",
@@ -112,6 +112,54 @@
         "tr": "Peygamberimiz Medine'deki bütün gruplarla sözleşme yaptı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-muachat-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Verbrüderung (Muachat)“?",
+        "tr": "„Kardeşlik (muâhât)“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Verbindung von Auswanderern und Einheimischen in Medina als Geschwister.",
+          "tr": "Medine'de muhacirlerle ensarın kardeş ilan edilmesi."
+        },
+        {
+          "de": "Vier Monate im islamischen Jahr, in denen Frieden besonders geboten ist.",
+          "tr": "Hicri yılda barışın özellikle emredildiği dört ay."
+        },
+        {
+          "de": "So heißen Judentum, Christentum und Islam, weil sie sich auf Abraham/Ibrahim berufen.",
+          "tr": "Yahudilik, Hristiyanlık ve İslam, Hz. İbrahim'e dayandıkları için böyle adlandırılır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-muachat-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Verbindung von Auswanderern und Einheimischen in Medina als Geschwister.“",
+        "tr": "Hangi kavram uyar? „Medine'de muhacirlerle ensarın kardeş ilan edilmesi.“"
+      },
+      "options": [
+        {
+          "de": "die Verbrüderung (Muachat)",
+          "tr": "Kardeşlik (muâhât)"
+        },
+        {
+          "de": "die heiligen Monate",
+          "tr": "Haram aylar"
+        },
+        {
+          "de": "abrahamitische Religionen",
+          "tr": "İbrahimî dinler"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

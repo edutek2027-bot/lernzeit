@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 37,
   "emoji": "🌊",
@@ -87,6 +87,63 @@
         "tr": "Medine'deki Yahudiler de bu gün oruç tutuyordu."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woran erinnert Aschura?",
+        "tr": "Aşure neyi hatırlatır?"
+      },
+      "options": [
+        {
+          "de": "an die Rettung Musas",
+          "tr": "Musa'nın kurtuluşunu"
+        },
+        {
+          "de": "an den Ramadan",
+          "tr": "Ramazan'ı"
+        },
+        {
+          "de": "an Weihnachten",
+          "tr": "Noel'i"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet fastete an Aschura.",
+        "tr": "Peygamberimiz Aşure'de oruç tuttu."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Tag ist Aschura?",
+        "tr": "Aşure hangi gündür?"
+      },
+      "options": [
+        {
+          "de": "der 10. Muharram",
+          "tr": "10 Muharrem"
+        },
+        {
+          "de": "der 1. Ramadan",
+          "tr": "1 Ramazan"
+        },
+        {
+          "de": "der 1. Jänner",
+          "tr": "1 Ocak"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 8,
   "emoji": "🧭",
@@ -99,6 +99,54 @@
         "tr": "Takva, doğruyu sadece başkaları bakarken yapmaktır."
       },
       "correct": false
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-taqwa-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Taqwa“?",
+        "tr": "„Takva“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Taqwa ist das ständige Bewusstsein von Allah, das vor Unrecht schützt.",
+          "tr": "Takva, insanı haksızlıktan koruyan sürekli Allah bilincidir."
+        },
+        {
+          "de": "Eine Methode, Konflikte durch ehrliches und respektvolles Sprechen zu lösen.",
+          "tr": "Çatışmaları dürüst ve saygılı konuşarak çözme yöntemi."
+        },
+        {
+          "de": "Der Glaube, dass alles mit Allahs Wissen und Willen geschieht.",
+          "tr": "Her şeyin Allah'ın bilgisi ve dilemesiyle olduğuna inanmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-taqwa-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Taqwa ist das ständige Bewusstsein von Allah, das vor Unrecht schützt.“",
+        "tr": "Hangi kavram uyar? „Takva, insanı haksızlıktan koruyan sürekli Allah bilincidir.“"
+      },
+      "options": [
+        {
+          "de": "die Taqwa",
+          "tr": "Takva"
+        },
+        {
+          "de": "gewaltfreie Kommunikation",
+          "tr": "Şiddetsiz iletişim"
+        },
+        {
+          "de": "die Vorherbestimmung (Qadar)",
+          "tr": "Kader"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

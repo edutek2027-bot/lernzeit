@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 35,
   "emoji": "🖋️",
@@ -112,6 +112,54 @@
         "tr": "Hadise göre Allah güzelliği sever."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-kalligrafie-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Kalligrafie“?",
+        "tr": "„Hat sanatı“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Kunst des schönen Schreibens.",
+          "tr": "Güzel yazı sanatı."
+        },
+        {
+          "de": "Offen zeigen, wofür Geld verwendet wird.",
+          "tr": "Paranın nereye harcandığını açıkça göstermek."
+        },
+        {
+          "de": "Das Kaufen und Verbrauchen von Waren.",
+          "tr": "Mal satın almak ve kullanmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-kalligrafie-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Kunst des schönen Schreibens.“",
+        "tr": "Hangi kavram uyar? „Güzel yazı sanatı.“"
+      },
+      "options": [
+        {
+          "de": "die Kalligrafie",
+          "tr": "Hat sanatı"
+        },
+        {
+          "de": "die Transparenz",
+          "tr": "Şeffaflık"
+        },
+        {
+          "de": "der Konsum",
+          "tr": "Tüketim"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

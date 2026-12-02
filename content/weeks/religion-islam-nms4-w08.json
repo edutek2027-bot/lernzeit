@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w08",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 8,
   "emoji": "🏡",
@@ -100,6 +100,54 @@
         {
           "de": "Er war nie zu Hause.",
           "tr": "Hiç evde olmazdı."
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-zustimmung-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Zustimmung“?",
+        "tr": "„Rıza“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Ohne freie Zustimmung beider Partner gibt es keine gültige Ehe.",
+          "tr": "İki tarafın özgür rızası olmadan geçerli bir evlilik olmaz."
+        },
+        {
+          "de": "Der Beginn eines neuen Lebensabschnitts.",
+          "tr": "Hayatta yeni bir dönemin başlangıcı."
+        },
+        {
+          "de": "Yaqin ist eine tiefe innere Gewissheit im Glauben.",
+          "tr": "Yakîn, imandaki derin iç kesinliktir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-zustimmung-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Ohne freie Zustimmung beider Partner gibt es keine gültige Ehe.“",
+        "tr": "Hangi kavram uyar? „İki tarafın özgür rızası olmadan geçerli bir evlilik olmaz.“"
+      },
+      "options": [
+        {
+          "de": "die Zustimmung",
+          "tr": "Rıza"
+        },
+        {
+          "de": "der Aufbruch",
+          "tr": "Yola çıkış"
+        },
+        {
+          "de": "die Gewissheit (Yaqin)",
+          "tr": "Yakîn"
         }
       ],
       "correct": 0

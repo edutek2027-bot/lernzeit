@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w36",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 36,
   "emoji": "🧳",
@@ -95,6 +95,54 @@
         "tr": "Hicret, baskıdan kaçıştı."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-ansar-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Ansar“?",
+        "tr": "„Ensar“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Helfer in Medina, die die Auswanderer aufnahmen.",
+          "tr": "Göç edenleri kabul eden Medineli yardımcılar."
+        },
+        {
+          "de": "Vermögen wird so verteilt, dass Bedürftige versorgt werden.",
+          "tr": "Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması."
+        },
+        {
+          "de": "Wasat heißt, das richtige Maß zu finden und Übertreibungen zu vermeiden.",
+          "tr": "Vasat, doğru ölçüyü bulmak ve aşırılıklardan kaçınmaktır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-ansar-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Helfer in Medina, die die Auswanderer aufnahmen.“",
+        "tr": "Hangi kavram uyar? „Göç edenleri kabul eden Medineli yardımcılar.“"
+      },
+      "options": [
+        {
+          "de": "die Ansar",
+          "tr": "Ensar"
+        },
+        {
+          "de": "die Umverteilung",
+          "tr": "Yeniden dağıtım"
+        },
+        {
+          "de": "die Mitte (Wasat)",
+          "tr": "Orta yol (vasat)"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 1,
   "emoji": "👋",
@@ -104,6 +104,95 @@
         "tr": "Güler yüzle verilen selam başkalarını sevindirir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie grüßen Muslime?",
+        "tr": "Müslümanlar nasıl selamlaşır?"
+      },
+      "options": [
+        {
+          "de": "As-salamu alaikum",
+          "tr": "Esselâmu aleyküm"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Tschüss",
+          "tr": "Hoşça kal"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt „Salam“?",
+        "tr": "\"Selam\" ne demek?"
+      },
+      "options": [
+        {
+          "de": "Frieden",
+          "tr": "barış"
+        },
+        {
+          "de": "Essen",
+          "tr": "yemek"
+        },
+        {
+          "de": "Schule",
+          "tr": "okul"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist die Antwort auf den Salam?",
+        "tr": "Selama cevap nedir?"
+      },
+      "options": [
+        {
+          "de": "Wa alaikum as-salam",
+          "tr": "Ve aleyküm selam"
+        },
+        {
+          "de": "Bismillah",
+          "tr": "Bismillah"
+        },
+        {
+          "de": "Danke",
+          "tr": "Teşekkürler"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Grüßen lächeln wir.",
+        "tr": "Selam verirken gülümseriz."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Gruß macht andere traurig.",
+        "tr": "Selam başkalarını üzer."
+      },
+      "correct": false
     }
   ]
 }

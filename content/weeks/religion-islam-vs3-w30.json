@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w30",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 30,
   "emoji": "🧼",
@@ -104,6 +104,63 @@
         "tr": "Temizlik imanın bir parçasıdır."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist laut Hadith ein Teil des Glaubens?",
+        "tr": "Hadise göre imanın bir parçası nedir?"
+      },
+      "options": [
+        {
+          "de": "Sauberkeit",
+          "tr": "temizlik"
+        },
+        {
+          "de": "Reichtum",
+          "tr": "zenginlik"
+        },
+        {
+          "de": "Schnelligkeit",
+          "tr": "hız"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ordnung hilft beim Lernen.",
+        "tr": "Düzen öğrenmeye yardım eder."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zur Körperpflege?",
+        "tr": "Beden bakımına ne dahildir?"
+      },
+      "options": [
+        {
+          "de": "Zähne putzen",
+          "tr": "diş fırçalamak"
+        },
+        {
+          "de": "nie waschen",
+          "tr": "hiç yıkanmamak"
+        },
+        {
+          "de": "Süßes essen",
+          "tr": "tatlı yemek"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

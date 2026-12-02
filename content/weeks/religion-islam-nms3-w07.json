@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w07",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 7,
   "emoji": "🛡️",
@@ -112,6 +112,54 @@
         "tr": "Avusturya'daki Müslümanlar devlet yasalarına uyar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-maqasid-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „die Maqasid“?",
+        "tr": "„Makâsıd“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die fünf Ziele islamischer Gebote: Leben, Glaube, Verstand, Familie und Eigentum schützen.",
+          "tr": "İslami hükümlerin beş amacı: can, din, akıl, nesil ve malı korumak."
+        },
+        {
+          "de": "Die Regeln für eine richtige und schöne Koranrezitation.",
+          "tr": "Kur'an'ı doğru ve güzel okumanın kuralları."
+        },
+        {
+          "de": "Eigene Entscheidungen treffen und Verantwortung dafür übernehmen.",
+          "tr": "Kendi kararlarını vermek ve sorumluluğunu almak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-maqasid-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die fünf Ziele islamischer Gebote: Leben, Glaube, Verstand, Familie und Eigentum schützen.“",
+        "tr": "Hangi kavram uyar? „İslami hükümlerin beş amacı: can, din, akıl, nesil ve malı korumak.“"
+      },
+      "options": [
+        {
+          "de": "die Maqasid",
+          "tr": "Makâsıd"
+        },
+        {
+          "de": "der Tadschwid",
+          "tr": "Tecvit"
+        },
+        {
+          "de": "die Selbstständigkeit",
+          "tr": "Bağımsızlık"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

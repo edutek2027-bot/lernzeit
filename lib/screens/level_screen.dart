@@ -21,7 +21,7 @@ class LevelScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final state = AppScope.of(context);
-    // Religion & Values also holds the prophet stories (Peygamber kıssaları).
+    // Religious Education also holds the prophet stories (Peygamber kıssaları).
     final extras = <Widget>[
       if (subject == Subject.religion)
         _ShelfCard(

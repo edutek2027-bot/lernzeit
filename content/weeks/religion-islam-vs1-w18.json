@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w18",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 18,
   "emoji": "💛",
@@ -102,6 +102,63 @@
       "statement": {
         "de": "Allah liebt die Menschen, die Gutes tun.",
         "tr": "Allah iyilik yapanları sever."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt al-Wadud?",
+        "tr": "el-Vedûd ne demektir?"
+      },
+      "options": [
+        {
+          "de": "der Liebevolle",
+          "tr": "çok seven"
+        },
+        {
+          "de": "der Starke",
+          "tr": "güçlü"
+        },
+        {
+          "de": "der Reiche",
+          "tr": "zengin"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele schöne Namen hat Allah?",
+        "tr": "Allah'ın kaç güzel ismi vardır?"
+      },
+      "options": [
+        {
+          "de": "99",
+          "tr": "99"
+        },
+        {
+          "de": "3",
+          "tr": "3"
+        },
+        {
+          "de": "10",
+          "tr": "10"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "As-Salam heißt: der Frieden.",
+        "tr": "es-Selâm, barış demektir."
       },
       "correct": true
     }

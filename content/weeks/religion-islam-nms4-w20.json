@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w20",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 20,
   "emoji": "🌙",
@@ -95,6 +95,54 @@
         "tr": "Bazıları Ramazan'ı daha az ekran süresiyle birleştirir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "auto-begriff-nafs-was",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „das Ego (Nafs)“?",
+        "tr": "„Nefis“ ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Die Seite im Menschen, die nach sofortiger Befriedigung strebt.",
+          "tr": "İnsanda hemen tatmin olmak isteyen yön."
+        },
+        {
+          "de": "Ohne freie Zustimmung beider Partner gibt es keine gültige Ehe.",
+          "tr": "İki tarafın özgür rızası olmadan geçerli bir evlilik olmaz."
+        },
+        {
+          "de": "Das Wiederlebendigwerden nach dem Tod.",
+          "tr": "Ölümden sonra yeniden hayata dönmek."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "auto-begriff-nafs-begriff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Begriff passt? „Die Seite im Menschen, die nach sofortiger Befriedigung strebt.“",
+        "tr": "Hangi kavram uyar? „İnsanda hemen tatmin olmak isteyen yön.“"
+      },
+      "options": [
+        {
+          "de": "das Ego (Nafs)",
+          "tr": "Nefis"
+        },
+        {
+          "de": "die Zustimmung",
+          "tr": "Rıza"
+        },
+        {
+          "de": "die Auferstehung",
+          "tr": "Diriliş (ba's)"
+        }
+      ],
+      "correct": 0
     }
   ]
 }
