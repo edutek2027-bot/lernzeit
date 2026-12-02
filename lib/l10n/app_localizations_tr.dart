@@ -862,4 +862,59 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get noTopicYet => 'Sınıfın için henüz haftalık konu yok.';
+
+  @override
+  String get shareWeek => 'Paylaş';
+
+  @override
+  String get shareCopied => 'Metin kopyalandı – şimdi yapıştırabilirsin.';
+
+  @override
+  String get kindInfo => 'Öğretmenden bilgi';
+
+  @override
+  String get kindLink => 'Araştırma';
+
+  @override
+  String get kindWorksheet => 'Çalışma kâğıdı';
+
+  @override
+  String worksheetTasks(int count) {
+    return '$count görev';
+  }
+
+  @override
+  String get conceptsTitle => 'Önemli kavramlar';
+
+  @override
+  String get questionsTitle => 'Konuyla ilgili sorular';
+
+  @override
+  String get questionsHint => 'Düşünmek ve sınıfta konuşmak için.';
+
+  @override
+  String get researchTitle => 'Kendin araştır';
+
+  @override
+  String get openLinkTitle => 'Web sayfası açılsın mı?';
+
+  @override
+  String openLinkBody(String host) {
+    return 'Lernzeit\'tan çıkıp $host sayfasını açacaksın. En iyisi bir büyüğüne sor.';
+  }
+
+  @override
+  String get openLinkOk => 'Aç';
+
+  @override
+  String get linkFailed => 'Bağlantı açılamadı.';
+
+  @override
+  String get worksheetAnswer => 'Cevabın';
+
+  @override
+  String get worksheetPdf => 'Yazdırmak için PDF';
+
+  @override
+  String get worksheetShare => 'Cevapları paylaş';
 }

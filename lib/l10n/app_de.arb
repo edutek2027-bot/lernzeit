@@ -258,5 +258,22 @@
   "selfCheckSome": "Ein bisschen",
   "selfCheckNo": "Noch nicht",
   "selfCheckSave": "Fertig",
-  "noTopicYet": "Für deine Klasse gibt es noch keine Wochenthemen."
+  "noTopicYet": "Für deine Klasse gibt es noch keine Wochenthemen.",
+  "shareWeek": "Teilen",
+  "shareCopied": "Text kopiert – du kannst ihn jetzt einfügen.",
+  "kindInfo": "Info von der Lehrkraft",
+  "kindLink": "Recherche",
+  "kindWorksheet": "Arbeitsblatt",
+  "worksheetTasks": "{count, plural, =1{1 Aufgabe} other{{count} Aufgaben}}",
+  "conceptsTitle": "Wichtige Begriffe",
+  "questionsTitle": "Fragen zum Thema",
+  "questionsHint": "Zum Nachdenken und Besprechen in der Klasse.",
+  "researchTitle": "Selbst recherchieren",
+  "openLinkTitle": "Webseite öffnen?",
+  "openLinkBody": "Du verlässt Lernzeit und öffnest {host}. Frag am besten einen Erwachsenen, ob das okay ist.",
+  "openLinkOk": "Öffnen",
+  "linkFailed": "Der Link konnte nicht geöffnet werden.",
+  "worksheetAnswer": "Deine Antwort",
+  "worksheetPdf": "PDF zum Ausdrucken",
+  "worksheetShare": "Antworten teilen"
 }

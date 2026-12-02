@@ -4,6 +4,7 @@ import '../core/app_scope.dart';
 import '../l10n/app_localizations.dart';
 import '../models/profile.dart';
 import '../models/user_style.dart';
+import '../widgets/curriculum_language_chips.dart';
 
 /// "My profile": the child personalises name, avatar, colour theme,
 /// light/dark mode, font and text size. Every change is applied and saved
@@ -212,6 +213,9 @@ class _ProfileStyleScreenState extends State<ProfileStyleScreen> {
                     ),
                   ),
                 ),
+                // Language of the lesson texts (German is the language of
+                // the lesson; TR/EN are translations where available).
+                section(l.textLanguage, const CurriculumLanguageChips()),
                 section(
                   l.textSize,
                   Wrap(

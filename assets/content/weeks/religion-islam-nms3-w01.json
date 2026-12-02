@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w01",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 1,
   "emoji": "🧩",
@@ -27,6 +27,21 @@
     }
   ],
   "materials": [
+    {
+      "id": "info-lehrkraft",
+      "type": "info",
+      "emoji": "👩‍🏫",
+      "title": {
+        "de": "Hinweis der Lehrkraft",
+        "tr": "Öğretmenden not",
+        "en": "A note from the teacher"
+      },
+      "body": {
+        "de": "Bring diese Woche ein Foto oder einen kleinen Gegenstand mit, der zu dir gehört – zum Beispiel aus deiner Familie, deinem Hobby oder deinem Wohnort. In der Stunde gestalten wir daraus gemeinsam ein Klassenplakat „Wer sind wir?“.",
+        "tr": "Bu hafta sana ait bir fotoğraf ya da küçük bir eşya getir – örneğin ailenden, hobinden ya da yaşadığın yerden. Derste bunlarla birlikte „Biz kimiz?“ adlı bir sınıf afişi hazırlayacağız.",
+        "en": "This week, bring a photo or a small object that belongs to you – for example from your family, your hobby or where you live. In class we will make a class poster “Who are we?” together."
+      }
+    },
     {
       "id": "lesetext",
       "type": "text",
@@ -64,6 +79,140 @@
       "explanation": {
         "de": "Jeder Mensch darf seine Religion frei wählen, ausüben oder auch keine haben.",
         "tr": "Her insan dinini özgürce seçebilir, yaşayabilir ya da hiçbir dine inanmayabilir."
+      }
+    },
+    {
+      "id": "lesetext-recht",
+      "type": "text",
+      "title": {
+        "de": "Glaube und Recht in Österreich",
+        "tr": "Avusturya'da inanç ve hukuk",
+        "en": "Faith and law in Austria"
+      },
+      "paragraphs": [
+        {
+          "de": "Schon seit 1867 steht im österreichischen Staatsgrundgesetz: „Die volle Glaubens- und Gewissensfreiheit ist Jedermann gewährleistet.“ Das ist Artikel 14.",
+          "tr": "1867'den beri Avusturya Temel Devlet Yasası'nda şu yazar: „Tam inanç ve vicdan özgürlüğü herkese güvence altındadır.“ Bu, 14. maddedir.",
+          "en": "Since 1867 the Austrian Basic Law has said: “Full freedom of faith and conscience is guaranteed to everyone.” That is Article 14."
+        },
+        {
+          "de": "1912 wurde der Islam in Österreich gesetzlich als Religion anerkannt. Heute gilt das Islamgesetz aus dem Jahr 2015.",
+          "tr": "1912'de İslam, Avusturya'da yasal olarak tanınan bir din oldu. Bugün 2015 tarihli İslam Yasası geçerlidir.",
+          "en": "In 1912 Islam was recognised by law as a religion in Austria. Today the Islam Act of 2015 applies."
+        },
+        {
+          "de": "Darum gibt es an österreichischen Schulen islamischen Religionsunterricht – seit dem Schuljahr 1982/83. Die Islamische Glaubensgemeinschaft in Österreich (IGGÖ) ist dafür zuständig.",
+          "tr": "Bu yüzden Avusturya okullarında İslam din dersi vardır – 1982/83 öğretim yılından beri. Bundan Avusturya İslam Cemaati (IGGÖ) sorumludur.",
+          "en": "That is why Austrian schools offer Islamic religious education – since the school year 1982/83. The Islamic Faith Community in Austria (IGGÖ) is responsible for it."
+        },
+        {
+          "de": "Rechte gelten für alle: Wer selbst seinen Glauben frei leben möchte, achtet auch den Glauben und die Meinung der anderen.",
+          "tr": "Haklar herkes içindir: Kendi inancını özgürce yaşamak isteyen, başkalarının inancına ve düşüncesine de saygı gösterir.",
+          "en": "Rights are for everyone: whoever wants to live their own faith freely also respects the faith and opinions of others."
+        }
+      ]
+    },
+    {
+      "id": "begriff-identitaet",
+      "type": "concept",
+      "emoji": "🪞",
+      "term": {
+        "de": "die Identität",
+        "tr": "Kimlik",
+        "en": "identity"
+      },
+      "explanation": {
+        "de": "Alles, was mich ausmacht: meine Familie, meine Sprachen, mein Glaube, meine Interessen und der Ort, an dem ich lebe.",
+        "tr": "Beni ben yapan her şey: ailem, dillerim, inancım, ilgi alanlarım ve yaşadığım yer.",
+        "en": "Everything that makes me who I am: my family, my languages, my faith, my interests and the place I live."
+      }
+    },
+    {
+      "id": "begriff-islamgesetz",
+      "type": "concept",
+      "emoji": "📜",
+      "term": {
+        "de": "das Islamgesetz",
+        "tr": "İslam Yasası",
+        "en": "the Islam Act"
+      },
+      "explanation": {
+        "de": "Ein österreichisches Gesetz, das die Rechte und Pflichten der islamischen Religionsgemeinschaft regelt. Das erste stammt von 1912, das heutige von 2015.",
+        "tr": "İslam din topluluğunun hak ve görevlerini düzenleyen bir Avusturya yasası. İlki 1912'den, bugünkü ise 2015'ten.",
+        "en": "An Austrian law that sets out the rights and duties of the Islamic religious community. The first dates from 1912, today's from 2015."
+      }
+    },
+    {
+      "id": "arbeitsblatt-wer-bin-ich",
+      "type": "worksheet",
+      "title": {
+        "de": "Arbeitsblatt: Wer bin ich?",
+        "tr": "Çalışma kâğıdı: Ben kimim?",
+        "en": "Worksheet: Who am I?"
+      },
+      "intro": {
+        "de": "Beantworte die Fragen in ganzen Sätzen. Du kannst auch zeichnen.",
+        "tr": "Soruları tam cümlelerle cevapla. Çizim de yapabilirsin.",
+        "en": "Answer in full sentences. You can also draw."
+      },
+      "tasks": [
+        {
+          "de": "Schreibe fünf Dinge auf, die zu dir gehören (z. B. Familie, Sprachen, Glaube, Hobby, Wohnort).",
+          "tr": "Sana ait beş şey yaz (ör. aile, diller, inanç, hobi, yaşadığın yer).",
+          "en": "Write down five things that belong to you (e.g. family, languages, faith, hobby, home town)."
+        },
+        {
+          "de": "Welche zwei davon sind dir am wichtigsten? Begründe kurz.",
+          "tr": "Bunlardan hangi ikisi senin için en önemli? Kısaca nedenini yaz.",
+          "en": "Which two of them matter most to you? Give a short reason."
+        },
+        {
+          "de": "Lies Artikel 14 des Staatsgrundgesetzes (siehe „Selbst recherchieren“). Erkläre mit eigenen Worten, was er bedeutet.",
+          "tr": "Temel Devlet Yasası'nın 14. maddesini oku (bkz. „Kendin araştır“). Ne anlama geldiğini kendi cümlelerinle açıkla.",
+          "en": "Read Article 14 of the Basic Law (see “Research it yourself”). Explain in your own words what it means."
+        },
+        {
+          "de": "Seit wann ist der Islam in Österreich gesetzlich anerkannt, und seit wann gibt es islamischen Religionsunterricht?",
+          "tr": "İslam Avusturya'da ne zamandan beri yasal olarak tanınıyor ve İslam din dersi ne zamandan beri var?",
+          "en": "Since when has Islam been recognised by law in Austria, and since when has there been Islamic religious education?"
+        },
+        {
+          "de": "Der Prophet liebte seine Heimatstadt Mekka. Was magst du an dem Ort, an dem du lebst? Schreibe zwei Sätze.",
+          "tr": "Peygamberimiz memleketi Mekke'yi severdi. Yaşadığın yerde neyi seviyorsun? İki cümle yaz.",
+          "en": "The Prophet loved his home town Mecca. What do you like about the place where you live? Write two sentences."
+        }
+      ]
+    },
+    {
+      "id": "link-staatsgrundgesetz",
+      "type": "link",
+      "emoji": "🏛️",
+      "title": {
+        "de": "Staatsgrundgesetz (RIS)",
+        "tr": "Temel Devlet Yasası (RIS)",
+        "en": "Basic Law (RIS)"
+      },
+      "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000006",
+      "task": {
+        "de": "Suche Artikel 14. Was steht dort über den Glauben?",
+        "tr": "14. maddeyi bul. İnanç hakkında ne yazıyor?",
+        "en": "Find Article 14. What does it say about faith?"
+      }
+    },
+    {
+      "id": "link-islamgesetz",
+      "type": "link",
+      "emoji": "📜",
+      "title": {
+        "de": "Islamgesetz 2015 (RIS)",
+        "tr": "İslam Yasası 2015 (RIS)",
+        "en": "Islam Act 2015 (RIS)"
+      },
+      "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009124",
+      "task": {
+        "de": "Schau dir die Überschriften der Paragrafen an. Finde zwei Rechte, die dort genannt werden.",
+        "tr": "Paragraf başlıklarına bak. Orada sayılan iki hakkı bul.",
+        "en": "Look at the section headings. Find two rights that are named there."
       }
     }
   ],
@@ -188,6 +337,43 @@
         }
       ],
       "correct": 0
+    },
+    {
+      "id": "q-1912",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Seit wann ist der Islam in Österreich gesetzlich anerkannt?",
+        "tr": "İslam Avusturya'da ne zamandan beri yasal olarak tanınıyor?",
+        "en": "Since when has Islam been recognised by law in Austria?"
+      },
+      "options": [
+        {
+          "de": "seit 1912",
+          "tr": "1912'den beri",
+          "en": "since 1912"
+        },
+        {
+          "de": "seit 2020",
+          "tr": "2020'den beri",
+          "en": "since 2020"
+        },
+        {
+          "de": "seit 1867",
+          "tr": "1867'den beri",
+          "en": "since 1867"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q-unterricht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Islamischer Religionsunterricht an österreichischen Schulen gibt es seit dem Schuljahr 1982/83.",
+        "tr": "Avusturya okullarında İslam din dersi 1982/83 öğretim yılından beri vardır.",
+        "en": "Islamic religious education has existed in Austrian schools since the school year 1982/83."
+      },
+      "correct": true
     }
   ]
 }

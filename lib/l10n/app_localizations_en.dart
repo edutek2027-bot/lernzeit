@@ -863,4 +863,65 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noTopicYet => 'There are no weekly topics for your class yet.';
+
+  @override
+  String get shareWeek => 'Share';
+
+  @override
+  String get shareCopied => 'Text copied – you can paste it now.';
+
+  @override
+  String get kindInfo => 'From the teacher';
+
+  @override
+  String get kindLink => 'Research';
+
+  @override
+  String get kindWorksheet => 'Worksheet';
+
+  @override
+  String worksheetTasks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tasks',
+      one: '1 task',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get conceptsTitle => 'Key terms';
+
+  @override
+  String get questionsTitle => 'Questions on the topic';
+
+  @override
+  String get questionsHint => 'To think about and talk over in class.';
+
+  @override
+  String get researchTitle => 'Research it yourself';
+
+  @override
+  String get openLinkTitle => 'Open the web page?';
+
+  @override
+  String openLinkBody(String host) {
+    return 'You are leaving Lernzeit to open $host. Best ask an adult if that is okay.';
+  }
+
+  @override
+  String get openLinkOk => 'Open';
+
+  @override
+  String get linkFailed => 'The link could not be opened.';
+
+  @override
+  String get worksheetAnswer => 'Your answer';
+
+  @override
+  String get worksheetPdf => 'PDF to print';
+
+  @override
+  String get worksheetShare => 'Share answers';
 }

@@ -1647,6 +1647,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'There are no weekly topics for your class yet.'**
   String get noTopicYet;
+
+  /// No description provided for @shareWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get shareWeek;
+
+  /// No description provided for @shareCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Text copied – you can paste it now.'**
+  String get shareCopied;
+
+  /// No description provided for @kindInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'From the teacher'**
+  String get kindInfo;
+
+  /// No description provided for @kindLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Research'**
+  String get kindLink;
+
+  /// No description provided for @kindWorksheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Worksheet'**
+  String get kindWorksheet;
+
+  /// No description provided for @worksheetTasks.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 task} other{{count} tasks}}'**
+  String worksheetTasks(int count);
+
+  /// No description provided for @conceptsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Key terms'**
+  String get conceptsTitle;
+
+  /// No description provided for @questionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions on the topic'**
+  String get questionsTitle;
+
+  /// No description provided for @questionsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'To think about and talk over in class.'**
+  String get questionsHint;
+
+  /// No description provided for @researchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Research it yourself'**
+  String get researchTitle;
+
+  /// No description provided for @openLinkTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the web page?'**
+  String get openLinkTitle;
+
+  /// No description provided for @openLinkBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You are leaving Lernzeit to open {host}. Best ask an adult if that is okay.'**
+  String openLinkBody(String host);
+
+  /// No description provided for @openLinkOk.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get openLinkOk;
+
+  /// No description provided for @linkFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The link could not be opened.'**
+  String get linkFailed;
+
+  /// No description provided for @worksheetAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer'**
+  String get worksheetAnswer;
+
+  /// No description provided for @worksheetPdf.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF to print'**
+  String get worksheetPdf;
+
+  /// No description provided for @worksheetShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share answers'**
+  String get worksheetShare;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -5,7 +5,6 @@ import '../../data/progress_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/curriculum.dart';
 import '../../services/content_sync.dart';
-import '../../widgets/curriculum_language_chips.dart';
 import 'week_topic_screen.dart';
 
 /// A course over the school year: "This week" (from the school calendar,
@@ -120,8 +119,6 @@ class _CourseScreenState extends State<CourseScreen> {
                       l.curriculumSource(course.curriculum.title.resolve(ui)),
                       style: text.bodySmall,
                     ),
-                    const SizedBox(height: 8),
-                    const CurriculumLanguageChips(),
                     const SizedBox(height: 12),
                     _ThisWeekCard(course: course, weeks: weeks, onOpen: _open),
                     const SizedBox(height: 16),

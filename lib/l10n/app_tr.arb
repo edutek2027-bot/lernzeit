@@ -258,5 +258,22 @@
   "selfCheckSome": "Biraz",
   "selfCheckNo": "Henüz değil",
   "selfCheckSave": "Tamam",
-  "noTopicYet": "Sınıfın için henüz haftalık konu yok."
+  "noTopicYet": "Sınıfın için henüz haftalık konu yok.",
+  "shareWeek": "Paylaş",
+  "shareCopied": "Metin kopyalandı – şimdi yapıştırabilirsin.",
+  "kindInfo": "Öğretmenden bilgi",
+  "kindLink": "Araştırma",
+  "kindWorksheet": "Çalışma kâğıdı",
+  "worksheetTasks": "{count} görev",
+  "conceptsTitle": "Önemli kavramlar",
+  "questionsTitle": "Konuyla ilgili sorular",
+  "questionsHint": "Düşünmek ve sınıfta konuşmak için.",
+  "researchTitle": "Kendin araştır",
+  "openLinkTitle": "Web sayfası açılsın mı?",
+  "openLinkBody": "Lernzeit'tan çıkıp {host} sayfasını açacaksın. En iyisi bir büyüğüne sor.",
+  "openLinkOk": "Aç",
+  "linkFailed": "Bağlantı açılamadı.",
+  "worksheetAnswer": "Cevabın",
+  "worksheetPdf": "Yazdırmak için PDF",
+  "worksheetShare": "Cevapları paylaş"
 }

@@ -69,17 +69,16 @@ void main() {
     expect(entry?.completed, isTrue);
     expect(entry?.stars, 0, reason: 'materials do not inflate the star count');
 
-    // Turkish translation on demand (finders scoped to the week screen; the
-    // course screen below has the same language chips).
+    // Turkish translation (chosen in the profile settings).
     Finder inWeek(Finder f) => find.descendant(of: find.byType(WeekTopicScreen), matching: f);
-    final weekList = inWeek(find.byType(Scrollable)).first;
+    expect(inWeek(find.byKey(const Key('curriculumLang_tr'))), findsNothing);
+    await app.state.setCurriculumLanguage('tr');
+    await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
       inWeek(find.byKey(const Key('weekTitle'))),
       -300,
-      scrollable: weekList,
+      scrollable: inWeek(find.byType(Scrollable)).first,
     );
-    await tester.tap(inWeek(find.byKey(const Key('curriculumLang_tr'))));
-    await tester.pumpAndSettle();
     expect(app.state.curriculumLanguage, 'tr');
     expect(inWeek(find.text('Hz. Nuh ve gemisi')), findsOneWidget);
   });

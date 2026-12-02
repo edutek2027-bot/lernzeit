@@ -434,6 +434,26 @@ sealed class LearningMaterial {
       ),
       'story' => StoryLink(id: id, storyId: _id(json['storyId'], 'story')),
       'memory' => MemoryLink(id: id, packId: _id(json['packId'], 'word pack')),
+      'info' => TeacherInfo(
+        id: id,
+        title: LangText.optional(json['title'], field: 'title', maxLength: 120),
+        body: LangText.fromJson(json['body'], field: 'body', maxLength: 1500),
+        emoji: json['emoji'] is String ? json['emoji'] as String : null,
+      ),
+      'link' => ResearchLink(
+        id: id,
+        title: LangText.fromJson(json['title'], field: 'title', maxLength: 120),
+        url: _https(json['url']) ?? (throw ContentFormatException('link $id needs an https "url"')),
+        task: LangText.optional(json['task'], field: 'task', maxLength: 400),
+        emoji: json['emoji'] is String ? json['emoji'] as String : null,
+      ),
+      'worksheet' => Worksheet(
+        id: id,
+        title: LangText.fromJson(json['title'], field: 'title', maxLength: 120),
+        intro: LangText.optional(json['intro'], field: 'intro', maxLength: 600),
+        tasks: _tasks(json['tasks'], id),
+        pdfUrl: _https(json['pdfUrl'], extensions: const {'pdf'}),
+      ),
       _ => null,
     };
   }
@@ -445,6 +465,14 @@ List<LangText> _paragraphs(Object? json, String id) {
     throw ContentFormatException('text $id needs 1–30 paragraphs');
   }
   return [for (final p in list) LangText.fromJson(p, field: 'paragraphs', maxLength: 1200)];
+}
+
+List<LangText> _tasks(Object? json, String id) {
+  final list = json is List ? json : const [];
+  if (list.isEmpty || list.length > 20) {
+    throw ContentFormatException('worksheet $id needs 1–20 tasks');
+  }
+  return [for (final t in list) LangText.fromJson(t, field: 'tasks', maxLength: 400)];
 }
 
 /// A short reading text (Lesetext), read aloud on request.
@@ -501,6 +529,81 @@ final class MemoryLink extends LearningMaterial {
 
   @override
   Map<String, Object?> toJson() => {'id': id, 'type': 'memory', 'packId': packId};
+}
+
+/// Information from the teacher (founder) for this week, shown directly on
+/// the week page – e.g. background, a tip or what to bring to class.
+final class TeacherInfo extends LearningMaterial {
+  const TeacherInfo({required String id, this.title, required this.body, this.emoji}) : super(id);
+
+  final LangText? title;
+  final LangText body;
+  final String? emoji;
+
+  @override
+  Map<String, Object?> toJson() => {
+    'id': id,
+    'type': 'info',
+    if (title != null) 'title': title!.toJson(),
+    'body': body.toJson(),
+    if (emoji != null) 'emoji': emoji,
+  };
+}
+
+/// A web page for the children to research the topic (Recherche-Auftrag).
+/// Only https; opened in the browser after a confirmation.
+final class ResearchLink extends LearningMaterial {
+  const ResearchLink({
+    required String id,
+    required this.title,
+    required this.url,
+    this.task,
+    this.emoji,
+  }) : super(id);
+
+  final LangText title;
+  final String url;
+
+  /// What to find out on the page, e.g. "Finde drei …".
+  final LangText? task;
+  final String? emoji;
+
+  @override
+  Map<String, Object?> toJson() => {
+    'id': id,
+    'type': 'link',
+    'title': title.toJson(),
+    'url': url,
+    if (task != null) 'task': task!.toJson(),
+    if (emoji != null) 'emoji': emoji,
+  };
+}
+
+/// An Arbeitsblatt: numbered tasks to answer in writing, optionally with a
+/// printable PDF.
+final class Worksheet extends LearningMaterial {
+  const Worksheet({
+    required String id,
+    required this.title,
+    this.intro,
+    required this.tasks,
+    this.pdfUrl,
+  }) : super(id);
+
+  final LangText title;
+  final LangText? intro;
+  final List<LangText> tasks;
+  final String? pdfUrl;
+
+  @override
+  Map<String, Object?> toJson() => {
+    'id': id,
+    'type': 'worksheet',
+    'title': title.toJson(),
+    if (intro != null) 'intro': intro!.toJson(),
+    'tasks': [for (final t in tasks) t.toJson()],
+    if (pdfUrl != null) 'pdfUrl': pdfUrl,
+  };
 }
 
 // ===========================================================================

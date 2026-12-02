@@ -58,7 +58,7 @@ Bir hafta dosyasının ana alanları:
 | `title`, `summary` | Wochenthema ve kısa özet |
 | `lehrplanArea` | Müfredattaki yetkinlik alanı, ör. "Propheten". "Konuya göre" görünümünde gruplama buna göre yapılır. |
 | `goals` | Öğrenme hedefleri ("Ich kann …") |
-| `materials` | Lernmaterial: `text` (okuma metni), `concept` (kavram), `story` (bir hikâyeye bağlantı), `memory` (bir kelime paketine bağlantı) |
+| `materials` | Lernmaterial: `text` (okuma metni), `concept` (kavram), `info` (öğretmenden not), `worksheet` (Arbeitsblatt), `link` (araştırma bağlantısı), `story` (bir hikâyeye bağlantı), `memory` (bir kelime paketine bağlantı). Ayrıntılar aşağıda. |
 | `exercises` | Übungen: `multipleChoice`, `trueFalse`, `matching` (her birine isteğe bağlı `explanation`) |
 | `shorts` | İsteğe bağlı kısa videolar: yalnızca `https://…mp4` dosyaları, en fazla 3 dakika |
 | `quiz` | İsteğe bağlı: haftanın sonundaki bilgi yarışması (Kahoot tarzı) için `multipleChoice` ve `trueFalse` soruları (öneri: 8 soru, en fazla 40). Boş bırakılırsa uygulama soruları `exercises` ve `concept` kayıtlarından kendisi oluşturur. |
@@ -66,6 +66,36 @@ Bir hafta dosyasının ana alanları:
 Tüm metinler `{"de": "…", "tr": "…"}` biçimindedir. **Almanca zorunludur**, Türkçe ve İngilizce isteğe bağlıdır; çeviri yoksa Almanca gösterilir.
 
 **Haftalık plan:** Uygulama her haftayı dört adımda gösterir: 1) Öğren (`materials` içindeki metinler ve kavramlar, kart kart ve sesli), 2) Alıştırma (`exercises`), 3) Bilgi yarışması (`quiz`), 4) Hedef kontrolü (`goals`: çocuk her hedefi kendisi değerlendirir). Yarışmada en az %70 doğru ve hedef kontrolünde "henüz değil" cevabı olmazsa "Lernziel erreicht" (hedefe ulaşıldı) gösterilir.
+
+### Öğretmen notu, Arbeitsblatt ve araştırma bağlantısı
+
+Haftanın sayfasında bu üç tür ayrı gösterilir. Örnek: `assets/content/weeks/religion-islam-nms3-w01.json` (NMS 3, 1. hafta).
+
+```json
+{ "id": "info-lehrkraft", "type": "info", "emoji": "👩‍🏫",
+  "title": {"de": "Hinweis der Lehrkraft"},
+  "body":  {"de": "Bring diese Woche ein Foto mit, das zu dir gehört …"} }
+```
+`info`: Öğretmenin sınıfa notu (arka plan bilgisi, getirilecek şeyler, bir ipucu). Sayfanın en üstünde, dokunmadan okunur ve "Öğren" adımında da kart olarak çıkar. `title` ve `emoji` isteğe bağlı, `body` en fazla 1500 karakter.
+
+```json
+{ "id": "arbeitsblatt-wer-bin-ich", "type": "worksheet",
+  "title": {"de": "Arbeitsblatt: Wer bin ich?"},
+  "intro": {"de": "Beantworte die Fragen in ganzen Sätzen."},
+  "tasks": [ {"de": "Schreibe fünf Dinge auf, die zu dir gehören."}, {"de": "…"} ],
+  "pdfUrl": "https://…/arbeitsblatt.pdf" }
+```
+`worksheet`: 1–20 numaralı görev. Çocuk cevaplarını uygulamada yazar ve "Cevapları paylaş" ile öğretmene gönderebilir. `pdfUrl` isteğe bağlıdır (yazdırmak için, yalnızca `https://…pdf`). **Bir hafta için Arbeitsblatt yazılmazsa** uygulama metinlerden ve kavramlardan otomatik bir çalışma kâğıdı oluşturur.
+
+```json
+{ "id": "link-staatsgrundgesetz", "type": "link", "emoji": "🏛️",
+  "title": {"de": "Staatsgrundgesetz (RIS)"},
+  "url": "https://www.ris.bka.gv.at/…",
+  "task": {"de": "Suche Artikel 14. Was steht dort über den Glauben?"} }
+```
+`link`: Öğrencilerin konuyu araştıracağı bir web sayfası ve araştırma görevi (`task`). Yalnızca `https://` adresleri kabul edilir. Uygulama sayfayı açmadan önce çocuğa sorar ("Lernzeit'tan çıkıyorsun, bir büyüğüne sor"). Çocuklara uygun, reklamsız ve güvenilir sayfalar seçin (ör. resmî kurumlar).
+
+**Paylaş butonu:** Haftanın sayfasının sağ üstündeki paylaş butonu konuyu, hedefleri, öğretmen notunu, kavramları, Arbeitsblatt görevlerini, soruları (cevapsız) ve bağlantıları metin olarak paylaşır (WhatsApp, e-posta, sınıf grubu …).
 
 Yeni bir hafta eklemek için:
 1. Dosyayı `weeks/` klasörüne koyun.

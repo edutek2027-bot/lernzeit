@@ -12,6 +12,7 @@ import '../services/content_sync.dart';
 import '../services/media_cache.dart';
 import '../services/media_file_store.dart';
 import '../services/pronunciation_service.dart';
+import '../services/share_service.dart';
 import '../services/speech_service.dart';
 import '../services/story_player.dart';
 import 'app_state.dart';
@@ -35,7 +36,8 @@ class AppServices {
     required this.pronunciation,
     required this.storyEngines,
     required this.contentSync,
-  });
+    ShareService? sharing,
+  }) : sharing = sharing ?? ShareService();
 
   /// Wires the real implementations for the current platform.
   static Future<AppServices> create(AppState state) async {
@@ -61,6 +63,7 @@ class AppServices {
     required AudioService audio,
     required http.Client client,
     StoryEngineFactory Function(SpeechService, MediaCache)? engines,
+    ShareService? sharing,
     String contentBaseUrl = AppConfig.contentBaseUrl,
   }) {
     final media = MediaCache(database: database, client: client, store: store);
@@ -71,6 +74,7 @@ class AppServices {
     final courses = CourseRepository(database, bundle: bundle);
     final weeks = WeekTopicRepository(database, bundle: bundle);
     return AppServices(
+      sharing: sharing,
       database: database,
       speech: speech,
       audio: audio,
@@ -114,4 +118,7 @@ class AppServices {
   /// Installs content the founder published after this app version.
   final ContentSyncService contentSync;
   final StoryEngineFactory storyEngines;
+
+  /// Share sheet and opening research links.
+  final ShareService sharing;
 }

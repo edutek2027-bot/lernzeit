@@ -307,6 +307,10 @@ class _LearnPhaseScreenState extends State<LearnPhaseScreen> {
               emoji: emoji ?? '💡',
             ),
           );
+        case TeacherInfo(:final title, :final body, :final emoji):
+          cards.add(
+            _LearnCard(heading: title?.resolve(lang), body: body.resolve(lang), emoji: emoji),
+          );
         default:
           break;
       }

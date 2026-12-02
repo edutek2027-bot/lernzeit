@@ -555,5 +555,36 @@
   "selfCheckSome": "A little",
   "selfCheckNo": "Not yet",
   "selfCheckSave": "Done",
-  "noTopicYet": "There are no weekly topics for your class yet."
+  "noTopicYet": "There are no weekly topics for your class yet.",
+  "shareWeek": "Share",
+  "shareCopied": "Text copied – you can paste it now.",
+  "kindInfo": "From the teacher",
+  "kindLink": "Research",
+  "kindWorksheet": "Worksheet",
+  "worksheetTasks": "{count, plural, =1{1 task} other{{count} tasks}}",
+  "@worksheetTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "conceptsTitle": "Key terms",
+  "questionsTitle": "Questions on the topic",
+  "questionsHint": "To think about and talk over in class.",
+  "researchTitle": "Research it yourself",
+  "openLinkTitle": "Open the web page?",
+  "openLinkBody": "You are leaving Lernzeit to open {host}. Best ask an adult if that is okay.",
+  "@openLinkBody": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "openLinkOk": "Open",
+  "linkFailed": "The link could not be opened.",
+  "worksheetAnswer": "Your answer",
+  "worksheetPdf": "PDF to print",
+  "worksheetShare": "Share answers"
 }

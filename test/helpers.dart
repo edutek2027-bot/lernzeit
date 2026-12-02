@@ -9,6 +9,7 @@ import 'package:lernzeit/core/app_state.dart';
 import 'package:lernzeit/data/database.dart';
 import 'package:lernzeit/services/audio_service.dart';
 import 'package:lernzeit/services/media_file_store_io.dart';
+import 'package:lernzeit/services/share_service.dart';
 import 'package:lernzeit/services/speech_service.dart';
 import 'package:lernzeit/services/story_player.dart';
 import 'package:material_ui/material_ui.dart';
@@ -37,6 +38,8 @@ class TestApp {
   final SilentSpeechService speech;
   final SilentAudioService audio;
 
+  RecordingShareService get sharing => services.sharing as RecordingShareService;
+
   static Future<TestApp> create({
     Map<String, Object> prefs = const {},
     http.Client? client,
@@ -63,6 +66,7 @@ class TestApp {
       // No network by default: content sync fails fast, without retries.
       client: client ?? MockClient((_) async => throw const SocketException('no network')),
       engines: (s, m) => VoiceOnlyStoryEngineFactory(speech: s, media: m),
+      sharing: RecordingShareService(),
       contentBaseUrl: contentBaseUrl ?? 'https://cdn.example.org/content/',
     );
     return TestApp(state, services, silentSpeech, audio);
@@ -97,5 +101,23 @@ class TestApp {
     addTearDown(tester.view.reset);
     await tester.pumpWidget(LernzeitApp(state: state, services: services));
     await tester.pumpAndSettle();
+  }
+}
+
+/// Remembers what was shared and which links were opened.
+class RecordingShareService extends ShareService {
+  final List<String> shared = [];
+  final List<Uri> opened = [];
+
+  @override
+  Future<bool> shareText(String text, {String? subject, Rect? origin}) async {
+    shared.add(text);
+    return true;
+  }
+
+  @override
+  Future<bool> openLink(Uri uri) async {
+    opened.add(uri);
+    return uri.scheme == 'https';
   }
 }

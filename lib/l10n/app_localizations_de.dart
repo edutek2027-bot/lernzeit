@@ -866,4 +866,65 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get noTopicYet => 'Für deine Klasse gibt es noch keine Wochenthemen.';
+
+  @override
+  String get shareWeek => 'Teilen';
+
+  @override
+  String get shareCopied => 'Text kopiert – du kannst ihn jetzt einfügen.';
+
+  @override
+  String get kindInfo => 'Info von der Lehrkraft';
+
+  @override
+  String get kindLink => 'Recherche';
+
+  @override
+  String get kindWorksheet => 'Arbeitsblatt';
+
+  @override
+  String worksheetTasks(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Aufgaben',
+      one: '1 Aufgabe',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get conceptsTitle => 'Wichtige Begriffe';
+
+  @override
+  String get questionsTitle => 'Fragen zum Thema';
+
+  @override
+  String get questionsHint => 'Zum Nachdenken und Besprechen in der Klasse.';
+
+  @override
+  String get researchTitle => 'Selbst recherchieren';
+
+  @override
+  String get openLinkTitle => 'Webseite öffnen?';
+
+  @override
+  String openLinkBody(String host) {
+    return 'Du verlässt Lernzeit und öffnest $host. Frag am besten einen Erwachsenen, ob das okay ist.';
+  }
+
+  @override
+  String get openLinkOk => 'Öffnen';
+
+  @override
+  String get linkFailed => 'Der Link konnte nicht geöffnet werden.';
+
+  @override
+  String get worksheetAnswer => 'Deine Antwort';
+
+  @override
+  String get worksheetPdf => 'PDF zum Ausdrucken';
+
+  @override
+  String get worksheetShare => 'Antworten teilen';
 }

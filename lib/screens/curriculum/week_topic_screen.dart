@@ -8,13 +8,14 @@ import '../../models/curriculum.dart';
 import '../../models/memory_game.dart';
 import '../../models/profile.dart';
 import '../../models/story.dart';
+import '../../models/week_plan.dart';
 import '../../models/word_pack.dart';
-import '../../widgets/curriculum_language_chips.dart';
 import '../../widgets/star_row.dart';
 import '../memory/memory_game_screen.dart';
 import '../stories/story_player_screen.dart';
 import 'exercise_screen.dart';
 import 'short_player_screen.dart';
+import 'worksheet_screen.dart';
 
 /// One Schulwoche: the Wochenthema with its goals and Lernmaterial.
 class WeekTopicScreen extends StatefulWidget {
@@ -108,9 +109,46 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
     final scheme = Theme.of(context).colorScheme;
     final week = widget.week;
     final monday = widget.course.calendar.mondayOfWeek(week.week);
+    final learning = [
+      for (final m in week.materials)
+        if (m is! TeacherInfo && m is! ResearchLink && m is! Worksheet) m,
+    ];
+    final worksheets = WorksheetBuilder.of(week);
+    final research = week.materials.whereType<ResearchLink>().toList();
+    final questions = [
+      for (final e in week.quiz)
+        switch (e) {
+          MultipleChoiceExercise(:final prompt) => prompt.resolve(lang),
+          TrueFalseExercise(:final statement) => statement.resolve(lang),
+          MatchingExercise(:final prompt) => prompt.resolve(lang),
+        },
+    ];
 
     return Scaffold(
-      appBar: AppBar(title: Text(l.schoolWeek(week.week))),
+      appBar: AppBar(
+        title: Text(l.schoolWeek(week.week)),
+        actions: [
+          Builder(
+            builder: (context) => IconButton(
+              key: const Key('shareWeek'),
+              tooltip: l.shareWeek,
+              icon: const Icon(Icons.share_rounded),
+              onPressed: () => shareOrCopy(
+                context,
+                WeekSummary.text(week, lang, (
+                  goals: l.goalsTitle,
+                  info: l.kindInfo,
+                  concepts: l.conceptsTitle,
+                  worksheet: l.kindWorksheet,
+                  questions: l.questionsTitle,
+                  links: l.researchTitle,
+                )),
+                subject: week.title.resolve(lang),
+              ),
+            ),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -165,8 +203,6 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
                       const SizedBox(height: 8),
                       Text(week.summary!.resolve(lang), style: text.titleMedium),
                     ],
-                    const SizedBox(height: 12),
-                    const CurriculumLanguageChips(),
                     if (week.goals.isNotEmpty) ...[
                       const SizedBox(height: 16),
                       _SectionTitle(icon: '🎯', title: l.goalsTitle),
@@ -186,7 +222,11 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
                         ),
                       ),
                     ],
-                    if (week.materials.isNotEmpty) ...[
+                    // Information from the teacher comes first, readable
+                    // right away without a tap.
+                    for (final info in week.materials.whereType<TeacherInfo>())
+                      _TeacherInfoCard(key: Key('material_${info.id}'), info: info, lang: lang),
+                    if (learning.isNotEmpty || worksheets.isNotEmpty) ...[
                       const SizedBox(height: 16),
                       _SectionTitle(icon: '📚', title: l.materialsTitle),
                       if (links == null)
@@ -194,8 +234,16 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
                           padding: EdgeInsets.all(24),
                           child: Center(child: CircularProgressIndicator()),
                         )
-                      else
-                        for (final m in week.materials) _material(context, m, links, lang),
+                      else ...[
+                        for (final m in learning) _material(context, m, links, lang),
+                        for (final w in worksheets) _material(context, w, links, lang),
+                      ],
+                    ],
+                    if (research.isNotEmpty) ...[
+                      const SizedBox(height: 16),
+                      _SectionTitle(icon: '🔎', title: l.researchTitle),
+                      if (links != null)
+                        for (final m in research) _material(context, m, links, lang),
                     ],
                     if (week.exercises.isNotEmpty) ...[
                       const SizedBox(height: 16),
@@ -219,6 +267,30 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
                           ),
                           trailing: StarRow(filled: links?.exercises?.stars ?? 0, size: 20),
                           onTap: () => _push(ExerciseScreen(week: week)),
+                        ),
+                      ),
+                    ],
+                    if (questions.isNotEmpty) ...[
+                      const SizedBox(height: 16),
+                      Card(
+                        child: ExpansionTile(
+                          key: const Key('weekQuestions'),
+                          shape: const Border(),
+                          leading: const Text('❓', style: TextStyle(fontSize: 28)),
+                          title: Text(
+                            l.questionsTitle,
+                            style: const TextStyle(fontWeight: FontWeight.w800),
+                          ),
+                          subtitle: Text(l.questionsHint),
+                          childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+                          expandedCrossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            for (var i = 0; i < questions.length; i++)
+                              Padding(
+                                padding: const EdgeInsets.only(bottom: 8),
+                                child: Text('${i + 1}. ${questions[i]}', style: text.bodyLarge),
+                              ),
+                          ],
                         ),
                       ),
                     ],
@@ -309,6 +381,42 @@ class _WeekTopicScreenState extends State<WeekTopicScreen> {
                   _push(MemoryGameScreen(pack: pack, grid: _gridForGrade()));
                 },
         );
+      case Worksheet():
+        return _MaterialTile(
+          key: Key('material_${m.id}'),
+          icon: '📝',
+          kind: '${l.kindWorksheet} · ${l.worksheetTasks(m.tasks.length)}',
+          title: m.title.resolve(lang),
+          done: done,
+          onTap: () async {
+            final finished = await Navigator.of(context).push<bool>(
+              MaterialPageRoute(
+                builder: (_) => WorksheetScreen(week: widget.week, worksheet: m),
+              ),
+            );
+            if (finished == true) {
+              await _markDone(m);
+            } else {
+              _reload();
+            }
+          },
+        );
+      case ResearchLink():
+        return _MaterialTile(
+          key: Key('material_${m.id}'),
+          icon: m.emoji ?? '🔗',
+          kind: [
+            '${l.kindLink} · ${Uri.parse(m.url).host}',
+            if (m.task != null) m.task!.resolve(lang),
+          ].join('\n'),
+          title: m.title.resolve(lang),
+          done: done,
+          onTap: () async {
+            if (await openResearchLink(context, m.url)) await _markDone(m);
+          },
+        );
+      case TeacherInfo():
+        return _TeacherInfoCard(key: Key('material_${m.id}'), info: m, lang: lang);
     }
   }
 }
@@ -468,6 +576,54 @@ class _ConceptCardState extends State<_ConceptCard> {
               ],
             ),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Information from the teacher, always open.
+class _TeacherInfoCard extends StatelessWidget {
+  const _TeacherInfoCard({super.key, required this.info, required this.lang});
+
+  final TeacherInfo info;
+  final String lang;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    final text = Theme.of(context).textTheme;
+    return Card(
+      margin: const EdgeInsets.only(top: 16),
+      color: scheme.primaryContainer,
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(info.emoji ?? '👩‍🏫', style: const TextStyle(fontSize: 30)),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    info.title?.resolve(lang) ?? l.kindInfo,
+                    style: text.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w800,
+                      color: scheme.onPrimaryContainer,
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    info.body.resolve(lang),
+                    style: text.bodyLarge?.copyWith(color: scheme.onPrimaryContainer),
+                  ),
+                ],
+              ),
+            ),
+          ],
         ),
       ),
     );

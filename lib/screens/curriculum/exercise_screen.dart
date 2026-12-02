@@ -11,7 +11,6 @@ import '../../models/curriculum.dart';
 import '../../models/exercise_session.dart';
 import '../../models/lang_text.dart';
 import '../../services/audio_service.dart';
-import '../../widgets/curriculum_language_chips.dart';
 import '../../widgets/new_badges_dialog.dart';
 import '../../widgets/star_row.dart';
 
@@ -161,9 +160,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
           borderRadius: BorderRadius.circular(6),
           child: LinearProgressIndicator(value: progress, minHeight: 8),
         ),
-        const SizedBox(height: 10),
-        const CurriculumLanguageChips(),
-        const SizedBox(height: 12),
+        const SizedBox(height: 16),
         switch (e) {
           MultipleChoiceExercise() => _multipleChoice(e, lang),
           TrueFalseExercise() => _trueFalse(e, lang, l),
