@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w05",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 5,
   "emoji": "🇦🇹",
@@ -9,8 +9,8 @@
     "tr": "Avusturya'da İslam – tarihçe"
   },
   "summary": {
-    "de": "Von den Bosniaken in der k.u.k.-Armee bis heute.",
-    "tr": "Avusturya-Macaristan ordusundaki Boşnaklardan bugüne."
+    "de": "Von der Monarchie bis heute: Muslime als Teil Österreichs.",
+    "tr": "Monarşiden bugüne: Avusturya'nın bir parçası olarak Müslümanlar."
   },
   "lehrplanArea": {
     "de": "Islamische Geschichte",

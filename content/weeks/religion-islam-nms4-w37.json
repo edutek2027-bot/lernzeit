@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-nms4-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 37,
-  "emoji": "⚖️",
+  "emoji": "🏠",
   "title": {
-    "de": "Kerbela – Einsatz für Gerechtigkeit",
-    "tr": "Kerbela – adalet için mücadele"
+    "de": "Die Familie des Propheten (Ahl al-Bait)",
+    "tr": "Peygamberimizin ailesi (Ehl-i beyt)"
   },
   "summary": {
-    "de": "Was bedeutet es, für Gerechtigkeit einzustehen?",
-    "tr": "Adalet için durmak ne anlama gelir?"
+    "de": "Liebe zur Familie des Propheten verbindet alle Muslime.",
+    "tr": "Peygamberimizin ailesine sevgi bütün Müslümanları birleştirir."
   },
   "lehrplanArea": {
     "de": "Islamische Geschichte",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann die Ereignisse von Kerbela und ihre Bedeutung erklären.",
-      "tr": "Kerbela olaylarını ve anlamlarını açıklayabilirim."
+      "de": "Ich kann Mitglieder der Ahl al-Bait nennen.",
+      "tr": "Ehl-i beytin üyelerini sayabilirim."
     },
     {
-      "de": "Ich kann Formen gewaltfreien Einsatzes für Gerechtigkeit nennen.",
-      "tr": "Adalet için şiddetsiz mücadele biçimlerini sayabilirim."
+      "de": "Ich kann erklären, warum Muslime sie gemeinsam ehren.",
+      "tr": "Müslümanların onları neden birlikte saygıyla andığını açıklayabilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,85 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Würde statt Unterwerfung",
-        "tr": "Boyun eğmek yerine onur"
+        "de": "Eine geliebte Familie",
+        "tr": "Sevilen bir aile"
       },
       "paragraphs": [
         {
-          "de": "Husain sagte nach der Überlieferung: Ein Leben mit Unterdrückern ist nichts als Kummer. Er weigerte sich, ungerechte Herrschaft zu legitimieren.",
-          "tr": "Rivayete göre Hüseyin şöyle dedi: Zalimlerle yaşamak sıkıntıdan başka bir şey değildir. Zalim bir yönetimi meşru saymayı reddetti."
+          "de": "Zur Familie des Propheten gehören seine Tochter Fatima, ihr Mann Ali und ihre Söhne Hasan und Husain.",
+          "tr": "Peygamberimizin ailesine kızı Fâtıma, eşi Ali ve oğulları Hasan ile Hüseyin dahildir."
         },
         {
-          "de": "Kerbela wurde für Muslime – besonders für Schiiten – zum Symbol für Widerstand gegen Unrecht.",
-          "tr": "Kerbela Müslümanlar için, özellikle Şiîler için, haksızlığa direnişin sembolü oldu."
+          "de": "Der Prophet sagte über seine Enkel: Hasan und Husain sind meine Blumen in dieser Welt.",
+          "tr": "Peygamberimiz torunları hakkında şöyle buyurdu: Hasan ve Hüseyin dünyadaki iki reyhanımdır."
         },
         {
-          "de": "Heute kann man sich gewaltfrei für Gerechtigkeit einsetzen: Menschenrechtsarbeit, Journalismus, Zivilcourage, Engagement gegen Diskriminierung.",
-          "tr": "Bugün adalet için şiddetsiz çaba gösterilebilir: insan hakları çalışmaları, gazetecilik, sivil cesaret, ayrımcılığa karşı mücadele."
+          "de": "An Aschura gedenken viele Muslime Husains. Sunniten wie Schiiten ehren die Ahl al-Bait – diese Liebe verbindet über Unterschiede hinweg.",
+          "tr": "Aşure'de birçok Müslüman Hüseyin'i anar. Sünnîler de Şiîler de Ehl-i beyti sever ve sayar; bu sevgi farklılıkların ötesinde birleştirir."
         }
       ]
     },
     {
-      "id": "begriff-widerstand",
+      "id": "begriff-ahl-al-bait",
       "type": "concept",
-      "emoji": "✊",
+      "emoji": "🏠",
       "term": {
-        "de": "gewaltfreier Widerstand",
-        "tr": "Şiddetsiz direniş"
+        "de": "Ahl al-Bait",
+        "tr": "Ehl-i beyt"
       },
       "explanation": {
-        "de": "Sich ohne Gewalt gegen Unrecht stellen.",
-        "tr": "Şiddet kullanmadan haksızlığa karşı durmak."
+        "de": "Die Familie des Propheten Muhammad.",
+        "tr": "Peygamberimiz Hz. Muhammed'in ailesi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "symbol",
-      "type": "multipleChoice",
+      "id": "familie",
+      "type": "matching",
       "prompt": {
-        "de": "Wofür wurde Kerbela zum Symbol?",
-        "tr": "Kerbela neyin sembolü oldu?"
+        "de": "Wer ist wer?",
+        "tr": "Kim kimdir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "für Widerstand gegen Unrecht",
-          "tr": "haksızlığa direnişin"
+          "left": {
+            "de": "Fatima",
+            "tr": "Fâtıma"
+          },
+          "right": {
+            "de": "Tochter des Propheten",
+            "tr": "Peygamberimizin kızı"
+          }
         },
         {
-          "de": "für Reichtum",
-          "tr": "zenginliğin"
+          "left": {
+            "de": "Ali",
+            "tr": "Ali"
+          },
+          "right": {
+            "de": "Fatimas Mann",
+            "tr": "Fâtıma'nın eşi"
+          }
         },
         {
-          "de": "für Bequemlichkeit",
-          "tr": "rahatlığın"
+          "left": {
+            "de": "Hasan und Husain",
+            "tr": "Hasan ve Hüseyin"
+          },
+          "right": {
+            "de": "Enkel des Propheten",
+            "tr": "Peygamberimizin torunları"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "gewaltfrei",
+      "id": "verbindet",
       "type": "trueFalse",
       "statement": {
-        "de": "Man kann sich auch gewaltfrei für Gerechtigkeit einsetzen.",
-        "tr": "Adalet için şiddet kullanmadan da çaba gösterilebilir."
+        "de": "Die Liebe zur Ahl al-Bait verbindet Sunniten und Schiiten.",
+        "tr": "Ehl-i beyt sevgisi Sünnîleri ve Şiîleri birleştirir."
       },
       "correct": true
     }

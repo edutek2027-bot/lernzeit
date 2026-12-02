@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-nms4-w10",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 10,
-  "emoji": "🕊️",
+  "emoji": "⚖️",
   "title": {
-    "de": "Extremismus erkennen",
-    "tr": "Aşırılıkçılığı tanımak"
+    "de": "Der Weg der Mitte",
+    "tr": "Orta yol"
   },
   "summary": {
-    "de": "Extremisten missbrauchen Religion – der Islam lehrt Mäßigung.",
-    "tr": "Aşırılıkçılar dini istismar eder; İslam ölçülülüğü öğretir."
+    "de": "Der Islam lehrt Maß, Ausgewogenheit und Respekt.",
+    "tr": "İslam ölçülülüğü, dengeyi ve saygıyı öğretir."
   },
   "lehrplanArea": {
     "de": "Ethik und Verantwortung",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann Merkmale extremistischer Propaganda erkennen.",
-      "tr": "Aşırılıkçı propagandanın özelliklerini tanıyabilirim."
+      "de": "Ich kann erklären, was „Gemeinschaft der Mitte“ (2:143) bedeutet.",
+      "tr": "\"Orta ümmet\" (2:143) kavramını açıklayabilirim."
     },
     {
-      "de": "Ich weiß, wo ich mich bei Sorgen hinwenden kann.",
-      "tr": "Endişelendiğimde kime başvurabileceğimi bilirim."
+      "de": "Ich weiß, wo ich mit Fragen zum Glauben gut beraten werde.",
+      "tr": "İnançla ilgili sorularım için nereden güvenilir bilgi alabileceğimi bilirim."
     }
   ],
   "materials": [
@@ -31,74 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Keine Übertreibung in der Religion",
-        "tr": "Dinde aşırılık yoktur"
+        "de": "Eine Gemeinschaft der Mitte",
+        "tr": "Orta yolda bir ümmet"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet warnte: Hütet euch vor Übertreibung in der Religion, denn sie hat die vor euch zugrunde gerichtet.",
-          "tr": "Peygamberimiz şöyle uyardı: Dinde aşırılıktan sakının; sizden öncekileri aşırılık helak etti."
+          "de": "Der Koran nennt die Muslime eine „Gemeinschaft der Mitte“ (2:143): ausgewogen, gerecht und maßvoll.",
+          "tr": "Kur'an Müslümanları \"orta ümmet\" olarak anar (2:143): dengeli, adil ve ölçülü."
         },
         {
-          "de": "Extremistische Gruppen reißen Verse aus dem Zusammenhang, teilen die Welt in „wir“ und „die anderen“ und rechtfertigen Gewalt.",
-          "tr": "Aşırılıkçı gruplar ayetleri bağlamından koparır, dünyayı \"biz\" ve \"onlar\" diye ayırır ve şiddeti meşrulaştırır."
+          "de": "Der Prophet sagte: Die Religion ist leicht. Macht es leicht und nicht schwer, verkündet Gutes und schreckt nicht ab.",
+          "tr": "Peygamberimiz şöyle buyurdu: Din kolaydır. Kolaylaştırın, zorlaştırmayın; müjdeleyin, nefret ettirmeyin."
         },
         {
-          "de": "Online sprechen sie Jugendliche gezielt an – mit Videos, die Gemeinschaft, Abenteuer oder einfache Antworten versprechen.",
-          "tr": "İnternette gençleri özellikle hedef alırlar; topluluk, macera ya da basit cevaplar vaat eden videolarla."
-        },
-        {
-          "de": "Wer solche Inhalte sieht oder sich Sorgen um jemanden macht, kann mit Lehrkräften sprechen oder sich an die Beratungsstelle Extremismus (0800 20 20 44) wenden.",
-          "tr": "Böyle içerikler gören ya da biri için endişelenen kişi öğretmenleriyle konuşabilir veya Extremismus danışma hattına (0800 20 20 44) başvurabilir."
+          "de": "Im Internet gibt es viele Meinungen über Religion. Gute Ansprechpersonen sind Religionslehrkräfte, Imame der Gemeinde und Eltern.",
+          "tr": "İnternette din hakkında pek çok görüş var. Güvenilir muhataplar din öğretmenleri, cemaatin imamları ve anne babalardır."
         }
       ]
     },
     {
-      "id": "begriff-ghuluw",
+      "id": "begriff-wasat",
       "type": "concept",
-      "emoji": "⚠️",
+      "emoji": "⚖️",
       "term": {
-        "de": "die Übertreibung (Ghuluw)",
-        "tr": "Aşırılık (gulüv)"
+        "de": "die Mitte (Wasat)",
+        "tr": "Orta yol (vasat)"
       },
       "explanation": {
-        "de": "Ghuluw ist das Übertreiben in der Religion, vor dem der Prophet gewarnt hat.",
-        "tr": "Gulüv, Peygamberimizin uyardığı dinde aşırıya gitmektir."
+        "de": "Wasat heißt Ausgewogenheit: das richtige Maß in Glauben und Leben.",
+        "tr": "Vasat, inançta ve hayatta doğru ölçü, yani dengedir."
       }
     }
   ],
   "exercises": [
     {
-      "id": "merkmal",
+      "id": "mitte",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was ist ein Merkmal extremistischer Propaganda?",
-        "tr": "Hangisi aşırılıkçı propagandanın bir özelliğidir?"
+        "de": "Wie nennt der Koran die Muslime in 2:143?",
+        "tr": "Kur'an 2:143'te Müslümanları nasıl adlandırır?"
       },
       "options": [
         {
-          "de": "die Welt in „wir“ und „die anderen“ teilen",
-          "tr": "dünyayı \"biz\" ve \"onlar\" diye ayırmak"
+          "de": "eine Gemeinschaft der Mitte",
+          "tr": "orta ümmet"
         },
         {
-          "de": "verschiedene Meinungen respektieren",
-          "tr": "farklı görüşlere saygı duymak"
+          "de": "die Stärksten",
+          "tr": "en güçlüler"
         },
         {
-          "de": "Verse im Zusammenhang erklären",
-          "tr": "ayetleri bağlamıyla açıklamak"
+          "de": "die Reichsten",
+          "tr": "en zenginler"
         }
       ],
       "correct": 0
     },
     {
-      "id": "warnung",
+      "id": "leicht",
       "type": "trueFalse",
       "statement": {
-        "de": "Der Prophet warnte vor Übertreibung in der Religion.",
-        "tr": "Peygamberimiz dinde aşırılığa karşı uyardı."
+        "de": "Laut Hadith soll man die Religion schwer machen.",
+        "tr": "Hadise göre din zorlaştırılmalıdır."
       },
-      "correct": true
+      "correct": false
     }
   ]
 }

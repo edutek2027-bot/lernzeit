@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w26",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 26,
-  "emoji": "⛰️",
+  "emoji": "🍇",
   "title": {
-    "de": "Uhud – aus Fehlern lernen",
-    "tr": "Uhud – hatalardan ders almak"
+    "de": "Ta'if – Barmherzigkeit trotz Ablehnung",
+    "tr": "Taif – reddedilmeye rağmen merhamet"
   },
   "summary": {
-    "de": "Eine Niederlage wird zur Lehre.",
-    "tr": "Bir yenilgi derse dönüşür."
+    "de": "Der Prophet antwortet auf Ablehnung mit Gebet und Güte.",
+    "tr": "Peygamberimiz reddedilmeye dua ve iyilikle karşılık verir."
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Propheten",
+    "tr": "Peygamberler"
   },
   "goals": [
     {
-      "de": "Ich kann den Verlauf von Uhud grob erzählen.",
-      "tr": "Uhud'un nasıl geçtiğini ana hatlarıyla anlatabilirim."
+      "de": "Ich kann die Geschichte von Ta'if erzählen.",
+      "tr": "Taif olayını anlatabilirim."
     },
     {
-      "de": "Ich kann erklären, wie der Prophet nach der Niederlage handelte.",
-      "tr": "Peygamberimizin yenilgiden sonra nasıl davrandığını açıklayabilirim."
+      "de": "Ich kann erklären, wie man auf Ablehnung gut reagiert.",
+      "tr": "Reddedilmeye nasıl güzel karşılık verileceğini açıklayabilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,74 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Am Berg Uhud",
-        "tr": "Uhud Dağı'nda"
+        "de": "Eine schwere Reise",
+        "tr": "Zor bir yolculuk"
       },
       "paragraphs": [
         {
-          "de": "Im Jahr 625 griff ein Heer aus Mekka Medina an. Der Prophet stellte Bogenschützen auf einen Hügel und sagte: Verlasst euren Platz auf keinen Fall.",
-          "tr": "625 yılında Mekke'den gelen bir ordu Medine'ye saldırdı. Peygamberimiz okçuları bir tepeye yerleştirdi ve: Ne olursa olsun yerinizden ayrılmayın, dedi."
+          "de": "Der Prophet ging in die Stadt Ta'if, um den Menschen vom Islam zu erzählen. Sie wiesen ihn ab und verspotteten ihn.",
+          "tr": "Peygamberimiz İslam'ı anlatmak için Taif şehrine gitti. Taifliler onu reddetti ve onunla alay etti."
         },
         {
-          "de": "Als es nach einem Sieg aussah, verließen viele den Hügel. Die Muslime verloren, und der Prophet wurde verletzt.",
-          "tr": "Zafer kazanılmış gibi görününce birçoğu tepeyi terk etti. Müslümanlar yenildi ve Peygamberimiz yaralandı."
+          "de": "Erschöpft ruhte er in einem Garten. Ein christlicher junger Mann namens Addas brachte ihm Trauben. Sie sprachen freundlich über den Propheten Yunus.",
+          "tr": "Yorgun bir hâlde bir bahçede dinlendi. Addas adında Hristiyan bir genç ona üzüm getirdi. Hz. Yunus hakkında güzel bir sohbet ettiler."
         },
         {
-          "de": "Trotzdem beschimpfte er niemanden. Der Koran sagt dazu: Durch Allahs Barmherzigkeit warst du milde zu ihnen. Vergib ihnen und berate dich mit ihnen (3:159).",
-          "tr": "Yine de kimseyi azarlamadı. Kur'an şöyle der: Allah'ın rahmeti sayesinde onlara yumuşak davrandın. Onları affet ve onlarla istişare et (3:159)."
+          "de": "Der Prophet verfluchte die Menschen von Ta'if nicht. Er betete: Vielleicht werden ihre Kinder einmal Allah dienen. Der Koran nennt ihn „Barmherzigkeit für die Welten“ (21:107).",
+          "tr": "Peygamberimiz Taiflilere beddua etmedi. Belki çocukları bir gün Allah'a kulluk eder diye dua etti. Kur'an onu \"âlemlere rahmet\" olarak anar (21:107)."
         }
       ]
     },
     {
-      "id": "begriff-schura",
+      "id": "begriff-rahma-alamin",
       "type": "concept",
-      "emoji": "🗣️",
+      "emoji": "💚",
       "term": {
-        "de": "die Beratung (Schura)",
-        "tr": "İstişare (şûra)"
+        "de": "Barmherzigkeit für die Welten",
+        "tr": "Âlemlere rahmet"
       },
       "explanation": {
-        "de": "Gemeinsam beraten, bevor man entscheidet.",
-        "tr": "Karar vermeden önce birlikte danışmak."
+        "de": "So beschreibt der Koran den Propheten Muhammad (21:107).",
+        "tr": "Kur'an Peygamberimizi böyle tanımlar (21:107)."
       }
     }
   ],
   "exercises": [
     {
-      "id": "fehler",
+      "id": "addas",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was war der Fehler bei Uhud?",
-        "tr": "Uhud'daki hata neydi?"
+        "de": "Wer brachte dem Propheten Trauben?",
+        "tr": "Peygamberimize üzümü kim getirdi?"
       },
       "options": [
         {
-          "de": "Bogenschützen verließen ihren Platz.",
-          "tr": "Okçular yerlerini terk etti."
+          "de": "Addas, ein junger Christ",
+          "tr": "Hristiyan bir genç olan Addas"
         },
         {
-          "de": "Es regnete.",
-          "tr": "Yağmur yağdı."
+          "de": "der König von Ta'if",
+          "tr": "Taif'in kralı"
         },
         {
-          "de": "Es gab keine Pferde.",
-          "tr": "Hiç at yoktu."
+          "de": "niemand",
+          "tr": "hiç kimse"
         }
       ],
       "correct": 0
     },
     {
-      "id": "milde",
+      "id": "verflucht",
       "type": "trueFalse",
       "statement": {
-        "de": "Nach der Niederlage blieb der Prophet milde und beriet sich weiter.",
-        "tr": "Peygamberimiz yenilgiden sonra yumuşak davrandı ve istişareye devam etti."
+        "de": "Der Prophet verfluchte die Menschen von Ta'if.",
+        "tr": "Peygamberimiz Taiflilere beddua etti."
       },
-      "correct": true
+      "correct": false,
+      "explanation": {
+        "de": "Er betete für sie und ihre Kinder.",
+        "tr": "Onlar ve çocukları için dua etti."
+      }
     }
   ]
 }

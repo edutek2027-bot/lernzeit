@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w11",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 11,
   "emoji": "🌐",
@@ -40,8 +40,8 @@
           "tr": "Kur'an'da şöyle buyrulur: Biz Âdemoğlunu şerefli kıldık (17:70). Bu onur bütün insanlar içindir."
         },
         {
-          "de": "Und: Wer einen Menschen tötet, ist, als hätte er die ganze Menschheit getötet. Wer ein Leben rettet, ist, als hätte er die ganze Menschheit gerettet (5:32).",
-          "tr": "Ve: Kim bir insanı öldürürse bütün insanlığı öldürmüş gibidir. Kim bir hayat kurtarırsa bütün insanlığı kurtarmış gibidir (5:32)."
+          "de": "Und: Wer ein Leben rettet, ist, als hätte er die ganze Menschheit gerettet (5:32).",
+          "tr": "Ve: Kim bir hayat kurtarırsa bütün insanlığı kurtarmış gibidir (5:32)."
         },
         {
           "de": "Die Allgemeine Erklärung der Menschenrechte von 1948 nennt Rechte wie Leben, Freiheit, Bildung und Schutz vor Folter.",

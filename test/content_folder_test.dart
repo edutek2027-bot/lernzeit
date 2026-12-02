@@ -74,4 +74,45 @@ void main() {
       }
     }
   });
+
+  // Editorial guidelines (see content/README.md): the religion material is
+  // written for children in Austrian schools. No war or extremism vocabulary,
+  // no politically charged topics, and no headscarf images or emojis.
+  test('content follows the editorial guidelines', () {
+    const banned = [
+      'dschihad',
+      'cihad',
+      'jihad',
+      'krieg',
+      'savaş',
+      'scharia',
+      'şeriat',
+      'terror',
+      'extremis',
+      'kerbela',
+      'nahost',
+      'ortadoğu',
+      'waffe',
+      'kopftuch',
+      'başörtü',
+      'hidschab',
+      'hijab',
+      'tesettür',
+      '🧕',
+    ];
+    final files = [
+      for (final dir in ['content', 'assets/content'])
+        ...Directory(dir)
+            .listSync(recursive: true)
+            .whereType<File>()
+            .where((f) => f.path.endsWith('.json')),
+    ];
+    expect(files, isNotEmpty);
+    for (final f in files) {
+      final text = f.readAsStringSync().toLowerCase();
+      for (final word in banned) {
+        expect(text.contains(word), isFalse, reason: '"$word" in ${f.path}');
+      }
+    }
+  });
 }

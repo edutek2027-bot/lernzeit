@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms1-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 37,
-  "emoji": "🕯️",
+  "emoji": "🍮",
   "title": {
-    "de": "Aschura – zwei Erinnerungen",
-    "tr": "Aşure – iki hatıra"
+    "de": "Aschura – ein Tag der Dankbarkeit",
+    "tr": "Aşure – şükür günü"
   },
   "summary": {
-    "de": "Was Sunniten und Schiiten an Aschura erinnern.",
-    "tr": "Sünnîlerin ve Şiîlerin Aşure'de neyi andığı."
+    "de": "Muslime erinnern sich an Musas Rettung und teilen mit anderen.",
+    "tr": "Müslümanlar Musa'nın kurtuluşunu hatırlar ve paylaşır."
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
   },
   "goals": [
     {
-      "de": "Ich kann erklären, woran Muslime an Aschura denken.",
-      "tr": "Müslümanların Aşure'de neyi hatırladığını açıklayabilirim."
+      "de": "Ich kann erklären, woran Aschura erinnert.",
+      "tr": "Aşure gününün neyi hatırlattığını açıklayabilirim."
     },
     {
-      "de": "Ich kann respektvoll über Unterschiede zwischen Sunniten und Schiiten sprechen.",
-      "tr": "Sünnî ve Şiîler arasındaki farklar hakkında saygıyla konuşabilirim."
+      "de": "Ich kenne Bräuche rund um Aschura.",
+      "tr": "Aşure ile ilgili gelenekleri bilirim."
     }
   ],
   "materials": [
@@ -31,75 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Rettung und Trauer",
-        "tr": "Kurtuluş ve hüzün"
+        "de": "Rettung und Dank",
+        "tr": "Kurtuluş ve şükür"
       },
       "paragraphs": [
         {
-          "de": "An Aschura, dem 10. Muharram, erinnern sich Muslime an die Rettung Musas. Viele fasten aus Dankbarkeit.",
-          "tr": "10 Muharrem Aşure günü Müslümanlar Musa'nın kurtuluşunu hatırlar. Birçoğu şükür için oruç tutar."
+          "de": "Aschura ist der 10. Muharram. An diesem Tag rettete Allah Musa und sein Volk vor dem Pharao.",
+          "tr": "Aşure, 10 Muharrem'dir. Bu gün Allah Musa'yı ve kavmini Firavun'dan kurtardı."
         },
         {
-          "de": "Im Jahr 680 wurde an diesem Tag Husain, ein Enkel des Propheten, bei Kerbela getötet. Er hatte sich einem ungerechten Herrscher widersetzt.",
-          "tr": "680 yılında bu gün Peygamberimizin torunu Hüseyin Kerbela'da şehit edildi. Zalim bir yöneticiye karşı durmuştu."
+          "de": "Der Prophet fastete an diesem Tag aus Dankbarkeit und empfahl, einen Tag davor oder danach dazu zu fasten.",
+          "tr": "Peygamberimiz bu gün şükür için oruç tuttu ve bir gün öncesi ya da sonrasıyla birlikte tutmayı tavsiye etti."
         },
         {
-          "de": "Für Schiiten ist Aschura vor allem ein Trauertag. Auch Sunniten ehren Husain. Beide Erinnerungen verbinden sich mit dem Einsatz für Gerechtigkeit.",
-          "tr": "Şiîler için Aşure her şeyden önce bir yas günüdür. Sünnîler de Hüseyin'i saygıyla anar. İki hatıra da adalet mücadelesiyle bağlantılıdır."
+          "de": "In vielen Familien kocht man Aschura-Pudding aus vielen Zutaten und teilt ihn mit Nachbarn. Viele Muslime gedenken an diesem Tag auch Husains, des Enkels des Propheten.",
+          "tr": "Birçok ailede çok malzemeli aşure pişirilir ve komşularla paylaşılır. Birçok Müslüman bu gün Peygamberimizin torunu Hüseyin'i de anar."
         }
       ]
     },
     {
-      "id": "begriff-kerbela",
+      "id": "begriff-aschura",
       "type": "concept",
-      "emoji": "🕯️",
+      "emoji": "🍮",
       "term": {
-        "de": "Kerbela",
-        "tr": "Kerbela"
+        "de": "Aschura",
+        "tr": "Aşure"
       },
       "explanation": {
-        "de": "Ort im heutigen Irak, an dem Husain im Jahr 680 starb.",
-        "tr": "Hüseyin'in 680 yılında şehit olduğu, bugünkü Irak'taki yer."
+        "de": "Der 10. Tag des Monats Muharram.",
+        "tr": "Muharrem ayının 10. günü."
       }
     }
   ],
   "exercises": [
     {
-      "id": "erinnerung",
-      "type": "matching",
+      "id": "rettung",
+      "type": "multipleChoice",
       "prompt": {
-        "de": "Was gehört zusammen?",
-        "tr": "Hangileri eşleşir?"
+        "de": "Woran erinnert Aschura?",
+        "tr": "Aşure neyi hatırlatır?"
       },
-      "pairs": [
+      "options": [
         {
-          "left": {
-            "de": "Rettung Musas",
-            "tr": "Musa'nın kurtuluşu"
-          },
-          "right": {
-            "de": "Fasten aus Dankbarkeit",
-            "tr": "şükür orucu"
-          }
+          "de": "an die Rettung Musas",
+          "tr": "Musa'nın kurtuluşunu"
         },
         {
-          "left": {
-            "de": "Kerbela",
-            "tr": "Kerbela"
-          },
-          "right": {
-            "de": "Trauer um Husain",
-            "tr": "Hüseyin için yas"
-          }
+          "de": "an den Ramadan",
+          "tr": "Ramazan'ı"
+        },
+        {
+          "de": "an Neujahr",
+          "tr": "yılbaşını"
         }
-      ]
+      ],
+      "correct": 0
     },
     {
-      "id": "ehren",
+      "id": "teilen",
       "type": "trueFalse",
       "statement": {
-        "de": "Auch Sunniten ehren Husain.",
-        "tr": "Sünnîler de Hüseyin'i saygıyla anar."
+        "de": "Aschura-Pudding wird oft mit Nachbarn geteilt.",
+        "tr": "Aşure çoğu zaman komşularla paylaşılır."
       },
       "correct": true
     }

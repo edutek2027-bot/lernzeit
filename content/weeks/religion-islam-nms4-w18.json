@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 18,
   "emoji": "❓",
@@ -36,8 +36,8 @@
       },
       "paragraphs": [
         {
-          "de": "Wenn Allah gut und allmächtig ist, warum gibt es Krankheit, Krieg und Naturkatastrophen? Diese Frage nennt man Theodizee.",
-          "tr": "Allah iyi ve her şeye gücü yeten ise neden hastalık, savaş ve doğal afetler var? Bu soruya teodise denir."
+          "de": "Wenn Allah gut und allmächtig ist, warum gibt es Krankheit, Armut und Naturkatastrophen? Diese Frage nennt man Theodizee.",
+          "tr": "Allah iyi ve her şeye gücü yeten ise neden hastalık, yoksulluk ve doğal afetler var? Bu soruya teodise denir."
         },
         {
           "de": "Muslimische Antworten: Viel Leid entsteht durch menschliche Entscheidungen (30:41). Prüfungen können wachsen lassen (2:155). Und nicht alles können wir verstehen.",

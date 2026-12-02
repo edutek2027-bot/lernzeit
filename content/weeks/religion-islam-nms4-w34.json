@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 34,
   "emoji": "🗳️",
@@ -77,8 +77,8 @@
           "tr": "oy kullanmak gibi yasal yollarla"
         },
         {
-          "de": "mit Gewalt",
-          "tr": "şiddetle"
+          "de": "durch Wegschauen",
+          "tr": "görmezden gelerek"
         },
         {
           "de": "gar nicht",

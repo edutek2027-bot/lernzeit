@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w14",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 14,
   "emoji": "🕊️",
@@ -9,7 +9,7 @@
     "tr": "Hudeybiye Antlaşması"
   },
   "summary": {
-    "de": "Der Prophet wählt den Frieden – auch gegen Widerstand.",
+    "de": "Der Prophet wählt den Frieden – auch wenn nicht alle einverstanden sind.",
     "tr": "Peygamberimiz itirazlara rağmen barışı seçer."
   },
   "lehrplanArea": {

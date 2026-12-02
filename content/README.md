@@ -71,6 +71,16 @@ Yeni bir hafta eklemek için:
 
 Yeni bir sınıf (ör. VS 3) için önce bir kurs dosyası (`courses/`), sonra o kursun haftaları eklenir.
 
+## İçerik ilkeleri (din dersi)
+
+İçerikler Avusturya okullarındaki çocuklar için yazılır ve Avusturya'nın İslam din dersi müfredatına (Lehrplan, BGBl. II Nr. 234/2011) uygun olmalıdır:
+
+- Savaş, cihad, aşırılıkçılık gibi kavramlar ve siyasi açıdan hassas konular (ör. Ortadoğu çatışması) kullanılmaz.
+- Başörtüsü ile ilgili görsel ya da emoji (🧕) kullanılmaz.
+- Barış, saygı, dinler arası diyalog, demokrasi ve insan onuru ön plandadır.
+
+`flutter test test/content_folder_test.dart` komutu bu kelimeleri ve emojiyi otomatik olarak kontrol eder.
+
 ## Var olan bir içeriği düzeltme
 
 1. Dosyayı düzenleyin ve dosyanın içindeki `version` değerini 1 artırın.

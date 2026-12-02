@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w15",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 15,
   "emoji": "🎄",
@@ -48,8 +48,8 @@
           "tr": "Saygı; başkalarının bayramlarına ilgi göstermek, küçümsememek ve kendi kutladığımızı anlatabilmektir."
         },
         {
-          "de": "Der Koran fordert, Menschen anderer Religionen gütig und gerecht zu behandeln, solange sie uns nicht bekämpfen (60:8).",
-          "tr": "Kur'an, bizimle savaşmadıkları sürece farklı dinlerden insanlara iyilik ve adaletle davranmamızı ister (60:8)."
+          "de": "Der Koran fordert, Menschen anderer Religionen gütig und gerecht zu behandeln (60:8).",
+          "tr": "Kur'an, farklı dinlerden insanlara iyilik ve adaletle davranmamızı ister (60:8)."
         }
       ]
     },

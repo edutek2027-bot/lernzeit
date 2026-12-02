@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-vs4-w29",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 29,
-  "emoji": "🛡️",
+  "emoji": "📜",
   "title": {
-    "de": "Dawud – mutig und gerecht",
-    "tr": "Hz. Davud – cesur ve adil"
+    "de": "Dawud – Psalmen, Handwerk und Gerechtigkeit",
+    "tr": "Hz. Davud – Zebur, zanaat ve adalet"
   },
   "summary": {
-    "de": "Der junge Dawud zeigt Mut, später wird er ein gerechter König.",
-    "tr": "Genç Davud cesaret gösterir; sonra adil bir hükümdar olur."
+    "de": "Dawud lobte Allah, arbeitete mit seinen Händen und urteilte gerecht.",
+    "tr": "Davud Allah'ı övdü, eliyle çalıştı ve adaletle hükmetti."
   },
   "lehrplanArea": {
     "de": "Propheten",
@@ -18,8 +18,8 @@
   },
   "goals": [
     {
-      "de": "Ich kann die Geschichte von Dawud und Dschalut erzählen.",
-      "tr": "Davud ile Câlût'un kıssasını anlatabilirim."
+      "de": "Ich kann drei Dinge über den Propheten Dawud erzählen.",
+      "tr": "Hz. Davud hakkında üç şey anlatabilirim."
     },
     {
       "de": "Ich weiß, dass Dawud die Psalmen erhielt.",
@@ -31,35 +31,35 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Klein, aber mutig",
-        "tr": "Küçük ama cesur"
+        "de": "Ein Prophet mit schöner Stimme",
+        "tr": "Güzel sesli bir peygamber"
       },
       "paragraphs": [
         {
-          "de": "Ein riesiger Krieger namens Dschalut (Goliath) machte allen Angst. Der junge Dawud stellte sich ihm entgegen.",
-          "tr": "Câlût (Goliat) adında dev bir savaşçı herkesi korkutuyordu. Genç Davud ona karşı çıktı."
+          "de": "Allah gab Dawud die Psalmen (Zabur). Er hatte eine wunderschöne Stimme. Wenn er Allah lobte, lobten die Berge und die Vögel mit ihm (34:10).",
+          "tr": "Allah Davud'a Zebur'u verdi. Çok güzel bir sesi vardı. Allah'ı övdüğünde dağlar ve kuşlar da onunla birlikte överdi (34:10)."
         },
         {
-          "de": "Mit Allahs Hilfe besiegte Dawud ihn mit einer Steinschleuder (2:251). Mut kommt nicht von der Größe, sondern vom Vertrauen.",
-          "tr": "Allah'ın yardımıyla Davud onu bir sapanla yendi (2:251). Cesaret boydan değil, güvenden gelir."
+          "de": "Dawud war König, aber er verdiente sein Essen selbst – mit Handwerk aus Eisen.",
+          "tr": "Davud hükümdardı ama yiyeceğini kendi emeğiyle, demircilikle kazanırdı."
         },
         {
-          "de": "Später wurde Dawud König und Prophet. Allah gab ihm die Psalmen (Zabur). Er war ein gerechter Richter und arbeitete als Schmied.",
-          "tr": "Daha sonra Davud hükümdar ve peygamber oldu. Allah ona Zebur'u verdi. Adil bir hâkimdi ve demircilik yapardı."
+          "de": "Er war ein gerechter Richter. Der Prophet Muhammad sagte: Das liebste Fasten bei Allah ist das Fasten Dawuds – er fastete jeden zweiten Tag.",
+          "tr": "Adil bir hâkimdi. Peygamberimiz şöyle buyurdu: Allah'a en sevimli oruç Davud'un orucudur; o bir gün tutar, bir gün tutmazdı."
         }
       ]
     },
     {
-      "id": "begriff-mut",
+      "id": "begriff-zabur",
       "type": "concept",
-      "emoji": "🦁",
+      "emoji": "📜",
       "term": {
-        "de": "der Mut",
-        "tr": "Cesaret"
+        "de": "die Psalmen (Zabur)",
+        "tr": "Zebur"
       },
       "explanation": {
-        "de": "Mut heißt: das Richtige tun, auch wenn man Angst hat.",
-        "tr": "Cesaret, korksak bile doğruyu yapmaktır."
+        "de": "Das Buch, das Allah dem Propheten Dawud gab.",
+        "tr": "Allah'ın Hz. Davud'a verdiği kitap."
       }
     }
   ],
@@ -81,20 +81,20 @@
           "tr": "Tevrat"
         },
         {
-          "de": "den Koran",
-          "tr": "Kur'an"
+          "de": "das Evangelium",
+          "tr": "İncil"
         }
       ],
       "correct": 0
     },
     {
-      "id": "groesse",
+      "id": "arbeit",
       "type": "trueFalse",
       "statement": {
-        "de": "Mut hängt von der Körpergröße ab.",
-        "tr": "Cesaret boya bağlıdır."
+        "de": "Dawud verdiente sein Essen mit eigener Arbeit.",
+        "tr": "Davud yiyeceğini kendi emeğiyle kazandı."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

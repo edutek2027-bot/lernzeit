@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 37,
-  "emoji": "🕯️",
+  "emoji": "🌙",
   "title": {
-    "de": "Aschura – Musa und Kerbela",
-    "tr": "Aşure – Musa ve Kerbela"
+    "de": "Freiwilliges Fasten – Aschura und mehr",
+    "tr": "Nafile oruç – Aşure ve diğerleri"
   },
   "summary": {
-    "de": "Ein Tag mit zwei Bedeutungen.",
-    "tr": "İki anlamı olan bir gün."
+    "de": "Neben dem Ramadan gibt es freiwillige Fastentage.",
+    "tr": "Ramazan dışında nafile oruç günleri de vardır."
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
   },
   "goals": [
     {
-      "de": "Ich kann die zwei Bedeutungen von Aschura erklären.",
-      "tr": "Aşure'nin iki anlamını açıklayabilirim."
+      "de": "Ich kann freiwillige Fastentage aus der Sunna nennen.",
+      "tr": "Sünnette yer alan nafile oruç günlerini sayabilirim."
     },
     {
-      "de": "Ich kann über Husains Einsatz für Gerechtigkeit sprechen.",
-      "tr": "Hüseyin'in adalet için verdiği mücadeleyi anlatabilirim."
+      "de": "Ich kann erklären, warum der Prophet an Aschura fastete.",
+      "tr": "Peygamberimizin Aşure'de neden oruç tuttuğunu açıklayabilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,77 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Rettung und Opfer",
-        "tr": "Kurtuluş ve fedakârlık"
+        "de": "Fasten aus Liebe",
+        "tr": "Sevgiyle oruç"
       },
       "paragraphs": [
         {
-          "de": "Aschura erinnert an die Rettung Musas vor dem Pharao. Der Prophet fastete an diesem Tag.",
-          "tr": "Aşure, Musa'nın Firavun'dan kurtuluşunu hatırlatır. Peygamberimiz bu gün oruç tuttu."
+          "de": "Pflicht ist nur das Fasten im Ramadan. Der Prophet fastete aber auch an anderen Tagen – freiwillig.",
+          "tr": "Farz olan yalnızca Ramazan orucudur. Ama Peygamberimiz başka günlerde de gönüllü olarak oruç tuttu."
         },
         {
-          "de": "Im Jahr 680 weigerte sich Husain, der Enkel des Propheten, einem ungerechten Herrscher die Treue zu schwören. Bei Kerbela wurde er mit seinen Angehörigen getötet.",
-          "tr": "680 yılında Peygamberimizin torunu Hüseyin, zalim bir yöneticiye biat etmeyi reddetti. Kerbela'da yakınlarıyla birlikte şehit edildi."
+          "de": "Zum Beispiel: an Aschura, dem 10. Muharram, aus Dank für Musas Rettung; am Tag von Arafa; und oft montags und donnerstags.",
+          "tr": "Örneğin: Musa'nın kurtuluşuna şükür için 10 Muharrem Aşure günü; Arefe günü; ve sık sık pazartesi ve perşembe günleri."
         },
         {
-          "de": "Für Schiiten ist Aschura ein Tag der Trauer, für viele Sunniten ein Fasttag. Beide Gruppen ehren Husain als Vorbild für Mut gegen Unrecht.",
-          "tr": "Şiîler için Aşure bir yas günü, birçok Sünnî için ise oruç günüdür. Her iki grup da Hüseyin'i zulme karşı cesaretin örneği olarak anar."
+          "de": "Freiwilliges Fasten ist ein Geschenk an Allah, kein Zwang. Niemand soll andere dazu drängen.",
+          "tr": "Nafile oruç Allah'a bir hediyedir, zorunluluk değildir. Kimse başkasını buna zorlamamalıdır."
         }
       ]
     },
     {
-      "id": "begriff-husain",
+      "id": "begriff-nafila",
       "type": "concept",
-      "emoji": "🕯️",
+      "emoji": "🎁",
       "term": {
-        "de": "Husain",
-        "tr": "Hüseyin"
+        "de": "freiwillige Gottesdienste (Nafila)",
+        "tr": "Nafile ibadet"
       },
       "explanation": {
-        "de": "Enkel des Propheten, gestorben 680 bei Kerbela.",
-        "tr": "Peygamberimizin torunu, 680'de Kerbela'da şehit oldu."
+        "de": "Gute Taten und Gebete, die nicht Pflicht sind, aber Allah gefallen.",
+        "tr": "Farz olmayan ama Allah'ın hoşnut olduğu ibadet ve iyilikler."
       }
     }
   ],
   "exercises": [
     {
-      "id": "husain",
-      "type": "multipleChoice",
+      "id": "tage",
+      "type": "matching",
       "prompt": {
-        "de": "Warum wird Husain als Vorbild geehrt?",
-        "tr": "Hüseyin neden örnek olarak anılır?"
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "wegen seines Mutes gegen Unrecht",
-          "tr": "zulme karşı cesareti nedeniyle"
+          "left": {
+            "de": "Aschura",
+            "tr": "Aşure"
+          },
+          "right": {
+            "de": "Dank für Musas Rettung",
+            "tr": "Musa'nın kurtuluşuna şükür"
+          }
         },
         {
-          "de": "weil er reich war",
-          "tr": "zengin olduğu için"
-        },
-        {
-          "de": "weil er König war",
-          "tr": "kral olduğu için"
+          "left": {
+            "de": "Montag und Donnerstag",
+            "tr": "pazartesi ve perşembe"
+          },
+          "right": {
+            "de": "oft gefastet vom Propheten",
+            "tr": "Peygamberimizin sık tuttuğu oruç"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "beide",
+      "id": "pflicht",
       "type": "trueFalse",
       "statement": {
-        "de": "Sowohl Sunniten als auch Schiiten ehren Husain.",
-        "tr": "Hem Sünnîler hem Şiîler Hüseyin'i saygıyla anar."
+        "de": "Freiwilliges Fasten ist Pflicht.",
+        "tr": "Nafile oruç farzdır."
       },
-      "correct": true
+      "correct": false
     }
   ]
 }

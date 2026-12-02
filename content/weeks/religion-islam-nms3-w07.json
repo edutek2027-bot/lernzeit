@@ -1,15 +1,15 @@
 {
   "id": "religion-islam-nms3-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 7,
   "emoji": "🛡️",
   "title": {
-    "de": "Die Ziele der Scharia",
-    "tr": "Şeriatın amaçları"
+    "de": "Wozu religiöse Regeln? – Die fünf Schutzgüter",
+    "tr": "Dinî kurallar ne içindir? – Beş temel değer"
   },
   "summary": {
-    "de": "Islamische Normen sollen fünf Grundgüter schützen.",
+    "de": "Islamische Gebote sollen fünf Grundgüter schützen.",
     "tr": "İslami hükümler beş temel değeri korumayı amaçlar."
   },
   "lehrplanArea": {
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann die fünf Grundgüter (Maqasid) nennen.",
+      "de": "Ich kann die fünf Schutzgüter (Maqasid) nennen.",
       "tr": "Beş temel değeri (makâsıd) sayabilirim."
     },
     {
-      "de": "Ich kann erklären, warum Scharia mehr als „Strafrecht“ ist.",
-      "tr": "Şeriatın neden \"ceza hukuku\"ndan daha fazlası olduğunu açıklayabilirim."
+      "de": "Ich kann erklären, dass religiöse Regeln dem Menschen dienen sollen.",
+      "tr": "Dinî kuralların insana hizmet etmek için olduğunu açıklayabilirim."
     }
   ],
   "materials": [
@@ -31,17 +31,13 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Wozu gibt es Regeln?",
-        "tr": "Kurallar ne içindir?"
+        "de": "Regeln, die schützen",
+        "tr": "Koruyan kurallar"
       },
       "paragraphs": [
         {
-          "de": "Das Wort Scharia bedeutet ursprünglich „Weg zur Wasserquelle“ – also ein Weg zum Leben.",
-          "tr": "Şeriat kelimesi aslında \"suya giden yol\" demektir; yani hayata giden yol."
-        },
-        {
-          "de": "Die Scharia umfasst vor allem Gebet, Fasten, Ethik und den Umgang mit anderen – nur ein kleiner Teil betrifft Recht im engen Sinn.",
-          "tr": "Şeriat öncelikle namaz, oruç, ahlak ve insan ilişkilerini kapsar; yalnızca küçük bir kısmı dar anlamda hukukla ilgilidir."
+          "de": "Islamische Gebote betreffen vor allem Gebet, Fasten, Ethik und den Umgang mit anderen.",
+          "tr": "İslami hükümler öncelikle namaz, oruç, ahlak ve insan ilişkileriyle ilgilidir."
         },
         {
           "de": "Gelehrte wie asch-Schatibi beschrieben fünf Ziele: Schutz des Lebens, des Glaubens, des Verstandes, der Familie und des Eigentums.",
@@ -62,35 +58,12 @@
         "tr": "Makâsıd"
       },
       "explanation": {
-        "de": "Die Maqasid sind die Ziele der Scharia: Leben, Glaube, Verstand, Familie und Eigentum schützen.",
-        "tr": "Makâsıd, şeriatın amaçlarıdır: can, din, akıl, nesil ve malı korumak."
+        "de": "Die fünf Ziele islamischer Gebote: Leben, Glaube, Verstand, Familie und Eigentum schützen.",
+        "tr": "İslami hükümlerin beş amacı: can, din, akıl, nesil ve malı korumak."
       }
     }
   ],
   "exercises": [
-    {
-      "id": "bedeutung",
-      "type": "multipleChoice",
-      "prompt": {
-        "de": "Was bedeutet „Scharia“ ursprünglich?",
-        "tr": "\"Şeriat\" kelimesinin asıl anlamı nedir?"
-      },
-      "options": [
-        {
-          "de": "Weg zur Wasserquelle",
-          "tr": "suya giden yol"
-        },
-        {
-          "de": "Gefängnis",
-          "tr": "hapishane"
-        },
-        {
-          "de": "Krieg",
-          "tr": "savaş"
-        }
-      ],
-      "correct": 0
-    },
     {
       "id": "gueter",
       "type": "matching",
@@ -111,8 +84,8 @@
         },
         {
           "left": {
-            "de": "Verbot zu töten",
-            "tr": "öldürme yasağı"
+            "de": "Gebot, Leben zu achten",
+            "tr": "hayata saygı emri"
           },
           "right": {
             "de": "Leben",

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 9,
   "emoji": "🧱",
@@ -81,8 +81,8 @@
           "tr": "birbirimizi tanıyalım diye"
         },
         {
-          "de": "damit wir uns bekämpfen",
-          "tr": "birbirimizle savaşalım diye"
+          "de": "damit wir streiten",
+          "tr": "kavga edelim diye"
         },
         {
           "de": "damit eines herrscht",

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w05",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 5,
   "emoji": "🏛️",
@@ -48,8 +48,8 @@
           "tr": "Peygamberimiz şehirdeki bütün gruplarla, Yahudi kabileleri de dahil, bir sözleşme yaptı: Medine Sözleşmesi."
         },
         {
-          "de": "Darin stand: Alle verteidigen gemeinsam die Stadt, und jede Gruppe darf ihre Religion ausüben.",
-          "tr": "Buna göre herkes şehri birlikte savunacak ve her topluluk kendi dinini yaşayabilecekti."
+          "de": "Darin stand: Alle sorgen gemeinsam für Frieden in der Stadt, und jede Gruppe darf ihre Religion ausüben.",
+          "tr": "Buna göre herkes şehirde barışı birlikte koruyacak ve her topluluk kendi dinini yaşayabilecekti."
         }
       ]
     },

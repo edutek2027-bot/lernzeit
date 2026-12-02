@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 17,
   "emoji": "🕍",
@@ -22,8 +22,8 @@
       "tr": "Kudüs'ün üç din için önemini açıklayabilirim."
     },
     {
-      "de": "Ich kann über den Nahostkonflikt respektvoll und ohne Hass sprechen.",
-      "tr": "Ortadoğu çatışması hakkında nefret dili kullanmadan saygıyla konuşabilirim."
+      "de": "Ich kann die heiligen Orte aller drei Religionen respektvoll beschreiben.",
+      "tr": "Üç dinin kutsal yerlerini saygıyla anlatabilirim."
     }
   ],
   "materials": [
@@ -44,8 +44,8 @@
           "tr": "Yahudiler için Kudüs Mabet'in şehri, Hristiyanlar için çarmıh ve diriliş yeridir."
         },
         {
-          "de": "Der Nahostkonflikt berührt viele Menschen emotional. Mitgefühl mit Leidenden ist richtig – Hass gegen Jüdinnen und Juden oder gegen Musliminnen und Muslime nie.",
-          "tr": "Ortadoğu çatışması birçok insanı duygusal olarak etkiler. Acı çekenlere merhamet duymak doğrudur; ama Yahudilere ya da Müslümanlara karşı nefret asla doğru değildir."
+          "de": "Jerusalem zeigt: Ein Ort kann vielen Menschen heilig sein. Respekt vor den heiligen Stätten der anderen ist ein Zeichen von Glauben und Würde.",
+          "tr": "Kudüs şunu gösteriyor: Bir yer birçok insan için kutsal olabilir. Başkalarının kutsal mekânlarına saygı, imanın ve onurun bir işaretidir."
         }
       ]
     },
@@ -88,13 +88,13 @@
       "correct": 0
     },
     {
-      "id": "hass",
+      "id": "respekt",
       "type": "trueFalse",
       "statement": {
-        "de": "Mitgefühl mit Leidenden rechtfertigt Hass auf eine Religionsgruppe.",
-        "tr": "Acı çekenlere merhamet, bir dinî gruba nefreti haklı çıkarır."
+        "de": "Ein Ort kann für mehrere Religionen heilig sein.",
+        "tr": "Bir yer birden fazla din için kutsal olabilir."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

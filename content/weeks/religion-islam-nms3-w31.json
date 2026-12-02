@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w31",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 31,
   "emoji": "🌊",
@@ -44,8 +44,8 @@
           "tr": "Yahudilik için Musa en önemli peygamberdir; On Emir'i içeren Tevrat ona verildi. Hristiyanlar da ona saygı duyar."
         },
         {
-          "de": "Viele der Zehn Gebote finden sich auch im Koran, zum Beispiel: nur einen Gott anbeten, Eltern ehren, nicht töten, nicht stehlen (17:22–37).",
-          "tr": "On Emir'in birçoğu Kur'an'da da bulunur; örneğin: yalnızca tek Allah'a ibadet etmek, anne babaya iyilik etmek, öldürmemek, çalmamak (17:22–37)."
+          "de": "Viele der Zehn Gebote finden sich auch im Koran, zum Beispiel: nur einen Gott anbeten, Eltern ehren, das Leben achten, nicht stehlen (17:22–37).",
+          "tr": "On Emir'in birçoğu Kur'an'da da bulunur; örneğin: yalnızca tek Allah'a ibadet etmek, anne babaya iyilik etmek, hayata saygı göstermek, çalmamak (17:22–37)."
         }
       ]
     },

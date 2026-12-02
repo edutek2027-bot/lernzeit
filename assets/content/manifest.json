@@ -110,17 +110,17 @@
     },
     {
       "id": "tr-kissa-musa-ortaokul",
-      "version": 2,
+      "version": 3,
       "url": "stories/tr-kissa-musa-ortaokul.json"
     },
     {
       "id": "tr-kissa-suleyman-ilkokul",
-      "version": 2,
+      "version": 3,
       "url": "stories/tr-kissa-suleyman-ilkokul.json"
     },
     {
       "id": "tr-kissa-suleyman-ortaokul",
-      "version": 2,
+      "version": 3,
       "url": "stories/tr-kissa-suleyman-ortaokul.json"
     },
     {
@@ -140,7 +140,7 @@
     },
     {
       "id": "tr-kissa-muhammed-ortaokul",
-      "version": 2,
+      "version": 3,
       "url": "stories/tr-kissa-muhammed-ortaokul.json"
     }
   ],

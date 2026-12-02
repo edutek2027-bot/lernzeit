@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 13,
   "emoji": "🎮",
@@ -62,7 +62,7 @@
         "tr": "Orta yol (vasat)"
       },
       "explanation": {
-        "de": "Wasat heißt, das richtige Maß zu finden und Extreme zu vermeiden.",
+        "de": "Wasat heißt, das richtige Maß zu finden und Übertreibungen zu vermeiden.",
         "tr": "Vasat, doğru ölçüyü bulmak ve aşırılıklardan kaçınmaktır."
       }
     }

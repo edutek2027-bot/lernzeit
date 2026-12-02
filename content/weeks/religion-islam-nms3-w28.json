@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms3-w28",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 28,
-  "emoji": "📖",
+  "emoji": "🤝",
   "title": {
-    "de": "Verse im Kontext – Dschihad richtig verstehen",
-    "tr": "Ayetleri bağlamında okumak – cihadı doğru anlamak"
+    "de": "Sure al-Hudschurat – Regeln für ein gutes Miteinander",
+    "tr": "Hucurât Suresi – güzel bir birlikte yaşamın kuralları"
   },
   "summary": {
-    "de": "Warum man Koranverse nicht aus dem Zusammenhang reißen darf.",
-    "tr": "Ayetler neden bağlamından koparılmamalı."
+    "de": "Was der Koran über Respekt, Vertrauen und Vielfalt sagt.",
+    "tr": "Kur'an'ın saygı, güven ve çeşitlilik hakkında söyledikleri."
   },
   "lehrplanArea": {
-    "de": "Koran und Sunna",
-    "tr": "Kur'an ve sünnet"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann die Grundbedeutung von „Dschihad“ erklären.",
-      "tr": "\"Cihad\"ın temel anlamını açıklayabilirim."
+      "de": "Ich kann zentrale Regeln aus Sure 49 nennen.",
+      "tr": "Hucurât Suresi'ndeki temel kuralları sayabilirim."
     },
     {
-      "de": "Ich kann zeigen, wie der Kontext die Bedeutung eines Verses verändert.",
-      "tr": "Bağlamın bir ayetin anlamını nasıl değiştirdiğini gösterebilirim."
+      "de": "Ich kann sie auf das Zusammenleben in der Klasse übertragen.",
+      "tr": "Bunları sınıftaki birlikte yaşama uygulayabilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,87 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Anstrengung",
-        "tr": "Gayret"
+        "de": "Ein Kapitel über gutes Benehmen",
+        "tr": "Güzel ahlak hakkında bir sure"
       },
       "paragraphs": [
         {
-          "de": "Dschihad bedeutet wörtlich „Anstrengung“. Der Prophet nannte den Kampf gegen das eigene Ego den „großen Dschihad“ – so eine bekannte Überlieferung.",
-          "tr": "Cihad kelime anlamıyla \"gayret\" demektir. Bilinen bir rivayete göre Peygamberimiz insanın kendi nefsiyle mücadelesine \"büyük cihad\" dedi."
+          "de": "Sure al-Hudschurat (49) wird oft „die Sure der guten Umgangsformen“ genannt.",
+          "tr": "Hucurât Suresi (49) çoğu zaman \"güzel ahlak suresi\" olarak anılır."
         },
         {
-          "de": "Verse über Kampf wurden in einer Zeit der Verteidigung offenbart. 2:190 sagt: Kämpft gegen die, die euch bekämpfen, aber übertretet nicht.",
-          "tr": "Savaşla ilgili ayetler savunma döneminde indi. 2:190 şöyle der: Sizinle savaşanlarla savaşın, ama aşırı gitmeyin."
+          "de": "Sie lehrt: Prüft Nachrichten, bevor ihr sie weitergebt (49:6). Versöhnt einander (49:10). Spottet nicht und gebt keine Schimpfnamen (49:11).",
+          "tr": "Şunları öğretir: Haberleri yaymadan önce araştırın (49:6). Aranızı düzeltin (49:10). Alay etmeyin ve kötü lakap takmayın (49:11)."
         },
         {
-          "de": "Extremisten reißen solche Verse aus dem Kontext. Die große Mehrheit der Gelehrten betont: Gewalt gegen Unschuldige ist verboten.",
-          "tr": "Aşırılıkçılar bu ayetleri bağlamından koparır. Âlimlerin büyük çoğunluğu, masumlara karşı şiddetin yasak olduğunu vurgular."
+          "de": "Denkt nicht schlecht übereinander und redet nicht hinter dem Rücken (49:12). Allah hat euch zu Völkern gemacht, damit ihr einander kennenlernt (49:13).",
+          "tr": "Birbiriniz hakkında kötü zanda bulunmayın ve gıybet etmeyin (49:12). Allah sizi tanışasınız diye milletlere ayırdı (49:13)."
         }
       ]
     },
     {
-      "id": "begriff-dschihad",
+      "id": "begriff-adab",
       "type": "concept",
-      "emoji": "💪",
+      "emoji": "🤝",
       "term": {
-        "de": "der Dschihad",
-        "tr": "Cihad"
+        "de": "gute Umgangsformen (Adab)",
+        "tr": "Adap"
       },
       "explanation": {
-        "de": "Wörtlich „Anstrengung“ – vor allem für das Gute und gegen das eigene Ego.",
-        "tr": "Kelime anlamıyla \"gayret\"; öncelikle iyilik için ve nefse karşı."
+        "de": "Respektvolles Verhalten gegenüber anderen Menschen.",
+        "tr": "Başkalarına karşı saygılı davranış."
       }
     }
   ],
   "exercises": [
     {
-      "id": "bedeutung",
-      "type": "multipleChoice",
+      "id": "regeln",
+      "type": "matching",
       "prompt": {
-        "de": "Was bedeutet Dschihad wörtlich?",
-        "tr": "Cihad kelime anlamıyla ne demektir?"
+        "de": "Welcher Vers sagt was?",
+        "tr": "Hangi ayet ne der?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "Anstrengung",
-          "tr": "gayret"
+          "left": {
+            "de": "49:6",
+            "tr": "49:6"
+          },
+          "right": {
+            "de": "Nachrichten prüfen",
+            "tr": "haberleri araştırmak"
+          }
         },
         {
-          "de": "Krieg",
-          "tr": "savaş"
+          "left": {
+            "de": "49:11",
+            "tr": "49:11"
+          },
+          "right": {
+            "de": "nicht spotten",
+            "tr": "alay etmemek"
+          }
         },
         {
-          "de": "Hass",
-          "tr": "nefret"
+          "left": {
+            "de": "49:13",
+            "tr": "49:13"
+          },
+          "right": {
+            "de": "einander kennenlernen",
+            "tr": "birbirini tanımak"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "uebertreten",
+      "id": "gerede",
       "type": "trueFalse",
       "statement": {
-        "de": "Laut 2:190 sollen Muslime nicht übertreten.",
-        "tr": "2:190'a göre Müslümanlar aşırı gitmemelidir."
+        "de": "Sure 49 erlaubt, hinter dem Rücken schlecht zu reden.",
+        "tr": "Hucurât Suresi gıybete izin verir."
       },
-      "correct": true
+      "correct": false
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms3-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 37,
-  "emoji": "⚖️",
+  "emoji": "🪣",
   "title": {
-    "de": "Aschura – Husain und die Gerechtigkeit",
-    "tr": "Aşure – Hüseyin ve adalet"
+    "de": "Musa am Brunnen – helfen, wo es nötig ist",
+    "tr": "Musa kuyu başında – gereken yerde yardım etmek"
   },
   "summary": {
-    "de": "Was Husains Haltung heute bedeuten kann.",
-    "tr": "Hüseyin'in duruşunun bugün ne anlama gelebileceği."
+    "de": "In der Aschura-Woche lernen wir eine stille Heldentat Musas kennen.",
+    "tr": "Aşure haftasında Musa'nın sessiz bir iyiliğini tanıyoruz."
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
   },
   "goals": [
     {
-      "de": "Ich kann die Ereignisse von Kerbela einordnen.",
-      "tr": "Kerbela olaylarını tarihsel bağlamına yerleştirebilirim."
+      "de": "Ich kann die Geschichte von Musa in Madyan erzählen.",
+      "tr": "Hz. Musa'nın Medyen'deki kıssasını anlatabilirim."
     },
     {
-      "de": "Ich kann über Zivilcourage heute sprechen.",
-      "tr": "Bugün sivil cesaret hakkında konuşabilirim."
+      "de": "Ich kann Situationen erkennen, in denen ich helfen kann.",
+      "tr": "Yardım edebileceğim durumları fark edebilirim."
     }
   ],
   "materials": [
@@ -31,23 +31,28 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Nein zur Ungerechtigkeit",
-        "tr": "Zulme hayır"
+        "de": "Am Brunnen von Madyan",
+        "tr": "Medyen kuyusunda"
       },
       "paragraphs": [
         {
-          "de": "Nach dem Tod des Kalifen Muawiya forderte sein Sohn Yazid von allen den Treueeid. Husain verweigerte ihn, weil er Yazid für ungerecht hielt.",
-          "tr": "Halife Muaviye'nin ölümünden sonra oğlu Yezid herkesten biat istedi. Hüseyin, Yezid'i zalim gördüğü için biat etmedi."
+          "de": "Musa kam müde nach Madyan. Am Brunnen sah er zwei junge Frauen, die warten mussten, bis alle Hirten fertig waren (28:23).",
+          "tr": "Musa yorgun bir hâlde Medyen'e geldi. Kuyunun başında, bütün çobanlar işini bitirene kadar beklemek zorunda kalan iki genç kadın gördü (28:23)."
         },
         {
-          "de": "Am 10. Muharram 680 wurde Husain mit seiner kleinen Gruppe bei Kerbela getötet. Sunniten und Schiiten trauern um ihn.",
-          "tr": "10 Muharrem 680'de Hüseyin küçük grubuyla birlikte Kerbela'da şehit edildi. Sünnîler ve Şiîler onun için yas tutar."
+          "de": "Ohne Lohn zu erwarten, tränkte er ihre Tiere. Dann setzte er sich in den Schatten und betete: Mein Herr, ich brauche alles Gute, das du mir schickst (28:24).",
+          "tr": "Karşılık beklemeden onların hayvanlarını suladı. Sonra gölgeye çekilip dua etti: Rabbim, bana indireceğin her hayra muhtacım (28:24)."
         },
         {
-          "de": "Zivilcourage heißt heute: eingreifen, wenn jemand beleidigt oder bedroht wird – ohne sich selbst in Gefahr zu bringen, zum Beispiel durch Hilfe holen.",
-          "tr": "Bugün sivil cesaret, birine hakaret edildiğinde ya da tehdit edildiğinde araya girmektir; kendini tehlikeye atmadan, örneğin yardım çağırarak."
+          "de": "Zivilcourage beginnt im Kleinen: Hinsehen, wenn jemand Hilfe braucht – und freundlich handeln oder Hilfe holen.",
+          "tr": "Sivil cesaret küçük şeylerle başlar: Birinin yardıma ihtiyacı olduğunda fark etmek ve nazikçe yardım etmek ya da yardım çağırmak."
         }
       ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ortaokul"
     },
     {
       "id": "begriff-zivilcourage",
@@ -58,41 +63,41 @@
         "tr": "Sivil cesaret"
       },
       "explanation": {
-        "de": "Mut, im Alltag gegen Unrecht einzustehen.",
-        "tr": "Günlük hayatta haksızlığa karşı durma cesareti."
+        "de": "Den Mut haben, im Alltag für andere einzustehen.",
+        "tr": "Günlük hayatta başkaları için sorumluluk alma cesareti."
       }
     }
   ],
   "exercises": [
     {
-      "id": "eid",
+      "id": "half",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Warum verweigerte Husain Yazid den Treueeid?",
-        "tr": "Hüseyin neden Yezid'e biat etmedi?"
+        "de": "Wie half Musa den zwei Frauen?",
+        "tr": "Musa iki kadına nasıl yardım etti?"
       },
       "options": [
         {
-          "de": "weil er ihn für ungerecht hielt",
-          "tr": "onu zalim gördüğü için"
+          "de": "Er tränkte ihre Tiere.",
+          "tr": "Hayvanlarını suladı."
         },
         {
-          "de": "weil er selbst reich werden wollte",
-          "tr": "kendisi zengin olmak istediği için"
+          "de": "Er gab ihnen Geld.",
+          "tr": "Onlara para verdi."
         },
         {
-          "de": "ohne Grund",
-          "tr": "sebepsiz"
+          "de": "Gar nicht.",
+          "tr": "Hiç yardım etmedi."
         }
       ],
       "correct": 0
     },
     {
-      "id": "gefahr",
+      "id": "lohn",
       "type": "trueFalse",
       "statement": {
-        "de": "Zivilcourage kann auch heißen, Hilfe zu holen.",
-        "tr": "Sivil cesaret yardım çağırmak da olabilir."
+        "de": "Musa half, ohne Lohn zu erwarten.",
+        "tr": "Musa karşılık beklemeden yardım etti."
       },
       "correct": true
     }
