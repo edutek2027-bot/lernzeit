@@ -34,6 +34,9 @@ class FakeServer {
   final requests = <String>[];
   bool offline = false;
 
+  /// path → how many more times to answer "busy" (status, Retry-After).
+  final busy = <String, (int, int, String?)>{};
+
   Map<String, Object?> get manifest => jsonDecode(files['manifest.json']!) as Map<String, Object?>;
   set manifest(Map<String, Object?> m) => files['manifest.json'] = jsonEncode(m);
 
@@ -42,7 +45,12 @@ class FakeServer {
     final url = request.url.toString();
     requests.add(url);
     if (!url.startsWith(base)) return http.Response('not found', 404);
-    final body = files[url.substring(base.length)];
+    final path = url.substring(base.length);
+    if (busy[path] case (final times, final status, final retryAfter) when times > 0) {
+      busy[path] = (times - 1, status, retryAfter);
+      return http.Response('busy', status, headers: {'retry-after': ?retryAfter});
+    }
+    final body = files[path];
     return body == null
         ? http.Response('not found', 404)
         : http.Response.bytes(utf8.encode(body), 200);
@@ -58,6 +66,7 @@ void main() {
   late WeekTopicRepository weeks;
   late FakeServer server;
   late DateTime now;
+  late List<Duration> waits;
 
   ContentSyncService service({int schema = 1}) => ContentSyncService(
     database: db,
@@ -69,6 +78,7 @@ void main() {
     baseUrl: base,
     supportedSchema: schema,
     clock: () => now,
+    sleep: (d) async => waits.add(d),
   );
 
   setUp(() async {
@@ -78,6 +88,7 @@ void main() {
     weeks = WeekTopicRepository(db);
     server = FakeServer();
     now = DateTime(2026, 12, 1, 9);
+    waits = [];
   });
 
   test('installs published stories and word packs once', () async {
@@ -178,6 +189,36 @@ void main() {
     expect(retry.packsAdded, 1);
     expect(retry.storiesAdded, 0, reason: 'already installed');
     expect(await sync.installedManifestVersion(), server.manifest['version']);
+  });
+
+  test('a busy host is asked again; Retry-After is respected', () async {
+    final entries = (server.manifest['weeks'] as List).cast<Map>();
+    final slow = entries[0]['url'] as String;
+    final down = entries[1]['url'] as String;
+    server.busy[slow] = (2, 429, '5'); // twice "too many requests", then fine
+    server.busy[down] = (99, 503, null); // stays unavailable
+
+    final result = await service().sync();
+
+    expect(result.errors.single, contains('${entries[1]['id']}'));
+    expect(result.errors.single, contains('HTTP 503'));
+    expect(result.weeksAdded, entries.length - 1, reason: 'the slow week arrives after retrying');
+    expect(server.requests.where((u) => u.endsWith(slow)), hasLength(3));
+    expect(
+      server.requests.where((u) => u.endsWith(down)),
+      hasLength(1 + ContentSyncService.maxRetries),
+    );
+    expect(
+      waits,
+      unorderedEquals([
+        const Duration(seconds: 5),
+        const Duration(seconds: 5),
+        const Duration(seconds: 1),
+        const Duration(seconds: 2),
+        const Duration(seconds: 4),
+      ]),
+    );
+    expect(await service().installedManifestVersion(), 0, reason: 'retried on the next sync');
   });
 
   test('items whose id or version do not match the manifest are rejected', () async {

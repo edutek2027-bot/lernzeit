@@ -77,8 +77,10 @@ class ContentSyncService extends ChangeNotifier {
     required String baseUrl,
     required this._supportedSchema,
     DateTime Function()? clock,
+    Future<void> Function(Duration)? sleep,
   }) : _base = Uri.parse(baseUrl),
-       _clock = clock ?? DateTime.now;
+       _clock = clock ?? DateTime.now,
+       _sleep = sleep ?? Future<void>.delayed;
 
   static const _kManifestVersion = 'manifest_version';
 
@@ -91,6 +93,16 @@ class ContentSyncService extends ChangeNotifier {
   static const maxManifestBytes = 512 * 1024;
   static const maxItemBytes = 2 * 1024 * 1024;
   static const requestTimeout = Duration(seconds: 20);
+
+  /// Items downloaded at the same time. Keeps the first sync of a large
+  /// school year quick without flooding the content host.
+  static const parallelDownloads = 4;
+
+  /// A busy host (HTTP 429 or 5xx) is asked again this often, waiting
+  /// [Retry-After] or 1 s, 2 s, 4 s in between (at most [maxRetryWait]).
+  static const maxRetries = 3;
+  static const maxRetryWait = Duration(seconds: 30);
+  static const _retryStatus = {429, 500, 502, 503, 504};
 
   /// Automatic checks happen at most this often.
   static const autoInterval = Duration(hours: 24);
@@ -107,6 +119,7 @@ class ContentSyncService extends ChangeNotifier {
   final Uri _base;
   final int _supportedSchema;
   final DateTime Function() _clock;
+  final Future<void> Function(Duration) _sleep;
 
   Future<SyncResult>? _running;
   SyncResult? _lastResult;
@@ -213,6 +226,7 @@ class ContentSyncService extends ChangeNotifier {
         removed[section.key],
         errors,
         (url) async => _fetchJson(_itemUri(url), maxItemBytes),
+        parallel: parallelDownloads,
       );
     }
 
@@ -271,18 +285,32 @@ class ContentSyncService extends ChangeNotifier {
   }
 
   Future<Object?> _fetchJson(Uri uri, int maxBytes) async {
-    final http.Response response;
-    try {
-      response = await _client.get(uri).timeout(requestTimeout);
-    } on TimeoutException {
-      throw const _Offline('timeout');
-    } catch (e) {
-      // Socket and DNS errors: no usable connection.
-      throw _Offline('$e');
+    http.Response response;
+    for (var attempt = 0; ; attempt++) {
+      try {
+        response = await _client.get(uri).timeout(requestTimeout);
+      } on TimeoutException {
+        throw const _Offline('timeout');
+      } catch (e) {
+        // Socket and DNS errors: no usable connection.
+        throw _Offline('$e');
+      }
+      if (!_retryStatus.contains(response.statusCode) || attempt == maxRetries) break;
+      await _sleep(_retryDelay(response, attempt));
     }
     if (response.statusCode != 200) throw FormatException('HTTP ${response.statusCode} for $uri');
     if (response.bodyBytes.length > maxBytes) throw FormatException('$uri is too large');
     return jsonDecode(utf8.decode(response.bodyBytes));
+  }
+
+  /// Wait before asking a busy host again: its Retry-After (seconds) if
+  /// given, otherwise 1 s, 2 s, 4 s …; never longer than [maxRetryWait].
+  static Duration _retryDelay(http.Response response, int attempt) {
+    final seconds = int.tryParse(response.headers['retry-after'] ?? '');
+    final wait = seconds != null && seconds >= 0
+        ? Duration(seconds: seconds)
+        : Duration(seconds: 1 << attempt);
+    return wait > maxRetryWait ? maxRetryWait : wait;
   }
 
   static void _checkEntry(_Entry entry, String id, int version) {
@@ -329,26 +357,43 @@ class _Section<T extends Object> {
   final List<T> fresh = [];
   final List<String> removed = [];
 
-  /// Downloads and validates every entry newer than what is known.
+  /// Downloads and validates every entry newer than what is known, up to
+  /// [parallel] at a time. Losing the connection stops the whole sync.
   Future<void> fetch(
     Object? entries,
     Object? removedIds,
     List<String> errors,
-    Future<Object?> Function(String url) download,
-  ) async {
+    Future<Object?> Function(String url) download, {
+    int parallel = 1,
+  }) async {
     final known = await repository.knownVersions();
-    for (final entry in ContentSyncService._entries(entries, errors)) {
-      if (entry.version <= (known[entry.id] ?? 0)) continue;
-      try {
-        final item = parse(await download(entry.url));
-        ContentSyncService._checkEntry(entry, repository.idOf(item), repository.versionOf(item));
-        fresh.add(item);
-      } on _Offline {
-        rethrow;
-      } catch (e) {
-        errors.add('$label ${entry.id}: $e');
+    final todo = [
+      for (final entry in ContentSyncService._entries(entries, errors))
+        if (entry.version > (known[entry.id] ?? 0)) entry,
+    ];
+    final items = List<T?>.filled(todo.length, null);
+    var next = 0;
+    _Offline? offline;
+    Future<void> worker() async {
+      while (offline == null && next < todo.length) {
+        final i = next++;
+        final entry = todo[i];
+        try {
+          final item = parse(await download(entry.url));
+          ContentSyncService._checkEntry(entry, repository.idOf(item), repository.versionOf(item));
+          items[i] = item;
+        } on _Offline catch (e) {
+          offline ??= e;
+        } catch (e) {
+          errors.add('$label ${entry.id}: $e');
+        }
       }
     }
+
+    final workers = parallel < todo.length ? parallel : todo.length;
+    await Future.wait([for (var w = 0; w < workers; w++) worker()]);
+    if (offline case final e?) throw e;
+    fresh.addAll(items.whereType<T>()); // manifest order
     removed.addAll(ContentSyncService._ids(removedIds).where(known.containsKey));
   }
 
