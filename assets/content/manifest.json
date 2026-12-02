@@ -170,42 +170,42 @@
   "courses": [
     {
       "id": "religion-islam-vs2-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-vs2-2026-27.json"
     },
     {
       "id": "religion-islam-vs1-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-vs1-2026-27.json"
     },
     {
       "id": "religion-islam-vs3-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-vs3-2026-27.json"
     },
     {
       "id": "religion-islam-vs4-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-vs4-2026-27.json"
     },
     {
       "id": "religion-islam-nms1-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-nms1-2026-27.json"
     },
     {
       "id": "religion-islam-nms2-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-nms2-2026-27.json"
     },
     {
       "id": "religion-islam-nms3-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-nms3-2026-27.json"
     },
     {
       "id": "religion-islam-nms4-2026-27",
-      "version": 1,
+      "version": 2,
       "url": "courses/religion-islam-nms4-2026-27.json"
     }
   ],
