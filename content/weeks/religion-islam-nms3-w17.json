@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w17",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 17,
+  "emoji": "🌌",
+  "title": {
+    "de": "Miradsch – das Gebet als Begegnung",
+    "tr": "Miraç – buluşma olarak namaz"
+  },
+  "summary": {
+    "de": "Was die Himmelsreise über den Sinn des Gebets sagt.",
+    "tr": "Göklere yolculuğun namazın anlamı hakkında söyledikleri."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die spirituelle Bedeutung des Miradsch erklären.",
+      "tr": "Miracın manevi anlamını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum das Gebet als „Miradsch der Gläubigen“ bezeichnet wird.",
+      "tr": "Namazın neden \"müminin miracı\" olarak anıldığını açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Himmelsreise jedes Tages",
+        "tr": "Her günün göğe yükselişi"
+      },
+      "paragraphs": [
+        {
+          "de": "Beim Miradsch begegnete der Prophet früheren Propheten und kam Allah so nah wie kein Mensch zuvor.",
+          "tr": "Miraçta Peygamberimiz önceki peygamberlerle karşılaştı ve Allah'a hiçbir insanın yaklaşmadığı kadar yaklaştı."
+        },
+        {
+          "de": "Das Geschenk dieser Nacht war das Gebet. Darum heißt es: Das Gebet ist der Miradsch der Gläubigen – eine tägliche Begegnung mit Allah.",
+          "tr": "Bu gecenin hediyesi namazdı. Bu yüzden \"Namaz müminin miracıdır\" denir; Allah ile günlük bir buluşma."
+        },
+        {
+          "de": "Muslimische Gelehrte diskutierten, ob die Reise körperlich oder geistig war. Die Mehrheit sagt: beides. Wichtiger als das Wie ist die Botschaft.",
+          "tr": "Müslüman âlimler yolculuğun bedenen mi ruhen mi olduğunu tartıştı. Çoğunluk ikisi birden der. Nasıl olduğundan daha önemlisi mesajıdır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-miradsch",
+      "type": "concept",
+      "emoji": "🪜",
+      "term": {
+        "de": "Miradsch",
+        "tr": "Miraç"
+      },
+      "explanation": {
+        "de": "Wörtlich „Leiter“ – der Aufstieg des Propheten.",
+        "tr": "Kelime anlamı \"merdiven\"; Peygamberimizin yükselişi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "geschenk",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was war das Geschenk der Nachtreise?",
+        "tr": "Gece yolculuğunun hediyesi neydi?"
+      },
+      "options": [
+        {
+          "de": "das Gebet",
+          "tr": "namaz"
+        },
+        {
+          "de": "das Fasten",
+          "tr": "oruç"
+        },
+        {
+          "de": "die Pilgerfahrt",
+          "tr": "hac"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "botschaft",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wichtiger als das Wie der Reise ist ihre Botschaft.",
+        "tr": "Yolculuğun nasıl olduğundan daha önemlisi mesajıdır."
+      },
+      "correct": true
+    }
+  ]
+}

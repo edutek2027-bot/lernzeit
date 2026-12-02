@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w38",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 38,
+  "emoji": "🏞️",
+  "title": {
+    "de": "Tafakkur – Natur erleben",
+    "tr": "Tefekkür – doğayı yaşamak"
+  },
+  "summary": {
+    "de": "Im Sommer die Schöpfung bewusst wahrnehmen.",
+    "tr": "Yazın yaratılışı bilinçli olarak fark etmek."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Tafakkur ist.",
+      "tr": "Tefekkürün ne olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann eine Tafakkur-Übung in der Natur machen.",
+      "tr": "Doğada bir tefekkür alıştırması yapabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine Stunde Nachdenken",
+        "tr": "Bir saatlik tefekkür"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Ausspruch, der früheren Gelehrten zugeschrieben wird, lautet: Eine Stunde Nachdenken ist besser als eine Nacht voller Gebet.",
+          "tr": "Önceki âlimlere atfedilen bir söz şöyledir: Bir saatlik tefekkür, bir gecelik nafile ibadetten daha hayırlıdır."
+        },
+        {
+          "de": "Der Koran fordert immer wieder auf: Schaut auf die Kamele, den Himmel, die Berge und die Erde (88:17–20).",
+          "tr": "Kur'an sürekli şuna çağırır: Develere, göğe, dağlara ve yeryüzüne bakın (88:17–20)."
+        },
+        {
+          "de": "Übung für die Ferien: zehn Minuten draußen still sitzen, beobachten, was man sieht, hört und riecht – und darüber staunen.",
+          "tr": "Tatil için alıştırma: on dakika dışarıda sessizce oturmak, görülen, duyulan ve koklananları fark etmek ve hayran kalmak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tafakkur",
+      "type": "concept",
+      "emoji": "🏞️",
+      "term": {
+        "de": "das Nachdenken (Tafakkur)",
+        "tr": "Tefekkür"
+      },
+      "explanation": {
+        "de": "Bewusstes Nachdenken über die Schöpfung.",
+        "tr": "Yaratılış üzerine bilinçli düşünmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schaut",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worauf fordert 88:17–20 zu schauen?",
+        "tr": "88:17–20 neye bakmaya çağırır?"
+      },
+      "options": [
+        {
+          "de": "Kamele, Himmel, Berge, Erde",
+          "tr": "develer, gök, dağlar, yeryüzü"
+        },
+        {
+          "de": "Bildschirme",
+          "tr": "ekranlar"
+        },
+        {
+          "de": "Geld",
+          "tr": "para"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "uebung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Tafakkur kann man auch draußen in der Natur üben.",
+        "tr": "Tefekkür doğada da yapılabilir."
+      },
+      "correct": true
+    }
+  ]
+}

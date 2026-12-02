@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w35",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 35,
+  "emoji": "🌈",
+  "title": {
+    "de": "Allah liebt die Vielfalt",
+    "tr": "Allah farklılıkları sever"
+  },
+  "summary": {
+    "de": "Menschen sind verschieden – das ist schön.",
+    "tr": "İnsanlar farklıdır ve bu çok güzeldir."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Allah alle Menschen verschieden gemacht hat.",
+      "tr": "Allah'ın bütün insanları farklı yarattığını bilirim."
+    },
+    {
+      "de": "Ich bin freundlich zu allen Kindern.",
+      "tr": "Bütün çocuklara nazik davranırım."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bunt wie ein Regenbogen",
+        "tr": "Gökkuşağı gibi rengârenk"
+      },
+      "paragraphs": [
+        {
+          "de": "Manche Kinder haben helle Haut, manche dunkle. Manche sprechen Deutsch, Türkisch, Arabisch oder Bosnisch.",
+          "tr": "Bazı çocukların teni açık, bazılarının koyu. Bazıları Almanca, Türkçe, Arapça ya da Boşnakça konuşur."
+        },
+        {
+          "de": "Allah hat uns verschieden gemacht, damit wir einander kennenlernen.",
+          "tr": "Allah bizi birbirimizi tanıyalım diye farklı yarattı."
+        },
+        {
+          "de": "Alle Kinder sind gleich viel wert.",
+          "tr": "Bütün çocuklar aynı değerdedir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-vielfalt",
+      "type": "concept",
+      "emoji": "🌈",
+      "term": {
+        "de": "die Vielfalt",
+        "tr": "Farklılık"
+      },
+      "explanation": {
+        "de": "Vielfalt heißt: Wir sind verschieden, und das ist gut.",
+        "tr": "Farklılık, birbirimizden farklı olmamız demektir ve bu güzeldir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wert",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Kinder sind gleich viel wert.",
+        "tr": "Bütün çocuklar aynı değerdedir."
+      },
+      "correct": true
+    },
+    {
+      "id": "warum",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum hat Allah uns verschieden gemacht?",
+        "tr": "Allah bizi neden farklı yarattı?"
+      },
+      "options": [
+        {
+          "de": "damit wir einander kennenlernen",
+          "tr": "birbirimizi tanıyalım diye"
+        },
+        {
+          "de": "damit wir streiten",
+          "tr": "kavga edelim diye"
+        },
+        {
+          "de": "aus Versehen",
+          "tr": "yanlışlıkla"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

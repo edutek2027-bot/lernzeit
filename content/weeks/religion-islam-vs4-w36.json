@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-vs4-w36",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 36,
+  "emoji": "👥",
+  "title": {
+    "de": "Abu Bakr und Umar",
+    "tr": "Hz. Ebû Bekir ve Hz. Ömer"
+  },
+  "summary": {
+    "de": "Zum neuen Hidschri-Jahr lernen wir zwei enge Gefährten kennen.",
+    "tr": "Yeni hicri yılda iki yakın sahabeyi tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann zwei Gefährten des Propheten vorstellen.",
+      "tr": "Peygamberimizin iki arkadaşını tanıtabilirim."
+    },
+    {
+      "de": "Ich kenne ihre wichtigsten Eigenschaften.",
+      "tr": "Onların en önemli özelliklerini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Treue Freunde",
+        "tr": "Sadık dostlar"
+      },
+      "paragraphs": [
+        {
+          "de": "Abu Bakr war der beste Freund des Propheten. Er begleitete ihn auf der Hidschra und war bekannt für seine Treue. Man nannte ihn as-Siddiq – der Wahrhaftige.",
+          "tr": "Ebû Bekir, Peygamberimizin en yakın dostuydu. Hicrette ona eşlik etti ve sadakatiyle tanınırdı. Ona Sıddık, yani doğru sözlü denirdi."
+        },
+        {
+          "de": "Umar war stark und streng, aber vor allem gerecht. Als Kalif ging er nachts durch die Straßen, um zu sehen, ob jemand Hunger hatte.",
+          "tr": "Ömer güçlü ve sertti ama her şeyden önce adaletliydi. Halife olduğunda geceleri sokakları dolaşıp aç kalan var mı diye bakardı."
+        },
+        {
+          "de": "Umar führte auch den islamischen Kalender ein, der mit der Hidschra beginnt.",
+          "tr": "Hicretle başlayan hicri takvimi de Ömer başlattı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sahaba",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "die Gefährten (Sahaba)",
+        "tr": "Sahabe"
+      },
+      "explanation": {
+        "de": "Die Menschen, die den Propheten kannten und an ihn glaubten.",
+        "tr": "Peygamberimizi tanıyan ve ona inanan insanlar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gefaehrten",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer war wie?",
+        "tr": "Kim nasıldı?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Abu Bakr",
+            "tr": "Ebû Bekir"
+          },
+          "right": {
+            "de": "treu und wahrhaftig",
+            "tr": "sadık ve doğru sözlü"
+          }
+        },
+        {
+          "left": {
+            "de": "Umar",
+            "tr": "Ömer"
+          },
+          "right": {
+            "de": "gerecht und führte den Kalender ein",
+            "tr": "adaletli, takvimi başlattı"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nachts",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Umar schaute nachts nach, ob jemand Hunger hatte.",
+        "tr": "Ömer geceleri aç kalan var mı diye bakardı."
+      },
+      "correct": true
+    }
+  ]
+}

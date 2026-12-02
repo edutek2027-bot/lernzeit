@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w34",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 34,
+  "emoji": "🗳️",
+  "title": {
+    "de": "Mitbestimmen – Politik und Engagement",
+    "tr": "Katılmak – siyaset ve toplumsal katkı"
+  },
+  "summary": {
+    "de": "Mit 16 wählen: Verantwortung für die Gesellschaft.",
+    "tr": "16 yaşında oy kullanmak: toplum için sorumluluk."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Möglichkeiten politischer Beteiligung nennen.",
+      "tr": "Siyasi katılım yollarını sayabilirim."
+    },
+    {
+      "de": "Ich kann begründen, warum Engagement auch religiös motiviert sein kann.",
+      "tr": "Toplumsal katkının neden dinî bir motivasyonu olabileceğini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Stimme erheben",
+        "tr": "Sesini duyurmak"
+      },
+      "paragraphs": [
+        {
+          "de": "In Österreich darf man ab 16 wählen. Daneben gibt es Petitionen, Jugendparlamente, Schülervertretungen und Vereine.",
+          "tr": "Avusturya'da 16 yaşından itibaren oy kullanılabilir. Bunun yanında dilekçeler, gençlik meclisleri, öğrenci temsilcilikleri ve dernekler vardır."
+        },
+        {
+          "de": "Der Prophet sagte: Wer von euch ein Unrecht sieht, soll es mit seiner Hand ändern; wenn er nicht kann, mit seiner Zunge; wenn er nicht kann, mit seinem Herzen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Sizden biri bir kötülük görürse onu eliyle düzeltsin; gücü yetmezse diliyle; ona da gücü yetmezse kalbiyle."
+        },
+        {
+          "de": "In einer Demokratie heißt „mit der Hand“: mit legalen Mitteln – wählen, sich engagieren, friedlich demonstrieren.",
+          "tr": "Demokraside \"eliyle\" yasal yollarla demektir: oy kullanmak, katkıda bulunmak, barışçıl gösteri yapmak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-partizipation",
+      "type": "concept",
+      "emoji": "🙋",
+      "term": {
+        "de": "die Partizipation",
+        "tr": "Katılım"
+      },
+      "explanation": {
+        "de": "Sich an Entscheidungen in der Gesellschaft beteiligen.",
+        "tr": "Toplumdaki kararlara katılmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hand",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „mit der Hand ändern“ in einer Demokratie?",
+        "tr": "Demokraside \"eliyle düzeltmek\" ne anlama gelir?"
+      },
+      "options": [
+        {
+          "de": "mit legalen Mitteln wie Wählen",
+          "tr": "oy kullanmak gibi yasal yollarla"
+        },
+        {
+          "de": "mit Gewalt",
+          "tr": "şiddetle"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wahlalter",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In Österreich darf man ab 16 wählen.",
+        "tr": "Avusturya'da 16 yaşından itibaren oy kullanılabilir."
+      },
+      "correct": true
+    }
+  ]
+}

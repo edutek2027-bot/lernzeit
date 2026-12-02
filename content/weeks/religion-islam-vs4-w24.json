@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w24",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 24,
+  "emoji": "🎉",
+  "title": {
+    "de": "Eid al-Fitr – Fest des Fastenbrechens",
+    "tr": "Ramazan Bayramı"
+  },
+  "summary": {
+    "de": "Danken, feiern und niemanden vergessen.",
+    "tr": "Şükretmek, kutlamak ve kimseyi unutmamak."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Ablauf des Festtags beschreiben.",
+      "tr": "Bayram gününün nasıl geçtiğini anlatabilirim."
+    },
+    {
+      "de": "Ich kann überlegen, wer am Fest allein ist.",
+      "tr": "Bayramda kimin yalnız olduğunu düşünebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Festtag",
+        "tr": "Bayram günü"
+      },
+      "paragraphs": [
+        {
+          "de": "Am Morgen geben Familien die Zakat al-Fitr, essen etwas Süßes und gehen zum Festgebet.",
+          "tr": "Sabah aileler fitreyi verir, tatlı bir şey yer ve bayram namazına gider."
+        },
+        {
+          "de": "Der Prophet ging auf einem Weg zum Gebet und auf einem anderen zurück, um möglichst viele Menschen zu grüßen.",
+          "tr": "Peygamberimiz namaza bir yoldan gider, başka bir yoldan dönerdi; böylece daha çok insanı selamlardı."
+        },
+        {
+          "de": "Wir denken an Menschen, die am Fest allein sind: ältere Nachbarn, Kranke oder neue Familien.",
+          "tr": "Bayramda yalnız olanları düşünürüz: yaşlı komşular, hastalar ya da yeni gelen aileler."
+        }
+      ]
+    },
+    {
+      "id": "begriff-festgebet",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "das Festgebet",
+        "tr": "Bayram namazı"
+      },
+      "explanation": {
+        "de": "Das gemeinsame Gebet am Morgen des Festtags.",
+        "tr": "Bayram sabahı cemaatle kılınan namaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wege",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet nahm zum Festgebet zwei verschiedene Wege.",
+        "tr": "Peygamberimiz bayram namazına giderken ve dönerken farklı yollar kullanırdı."
+      },
+      "correct": true
+    },
+    {
+      "id": "allein",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "An wen denken wir am Fest?",
+        "tr": "Bayramda kimleri düşünürüz?"
+      },
+      "options": [
+        {
+          "de": "an Menschen, die allein sind",
+          "tr": "yalnız olanları"
+        },
+        {
+          "de": "nur an uns selbst",
+          "tr": "sadece kendimizi"
+        },
+        {
+          "de": "an niemanden",
+          "tr": "hiç kimseyi"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

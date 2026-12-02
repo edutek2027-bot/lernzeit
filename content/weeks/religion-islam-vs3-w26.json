@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs3-w26",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 26,
+  "emoji": "⛵",
+  "title": {
+    "de": "Nuh – Geduld beim Bauen",
+    "tr": "Hz. Nuh – sabırla gemi yapmak"
+  },
+  "summary": {
+    "de": "Nuh baute die Arche, obwohl andere lachten.",
+    "tr": "Başkaları gülerken Nuh gemiyi yapmaya devam etti."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Nuh nacherzählen.",
+      "tr": "Hz. Nuh'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, was Standhaftigkeit bedeutet.",
+      "tr": "Kararlılığın ne demek olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Schiff auf dem Trockenen",
+        "tr": "Karada bir gemi"
+      },
+      "paragraphs": [
+        {
+          "de": "Nuh rief viele Jahre lang die Menschen zum Guten auf. Nur wenige hörten zu.",
+          "tr": "Nuh yıllarca insanları iyiliğe çağırdı. Ama çok azı dinledi."
+        },
+        {
+          "de": "Allah befahl ihm, eine große Arche zu bauen. Die Leute lachten: Ein Schiff, wo kein Meer ist?",
+          "tr": "Allah ona büyük bir gemi yapmasını emretti. İnsanlar güldü: Denizin olmadığı yerde gemi mi?"
+        },
+        {
+          "de": "Nuh baute geduldig weiter. Als die Flut kam, rettete Allah alle auf der Arche.",
+          "tr": "Nuh sabırla yapmaya devam etti. Tufan gelince Allah gemidekilerin hepsini kurtardı."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-nuh-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lachen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was taten die Leute, als Nuh baute?",
+        "tr": "Nuh gemiyi yaparken insanlar ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Sie lachten ihn aus.",
+          "tr": "Ona güldüler."
+        },
+        {
+          "de": "Sie halfen ihm.",
+          "tr": "Ona yardım ettiler."
+        },
+        {
+          "de": "Sie schliefen.",
+          "tr": "Uyudular."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "weiter",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nuh gab auf, als die Leute lachten.",
+        "tr": "İnsanlar gülünce Nuh vazgeçti."
+      },
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w33",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 33,
+  "emoji": "🕋",
+  "title": {
+    "de": "Haddsch und Opferfest",
+    "tr": "Hac ve Kurban Bayramı"
+  },
+  "summary": {
+    "de": "Pilger reisen nach Mekka, und Muslime feiern das Opferfest.",
+    "tr": "Hacılar Mekke'ye gider ve Müslümanlar Kurban Bayramı'nı kutlar."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was die Pilgerfahrt ist.",
+      "tr": "Haccın ne olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum beim Opferfest geteilt wird.",
+      "tr": "Kurban Bayramı'nda neden paylaşıldığını açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine große Reise",
+        "tr": "Büyük bir yolculuk"
+      },
+      "paragraphs": [
+        {
+          "de": "Jedes Jahr reisen sehr viele Muslime nach Mekka. Das heißt Haddsch.",
+          "tr": "Her yıl çok sayıda Müslüman Mekke'ye gider. Buna hac denir."
+        },
+        {
+          "de": "Alle tragen einfache weiße Kleidung. So sieht man: Vor Allah sind alle gleich.",
+          "tr": "Herkes sade beyaz kıyafetler giyer. Böylece Allah katında herkesin eşit olduğu görülür."
+        },
+        {
+          "de": "Zur selben Zeit feiern Muslime auf der ganzen Welt das Opferfest und teilen Fleisch mit armen Menschen.",
+          "tr": "Aynı zamanda bütün dünyadaki Müslümanlar Kurban Bayramı'nı kutlar ve eti yoksullarla paylaşır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-haddsch",
+      "type": "concept",
+      "emoji": "🕋",
+      "term": {
+        "de": "der Haddsch",
+        "tr": "Hac"
+      },
+      "explanation": {
+        "de": "Haddsch ist die Pilgerfahrt nach Mekka.",
+        "tr": "Hac, Mekke'ye yapılan kutsal yolculuktur."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "kleidung",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Kleidung tragen Pilger?",
+        "tr": "Hacılar ne giyer?"
+      },
+      "options": [
+        {
+          "de": "einfache weiße Kleidung",
+          "tr": "sade beyaz kıyafet"
+        },
+        {
+          "de": "bunte Kostüme",
+          "tr": "renkli kostümler"
+        },
+        {
+          "de": "Uniformen",
+          "tr": "üniforma"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gleich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Vor Allah sind alle Menschen gleich.",
+        "tr": "Allah katında bütün insanlar eşittir."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs4-w19",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 19,
+  "emoji": "📄",
+  "title": {
+    "de": "Zeugnis – Erfolg und Misserfolg",
+    "tr": "Karne – başarı ve başarısızlık"
+  },
+  "summary": {
+    "de": "Wie gehe ich mit guten und schlechten Ergebnissen um?",
+    "tr": "İyi ve kötü sonuçlarla nasıl başa çıkarım?"
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann bei Erfolg dankbar und bescheiden sein.",
+      "tr": "Başarıda şükredip alçakgönüllü olabilirim."
+    },
+    {
+      "de": "Ich kann aus Misserfolg lernen.",
+      "tr": "Başarısızlıktan ders çıkarabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Dankbar und geduldig",
+        "tr": "Şükreden ve sabreden"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Wunderbar ist die Lage des Gläubigen. Geht es ihm gut, ist er dankbar. Trifft ihn Schweres, ist er geduldig.",
+          "tr": "Peygamberimiz şöyle buyurdu: Müminin durumu ne hoştur. Başına iyi bir şey gelirse şükreder, zor bir şey gelirse sabreder."
+        },
+        {
+          "de": "Wer gute Noten hat, sagt Alhamdulillah und hilft anderen.",
+          "tr": "İyi notları olan \"Elhamdülillah\" der ve başkalarına yardım eder."
+        },
+        {
+          "de": "Wer enttäuscht ist, gibt nicht auf. Ein Misserfolg zeigt, wo ich noch wachsen kann.",
+          "tr": "Hayal kırıklığına uğrayan pes etmez. Başarısızlık, nerede gelişebileceğimi gösterir."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gut",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tut der Gläubige, wenn es ihm gut geht?",
+        "tr": "Mümin, işleri iyi gittiğinde ne yapar?"
+      },
+      "options": [
+        {
+          "de": "Er ist dankbar.",
+          "tr": "Şükreder."
+        },
+        {
+          "de": "Er gibt an.",
+          "tr": "Böbürlenir."
+        },
+        {
+          "de": "Er lacht andere aus.",
+          "tr": "Başkalarına güler."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "aufgeben",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nach einem Misserfolg gebe ich auf.",
+        "tr": "Başarısızlıktan sonra pes ederim."
+      },
+      "correct": false
+    }
+  ]
+}

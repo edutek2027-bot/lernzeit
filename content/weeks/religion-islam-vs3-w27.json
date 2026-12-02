@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-vs3-w27",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 27,
+  "emoji": "🛡️",
+  "title": {
+    "de": "Die drei Schutz-Suren",
+    "tr": "Üç koruyucu sure"
+  },
+  "summary": {
+    "de": "Al-Ikhlas, al-Falaq und an-Nas sind kurz und wichtig.",
+    "tr": "İhlâs, Felak ve Nâs kısa ve önemli surelerdir."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die drei letzten Suren des Koran nennen.",
+      "tr": "Kur'an'ın son üç suresini sayabilirim."
+    },
+    {
+      "de": "Ich weiß, wann Muslime sie sprechen.",
+      "tr": "Müslümanların onları ne zaman okuduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bei Allah Schutz suchen",
+        "tr": "Allah'a sığınmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Die letzten drei Suren des Koran sind al-Ikhlas, al-Falaq und an-Nas.",
+          "tr": "Kur'an'ın son üç suresi İhlâs, Felak ve Nâs'tır."
+        },
+        {
+          "de": "Al-Ikhlas sagt: Allah ist einer. Al-Falaq und an-Nas beginnen mit: „Sag: Ich suche Zuflucht beim Herrn …“",
+          "tr": "İhlâs, Allah'ın bir olduğunu söyler. Felak ve Nâs şöyle başlar: \"De ki: Rabbine sığınırım…\""
+        },
+        {
+          "de": "Der Prophet sprach sie jeden Abend vor dem Schlafen. Viele Familien machen es heute auch so.",
+          "tr": "Peygamberimiz onları her akşam uyumadan önce okurdu. Bugün birçok aile de böyle yapar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-zuflucht",
+      "type": "concept",
+      "emoji": "🛡️",
+      "term": {
+        "de": "Zuflucht suchen",
+        "tr": "Sığınmak"
+      },
+      "explanation": {
+        "de": "Bei Allah Zuflucht suchen heißt: Allah um Schutz bitten.",
+        "tr": "Allah'a sığınmak, Allah'tan korunma istemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "suren",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "al-Ikhlas",
+            "tr": "İhlâs"
+          },
+          "right": {
+            "de": "Allah ist einer",
+            "tr": "Allah birdir"
+          }
+        },
+        {
+          "left": {
+            "de": "al-Falaq / an-Nas",
+            "tr": "Felak / Nâs"
+          },
+          "right": {
+            "de": "Schutz bei Allah suchen",
+            "tr": "Allah'a sığınmak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "abend",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet sprach diese Suren vor dem Schlafen.",
+        "tr": "Peygamberimiz bu sureleri uyumadan önce okurdu."
+      },
+      "correct": true
+    }
+  ]
+}

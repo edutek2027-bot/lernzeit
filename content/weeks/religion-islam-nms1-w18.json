@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms1-w18",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 18,
+  "emoji": "🌙",
+  "title": {
+    "de": "Saum – das Fasten als Säule",
+    "tr": "Oruç – İslam'ın şartı"
+  },
+  "summary": {
+    "de": "Regeln und Sinn des Fastens im Ramadan.",
+    "tr": "Ramazan orucunun kuralları ve anlamı."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die wichtigsten Fastenregeln erklären.",
+      "tr": "Orucun temel kurallarını açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne die Ausnahmen vom Fasten.",
+      "tr": "Oruçla ilgili istisnaları bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Was gilt beim Fasten?",
+        "tr": "Oruçta neler geçerlidir?"
+      },
+      "paragraphs": [
+        {
+          "de": "Gefastet wird ab der Pubertät, von der Morgendämmerung (Fadschr) bis zum Sonnenuntergang (Maghrib): kein Essen, kein Trinken.",
+          "tr": "Oruç ergenlikten itibaren tutulur; imsaktan akşam ezanına kadar yemek ve içmek yoktur."
+        },
+        {
+          "de": "Wer aus Versehen isst, dessen Fasten bleibt gültig. Der Prophet sagte: Allah hat ihn gespeist und getränkt.",
+          "tr": "Unutarak yiyenin orucu bozulmaz. Peygamberimiz şöyle buyurdu: Onu Allah yedirdi ve içirdi."
+        },
+        {
+          "de": "Kranke, Reisende, Schwangere, Stillende und ältere Menschen dürfen das Fasten aussetzen und es später nachholen oder eine Ersatzleistung geben.",
+          "tr": "Hastalar, yolcular, hamileler, emzirenler ve yaşlılar oruç tutmayabilir; daha sonra kaza ederler ya da fidye verirler."
+        }
+      ]
+    },
+    {
+      "id": "begriff-imsak",
+      "type": "concept",
+      "emoji": "🌄",
+      "term": {
+        "de": "Imsak",
+        "tr": "İmsak"
+      },
+      "explanation": {
+        "de": "Imsak ist der Beginn des Fastens am frühen Morgen.",
+        "tr": "İmsak, orucun sabah erken başladığı vakittir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "versehen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer aus Versehen isst, dessen Fasten ist ungültig.",
+        "tr": "Unutarak yiyenin orucu bozulur."
+      },
+      "correct": false
+    },
+    {
+      "id": "regeln",
+      "type": "matching",
+      "prompt": {
+        "de": "Muss fasten oder nicht?",
+        "tr": "Oruç tutmakla yükümlü mü?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "gesunde Jugendliche nach der Pubertät",
+            "tr": "ergenliğe girmiş sağlıklı gençler"
+          },
+          "right": {
+            "de": "ja",
+            "tr": "evet"
+          }
+        },
+        {
+          "left": {
+            "de": "Kranke",
+            "tr": "hastalar"
+          },
+          "right": {
+            "de": "nein, später nachholen",
+            "tr": "hayır, sonra kaza eder"
+          }
+        },
+        {
+          "left": {
+            "de": "ältere, schwache Menschen",
+            "tr": "yaşlı ve güçsüz kişiler"
+          },
+          "right": {
+            "de": "nein, Ersatzleistung",
+            "tr": "hayır, fidye verir"
+          }
+        }
+      ]
+    }
+  ]
+}

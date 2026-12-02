@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w21",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 21,
+  "emoji": "⚽",
+  "title": {
+    "de": "Ramadan im Alltag Jugendlicher",
+    "tr": "Gençlerin günlük hayatında Ramazan"
+  },
+  "summary": {
+    "de": "Schule, Sport, Lehrstelle – und fasten.",
+    "tr": "Okul, spor, çıraklık ve oruç."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Lösungen für Konflikte zwischen Fasten und Alltag finden.",
+      "tr": "Oruç ile günlük hayat arasındaki çatışmalar için çözüm bulabilirim."
+    },
+    {
+      "de": "Ich kenne die islamischen Erleichterungen.",
+      "tr": "İslami kolaylıkları bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Klug fasten",
+        "tr": "Akıllıca oruç tutmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Profisportlerinnen und -sportler wie viele Fußballer fasten und passen Training und Ernährung an.",
+          "tr": "Birçok futbolcu gibi profesyonel sporcular oruç tutar ve antrenmanlarını ve beslenmelerini buna göre ayarlar."
+        },
+        {
+          "de": "Bei körperlich schwerer Arbeit, Krankheit oder Prüfungsstress kann man mit Gelehrten und Ärzten sprechen. Der Islam kennt Erleichterungen.",
+          "tr": "Ağır bedensel işlerde, hastalıkta ya da sınav stresinde âlimlere ve doktorlara danışılabilir. İslam kolaylıkları tanır."
+        },
+        {
+          "de": "Niemand darf andere unter Druck setzen, zu fasten oder nicht zu fasten. Das ist eine persönliche Sache zwischen Mensch und Allah.",
+          "tr": "Hiç kimse başkasını oruç tutması ya da tutmaması için baskı altına alamaz. Bu, insan ile Allah arasında kişisel bir konudur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-rukhsa",
+      "type": "concept",
+      "emoji": "🪶",
+      "term": {
+        "de": "die Erleichterung (Rukhsa)",
+        "tr": "Ruhsat"
+      },
+      "explanation": {
+        "de": "Eine erlaubte Ausnahme von einer religiösen Pflicht in besonderen Situationen.",
+        "tr": "Özel durumlarda dinî bir yükümlülükten izin verilen istisna."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "druck",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man darf andere unter Druck setzen, zu fasten.",
+        "tr": "Başkalarına oruç tutmaları için baskı yapılabilir."
+      },
+      "correct": false
+    },
+    {
+      "id": "sport",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tun viele fastende Profisportler?",
+        "tr": "Oruç tutan birçok profesyonel sporcu ne yapar?"
+      },
+      "options": [
+        {
+          "de": "Training und Ernährung anpassen",
+          "tr": "antrenman ve beslenmeyi ayarlamak"
+        },
+        {
+          "de": "mit dem Sport aufhören",
+          "tr": "sporu bırakmak"
+        },
+        {
+          "de": "nichts trinken, auch nachts nicht",
+          "tr": "gece bile hiç su içmemek"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

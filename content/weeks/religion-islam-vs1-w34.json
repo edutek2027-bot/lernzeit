@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w34",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 34,
+  "emoji": "🏠",
+  "title": {
+    "de": "Ibrahim und die Gäste",
+    "tr": "Hz. İbrahim ve misafirleri"
+  },
+  "summary": {
+    "de": "Ibrahim war sehr gastfreundlich.",
+    "tr": "İbrahim çok misafirperverdi."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was Gastfreundschaft ist.",
+      "tr": "Misafirperverliğin ne olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann Gäste freundlich empfangen.",
+      "tr": "Misafirleri güler yüzle karşılayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Willkommen!",
+        "tr": "Hoş geldiniz!"
+      },
+      "paragraphs": [
+        {
+          "de": "Eines Tages kamen fremde Gäste zu Ibrahim. Er kannte sie nicht.",
+          "tr": "Bir gün İbrahim'e tanımadığı misafirler geldi."
+        },
+        {
+          "de": "Ibrahim grüßte sie mit „Salam“ und brachte ihnen schnell gutes Essen.",
+          "tr": "İbrahim onları \"Selam\" ile karşıladı ve hemen güzel yemekler getirdi."
+        },
+        {
+          "de": "Wenn Gäste zu uns kommen, sind wir freundlich und teilen gern.",
+          "tr": "Bize misafir geldiğinde nazik davranır ve seve seve paylaşırız."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-ibrahim-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tat",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tat Ibrahim für die Gäste?",
+        "tr": "İbrahim misafirleri için ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Er brachte ihnen Essen.",
+          "tr": "Onlara yemek getirdi."
+        },
+        {
+          "de": "Er schickte sie weg.",
+          "tr": "Onları gönderdi."
+        },
+        {
+          "de": "Er schlief.",
+          "tr": "Uyudu."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "freundlich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir sind freundlich zu Gästen.",
+        "tr": "Misafirlere nazik davranırız."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w31",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 31,
+  "emoji": "👑",
+  "title": {
+    "de": "Sulaiman – ein weiser König",
+    "tr": "Hz. Süleyman – bilge bir hükümdar"
+  },
+  "summary": {
+    "de": "Sulaiman nutzte seine Gaben für das Gute.",
+    "tr": "Süleyman yeteneklerini iyilik için kullandı."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, welche Gaben Sulaiman hatte.",
+      "tr": "Hz. Süleyman'ın hangi yeteneklere sahip olduğunu anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass er Allah für alles dankte.",
+      "tr": "Onun her şey için Allah'a şükrettiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein dankbarer König",
+        "tr": "Şükreden bir hükümdar"
+      },
+      "paragraphs": [
+        {
+          "de": "Sulaiman war ein Prophet und ein König. Er verstand die Sprache der Vögel und Ameisen.",
+          "tr": "Süleyman hem peygamber hem hükümdardı. Kuşların ve karıncaların dilini anlardı."
+        },
+        {
+          "de": "Er war reich und mächtig, aber nicht hochnäsig.",
+          "tr": "Zengin ve güçlüydü ama kibirli değildi."
+        },
+        {
+          "de": "Er sagte immer: Das ist ein Geschenk von Allah. Ich will dankbar sein.",
+          "tr": "Hep şöyle derdi: Bu Allah'ın bir lütfudur. Şükretmek istiyorum."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-suleyman-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hochnaesig",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Sulaiman war hochnäsig.",
+        "tr": "Süleyman kibirliydi."
+      },
+      "correct": false
+    },
+    {
+      "id": "sprache",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Sprache verstand Sulaiman?",
+        "tr": "Süleyman hangi dili anlardı?"
+      },
+      "options": [
+        {
+          "de": "die Sprache der Vögel und Ameisen",
+          "tr": "kuşların ve karıncaların dilini"
+        },
+        {
+          "de": "nur Englisch",
+          "tr": "sadece İngilizce"
+        },
+        {
+          "de": "gar keine",
+          "tr": "hiçbirini"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

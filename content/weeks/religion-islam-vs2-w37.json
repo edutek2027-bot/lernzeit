@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w37",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 37,
+  "emoji": "🌊",
+  "title": {
+    "de": "Aschura – Allah rettet Musa",
+    "tr": "Aşure – Allah Musa'yı kurtarır"
+  },
+  "summary": {
+    "de": "An Aschura erinnern sich Muslime an Musas Rettung.",
+    "tr": "Müslümanlar Aşure gününde Musa'nın kurtuluşunu hatırlar."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, woran Aschura erinnert.",
+      "tr": "Aşure gününün neyi hatırlattığını bilirim."
+    },
+    {
+      "de": "Ich kenne die Aschura-Süßspeise.",
+      "tr": "Aşure tatlısını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Tag der Dankbarkeit",
+        "tr": "Şükür günü"
+      },
+      "paragraphs": [
+        {
+          "de": "Am Tag Aschura hat Allah Musa und sein Volk vor dem Pharao gerettet.",
+          "tr": "Aşure günü Allah Musa'yı ve kavmini Firavun'dan kurtardı."
+        },
+        {
+          "de": "Viele Muslime fasten an diesem Tag aus Dankbarkeit, so wie der Prophet Muhammad.",
+          "tr": "Birçok Müslüman bu günü, Peygamberimiz gibi şükür için oruçla geçirir."
+        },
+        {
+          "de": "In der Türkei und auf dem Balkan kochen viele Familien eine süße Speise mit vielen Zutaten und teilen sie mit den Nachbarn.",
+          "tr": "Türkiye'de ve Balkanlar'da birçok aile çok malzemeli bir tatlı pişirir ve komşularla paylaşır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-aschura",
+      "type": "concept",
+      "emoji": "🍮",
+      "term": {
+        "de": "Aschura",
+        "tr": "Aşure"
+      },
+      "explanation": {
+        "de": "Ein Gedenktag im ersten islamischen Monat.",
+        "tr": "Hicri yılın ilk ayındaki bir anma günü."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rettung",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woran erinnert Aschura?",
+        "tr": "Aşure günü neyi hatırlatır?"
+      },
+      "options": [
+        {
+          "de": "an die Rettung von Musa",
+          "tr": "Musa'nın kurtuluşunu"
+        },
+        {
+          "de": "an Weihnachten",
+          "tr": "Noel'i"
+        },
+        {
+          "de": "an den Schulbeginn",
+          "tr": "okulun başlangıcını"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "teilen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Aschura-Süßspeise wird oft mit Nachbarn geteilt.",
+        "tr": "Aşure çoğu zaman komşularla paylaşılır."
+      },
+      "correct": true
+    }
+  ]
+}

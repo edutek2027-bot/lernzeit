@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w23",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 23,
+  "emoji": "🕌",
+  "title": {
+    "de": "Itikaf – Rückzug und Einkehr",
+    "tr": "İtikâf – inzivaya çekilmek"
+  },
+  "summary": {
+    "de": "Zeit für Stille in einer lauten Welt.",
+    "tr": "Gürültülü bir dünyada sessizliğe zaman ayırmak."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Itikaf beschreiben.",
+      "tr": "İtikâfı anlatabilirim."
+    },
+    {
+      "de": "Ich kann eine Form der Stille in meinen Alltag einbauen.",
+      "tr": "Günlük hayatıma bir sessizlik anı ekleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Abschalten, um aufzutanken",
+        "tr": "Yenilenmek için uzaklaşmak"
+      },
+      "paragraphs": [
+        {
+          "de": "In den letzten zehn Tagen des Ramadan zog sich der Prophet in die Moschee zurück, um zu beten, zu lesen und nachzudenken.",
+          "tr": "Ramazan'ın son on gününde Peygamberimiz ibadet etmek, okumak ve düşünmek için mescide çekilirdi."
+        },
+        {
+          "de": "Heute machen manche Muslime einen Itikaf von einigen Tagen oder auch nur einigen Stunden.",
+          "tr": "Bugün bazı Müslümanlar birkaç günlük ya da sadece birkaç saatlik itikâfa girer."
+        },
+        {
+          "de": "Auch ohne Moschee kann man üben: das Handy für eine Stunde weglegen, still sitzen, Dhikr machen oder ein Tagebuch schreiben.",
+          "tr": "Cami olmadan da denenebilir: telefonu bir saatliğine bırakmak, sessizce oturmak, zikretmek ya da günlük yazmak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-einkehr",
+      "type": "concept",
+      "emoji": "🧘",
+      "term": {
+        "de": "die Einkehr",
+        "tr": "İç dünyaya dönmek"
+      },
+      "explanation": {
+        "de": "Zur Ruhe kommen und über sich und Allah nachdenken.",
+        "tr": "Sakinleşmek; kendini ve Allah'ı düşünmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "stunden",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Itikaf kann auch nur einige Stunden dauern.",
+        "tr": "İtikâf sadece birkaç saat de sürebilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "ueben",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie kann man Einkehr im Alltag üben?",
+        "tr": "Günlük hayatta iç dünyaya dönmek nasıl denenebilir?"
+      },
+      "options": [
+        {
+          "de": "das Handy weglegen und still sitzen",
+          "tr": "telefonu bırakıp sessizce oturmak"
+        },
+        {
+          "de": "laute Musik hören",
+          "tr": "yüksek sesle müzik dinlemek"
+        },
+        {
+          "de": "ständig chatten",
+          "tr": "sürekli mesajlaşmak"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

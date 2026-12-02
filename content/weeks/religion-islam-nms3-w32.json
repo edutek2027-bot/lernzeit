@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w32",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 32,
+  "emoji": "🌱",
+  "title": {
+    "de": "Eltern und der eigene Weg",
+    "tr": "Anne baba ve kendi yolum"
+  },
+  "summary": {
+    "de": "Respekt und Selbstständigkeit verbinden.",
+    "tr": "Saygıyı ve bağımsızlığı birleştirmek."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wo Gehorsam gegenüber Eltern Grenzen hat.",
+      "tr": "Anne babaya itaatin nerede sınırı olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann eigene Wünsche respektvoll vertreten.",
+      "tr": "Kendi isteklerimi saygıyla savunabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gütig auch im Widerspruch",
+        "tr": "Karşı çıkarken bile iyilik"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Wenn Eltern dich zu etwas Unrechtem drängen, gehorche ihnen nicht – aber begleite sie in dieser Welt auf gütige Weise (31:15).",
+          "tr": "Kur'an şöyle der: Anne baban seni haksız bir şeye zorlarsa onlara itaat etme; ama dünyada onlarla iyi geçin (31:15)."
+        },
+        {
+          "de": "In der Pubertät suchen Jugendliche ihren eigenen Weg: bei Freundschaften, Hobbys oder der Berufswahl.",
+          "tr": "Ergenlikte gençler kendi yollarını arar: arkadaşlıklarda, hobilerde ya da meslek seçiminde."
+        },
+        {
+          "de": "Eigene Wünsche kann man respektvoll vertreten: Argumente vorbringen, zuhören, nach Kompromissen suchen.",
+          "tr": "Kendi isteklerini saygıyla savunabilirsin: gerekçe göstermek, dinlemek ve uzlaşma aramak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-selbststaendig",
+      "type": "concept",
+      "emoji": "🧭",
+      "term": {
+        "de": "die Selbstständigkeit",
+        "tr": "Bağımsızlık"
+      },
+      "explanation": {
+        "de": "Eigene Entscheidungen treffen und Verantwortung dafür übernehmen.",
+        "tr": "Kendi kararlarını vermek ve sorumluluğunu almak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "grenze",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann soll man laut 31:15 den Eltern nicht gehorchen?",
+        "tr": "31:15'e göre anne babaya ne zaman itaat edilmez?"
+      },
+      "options": [
+        {
+          "de": "wenn sie zu Unrecht drängen",
+          "tr": "haksızlığa zorladıklarında"
+        },
+        {
+          "de": "wenn man keine Lust hat",
+          "tr": "canın istemediğinde"
+        },
+        {
+          "de": "nie",
+          "tr": "hiçbir zaman"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "guetig",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch bei Widerspruch soll man gütig zu den Eltern bleiben.",
+        "tr": "Karşı çıkarken bile anne babaya iyi davranmak gerekir."
+      },
+      "correct": true
+    }
+  ]
+}

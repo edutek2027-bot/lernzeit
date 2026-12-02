@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w24",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 24,
+  "emoji": "🎉",
+  "title": {
+    "de": "Eid – Freude teilen",
+    "tr": "Bayram – sevinci paylaşmak"
+  },
+  "summary": {
+    "de": "Das Fest mit Menschen feiern, die allein sind.",
+    "tr": "Bayramı yalnız olanlarla kutlamak."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann ein Fest-Projekt für Menschen in Einsamkeit planen.",
+      "tr": "Yalnız insanlar için bir bayram projesi planlayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum Freude geteilt werden soll.",
+      "tr": "Sevincin neden paylaşılması gerektiğini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Niemand bleibt allein",
+        "tr": "Kimse yalnız kalmasın"
+      },
+      "paragraphs": [
+        {
+          "de": "An einem Festtag sah der Prophet ein weinendes Kind ohne Eltern. Er nahm es mit nach Hause, und es wurde Teil seiner Familie – so erzählt man.",
+          "tr": "Anlatılana göre bir bayram günü Peygamberimiz anne babası olmayan ağlayan bir çocuk gördü. Onu evine götürdü ve çocuk ailesinin bir parçası oldu."
+        },
+        {
+          "de": "Viele Menschen sind an Festtagen einsam: ältere Menschen, Geflüchtete, Studierende fern der Familie.",
+          "tr": "Bayram günlerinde birçok insan yalnızdır: yaşlılar, mülteciler, ailesinden uzakta okuyan öğrenciler."
+        },
+        {
+          "de": "Ein Besuch im Pflegeheim, ein offenes Fest-Frühstück oder eine Nachricht kann viel Freude bringen.",
+          "tr": "Huzurevine bir ziyaret, herkese açık bir bayram kahvaltısı ya da bir mesaj çok sevinç getirebilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-einsamkeit",
+      "type": "concept",
+      "emoji": "🫂",
+      "term": {
+        "de": "die Einsamkeit",
+        "tr": "Yalnızlık"
+      },
+      "explanation": {
+        "de": "Das Gefühl, allein und nicht verbunden zu sein.",
+        "tr": "Yalnız ve bağlantısız hissetmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "idee",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was kann Einsamen am Fest Freude bringen?",
+        "tr": "Yalnız olanlara bayramda ne sevinç getirebilir?"
+      },
+      "options": [
+        {
+          "de": "ein Besuch oder eine Nachricht",
+          "tr": "bir ziyaret ya da mesaj"
+        },
+        {
+          "de": "sie ignorieren",
+          "tr": "onları görmezden gelmek"
+        },
+        {
+          "de": "nur selbst feiern",
+          "tr": "sadece kendin kutlamak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "einsam",
+      "type": "trueFalse",
+      "statement": {
+        "de": "An Festtagen sind manche Menschen einsam.",
+        "tr": "Bayram günlerinde bazı insanlar yalnızdır."
+      },
+      "correct": true
+    }
+  ]
+}

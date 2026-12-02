@@ -1,0 +1,109 @@
+{
+  "id": "religion-islam-vs1-w18",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 18,
+  "emoji": "👀",
+  "title": {
+    "de": "Meine Sinne – Geschenke von Allah",
+    "tr": "Duyularım – Allah'ın hediyeleri"
+  },
+  "summary": {
+    "de": "Mit Augen, Ohren, Nase, Mund und Händen entdecken wir die Welt.",
+    "tr": "Gözlerimizle, kulaklarımızla, burnumuzla, ağzımızla ve ellerimizle dünyayı keşfederiz."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann meine fünf Sinne nennen.",
+      "tr": "Beş duyumu sayabilirim."
+    },
+    {
+      "de": "Ich kann für meine Sinne danke sagen.",
+      "tr": "Duyularım için şükredebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Fünf Sinne",
+        "tr": "Beş duyu"
+      },
+      "paragraphs": [
+        {
+          "de": "Mit den Augen sehe ich Farben. Mit den Ohren höre ich Musik und Vögel.",
+          "tr": "Gözlerimle renkleri görürüm. Kulaklarımla müziği ve kuşları duyarım."
+        },
+        {
+          "de": "Mit der Nase rieche ich Blumen. Mit dem Mund schmecke ich Äpfel. Mit den Händen fühle ich weiches Fell.",
+          "tr": "Burnumla çiçekleri koklarım. Ağzımla elmanın tadına bakarım. Ellerimle yumuşak tüyleri hissederim."
+        },
+        {
+          "de": "Allah hat mir diese Sinne geschenkt. Dafür sage ich: Alhamdulillah!",
+          "tr": "Allah bu duyuları bana hediye etti. Bunun için \"Elhamdülillah!\" derim."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "verbs"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sinne",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "👁️ die Augen",
+            "tr": "👁️ gözler"
+          },
+          "right": {
+            "de": "sehen",
+            "tr": "görmek"
+          }
+        },
+        {
+          "left": {
+            "de": "👂 die Ohren",
+            "tr": "👂 kulaklar"
+          },
+          "right": {
+            "de": "hören",
+            "tr": "duymak"
+          }
+        },
+        {
+          "left": {
+            "de": "👃 die Nase",
+            "tr": "👃 burun"
+          },
+          "right": {
+            "de": "riechen",
+            "tr": "koklamak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geschenk",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Meine Sinne sind ein Geschenk von Allah.",
+        "tr": "Duyularım Allah'ın bir hediyesidir."
+      },
+      "correct": true
+    }
+  ]
+}

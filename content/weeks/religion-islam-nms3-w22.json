@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w22",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 22,
+  "emoji": "📊",
+  "title": {
+    "de": "Zakat – wer bekommt sie?",
+    "tr": "Zekât – kime verilir?"
+  },
+  "summary": {
+    "de": "Die acht Empfängergruppen nach 9:60.",
+    "tr": "9:60'a göre zekâtın sekiz grubu."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Empfängergruppen der Zakat nennen.",
+      "tr": "Zekât verilecek grupları sayabilirim."
+    },
+    {
+      "de": "Ich kann Zakat mit dem österreichischen Sozialstaat vergleichen.",
+      "tr": "Zekâtı Avusturya'daki sosyal devletle karşılaştırabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gezielte Hilfe",
+        "tr": "Hedefli yardım"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran nennt acht Gruppen (9:60), darunter Arme, Bedürftige, Verschuldete, Reisende in Not und Menschen, die aus Unfreiheit befreit werden sollen.",
+          "tr": "Kur'an sekiz grup sayar (9:60); bunlar arasında fakirler, yoksullar, borçlular, yolda kalmışlar ve esaretten kurtarılması gerekenler vardır."
+        },
+        {
+          "de": "Zakat ist Pflicht, kein freiwilliges Almosen. Sie verteilt Vermögen von oben nach unten.",
+          "tr": "Zekât farzdır, gönüllü bir bağış değildir. Serveti varlıklıdan ihtiyaç sahibine aktarır."
+        },
+        {
+          "de": "Auch der österreichische Sozialstaat verteilt um: durch Steuern, Mindestsicherung und Familienbeihilfe. Beide Systeme folgen der Idee sozialer Gerechtigkeit.",
+          "tr": "Avusturya sosyal devleti de vergiler, asgari güvence ve aile yardımı yoluyla yeniden dağıtım yapar. İki sistem de sosyal adalet fikrine dayanır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-umverteilung",
+      "type": "concept",
+      "emoji": "🔄",
+      "term": {
+        "de": "die Umverteilung",
+        "tr": "Yeniden dağıtım"
+      },
+      "explanation": {
+        "de": "Vermögen wird so verteilt, dass Bedürftige versorgt werden.",
+        "tr": "Servetin ihtiyaç sahipleri gözetilecek şekilde dağıtılması."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gruppen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Empfängergruppen nennt 9:60?",
+        "tr": "9:60 kaç grup sayar?"
+      },
+      "options": [
+        {
+          "de": "acht",
+          "tr": "sekiz"
+        },
+        {
+          "de": "zwei",
+          "tr": "iki"
+        },
+        {
+          "de": "zwölf",
+          "tr": "on iki"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "pflicht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zakat ist eine Pflicht, kein freiwilliges Almosen.",
+        "tr": "Zekât gönüllü bir bağış değil, farzdır."
+      },
+      "correct": true
+    }
+  ]
+}

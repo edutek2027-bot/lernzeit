@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w30",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 30,
+  "emoji": "🎵",
+  "title": {
+    "de": "Kunst, Musik und Islam",
+    "tr": "Sanat, müzik ve İslam"
+  },
+  "summary": {
+    "de": "Eine Frage mit verschiedenen Antworten.",
+    "tr": "Farklı cevapları olan bir soru."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann verschiedene muslimische Positionen zur Musik darstellen.",
+      "tr": "Müziğe dair farklı Müslüman görüşleri aktarabilirim."
+    },
+    {
+      "de": "Ich kann respektvoll mit Meinungsvielfalt umgehen.",
+      "tr": "Görüş çeşitliliğine saygıyla yaklaşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Verschiedene Sichtweisen",
+        "tr": "Farklı bakış açıları"
+      },
+      "paragraphs": [
+        {
+          "de": "Ob Musik erlaubt ist, wird unter Muslimen unterschiedlich beantwortet. Manche Gelehrte sind streng, viele erlauben Musik mit guten Inhalten.",
+          "tr": "Müziğin caiz olup olmadığı konusunda Müslümanlar farklı cevaplar verir. Bazı âlimler katıdır, birçoğu ise içeriği güzel olan müziğe izin verir."
+        },
+        {
+          "de": "In der islamischen Welt entstanden reiche Musiktraditionen: Ilahis, Sufi-Musik, Sevdalinka in Bosnien oder der osmanische Makam.",
+          "tr": "İslam dünyasında zengin müzik gelenekleri doğdu: ilahiler, tasavvuf musikisi, Bosna'da sevdalinka ya da Osmanlı makam müziği."
+        },
+        {
+          "de": "Wichtig ist: Bei Fragen mit verschiedenen gelehrten Meinungen soll man niemanden verurteilen, der eine andere Ansicht vertritt.",
+          "tr": "Önemli olan şudur: Âlimlerin farklı görüşler bildirdiği konularda başka bir görüşü benimseyen kimse kınanmamalıdır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ikhtilaf",
+      "type": "concept",
+      "emoji": "🔀",
+      "term": {
+        "de": "die Meinungsvielfalt (Ichtilaf)",
+        "tr": "İhtilaf"
+      },
+      "explanation": {
+        "de": "Unterschiedliche Meinungen unter Gelehrten zu einer Frage.",
+        "tr": "Bir konuda âlimler arasındaki farklı görüşler."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "umgang",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie geht man mit unterschiedlichen gelehrten Meinungen um?",
+        "tr": "Âlimlerin farklı görüşlerine nasıl yaklaşılır?"
+      },
+      "options": [
+        {
+          "de": "Andere Ansichten nicht verurteilen",
+          "tr": "farklı görüşleri kınamamak"
+        },
+        {
+          "de": "Alle anderen beschimpfen",
+          "tr": "herkese hakaret etmek"
+        },
+        {
+          "de": "Nie darüber reden",
+          "tr": "hiç konuşmamak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tradition",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In der islamischen Welt gibt es reiche Musiktraditionen.",
+        "tr": "İslam dünyasında zengin müzik gelenekleri vardır."
+      },
+      "correct": true
+    }
+  ]
+}

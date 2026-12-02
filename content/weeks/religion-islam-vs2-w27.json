@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w27",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 27,
+  "emoji": "🌊",
+  "title": {
+    "de": "Der Prophet Musa",
+    "tr": "Hz. Musa"
+  },
+  "summary": {
+    "de": "Musa hilft seinem Volk mit Allahs Hilfe.",
+    "tr": "Musa, Allah'ın yardımıyla kavmine yardım eder."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, wie Allah Musa und sein Volk rettete.",
+      "tr": "Allah'ın Musa'yı ve kavmini nasıl kurtardığını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Musa mutig war.",
+      "tr": "Hz. Musa'nın cesur olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Weg durch das Meer",
+        "tr": "Denizde bir yol"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Pharao war ein ungerechter König. Musa sagte ihm mutig: Lass die Menschen frei!",
+          "tr": "Firavun zalim bir kraldı. Musa ona cesaretle: İnsanları serbest bırak! dedi."
+        },
+        {
+          "de": "Musa und sein Volk flohen. Vor ihnen lag das Meer, hinter ihnen kam der Pharao.",
+          "tr": "Musa ve kavmi kaçtı. Önlerinde deniz, arkalarında Firavun vardı."
+        },
+        {
+          "de": "Allah sagte: Schlag mit dem Stab auf das Meer. Das Meer teilte sich, und alle kamen sicher hinüber.",
+          "tr": "Allah dedi ki: Asanla denize vur. Deniz ikiye ayrıldı ve herkes güvenle karşıya geçti."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "stab",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was passierte, als Musa mit dem Stab auf das Meer schlug?",
+        "tr": "Musa asasıyla denize vurunca ne oldu?"
+      },
+      "options": [
+        {
+          "de": "Das Meer teilte sich.",
+          "tr": "Deniz ikiye ayrıldı."
+        },
+        {
+          "de": "Es begann zu schneien.",
+          "tr": "Kar yağmaya başladı."
+        },
+        {
+          "de": "Nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mutig",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Musa sprach mutig mit dem Pharao.",
+        "tr": "Musa Firavun'la cesaretle konuştu."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w23",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 23,
+  "emoji": "📖",
+  "title": {
+    "de": "Der Koran – Allahs Buch",
+    "tr": "Kur'an – Allah'ın kitabı"
+  },
+  "summary": {
+    "de": "Im Ramadan lesen Muslime besonders viel im Koran.",
+    "tr": "Ramazan'da Müslümanlar Kur'an'ı özellikle çok okur."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass der Koran das heilige Buch der Muslime ist.",
+      "tr": "Kur'an'ın Müslümanların kutsal kitabı olduğunu bilirim."
+    },
+    {
+      "de": "Ich weiß, wie man den Koran achtsam behandelt.",
+      "tr": "Kur'an'a nasıl özen gösterildiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein besonderes Buch",
+        "tr": "Özel bir kitap"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran ist das heilige Buch der Muslime. Darin stehen Allahs Worte.",
+          "tr": "Kur'an, Müslümanların kutsal kitabıdır. İçinde Allah'ın sözleri vardır."
+        },
+        {
+          "de": "Im Ramadan kam der Koran zum ersten Mal zum Propheten Muhammad.",
+          "tr": "Kur'an ilk kez Ramazan ayında Peygamberimize geldi."
+        },
+        {
+          "de": "Wir legen den Koran an einen sauberen Platz und berühren ihn mit sauberen Händen.",
+          "tr": "Kur'an'ı temiz bir yere koyar ve ona temiz ellerle dokunuruz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-koran",
+      "type": "concept",
+      "emoji": "📖",
+      "term": {
+        "de": "der Koran",
+        "tr": "Kur'an"
+      },
+      "explanation": {
+        "de": "Der Koran ist das heilige Buch mit Allahs Worten.",
+        "tr": "Kur'an, Allah'ın sözlerini içeren kutsal kitaptır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ramadan",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran kam zum ersten Mal im Ramadan.",
+        "tr": "Kur'an ilk kez Ramazan'da geldi."
+      },
+      "correct": true
+    },
+    {
+      "id": "platz",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin legen wir den Koran?",
+        "tr": "Kur'an'ı nereye koyarız?"
+      },
+      "options": [
+        {
+          "de": "an einen sauberen Platz",
+          "tr": "temiz bir yere"
+        },
+        {
+          "de": "auf den Boden",
+          "tr": "yere"
+        },
+        {
+          "de": "in den Mülleimer",
+          "tr": "çöp kutusuna"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w29",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 29,
+  "emoji": "❤️",
+  "title": {
+    "de": "Der Wert des Lebens",
+    "tr": "Hayatın değeri"
+  },
+  "summary": {
+    "de": "Bioethische Fragen aus islamischer Sicht.",
+    "tr": "İslami bakış açısından biyoetik sorular."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum das Leben im Islam heilig ist.",
+      "tr": "Hayatın İslam'da neden kutsal olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann zu einer Frage wie Organspende verschiedene Meinungen darstellen.",
+      "tr": "Organ bağışı gibi bir konuda farklı görüşleri aktarabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Leben retten",
+        "tr": "Bir hayat kurtarmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Wer ein Leben rettet, ist, als hätte er die ganze Menschheit gerettet (5:32). Das Leben ist ein Geschenk Allahs.",
+          "tr": "Kim bir hayat kurtarırsa bütün insanlığı kurtarmış gibidir (5:32). Hayat Allah'ın bir hediyesidir."
+        },
+        {
+          "de": "Organspende ist unter muslimischen Gelehrten diskutiert. Viele Fatwa-Gremien erlauben sie, wenn sie freiwillig ist und Leben rettet. Andere sind zurückhaltend.",
+          "tr": "Organ bağışı Müslüman âlimler arasında tartışılmıştır. Birçok fetva kurulu, gönüllü olması ve hayat kurtarması şartıyla buna izin verir. Bazıları ise çekincelidir."
+        },
+        {
+          "de": "In ethischen Fragen ist es wichtig, Argumente zu kennen, Gelehrte zu befragen und andere Meinungen zu respektieren.",
+          "tr": "Etik sorularda argümanları bilmek, âlimlere danışmak ve farklı görüşlere saygı göstermek önemlidir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-fatwa",
+      "type": "concept",
+      "emoji": "📜",
+      "term": {
+        "de": "die Fatwa",
+        "tr": "Fetva"
+      },
+      "explanation": {
+        "de": "Ein religiöses Rechtsgutachten von einer Gelehrten oder einem Gelehrten.",
+        "tr": "Bir âlimin verdiği dinî hukuki görüş."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "diskutiert",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Unter Gelehrten gibt es zur Organspende verschiedene Meinungen.",
+        "tr": "Âlimler arasında organ bağışı konusunda farklı görüşler vardır."
+      },
+      "correct": true
+    },
+    {
+      "id": "fatwa",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine Fatwa?",
+        "tr": "Fetva nedir?"
+      },
+      "options": [
+        {
+          "de": "ein religiöses Rechtsgutachten",
+          "tr": "dinî hukuki görüş"
+        },
+        {
+          "de": "ein Gebet",
+          "tr": "bir dua"
+        },
+        {
+          "de": "ein Fest",
+          "tr": "bir bayram"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

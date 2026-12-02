@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w36",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 36,
+  "emoji": "🧳",
+  "title": {
+    "de": "Hidschra – Migration damals und heute",
+    "tr": "Hicret – dün ve bugün göç"
+  },
+  "summary": {
+    "de": "Was die Hidschra über Flucht und Aufnahme lehrt.",
+    "tr": "Hicretin göç ve kabul hakkında öğrettikleri."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Parallelen zwischen der Hidschra und heutiger Migration ziehen.",
+      "tr": "Hicret ile bugünkü göç arasında benzerlikler kurabilirim."
+    },
+    {
+      "de": "Ich kann die Rolle der Ansar als Vorbild beschreiben.",
+      "tr": "Ensarın örnek rolünü anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Fremd sein und aufgenommen werden",
+        "tr": "Yabancı olmak ve kabul görmek"
+      },
+      "paragraphs": [
+        {
+          "de": "Mit dem Jahr 1449 beginnt ein neues Hidschri-Jahr. Die Hidschra war eine Flucht vor Verfolgung.",
+          "tr": "1449 ile yeni bir hicri yıl başlıyor. Hicret, baskıdan kaçıştı."
+        },
+        {
+          "de": "Die Ansar in Medina nahmen die Geflüchteten auf. Der Koran lobt sie: Sie lieben die, die zu ihnen auswandern, und bevorzugen sie vor sich selbst (59:9).",
+          "tr": "Medineli ensar göç edenleri bağırlarına bastı. Kur'an onları över: Kendilerine göç edenleri severler ve onları kendilerine tercih ederler (59:9)."
+        },
+        {
+          "de": "Auch heute verlassen Menschen ihre Heimat. Viele Familien in Österreich haben eine Migrationsgeschichte. Aufnahme braucht Offenheit von beiden Seiten.",
+          "tr": "Bugün de insanlar yurtlarını terk ediyor. Avusturya'daki birçok ailenin bir göç hikâyesi var. Uyum her iki tarafın da açıklığını gerektirir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ansar",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "die Ansar",
+        "tr": "Ensar"
+      },
+      "explanation": {
+        "de": "Die Helfer in Medina, die die Auswanderer aufnahmen.",
+        "tr": "Göç edenleri kabul eden Medineli yardımcılar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ansar",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wofür lobt der Koran die Ansar?",
+        "tr": "Kur'an ensarı neden över?"
+      },
+      "options": [
+        {
+          "de": "Sie nahmen die Geflüchteten auf und teilten.",
+          "tr": "Göç edenleri kabul edip paylaştılar."
+        },
+        {
+          "de": "Sie bauten Mauern.",
+          "tr": "Duvar ördüler."
+        },
+        {
+          "de": "Sie schickten alle weg.",
+          "tr": "Herkesi geri gönderdiler."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "flucht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Hidschra war eine Flucht vor Verfolgung.",
+        "tr": "Hicret, baskıdan kaçıştı."
+      },
+      "correct": true
+    }
+  ]
+}

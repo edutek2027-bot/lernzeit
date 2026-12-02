@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w18",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 18,
+  "emoji": "🧩",
+  "title": {
+    "de": "Qadar und freier Wille",
+    "tr": "Kader ve özgür irade"
+  },
+  "summary": {
+    "de": "Ist alles vorherbestimmt – oder bin ich frei?",
+    "tr": "Her şey önceden belirlenmiş mi, yoksa özgür müyüm?"
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Glauben an Qadar erklären.",
+      "tr": "Kader inancını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann begründen, warum der Mensch trotzdem verantwortlich ist.",
+      "tr": "İnsanın yine de neden sorumlu olduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wissen und Wählen",
+        "tr": "Bilmek ve seçmek"
+      },
+      "paragraphs": [
+        {
+          "de": "Muslime glauben, dass Allah alles weiß und nichts ohne seinen Willen geschieht. Das nennt man Qadar.",
+          "tr": "Müslümanlar Allah'ın her şeyi bildiğine ve onun dilemesi dışında hiçbir şeyin olmadığına inanır. Buna kader denir."
+        },
+        {
+          "de": "Gleichzeitig sagt der Koran: Wer will, der glaube, und wer will, der glaube nicht (18:29). Der Mensch hat eine echte Wahl.",
+          "tr": "Aynı zamanda Kur'an şöyle der: Dileyen inansın, dileyen inkâr etsin (18:29). İnsanın gerçek bir seçimi vardır."
+        },
+        {
+          "de": "Viele Gelehrte erklären: Allahs Wissen zwingt uns nicht. Wir entscheiden – und tragen dafür Verantwortung. Qadar ist kein Grund, sich nicht anzustrengen.",
+          "tr": "Birçok âlim şöyle açıklar: Allah'ın bilmesi bizi zorlamaz. Biz karar veririz ve bunun sorumluluğunu taşırız. Kader, çaba göstermemek için bir bahane değildir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-qadar",
+      "type": "concept",
+      "emoji": "🧩",
+      "term": {
+        "de": "die Vorherbestimmung (Qadar)",
+        "tr": "Kader"
+      },
+      "explanation": {
+        "de": "Der Glaube, dass alles mit Allahs Wissen und Willen geschieht.",
+        "tr": "Her şeyin Allah'ın bilgisi ve dilemesiyle olduğuna inanmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vers",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 18:29?",
+        "tr": "18:29 ne der?"
+      },
+      "options": [
+        {
+          "de": "Wer will, der glaube, und wer will, der glaube nicht.",
+          "tr": "Dileyen inansın, dileyen inkâr etsin."
+        },
+        {
+          "de": "Alles ist sinnlos.",
+          "tr": "Her şey anlamsızdır."
+        },
+        {
+          "de": "Menschen haben keine Wahl.",
+          "tr": "İnsanların seçimi yoktur."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ausrede",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Qadar ist eine Ausrede, sich nicht anzustrengen.",
+        "tr": "Kader, çaba göstermemek için bir bahanedir."
+      },
+      "correct": false
+    }
+  ]
+}

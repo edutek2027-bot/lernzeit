@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w17",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 17,
+  "emoji": "🌌",
+  "title": {
+    "de": "Isra und Miradsch",
+    "tr": "İsra ve Miraç"
+  },
+  "summary": {
+    "de": "Die Nachtreise verbindet Mekka, Jerusalem und den Himmel.",
+    "tr": "Gece yolculuğu Mekke'yi, Kudüs'ü ve gökleri birbirine bağlar."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Nachtreise anhand von Sure 17:1 erklären.",
+      "tr": "Gece yolculuğunu İsra Suresi'nin 1. ayetiyle açıklayabilirim."
+    },
+    {
+      "de": "Ich kann die Bedeutung Jerusalems für die drei Religionen beschreiben.",
+      "tr": "Kudüs'ün üç din için önemini anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gepriesen sei, der reisen ließ",
+        "tr": "Yürüten Allah'ı tenzih ederim"
+      },
+      "paragraphs": [
+        {
+          "de": "Sure 17 beginnt: Gepriesen sei, der seinen Diener bei Nacht von der heiligen Moschee zur fernen Moschee reisen ließ.",
+          "tr": "İsra Suresi şöyle başlar: Kulunu geceleyin Mescid-i Haram'dan Mescid-i Aksa'ya yürüten Allah'ı tenzih ederim."
+        },
+        {
+          "de": "Die Nachtreise geschah in einer schweren Zeit: Der Prophet hatte kurz zuvor seine Frau Khadidscha und seinen Onkel Abu Talib verloren. Die Reise war ein Trost.",
+          "tr": "Gece yolculuğu zor bir dönemde oldu: Peygamberimiz kısa süre önce eşi Hatice'yi ve amcası Ebû Tâlib'i kaybetmişti. Bu yolculuk bir teselliydi."
+        },
+        {
+          "de": "Jerusalem ist für Juden, Christen und Muslime heilig. Die al-Aqsa-Moschee war die erste Gebetsrichtung der Muslime.",
+          "tr": "Kudüs Yahudiler, Hristiyanlar ve Müslümanlar için kutsaldır. Mescid-i Aksa, Müslümanların ilk kıblesiydi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-erste-qibla",
+      "type": "concept",
+      "emoji": "🧭",
+      "term": {
+        "de": "die erste Qibla",
+        "tr": "İlk kıble"
+      },
+      "explanation": {
+        "de": "Bevor Muslime zur Kaaba beteten, beteten sie in Richtung Jerusalem.",
+        "tr": "Müslümanlar Kâbe'ye yönelmeden önce Kudüs'e yönelerek namaz kılardı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "trost",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum war die Nachtreise ein Trost?",
+        "tr": "Gece yolculuğu neden bir teselliydi?"
+      },
+      "options": [
+        {
+          "de": "weil der Prophet kurz zuvor geliebte Menschen verloren hatte",
+          "tr": "Peygamberimiz kısa süre önce sevdiklerini kaybetmişti"
+        },
+        {
+          "de": "weil er Urlaub brauchte",
+          "tr": "tatile ihtiyacı vardı"
+        },
+        {
+          "de": "weil er reich wurde",
+          "tr": "zengin oldu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "qibla",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Jerusalem war die erste Gebetsrichtung der Muslime.",
+        "tr": "Kudüs Müslümanların ilk kıblesiydi."
+      },
+      "correct": true
+    }
+  ]
+}

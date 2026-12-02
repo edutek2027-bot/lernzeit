@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w34",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 34,
+  "emoji": "🇦🇹",
+  "title": {
+    "de": "Muslime in Österreich",
+    "tr": "Avusturya'da Müslümanlar"
+  },
+  "summary": {
+    "de": "Wir lernen die muslimische Vielfalt in unserem Land kennen.",
+    "tr": "Ülkemizdeki Müslüman çeşitliliğini tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Muslime in Österreich aus vielen Ländern stammen.",
+      "tr": "Avusturya'daki Müslümanların birçok ülkeden geldiğini bilirim."
+    },
+    {
+      "de": "Ich weiß, dass der islamische Religionsunterricht gesetzlich geregelt ist.",
+      "tr": "İslam din dersinin yasayla düzenlendiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Viele Wurzeln, eine Heimat",
+        "tr": "Birçok kök, tek yurt"
+      },
+      "paragraphs": [
+        {
+          "de": "In Österreich leben Muslime mit Wurzeln in der Türkei, Bosnien, Albanien, Afghanistan, Syrien, Tschetschenien und vielen anderen Ländern. Viele sind hier geboren.",
+          "tr": "Avusturya'da kökleri Türkiye, Bosna, Arnavutluk, Afganistan, Suriye, Çeçenistan ve daha birçok ülkeye dayanan Müslümanlar yaşar. Birçoğu burada doğmuştur."
+        },
+        {
+          "de": "Sie sprechen verschiedene Sprachen und haben verschiedene Bräuche – aber sie beten alle in Richtung der Kaaba.",
+          "tr": "Farklı diller konuşur ve farklı geleneklere sahiptirler; ama hepsi Kâbe'ye yönelerek namaz kılar."
+        },
+        {
+          "de": "Weil der Islam in Österreich gesetzlich anerkannt ist, gibt es islamischen Religionsunterricht – so wie unseren.",
+          "tr": "İslam Avusturya'da yasal olarak tanındığı için İslam din dersi vardır, tıpkı bizimki gibi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-heimat",
+      "type": "concept",
+      "emoji": "🏡",
+      "term": {
+        "de": "die Heimat",
+        "tr": "Yurt"
+      },
+      "explanation": {
+        "de": "Heimat ist der Ort, an dem man sich zu Hause fühlt.",
+        "tr": "Yurt, insanın kendini evinde hissettiği yerdir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "geboren",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Viele Muslime in Österreich sind hier geboren.",
+        "tr": "Avusturya'daki birçok Müslüman burada doğmuştur."
+      },
+      "correct": true
+    },
+    {
+      "id": "gemeinsam",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was haben alle Muslime gemeinsam?",
+        "tr": "Bütün Müslümanların ortak noktası nedir?"
+      },
+      "options": [
+        {
+          "de": "Sie beten in Richtung der Kaaba.",
+          "tr": "Kâbe'ye yönelerek namaz kılarlar."
+        },
+        {
+          "de": "Sie sprechen alle Türkisch.",
+          "tr": "Hepsi Türkçe konuşur."
+        },
+        {
+          "de": "Sie wohnen alle in Wien.",
+          "tr": "Hepsi Viyana'da yaşar."
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

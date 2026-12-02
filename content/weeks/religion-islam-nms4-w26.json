@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w26",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 26,
+  "emoji": "🔍",
+  "title": {
+    "de": "Idschtihad – Islam in neuen Zeiten",
+    "tr": "İçtihat – yeni zamanlarda İslam"
+  },
+  "summary": {
+    "de": "Wie Gelehrte neue Fragen beantworten.",
+    "tr": "Âlimlerin yeni sorulara nasıl cevap verdiği."
+  },
+  "lehrplanArea": {
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Idschtihad ist.",
+      "tr": "İçtihadın ne olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Beispiele für neue Fragen nennen.",
+      "tr": "Yeni sorulara örnekler verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mit Verstand urteilen",
+        "tr": "Akılla hüküm vermek"
+      },
+      "paragraphs": [
+        {
+          "de": "Als der Prophet Muadh in den Jemen schickte, fragte er: Wie wirst du urteilen? Muadh: Nach dem Koran, dann nach der Sunna, und dann mit meinem eigenen Urteil.",
+          "tr": "Peygamberimiz Muaz'ı Yemen'e gönderirken sordu: Nasıl hüküm vereceksin? Muaz: Kur'an'la, sonra sünnetle, sonra kendi görüşümle, dedi."
+        },
+        {
+          "de": "Dieses eigenständige, sorgfältige Urteilen heißt Idschtihad.",
+          "tr": "Bu bağımsız ve titiz hüküm çıkarmaya içtihat denir."
+        },
+        {
+          "de": "Heute gibt es neue Fragen: Darf man online beten lernen? Gilt eine Spende per App? Wie fastet man nahe dem Nordpol? Gelehrte suchen Antworten mit Koran, Sunna und Verstand.",
+          "tr": "Bugün yeni sorular var: İnternetten namaz öğrenilebilir mi? Uygulama üzerinden bağış geçerli mi? Kutup yakınında nasıl oruç tutulur? Âlimler Kur'an, sünnet ve akılla cevap arar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-idschtihad",
+      "type": "concept",
+      "emoji": "🔍",
+      "term": {
+        "de": "der Idschtihad",
+        "tr": "İçtihat"
+      },
+      "explanation": {
+        "de": "Die eigenständige Bemühung von Gelehrten, eine religiöse Frage zu beantworten.",
+        "tr": "Âlimlerin dinî bir soruyu cevaplamak için gösterdiği bağımsız çaba."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "muadh",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was nannte Muadh als dritte Quelle?",
+        "tr": "Muaz üçüncü kaynak olarak neyi söyledi?"
+      },
+      "options": [
+        {
+          "de": "sein eigenes Urteil",
+          "tr": "kendi görüşünü"
+        },
+        {
+          "de": "Gerüchte",
+          "tr": "söylentileri"
+        },
+        {
+          "de": "das Los",
+          "tr": "kurayı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "neu",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Für neue Fragen braucht es Idschtihad.",
+        "tr": "Yeni sorular için içtihat gerekir."
+      },
+      "correct": true
+    }
+  ]
+}

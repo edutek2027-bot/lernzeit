@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w21",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 21,
+  "emoji": "🏫",
+  "title": {
+    "de": "Fasten in Österreich",
+    "tr": "Avusturya'da oruç"
+  },
+  "summary": {
+    "de": "Fasten in Schule, Sport und Alltag einer nichtmuslimischen Mehrheit.",
+    "tr": "Çoğunluğu Müslüman olmayan bir toplumda okulda, sporda ve günlük hayatta oruç."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Situationen beschreiben, in denen Fasten in Österreich herausfordernd ist.",
+      "tr": "Avusturya'da orucun zorlayıcı olduğu durumları anlatabilirim."
+    },
+    {
+      "de": "Ich kann Mitschülerinnen und Mitschülern das Fasten erklären.",
+      "tr": "Sınıf arkadaşlarıma orucu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ramadan im Schulalltag",
+        "tr": "Okul hayatında Ramazan"
+      },
+      "paragraphs": [
+        {
+          "de": "In Österreich ist Ramadan kein Feiertag. Schularbeiten, Turnstunden und Ausflüge gehen weiter.",
+          "tr": "Avusturya'da Ramazan tatil değildir. Sınavlar, beden eğitimi dersleri ve geziler devam eder."
+        },
+        {
+          "de": "Wer fastet, kann mit Lehrkräften sprechen, zum Beispiel über Sport bei Hitze. Gleichzeitig gilt: Wer sich unwohl fühlt, darf das Fasten brechen.",
+          "tr": "Oruç tutan öğrenci öğretmenleriyle konuşabilir; örneğin sıcak havada spor hakkında. Aynı zamanda: Kendini kötü hisseden orucunu açabilir."
+        },
+        {
+          "de": "Viele Mitschülerinnen und Mitschüler sind neugierig. Eine freundliche Erklärung oder eine Einladung zum Iftar baut Brücken.",
+          "tr": "Birçok sınıf arkadaşı merak eder. Nazik bir açıklama ya da iftar daveti köprü kurar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-dialog-alltag",
+      "type": "concept",
+      "emoji": "💬",
+      "term": {
+        "de": "Dialog im Alltag",
+        "tr": "Günlük hayatta diyalog"
+      },
+      "explanation": {
+        "de": "Über den eigenen Glauben sprechen und Fragen offen beantworten.",
+        "tr": "Kendi inancın hakkında konuşmak ve soruları açıkça cevaplamak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "feiertag",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In Österreich ist Ramadan ein gesetzlicher Feiertag.",
+        "tr": "Avusturya'da Ramazan resmî tatildir."
+      },
+      "correct": false
+    },
+    {
+      "id": "unwohl",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gilt, wenn man sich beim Fasten unwohl fühlt?",
+        "tr": "Oruçluyken kendini kötü hisseden ne yapmalı?"
+      },
+      "options": [
+        {
+          "de": "Man darf das Fasten brechen.",
+          "tr": "Orucunu açabilir."
+        },
+        {
+          "de": "Man muss weiterfasten.",
+          "tr": "Oruca devam etmek zorundadır."
+        },
+        {
+          "de": "Man darf nichts sagen.",
+          "tr": "Hiçbir şey söylememelidir."
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

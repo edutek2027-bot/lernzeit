@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w20",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 20,
+  "emoji": "🌙",
+  "title": {
+    "de": "Ramadan – was Fasten mit uns macht",
+    "tr": "Ramazan – orucun bize kazandırdıkları"
+  },
+  "summary": {
+    "de": "Fasten stärkt Willen, Mitgefühl und Gottesbewusstsein.",
+    "tr": "Oruç iradeyi, merhameti ve Allah bilincini güçlendirir."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Fasten für Körper und Seele bedeutet.",
+      "tr": "Orucun beden ve ruh için ne anlama geldiğini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann einen eigenen Ramadan-Plan erstellen.",
+      "tr": "Kendi Ramazan planımı yapabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mehr als nicht essen",
+        "tr": "Aç kalmaktan fazlası"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Wer nicht aufhört zu lügen und schlecht zu handeln, bei dem braucht Allah nicht, dass er aufs Essen verzichtet.",
+          "tr": "Peygamberimiz şöyle buyurdu: Yalanı ve kötü davranışı bırakmayanın yemeyi içmeyi bırakmasına Allah'ın ihtiyacı yoktur."
+        },
+        {
+          "de": "Das Fasten soll uns also auch innerlich verändern: geduldiger, freundlicher, dankbarer.",
+          "tr": "Yani oruç bizi içten de değiştirmelidir: daha sabırlı, daha nazik, daha şükreden."
+        },
+        {
+          "de": "Ein Ramadan-Plan für Kinder: täglich etwas Koran lesen, eine gute Tat, beim Iftar helfen.",
+          "tr": "Çocuklar için bir Ramazan planı: her gün biraz Kur'an okumak, bir iyilik yapmak, iftarda yardım etmek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-wille",
+      "type": "concept",
+      "emoji": "💪",
+      "term": {
+        "de": "die Willenskraft",
+        "tr": "İrade"
+      },
+      "explanation": {
+        "de": "Willenskraft heißt: Nein sagen können, auch wenn man etwas gerne möchte.",
+        "tr": "İrade, bir şeyi çok istesek bile \"hayır\" diyebilmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "innerlich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Fasten geht es auch darum, nicht zu lügen und freundlich zu sein.",
+        "tr": "Oruç aynı zamanda yalan söylememek ve nazik olmakla ilgilidir."
+      },
+      "correct": true
+    },
+    {
+      "id": "plan",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was passt in einen Ramadan-Plan für Kinder?",
+        "tr": "Çocuklar için bir Ramazan planına ne uyar?"
+      },
+      "options": [
+        {
+          "de": "jeden Tag eine gute Tat",
+          "tr": "her gün bir iyilik"
+        },
+        {
+          "de": "viel streiten",
+          "tr": "çok kavga etmek"
+        },
+        {
+          "de": "nichts trinken, obwohl man krank ist",
+          "tr": "hasta olduğu hâlde su içmemek"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

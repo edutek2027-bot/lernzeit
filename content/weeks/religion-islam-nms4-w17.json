@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w17",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 17,
+  "emoji": "🕍",
+  "title": {
+    "de": "Jerusalem – Stadt dreier Religionen",
+    "tr": "Kudüs – üç dinin şehri"
+  },
+  "summary": {
+    "de": "Die Nachtreise und das Zusammenleben in einer heiligen Stadt.",
+    "tr": "Gece yolculuğu ve kutsal bir şehirde birlikte yaşamak."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Bedeutung Jerusalems für drei Religionen erklären.",
+      "tr": "Kudüs'ün üç din için önemini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann über den Nahostkonflikt respektvoll und ohne Hass sprechen.",
+      "tr": "Ortadoğu çatışması hakkında nefret dili kullanmadan saygıyla konuşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Heilig für viele",
+        "tr": "Birçokları için kutsal"
+      },
+      "paragraphs": [
+        {
+          "de": "Für Muslime ist Jerusalem das Ziel der Nachtreise und der Ort der al-Aqsa-Moschee, der drittheiligsten Moschee.",
+          "tr": "Müslümanlar için Kudüs, gece yolculuğunun varış yeri ve üçüncü kutsal mescit olan Mescid-i Aksa'nın bulunduğu yerdir."
+        },
+        {
+          "de": "Für Juden ist Jerusalem die Stadt des Tempels, für Christen der Ort von Kreuzigung und Auferstehung.",
+          "tr": "Yahudiler için Kudüs Mabet'in şehri, Hristiyanlar için çarmıh ve diriliş yeridir."
+        },
+        {
+          "de": "Der Nahostkonflikt berührt viele Menschen emotional. Mitgefühl mit Leidenden ist richtig – Hass gegen Jüdinnen und Juden oder gegen Musliminnen und Muslime nie.",
+          "tr": "Ortadoğu çatışması birçok insanı duygusal olarak etkiler. Acı çekenlere merhamet duymak doğrudur; ama Yahudilere ya da Müslümanlara karşı nefret asla doğru değildir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-drittheilig",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "die drittheiligste Moschee",
+        "tr": "Üçüncü kutsal mescit"
+      },
+      "explanation": {
+        "de": "Nach Mekka und Medina ist die al-Aqsa-Moschee die drittheiligste Stätte im Islam.",
+        "tr": "Mekke ve Medine'den sonra Mescid-i Aksa İslam'ın üçüncü kutsal mekânıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rang",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Die al-Aqsa-Moschee ist im Islam die …",
+        "tr": "Mescid-i Aksa İslam'da …"
+      },
+      "options": [
+        {
+          "de": "drittheiligste Moschee",
+          "tr": "üçüncü kutsal mescittir"
+        },
+        {
+          "de": "größte Moschee der Welt",
+          "tr": "dünyanın en büyük camisidir"
+        },
+        {
+          "de": "neueste Moschee",
+          "tr": "en yeni camidir"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hass",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mitgefühl mit Leidenden rechtfertigt Hass auf eine Religionsgruppe.",
+        "tr": "Acı çekenlere merhamet, bir dinî gruba nefreti haklı çıkarır."
+      },
+      "correct": false
+    }
+  ]
+}

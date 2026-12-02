@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w30",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 30,
+  "emoji": "🐈",
+  "title": {
+    "de": "Lieb zu Tieren",
+    "tr": "Hayvanlara iyi davranmak"
+  },
+  "summary": {
+    "de": "Der Prophet Muhammad war gut zu Tieren.",
+    "tr": "Peygamberimiz hayvanlara iyi davranırdı."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, wie ich gut zu Tieren bin.",
+      "tr": "Hayvanlara nasıl iyi davranacağımı bilirim."
+    },
+    {
+      "de": "Ich kann eine Geschichte über den Propheten und eine Katze erzählen.",
+      "tr": "Peygamberimiz ve bir kedi hakkında hikâye anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die schlafende Katze",
+        "tr": "Uyuyan kedi"
+      },
+      "paragraphs": [
+        {
+          "de": "Man erzählt: Eine Katze schlief auf dem Mantel des Propheten.",
+          "tr": "Anlatılır ki bir kedi Peygamberimizin hırkasının üzerinde uyuyordu."
+        },
+        {
+          "de": "Der Prophet wollte sie nicht wecken. Er ließ die Katze schlafen.",
+          "tr": "Peygamberimiz onu uyandırmak istemedi. Kedinin uyumasına izin verdi."
+        },
+        {
+          "de": "Auch wir sind lieb zu Tieren: Wir geben ihnen Futter und Wasser und tun ihnen nicht weh.",
+          "tr": "Biz de hayvanlara iyi davranırız: Onlara yem ve su verir, canlarını yakmayız."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "katze",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was machte der Prophet mit der schlafenden Katze?",
+        "tr": "Peygamberimiz uyuyan kediye ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Er ließ sie schlafen.",
+          "tr": "Uyumasına izin verdi."
+        },
+        {
+          "de": "Er weckte sie.",
+          "tr": "Onu uyandırdı."
+        },
+        {
+          "de": "Er jagte sie weg.",
+          "tr": "Onu kovaladı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "futter",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Tiere brauchen Futter und Wasser.",
+        "tr": "Hayvanların yeme ve suya ihtiyacı vardır."
+      },
+      "correct": true
+    }
+  ]
+}

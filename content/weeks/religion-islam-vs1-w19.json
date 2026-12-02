@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w19",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 19,
+  "emoji": "📄",
+  "title": {
+    "de": "Mein erstes Zeugnis",
+    "tr": "İlk karnem"
+  },
+  "summary": {
+    "de": "Wir schauen, was wir schon gelernt haben.",
+    "tr": "Şimdiye kadar neler öğrendiğimize bakıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, was ich schon gut kann.",
+      "tr": "Neleri iyi yapabildiğimi söyleyebilirim."
+    },
+    {
+      "de": "Ich weiß: Wer sich bemüht, macht Allah froh.",
+      "tr": "Çaba gösterenin Allah'ı hoşnut ettiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ich habe viel gelernt",
+        "tr": "Çok şey öğrendim"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein halbes Schuljahr ist vorbei. Ich kann schon Buchstaben und Zahlen.",
+          "tr": "Okulun yarısı bitti. Artık harfleri ve sayıları biliyorum."
+        },
+        {
+          "de": "Manches ist noch schwer. Das ist in Ordnung. Ich übe weiter.",
+          "tr": "Bazı şeyler hâlâ zor. Bu normal. Çalışmaya devam ederim."
+        },
+        {
+          "de": "Allah freut sich, wenn ich mich anstrenge. Ich sage: Alhamdulillah für alles, was ich gelernt habe.",
+          "tr": "Çaba gösterdiğimde Allah hoşnut olur. Öğrendiğim her şey için \"Elhamdülillah\" derim."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ueben",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn etwas schwer ist, übe ich weiter.",
+        "tr": "Bir şey zor olduğunda çalışmaya devam ederim."
+      },
+      "correct": true
+    },
+    {
+      "id": "sagen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sage ich für das, was ich gelernt habe?",
+        "tr": "Öğrendiklerim için ne derim?"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Tschüss",
+          "tr": "Hoşça kal"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

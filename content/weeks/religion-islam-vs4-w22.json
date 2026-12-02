@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w22",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 22,
+  "emoji": "📦",
+  "title": {
+    "de": "Unsere Spendenaktion",
+    "tr": "Yardım kampanyamız"
+  },
+  "summary": {
+    "de": "Wir planen gemeinsam eine Sadaqa-Aktion.",
+    "tr": "Birlikte bir sadaka kampanyası planlıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann eine Hilfsaktion planen.",
+      "tr": "Bir yardım kampanyası planlayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass auch kleine Gaben zählen.",
+      "tr": "Küçük bağışların da önemli olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Jede Gabe zählt",
+        "tr": "Her bağış önemlidir"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet war in jedem Monat großzügig – im Ramadan aber am großzügigsten.",
+          "tr": "Peygamberimiz her ay cömertti; ama Ramazan'da en cömert hâlindeydi."
+        },
+        {
+          "de": "Die 4. Klasse sammelt Schulsachen für Kinder, die wenig haben.",
+          "tr": "Dördüncü sınıf, imkânı az olan çocuklar için okul malzemesi topluyor."
+        },
+        {
+          "de": "Der Prophet sagte: Schützt euch vor dem Feuer, und sei es mit einer halben Dattel. Auch kleine Gaben zählen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Yarım hurmayla da olsa kendinizi ateşten koruyun. Küçük bağışlar da önemlidir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-grosszuegig",
+      "type": "concept",
+      "emoji": "🎁",
+      "term": {
+        "de": "die Großzügigkeit",
+        "tr": "Cömertlik"
+      },
+      "explanation": {
+        "de": "Großzügig ist, wer gern gibt und teilt.",
+        "tr": "Cömert, seve seve veren ve paylaşan kişidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "dattel",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt der Hadith über die halbe Dattel?",
+        "tr": "Yarım hurma hadisi ne anlatır?"
+      },
+      "options": [
+        {
+          "de": "Auch kleine Gaben zählen.",
+          "tr": "Küçük bağışlar da önemlidir."
+        },
+        {
+          "de": "Datteln sind ungesund.",
+          "tr": "Hurma sağlıksızdır."
+        },
+        {
+          "de": "Nur große Gaben zählen.",
+          "tr": "Sadece büyük bağışlar önemlidir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ramadan",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet war im Ramadan besonders großzügig.",
+        "tr": "Peygamberimiz Ramazan'da özellikle cömertti."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w37",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 37,
+  "emoji": "🐜",
+  "title": {
+    "de": "Sulaiman und die Ameise",
+    "tr": "Hz. Süleyman ve karınca"
+  },
+  "summary": {
+    "de": "Auch kleine Tiere sind wichtig.",
+    "tr": "Küçük hayvanlar da önemlidir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Sulaiman und der Ameise erzählen.",
+      "tr": "Hz. Süleyman ile karıncanın hikâyesini anlatabilirim."
+    },
+    {
+      "de": "Ich passe auch auf kleine Tiere auf.",
+      "tr": "Küçük hayvanlara da dikkat ederim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die kluge Ameise",
+        "tr": "Akıllı karınca"
+      },
+      "paragraphs": [
+        {
+          "de": "Sulaiman war ein König. Er konnte die Tiere verstehen.",
+          "tr": "Süleyman bir kraldı. Hayvanların dilini anlardı."
+        },
+        {
+          "de": "Eine kleine Ameise rief: „Schnell in die Häuser, sonst werden wir zertreten!“",
+          "tr": "Küçük bir karınca bağırdı: \"Çabuk yuvalarınıza girin, yoksa ezileceğiz!\""
+        },
+        {
+          "de": "Sulaiman lächelte. Er passte auf, dass den Ameisen nichts passierte.",
+          "tr": "Süleyman gülümsedi. Karıncalara bir şey olmamasına dikkat etti."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-suleyman-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "koenig",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was konnte Sulaiman?",
+        "tr": "Süleyman ne yapabiliyordu?"
+      },
+      "options": [
+        {
+          "de": "die Tiere verstehen",
+          "tr": "hayvanların dilini anlamak"
+        },
+        {
+          "de": "fliegen",
+          "tr": "uçmak"
+        },
+        {
+          "de": "unsichtbar sein",
+          "tr": "görünmez olmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ameisen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Sulaiman passte auf die Ameisen auf.",
+        "tr": "Süleyman karıncalara dikkat etti."
+      },
+      "correct": true
+    }
+  ]
+}

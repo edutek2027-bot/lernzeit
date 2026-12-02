@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w18",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 18,
+  "emoji": "⚖️",
+  "title": {
+    "de": "Gerecht sein im Alltag",
+    "tr": "Günlük hayatta adalet"
+  },
+  "summary": {
+    "de": "Gerechtigkeit beginnt in der Klasse.",
+    "tr": "Adalet sınıfta başlar."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann zwischen gerecht und ungerecht unterscheiden.",
+      "tr": "Adil olanla olmayanı ayırt edebilirim."
+    },
+    {
+      "de": "Ich kann in einer Situation gerecht entscheiden.",
+      "tr": "Bir durumda adil karar verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Fair spielen",
+        "tr": "Adil oynamak"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Allah gebietet Gerechtigkeit und Güte (16:90).",
+          "tr": "Kur'an'da şöyle buyrulur: Allah adaleti ve iyiliği emreder (16:90)."
+        },
+        {
+          "de": "Gerecht ist: alle mitspielen lassen, gerecht teilen und beide Seiten anhören.",
+          "tr": "Adil olmak; herkesi oyuna almak, eşit paylaşmak ve iki tarafı da dinlemektir."
+        },
+        {
+          "de": "Der Prophet sagte sogar: Wenn meine eigene Tochter Fatima stehlen würde, würde dasselbe Recht für sie gelten.",
+          "tr": "Peygamberimiz şöyle bile buyurdu: Kızım Fâtıma bile hırsızlık yapsa, aynı hüküm ona da uygulanırdı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-adl",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "die Gerechtigkeit",
+        "tr": "Adalet"
+      },
+      "explanation": {
+        "de": "Gerechtigkeit heißt: alle fair behandeln, auch Freunde und Familie.",
+        "tr": "Adalet, arkadaşlar ve aile dahil herkese hakkaniyetle davranmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gerecht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist gerecht?",
+        "tr": "Hangisi adildir?"
+      },
+      "options": [
+        {
+          "de": "alle mitspielen lassen",
+          "tr": "herkesi oyuna almak"
+        },
+        {
+          "de": "nur Freunde mitspielen lassen",
+          "tr": "sadece arkadaşları oyuna almak"
+        },
+        {
+          "de": "immer selbst gewinnen wollen",
+          "tr": "hep kendisi kazanmak istemek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fatima",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet machte für seine Familie Ausnahmen vom Recht.",
+        "tr": "Peygamberimiz ailesi için kurallarda istisna yapardı."
+      },
+      "correct": false
+    }
+  ]
+}

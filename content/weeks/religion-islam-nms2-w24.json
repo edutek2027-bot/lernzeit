@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms2-w24",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 24,
+  "emoji": "🌐",
+  "title": {
+    "de": "Eid weltweit",
+    "tr": "Dünyada bayram"
+  },
+  "summary": {
+    "de": "Wie Muslime auf der ganzen Welt das Fest feiern.",
+    "tr": "Dünyanın dört bir yanındaki Müslümanlar bayramı nasıl kutlar."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Festbräuche aus verschiedenen Ländern vergleichen.",
+      "tr": "Farklı ülkelerin bayram geleneklerini karşılaştırabilirim."
+    },
+    {
+      "de": "Ich kann erklären, was die Umma ist.",
+      "tr": "Ümmetin ne olduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Fest, viele Farben",
+        "tr": "Bir bayram, birçok renk"
+      },
+      "paragraphs": [
+        {
+          "de": "In der Türkei heißt das Fest Şeker Bayramı, Kinder bekommen Süßigkeiten. In Bosnien gibt es Baklava und Besuche von Haus zu Haus.",
+          "tr": "Türkiye'de bu bayrama Şeker Bayramı denir ve çocuklara şeker verilir. Bosna'da baklava yapılır ve ev ev gezilir."
+        },
+        {
+          "de": "In Indonesien bitten sich alle gegenseitig um Verzeihung. In Ägypten isst man Kahk, ein Festgebäck.",
+          "tr": "Endonezya'da herkes birbirinden helallik ister. Mısır'da kahk denen bayram kurabiyesi yenir."
+        },
+        {
+          "de": "Trotz vieler Bräuche verbindet alle der Glaube. Die weltweite Gemeinschaft der Muslime heißt Umma.",
+          "tr": "Birçok farklı geleneğe rağmen hepsini iman birleştirir. Müslümanların dünya çapındaki topluluğuna ümmet denir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-umma",
+      "type": "concept",
+      "emoji": "🌐",
+      "term": {
+        "de": "die Umma",
+        "tr": "Ümmet"
+      },
+      "explanation": {
+        "de": "Die weltweite Gemeinschaft aller Muslime.",
+        "tr": "Bütün Müslümanların dünya çapındaki topluluğu."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "laender",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne die Bräuche zu!",
+        "tr": "Gelenekleri eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Türkei",
+            "tr": "Türkiye"
+          },
+          "right": {
+            "de": "Şeker Bayramı – Süßigkeiten",
+            "tr": "Şeker Bayramı – şeker"
+          }
+        },
+        {
+          "left": {
+            "de": "Indonesien",
+            "tr": "Endonezya"
+          },
+          "right": {
+            "de": "einander um Verzeihung bitten",
+            "tr": "birbirinden helallik istemek"
+          }
+        },
+        {
+          "left": {
+            "de": "Ägypten",
+            "tr": "Mısır"
+          },
+          "right": {
+            "de": "Kahk-Gebäck",
+            "tr": "kahk kurabiyesi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "umma",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Umma ist die weltweite Gemeinschaft der Muslime.",
+        "tr": "Ümmet, Müslümanların dünya çapındaki topluluğudur."
+      },
+      "correct": true
+    }
+  ]
+}

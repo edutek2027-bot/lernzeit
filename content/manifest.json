@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 6,
-  "publishedAt": "2026-12-01T20:00:00Z",
+  "version": 7,
+  "publishedAt": "2026-12-02T12:00:00Z",
   "stories": [
     {
       "id": "de-der-kleine-drache-fridolin",
@@ -502,6 +502,926 @@
       "id": "religion-islam-nms4-w16",
       "version": 1,
       "url": "weeks/religion-islam-nms4-w16.json"
+    },
+    {
+      "id": "religion-islam-vs1-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w17.json"
+    },
+    {
+      "id": "religion-islam-vs1-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w18.json"
+    },
+    {
+      "id": "religion-islam-vs1-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w19.json"
+    },
+    {
+      "id": "religion-islam-vs1-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w20.json"
+    },
+    {
+      "id": "religion-islam-vs1-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w21.json"
+    },
+    {
+      "id": "religion-islam-vs1-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w22.json"
+    },
+    {
+      "id": "religion-islam-vs1-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w23.json"
+    },
+    {
+      "id": "religion-islam-vs1-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w24.json"
+    },
+    {
+      "id": "religion-islam-vs1-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w25.json"
+    },
+    {
+      "id": "religion-islam-vs1-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w26.json"
+    },
+    {
+      "id": "religion-islam-vs1-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w27.json"
+    },
+    {
+      "id": "religion-islam-vs1-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w28.json"
+    },
+    {
+      "id": "religion-islam-vs1-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w29.json"
+    },
+    {
+      "id": "religion-islam-vs1-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w30.json"
+    },
+    {
+      "id": "religion-islam-vs1-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w31.json"
+    },
+    {
+      "id": "religion-islam-vs1-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w32.json"
+    },
+    {
+      "id": "religion-islam-vs1-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w33.json"
+    },
+    {
+      "id": "religion-islam-vs1-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w34.json"
+    },
+    {
+      "id": "religion-islam-vs1-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w35.json"
+    },
+    {
+      "id": "religion-islam-vs1-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w36.json"
+    },
+    {
+      "id": "religion-islam-vs1-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w37.json"
+    },
+    {
+      "id": "religion-islam-vs1-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w38.json"
+    },
+    {
+      "id": "religion-islam-vs1-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-vs1-w39.json"
+    },
+    {
+      "id": "religion-islam-vs2-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w17.json"
+    },
+    {
+      "id": "religion-islam-vs2-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w18.json"
+    },
+    {
+      "id": "religion-islam-vs2-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w19.json"
+    },
+    {
+      "id": "religion-islam-vs2-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w20.json"
+    },
+    {
+      "id": "religion-islam-vs2-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w21.json"
+    },
+    {
+      "id": "religion-islam-vs2-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w22.json"
+    },
+    {
+      "id": "religion-islam-vs2-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w23.json"
+    },
+    {
+      "id": "religion-islam-vs2-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w24.json"
+    },
+    {
+      "id": "religion-islam-vs2-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w25.json"
+    },
+    {
+      "id": "religion-islam-vs2-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w26.json"
+    },
+    {
+      "id": "religion-islam-vs2-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w27.json"
+    },
+    {
+      "id": "religion-islam-vs2-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w28.json"
+    },
+    {
+      "id": "religion-islam-vs2-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w29.json"
+    },
+    {
+      "id": "religion-islam-vs2-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w30.json"
+    },
+    {
+      "id": "religion-islam-vs2-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w31.json"
+    },
+    {
+      "id": "religion-islam-vs2-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w32.json"
+    },
+    {
+      "id": "religion-islam-vs2-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w33.json"
+    },
+    {
+      "id": "religion-islam-vs2-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w34.json"
+    },
+    {
+      "id": "religion-islam-vs2-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w35.json"
+    },
+    {
+      "id": "religion-islam-vs2-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w36.json"
+    },
+    {
+      "id": "religion-islam-vs2-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w37.json"
+    },
+    {
+      "id": "religion-islam-vs2-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w38.json"
+    },
+    {
+      "id": "religion-islam-vs2-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-vs2-w39.json"
+    },
+    {
+      "id": "religion-islam-vs3-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w17.json"
+    },
+    {
+      "id": "religion-islam-vs3-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w18.json"
+    },
+    {
+      "id": "religion-islam-vs3-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w19.json"
+    },
+    {
+      "id": "religion-islam-vs3-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w20.json"
+    },
+    {
+      "id": "religion-islam-vs3-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w21.json"
+    },
+    {
+      "id": "religion-islam-vs3-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w22.json"
+    },
+    {
+      "id": "religion-islam-vs3-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w23.json"
+    },
+    {
+      "id": "religion-islam-vs3-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w24.json"
+    },
+    {
+      "id": "religion-islam-vs3-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w25.json"
+    },
+    {
+      "id": "religion-islam-vs3-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w26.json"
+    },
+    {
+      "id": "religion-islam-vs3-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w27.json"
+    },
+    {
+      "id": "religion-islam-vs3-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w28.json"
+    },
+    {
+      "id": "religion-islam-vs3-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w29.json"
+    },
+    {
+      "id": "religion-islam-vs3-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w30.json"
+    },
+    {
+      "id": "religion-islam-vs3-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w31.json"
+    },
+    {
+      "id": "religion-islam-vs3-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w32.json"
+    },
+    {
+      "id": "religion-islam-vs3-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w33.json"
+    },
+    {
+      "id": "religion-islam-vs3-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w34.json"
+    },
+    {
+      "id": "religion-islam-vs3-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w35.json"
+    },
+    {
+      "id": "religion-islam-vs3-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w36.json"
+    },
+    {
+      "id": "religion-islam-vs3-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w37.json"
+    },
+    {
+      "id": "religion-islam-vs3-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w38.json"
+    },
+    {
+      "id": "religion-islam-vs3-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-vs3-w39.json"
+    },
+    {
+      "id": "religion-islam-vs4-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w17.json"
+    },
+    {
+      "id": "religion-islam-vs4-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w18.json"
+    },
+    {
+      "id": "religion-islam-vs4-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w19.json"
+    },
+    {
+      "id": "religion-islam-vs4-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w20.json"
+    },
+    {
+      "id": "religion-islam-vs4-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w21.json"
+    },
+    {
+      "id": "religion-islam-vs4-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w22.json"
+    },
+    {
+      "id": "religion-islam-vs4-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w23.json"
+    },
+    {
+      "id": "religion-islam-vs4-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w24.json"
+    },
+    {
+      "id": "religion-islam-vs4-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w25.json"
+    },
+    {
+      "id": "religion-islam-vs4-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w26.json"
+    },
+    {
+      "id": "religion-islam-vs4-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w27.json"
+    },
+    {
+      "id": "religion-islam-vs4-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w28.json"
+    },
+    {
+      "id": "religion-islam-vs4-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w29.json"
+    },
+    {
+      "id": "religion-islam-vs4-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w30.json"
+    },
+    {
+      "id": "religion-islam-vs4-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w31.json"
+    },
+    {
+      "id": "religion-islam-vs4-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w32.json"
+    },
+    {
+      "id": "religion-islam-vs4-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w33.json"
+    },
+    {
+      "id": "religion-islam-vs4-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w34.json"
+    },
+    {
+      "id": "religion-islam-vs4-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w35.json"
+    },
+    {
+      "id": "religion-islam-vs4-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w36.json"
+    },
+    {
+      "id": "religion-islam-vs4-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w37.json"
+    },
+    {
+      "id": "religion-islam-vs4-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w38.json"
+    },
+    {
+      "id": "religion-islam-vs4-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-vs4-w39.json"
+    },
+    {
+      "id": "religion-islam-nms1-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w17.json"
+    },
+    {
+      "id": "religion-islam-nms1-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w18.json"
+    },
+    {
+      "id": "religion-islam-nms1-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w19.json"
+    },
+    {
+      "id": "religion-islam-nms1-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w20.json"
+    },
+    {
+      "id": "religion-islam-nms1-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w21.json"
+    },
+    {
+      "id": "religion-islam-nms1-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w22.json"
+    },
+    {
+      "id": "religion-islam-nms1-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w23.json"
+    },
+    {
+      "id": "religion-islam-nms1-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w24.json"
+    },
+    {
+      "id": "religion-islam-nms1-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w25.json"
+    },
+    {
+      "id": "religion-islam-nms1-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w26.json"
+    },
+    {
+      "id": "religion-islam-nms1-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w27.json"
+    },
+    {
+      "id": "religion-islam-nms1-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w28.json"
+    },
+    {
+      "id": "religion-islam-nms1-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w29.json"
+    },
+    {
+      "id": "religion-islam-nms1-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w30.json"
+    },
+    {
+      "id": "religion-islam-nms1-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w31.json"
+    },
+    {
+      "id": "religion-islam-nms1-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w32.json"
+    },
+    {
+      "id": "religion-islam-nms1-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w33.json"
+    },
+    {
+      "id": "religion-islam-nms1-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w34.json"
+    },
+    {
+      "id": "religion-islam-nms1-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w35.json"
+    },
+    {
+      "id": "religion-islam-nms1-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w36.json"
+    },
+    {
+      "id": "religion-islam-nms1-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w37.json"
+    },
+    {
+      "id": "religion-islam-nms1-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w38.json"
+    },
+    {
+      "id": "religion-islam-nms1-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-nms1-w39.json"
+    },
+    {
+      "id": "religion-islam-nms2-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w17.json"
+    },
+    {
+      "id": "religion-islam-nms2-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w18.json"
+    },
+    {
+      "id": "religion-islam-nms2-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w19.json"
+    },
+    {
+      "id": "religion-islam-nms2-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w20.json"
+    },
+    {
+      "id": "religion-islam-nms2-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w21.json"
+    },
+    {
+      "id": "religion-islam-nms2-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w22.json"
+    },
+    {
+      "id": "religion-islam-nms2-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w23.json"
+    },
+    {
+      "id": "religion-islam-nms2-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w24.json"
+    },
+    {
+      "id": "religion-islam-nms2-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w25.json"
+    },
+    {
+      "id": "religion-islam-nms2-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w26.json"
+    },
+    {
+      "id": "religion-islam-nms2-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w27.json"
+    },
+    {
+      "id": "religion-islam-nms2-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w28.json"
+    },
+    {
+      "id": "religion-islam-nms2-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w29.json"
+    },
+    {
+      "id": "religion-islam-nms2-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w30.json"
+    },
+    {
+      "id": "religion-islam-nms2-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w31.json"
+    },
+    {
+      "id": "religion-islam-nms2-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w32.json"
+    },
+    {
+      "id": "religion-islam-nms2-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w33.json"
+    },
+    {
+      "id": "religion-islam-nms2-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w34.json"
+    },
+    {
+      "id": "religion-islam-nms2-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w35.json"
+    },
+    {
+      "id": "religion-islam-nms2-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w36.json"
+    },
+    {
+      "id": "religion-islam-nms2-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w37.json"
+    },
+    {
+      "id": "religion-islam-nms2-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w38.json"
+    },
+    {
+      "id": "religion-islam-nms2-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-nms2-w39.json"
+    },
+    {
+      "id": "religion-islam-nms3-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w17.json"
+    },
+    {
+      "id": "religion-islam-nms3-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w18.json"
+    },
+    {
+      "id": "religion-islam-nms3-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w19.json"
+    },
+    {
+      "id": "religion-islam-nms3-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w20.json"
+    },
+    {
+      "id": "religion-islam-nms3-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w21.json"
+    },
+    {
+      "id": "religion-islam-nms3-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w22.json"
+    },
+    {
+      "id": "religion-islam-nms3-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w23.json"
+    },
+    {
+      "id": "religion-islam-nms3-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w24.json"
+    },
+    {
+      "id": "religion-islam-nms3-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w25.json"
+    },
+    {
+      "id": "religion-islam-nms3-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w26.json"
+    },
+    {
+      "id": "religion-islam-nms3-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w27.json"
+    },
+    {
+      "id": "religion-islam-nms3-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w28.json"
+    },
+    {
+      "id": "religion-islam-nms3-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w29.json"
+    },
+    {
+      "id": "religion-islam-nms3-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w30.json"
+    },
+    {
+      "id": "religion-islam-nms3-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w31.json"
+    },
+    {
+      "id": "religion-islam-nms3-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w32.json"
+    },
+    {
+      "id": "religion-islam-nms3-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w33.json"
+    },
+    {
+      "id": "religion-islam-nms3-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w34.json"
+    },
+    {
+      "id": "religion-islam-nms3-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w35.json"
+    },
+    {
+      "id": "religion-islam-nms3-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w36.json"
+    },
+    {
+      "id": "religion-islam-nms3-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w37.json"
+    },
+    {
+      "id": "religion-islam-nms3-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w38.json"
+    },
+    {
+      "id": "religion-islam-nms3-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-nms3-w39.json"
+    },
+    {
+      "id": "religion-islam-nms4-w17",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w17.json"
+    },
+    {
+      "id": "religion-islam-nms4-w18",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w18.json"
+    },
+    {
+      "id": "religion-islam-nms4-w19",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w19.json"
+    },
+    {
+      "id": "religion-islam-nms4-w20",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w20.json"
+    },
+    {
+      "id": "religion-islam-nms4-w21",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w21.json"
+    },
+    {
+      "id": "religion-islam-nms4-w22",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w22.json"
+    },
+    {
+      "id": "religion-islam-nms4-w23",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w23.json"
+    },
+    {
+      "id": "religion-islam-nms4-w24",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w24.json"
+    },
+    {
+      "id": "religion-islam-nms4-w25",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w25.json"
+    },
+    {
+      "id": "religion-islam-nms4-w26",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w26.json"
+    },
+    {
+      "id": "religion-islam-nms4-w27",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w27.json"
+    },
+    {
+      "id": "religion-islam-nms4-w28",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w28.json"
+    },
+    {
+      "id": "religion-islam-nms4-w29",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w29.json"
+    },
+    {
+      "id": "religion-islam-nms4-w30",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w30.json"
+    },
+    {
+      "id": "religion-islam-nms4-w31",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w31.json"
+    },
+    {
+      "id": "religion-islam-nms4-w32",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w32.json"
+    },
+    {
+      "id": "religion-islam-nms4-w33",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w33.json"
+    },
+    {
+      "id": "religion-islam-nms4-w34",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w34.json"
+    },
+    {
+      "id": "religion-islam-nms4-w35",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w35.json"
+    },
+    {
+      "id": "religion-islam-nms4-w36",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w36.json"
+    },
+    {
+      "id": "religion-islam-nms4-w37",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w37.json"
+    },
+    {
+      "id": "religion-islam-nms4-w38",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w38.json"
+    },
+    {
+      "id": "religion-islam-nms4-w39",
+      "version": 1,
+      "url": "weeks/religion-islam-nms4-w39.json"
     }
   ],
   "courses": []

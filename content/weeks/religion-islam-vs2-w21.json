@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w21",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 21,
+  "emoji": "🍲",
+  "title": {
+    "de": "Iftar – gemeinsam das Fasten brechen",
+    "tr": "İftar – birlikte oruç açmak"
+  },
+  "summary": {
+    "de": "Am Abend essen Familie und Freunde zusammen.",
+    "tr": "Akşam aile ve arkadaşlar birlikte yemek yer."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann einen Iftar beschreiben.",
+      "tr": "Bir iftarı anlatabilirim."
+    },
+    {
+      "de": "Ich kenne die Dua zum Fastenbrechen.",
+      "tr": "İftar duasını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Tisch ist gedeckt",
+        "tr": "Sofra kuruldu"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Sonne geht unter. Der Gebetsruf ertönt. Alle warten am Tisch.",
+          "tr": "Güneş batıyor. Ezan okunuyor. Herkes sofrada bekliyor."
+        },
+        {
+          "de": "Der Prophet brach das Fasten mit Datteln und Wasser. Viele machen es heute genauso.",
+          "tr": "Peygamberimiz orucunu hurma ve suyla açardı. Birçok kişi bugün de böyle yapar."
+        },
+        {
+          "de": "Oft laden Familien Nachbarn und Freunde ein – auch Nichtmuslime.",
+          "tr": "Aileler çoğu zaman komşuları ve arkadaşları, Müslüman olmayanları da iftara davet eder."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "food"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "dattel",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Womit brach der Prophet das Fasten?",
+        "tr": "Peygamberimiz orucunu neyle açardı?"
+      },
+      "options": [
+        {
+          "de": "mit Datteln und Wasser",
+          "tr": "hurma ve suyla"
+        },
+        {
+          "de": "mit Pizza",
+          "tr": "pizzayla"
+        },
+        {
+          "de": "mit Eis",
+          "tr": "dondurmayla"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "einladen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zum Iftar kann man auch Nichtmuslime einladen.",
+        "tr": "İftara Müslüman olmayanlar da davet edilebilir."
+      },
+      "correct": true
+    }
+  ]
+}

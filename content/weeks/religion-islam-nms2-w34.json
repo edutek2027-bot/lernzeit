@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w34",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 34,
+  "emoji": "✊",
+  "title": {
+    "de": "Bilal – gegen Rassismus",
+    "tr": "Bilal – ırkçılığa karşı"
+  },
+  "summary": {
+    "de": "Ein befreiter Sklave wird zum ersten Gebetsrufer.",
+    "tr": "Azat edilmiş bir köle ilk müezzin olur."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte Bilals erzählen.",
+      "tr": "Bilal'in hikâyesini anlatabilirim."
+    },
+    {
+      "de": "Ich kann rassistische Aussagen erkennen und widersprechen.",
+      "tr": "Irkçı sözleri tanıyıp onlara karşı çıkabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ahad, Ahad",
+        "tr": "Ehad, Ehad"
+      },
+      "paragraphs": [
+        {
+          "de": "Bilal war ein schwarzer Sklave in Mekka. Weil er Muslim wurde, quälte ihn sein Herr. Bilal sagte nur: Ahad, Ahad – Einer, Einer.",
+          "tr": "Bilal, Mekke'de siyahi bir köleydi. Müslüman olduğu için efendisi ona işkence etti. Bilal sadece \"Ehad, Ehad\" (Bir, Bir) diyordu."
+        },
+        {
+          "de": "Abu Bakr kaufte ihn frei. Später wählte der Prophet ihn wegen seiner schönen Stimme als ersten Muezzin.",
+          "tr": "Ebû Bekir onu satın alıp azat etti. Daha sonra Peygamberimiz güzel sesi nedeniyle onu ilk müezzin seçti."
+        },
+        {
+          "de": "Als ein Gefährte Bilal wegen seiner Mutter beschimpfte, sagte der Prophet: In dir ist noch etwas aus der Zeit der Unwissenheit. Rassismus hat im Islam keinen Platz.",
+          "tr": "Bir sahabe Bilal'e annesi yüzünden hakaret edince Peygamberimiz şöyle dedi: Sende hâlâ cahiliye kalıntısı var. Irkçılığın İslam'da yeri yoktur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-rassismus",
+      "type": "concept",
+      "emoji": "✊",
+      "term": {
+        "de": "der Rassismus",
+        "tr": "Irkçılık"
+      },
+      "explanation": {
+        "de": "Menschen wegen Herkunft oder Hautfarbe abwerten.",
+        "tr": "İnsanları kökenleri ya da ten renkleri yüzünden aşağılamak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rolle",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Aufgabe gab der Prophet Bilal?",
+        "tr": "Peygamberimiz Bilal'e hangi görevi verdi?"
+      },
+      "options": [
+        {
+          "de": "erster Gebetsrufer",
+          "tr": "ilk müezzin"
+        },
+        {
+          "de": "Kalif",
+          "tr": "halife"
+        },
+        {
+          "de": "Händler",
+          "tr": "tüccar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "platz",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Rassismus hat im Islam keinen Platz.",
+        "tr": "Irkçılığın İslam'da yeri yoktur."
+      },
+      "correct": true
+    }
+  ]
+}

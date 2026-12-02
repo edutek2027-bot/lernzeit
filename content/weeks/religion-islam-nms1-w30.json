@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms1-w30",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 30,
+  "emoji": "🏘️",
+  "title": {
+    "de": "Leben in Medina",
+    "tr": "Medine'de hayat"
+  },
+  "summary": {
+    "de": "Wie der Prophet eine neue Gemeinschaft aufbaute.",
+    "tr": "Peygamberimizin yeni bir toplumu nasıl kurduğu."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Maßnahmen des Propheten in Medina nennen.",
+      "tr": "Peygamberimizin Medine'de yaptığı üç şeyi sayabilirim."
+    },
+    {
+      "de": "Ich kann Parallelen zum Zusammenleben heute ziehen.",
+      "tr": "Bugünkü birlikte yaşamla benzerlikler kurabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine neue Gemeinschaft",
+        "tr": "Yeni bir toplum"
+      },
+      "paragraphs": [
+        {
+          "de": "Als erstes baute der Prophet gemeinsam mit allen eine Moschee – Gebetsort, Schule und Versammlungsraum.",
+          "tr": "Peygamberimiz ilk iş olarak herkesle birlikte bir mescit yaptı: namaz yeri, okul ve toplantı yeri."
+        },
+        {
+          "de": "Dann verband er Auswanderer und Einheimische als Geschwister. Und er schloss mit allen Gruppen der Stadt einen Vertrag.",
+          "tr": "Sonra muhacirlerle yerlileri kardeş yaptı. Ve şehirdeki bütün gruplarla bir sözleşme imzaladı."
+        },
+        {
+          "de": "Auch einen fairen Markt richtete er ein, auf dem Betrug verboten war.",
+          "tr": "Hilenin yasak olduğu adil bir pazar da kurdu."
+        }
+      ]
+    },
+    {
+      "id": "begriff-muachat",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "die Verbrüderung (Muachat)",
+        "tr": "Kardeşlik (muâhât)"
+      },
+      "explanation": {
+        "de": "Die Verbindung von Auswanderern und Einheimischen in Medina als Geschwister.",
+        "tr": "Medine'de muhacirlerle ensarın kardeş ilan edilmesi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "massnahmen",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Moschee",
+            "tr": "Mescit"
+          },
+          "right": {
+            "de": "Gebet, Lernen, Versammlung",
+            "tr": "namaz, ders, toplantı"
+          }
+        },
+        {
+          "left": {
+            "de": "Muachat",
+            "tr": "Muâhât"
+          },
+          "right": {
+            "de": "Auswanderer und Einheimische als Geschwister",
+            "tr": "muhacir ve ensar kardeşliği"
+          }
+        },
+        {
+          "left": {
+            "de": "Markt",
+            "tr": "Pazar"
+          },
+          "right": {
+            "de": "fairer Handel ohne Betrug",
+            "tr": "hilesiz adil ticaret"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vertrag",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet schloss mit allen Gruppen Medinas einen Vertrag.",
+        "tr": "Peygamberimiz Medine'deki bütün gruplarla sözleşme yaptı."
+      },
+      "correct": true
+    }
+  ]
+}

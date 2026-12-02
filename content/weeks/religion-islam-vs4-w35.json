@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w35",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 35,
+  "emoji": "🌉",
+  "title": {
+    "de": "Abschied von der Volksschule",
+    "tr": "İlkokula veda"
+  },
+  "summary": {
+    "de": "Ein neuer Abschnitt beginnt – mit Gottvertrauen.",
+    "tr": "Yeni bir dönem başlıyor; Allah'a güvenle."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann über meine Gefühle zum Schulwechsel sprechen.",
+      "tr": "Okul değişikliğiyle ilgili duygularımı anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, was Tawakkul bedeutet.",
+      "tr": "Tevekkülün ne demek olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Neue Wege",
+        "tr": "Yeni yollar"
+      },
+      "paragraphs": [
+        {
+          "de": "Bald gehen wir in eine neue Schule. Manche freuen sich, andere sind aufgeregt oder traurig. Alle Gefühle sind in Ordnung.",
+          "tr": "Yakında yeni bir okula gideceğiz. Bazıları seviniyor, bazıları heyecanlı ya da üzgün. Bütün duygular normaldir."
+        },
+        {
+          "de": "Auch der Prophet musste seine Heimat Mekka verlassen. In Medina fand er neue Freunde.",
+          "tr": "Peygamberimiz de memleketi Mekke'den ayrılmak zorunda kaldı. Medine'de yeni dostlar buldu."
+        },
+        {
+          "de": "Tawakkul heißt: Ich bereite mich gut vor und vertraue dann auf Allah.",
+          "tr": "Tevekkül, iyice hazırlanıp sonra Allah'a güvenmektir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tawakkul",
+      "type": "concept",
+      "emoji": "🤲",
+      "term": {
+        "de": "das Gottvertrauen (Tawakkul)",
+        "tr": "Tevekkül"
+      },
+      "explanation": {
+        "de": "Sein Bestes tun und auf Allah vertrauen.",
+        "tr": "Elinden geleni yapıp Allah'a güvenmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gefuehle",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Gefühle sind vor dem Schulwechsel in Ordnung?",
+        "tr": "Okul değişikliğinden önce hangi duygular normaldir?"
+      },
+      "options": [
+        {
+          "de": "alle Gefühle",
+          "tr": "bütün duygular"
+        },
+        {
+          "de": "nur Freude",
+          "tr": "sadece sevinç"
+        },
+        {
+          "de": "gar keine",
+          "tr": "hiçbiri"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "tawakkul",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Tawakkul heißt, nichts zu tun und abzuwarten.",
+        "tr": "Tevekkül, hiçbir şey yapmadan beklemektir."
+      },
+      "correct": false
+    }
+  ]
+}

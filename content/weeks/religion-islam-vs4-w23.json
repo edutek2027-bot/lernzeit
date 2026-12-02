@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w23",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 23,
+  "emoji": "🌃",
+  "title": {
+    "de": "Die letzten zehn Nächte",
+    "tr": "Son on gece"
+  },
+  "summary": {
+    "de": "Itikaf und die Nacht der Bestimmung.",
+    "tr": "İtikâf ve Kadir Gecesi."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was Itikaf ist.",
+      "tr": "İtikâfın ne olduğunu bilirim."
+    },
+    {
+      "de": "Ich kenne die Dua für die Nacht der Bestimmung.",
+      "tr": "Kadir Gecesi duasını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zeit für Allah",
+        "tr": "Allah'a ayrılan zaman"
+      },
+      "paragraphs": [
+        {
+          "de": "In den letzten zehn Tagen des Ramadan blieb der Prophet in der Moschee, um zu beten und nachzudenken. Das heißt Itikaf.",
+          "tr": "Ramazan'ın son on gününde Peygamberimiz ibadet etmek ve düşünmek için mescitte kalırdı. Buna itikâf denir."
+        },
+        {
+          "de": "In diesen Nächten liegt die Nacht der Bestimmung. Aischa fragte, was sie beten solle.",
+          "tr": "Kadir Gecesi bu gecelerdedir. Hz. Âişe ne dua etmesi gerektiğini sordu."
+        },
+        {
+          "de": "Der Prophet sagte: Sprich: „Allah, du bist vergebend und liebst das Vergeben, so vergib mir.“",
+          "tr": "Peygamberimiz şöyle buyurdu: De ki: \"Allah'ım, sen affedicisin, affetmeyi seversin; beni affet.\""
+        }
+      ]
+    },
+    {
+      "id": "begriff-itikaf",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "der Itikaf",
+        "tr": "İtikâf"
+      },
+      "explanation": {
+        "de": "Itikaf ist das Verweilen in der Moschee zum Gebet und Nachdenken.",
+        "tr": "İtikâf, ibadet ve tefekkür için camide kalmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "dua",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worum bittet die Dua für die Nacht der Bestimmung?",
+        "tr": "Kadir Gecesi duasında ne istenir?"
+      },
+      "options": [
+        {
+          "de": "um Vergebung",
+          "tr": "af"
+        },
+        {
+          "de": "um Reichtum",
+          "tr": "zenginlik"
+        },
+        {
+          "de": "um Ruhm",
+          "tr": "şöhret"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "itikaf",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Itikaf verbringt man Zeit in der Moschee.",
+        "tr": "İtikâfta camide vakit geçirilir."
+      },
+      "correct": true
+    }
+  ]
+}

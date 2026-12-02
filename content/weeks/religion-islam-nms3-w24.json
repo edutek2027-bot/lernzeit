@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w24",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 24,
+  "emoji": "🕊️",
+  "title": {
+    "de": "Eid – Feiern und Verzeihen",
+    "tr": "Bayram – kutlamak ve affetmek"
+  },
+  "summary": {
+    "de": "Verzeihen ist eine Stärke.",
+    "tr": "Affetmek bir güçtür."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Verzeihen im Islam einen hohen Stellenwert hat.",
+      "tr": "Affetmenin İslam'da neden büyük bir yeri olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann zwischen Verzeihen und Unrecht dulden unterscheiden.",
+      "tr": "Affetmekle haksızlığa göz yummayı ayırt edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Eroberung Mekkas",
+        "tr": "Mekke'nin fethi"
+      },
+      "paragraphs": [
+        {
+          "de": "Als der Prophet nach Jahren der Verfolgung Mekka friedlich betrat, standen seine früheren Feinde vor ihm.",
+          "tr": "Peygamberimiz yıllarca süren baskıdan sonra Mekke'ye barış içinde girdiğinde eski düşmanları karşısındaydı."
+        },
+        {
+          "de": "Er sagte: Geht, ihr seid frei. Heute gibt es keinen Vorwurf gegen euch – wie Yusuf zu seinen Brüdern.",
+          "tr": "Şöyle dedi: Gidin, serbestsiniz. Bugün size ayıplama yok; tıpkı Yusuf'un kardeşlerine dediği gibi."
+        },
+        {
+          "de": "Verzeihen heißt nicht, Unrecht gutzuheißen. Wer Gewalt erlebt, darf sich schützen und Hilfe holen. Verzeihen befreit aber das eigene Herz.",
+          "tr": "Affetmek haksızlığı onaylamak değildir. Şiddete uğrayan kendini koruyabilir ve yardım isteyebilir. Ama affetmek insanın kendi kalbini özgürleştirir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-afw",
+      "type": "concept",
+      "emoji": "🕊️",
+      "term": {
+        "de": "das Verzeihen (Afw)",
+        "tr": "Af"
+      },
+      "explanation": {
+        "de": "Auf Vergeltung verzichten und neu beginnen.",
+        "tr": "Misilleme yapmaktan vazgeçip yeniden başlamak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "mekka",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagte der Prophet zu seinen früheren Feinden in Mekka?",
+        "tr": "Peygamberimiz Mekke'deki eski düşmanlarına ne dedi?"
+      },
+      "options": [
+        {
+          "de": "Geht, ihr seid frei.",
+          "tr": "Gidin, serbestsiniz."
+        },
+        {
+          "de": "Ihr werdet bestraft.",
+          "tr": "Cezalandırılacaksınız."
+        },
+        {
+          "de": "Verlasst die Stadt für immer.",
+          "tr": "Şehri sonsuza dek terk edin."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dulden",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Verzeihen bedeutet, jedes Unrecht gutzuheißen.",
+        "tr": "Affetmek her haksızlığı onaylamak demektir."
+      },
+      "correct": false
+    }
+  ]
+}

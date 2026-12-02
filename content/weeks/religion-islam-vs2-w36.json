@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w36",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 36,
+  "emoji": "🌙",
+  "title": {
+    "de": "Das islamische neue Jahr",
+    "tr": "Hicri yılbaşı"
+  },
+  "summary": {
+    "de": "Muslime zählen die Jahre seit der Hidschra.",
+    "tr": "Müslümanlar yılları hicretten itibaren sayar."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass es einen islamischen Kalender gibt.",
+      "tr": "Bir hicri takvim olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann erzählen, warum er mit einer Reise beginnt.",
+      "tr": "Neden bir yolculukla başladığını anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein neues Jahr beginnt",
+        "tr": "Yeni bir yıl başlıyor"
+      },
+      "paragraphs": [
+        {
+          "de": "Jetzt beginnt das islamische Jahr 1449.",
+          "tr": "Şimdi hicri 1449 yılı başlıyor."
+        },
+        {
+          "de": "Die Zählung beginnt mit der Reise des Propheten von Mekka nach Medina. Diese Reise heißt Hidschra.",
+          "tr": "Sayım, Peygamberimizin Mekke'den Medine'ye yolculuğuyla başlar. Bu yolculuğa hicret denir."
+        },
+        {
+          "de": "Die Menschen in Medina freuten sich sehr und sangen zur Begrüßung.",
+          "tr": "Medineliler çok sevindi ve ilahilerle onu karşıladı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hidschra",
+      "type": "concept",
+      "emoji": "🐪",
+      "term": {
+        "de": "die Hidschra",
+        "tr": "Hicret"
+      },
+      "explanation": {
+        "de": "Die Reise des Propheten von Mekka nach Medina.",
+        "tr": "Peygamberimizin Mekke'den Medine'ye yolculuğu."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "reise",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin reiste der Prophet bei der Hidschra?",
+        "tr": "Peygamberimiz hicrette nereye gitti?"
+      },
+      "options": [
+        {
+          "de": "nach Medina",
+          "tr": "Medine'ye"
+        },
+        {
+          "de": "nach Wien",
+          "tr": "Viyana'ya"
+        },
+        {
+          "de": "nach China",
+          "tr": "Çin'e"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "froh",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Menschen in Medina freuten sich über den Propheten.",
+        "tr": "Medineliler Peygamberimizin gelişine sevindi."
+      },
+      "correct": true
+    }
+  ]
+}

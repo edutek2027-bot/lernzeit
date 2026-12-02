@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w24",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 24,
+  "emoji": "🍬",
+  "title": {
+    "de": "Das Ramadanfest",
+    "tr": "Ramazan Bayramı"
+  },
+  "summary": {
+    "de": "Wir feiern das Ende des Ramadan.",
+    "tr": "Ramazan'ın bitişini kutluyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Bräuche des Ramadanfests beschreiben.",
+      "tr": "Ramazan Bayramı geleneklerini anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass sich Streitende am Fest versöhnen.",
+      "tr": "Bayramda küs olanların barıştığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bayram!",
+        "tr": "Bayram!"
+      },
+      "paragraphs": [
+        {
+          "de": "Nach dem Festgebet umarmen sich alle und sagen: „Eid Mubarak!“",
+          "tr": "Bayram namazından sonra herkes kucaklaşır ve \"Bayramınız mübarek olsun!\" der."
+        },
+        {
+          "de": "Kinder küssen den Älteren die Hand und bekommen Süßigkeiten oder ein kleines Geschenk.",
+          "tr": "Çocuklar büyüklerin elini öper ve şeker ya da küçük bir hediye alır."
+        },
+        {
+          "de": "Wer gestritten hat, verträgt sich wieder. Das Fest soll alle froh machen.",
+          "tr": "Küs olanlar barışır. Bayram herkesi sevindirmelidir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-bayram",
+      "type": "concept",
+      "emoji": "🎉",
+      "term": {
+        "de": "das Fest (Bayram/Eid)",
+        "tr": "Bayram"
+      },
+      "explanation": {
+        "de": "Ein Fest ist ein froher Tag, an dem wir gemeinsam feiern und einander verzeihen.",
+        "tr": "Bayram, birlikte kutladığımız ve birbirimizi affettiğimiz sevinçli bir gündür."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "versoehnen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Am Fest versöhnen sich Menschen, die gestritten haben.",
+        "tr": "Bayramda küs olanlar barışır."
+      },
+      "correct": true
+    },
+    {
+      "id": "kinder",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was machen Kinder oft am Fest?",
+        "tr": "Çocuklar bayramda genellikle ne yapar?"
+      },
+      "options": [
+        {
+          "de": "den Älteren die Hand küssen",
+          "tr": "büyüklerin elini öpmek"
+        },
+        {
+          "de": "zu Hause bleiben und weinen",
+          "tr": "evde kalıp ağlamak"
+        },
+        {
+          "de": "in die Schule gehen",
+          "tr": "okula gitmek"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w22",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 22,
+  "emoji": "💰",
+  "title": {
+    "de": "Zakat – soziale Gerechtigkeit",
+    "tr": "Zekât – sosyal adalet"
+  },
+  "summary": {
+    "de": "Die Zakat ist kein Almosen, sondern ein Recht der Armen.",
+    "tr": "Zekât bir lütuf değil, yoksulların hakkıdır."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wer Zakat zahlt und wer sie bekommt.",
+      "tr": "Zekâtı kimin verdiğini ve kimin aldığını açıklayabilirim."
+    },
+    {
+      "de": "Ich verstehe, warum Zakat „Reinigung“ bedeutet.",
+      "tr": "Zekâtın neden \"arınma\" anlamına geldiğini anlarım."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Recht der Armen",
+        "tr": "Yoksulların hakkı"
+      },
+      "paragraphs": [
+        {
+          "de": "Wer ein Jahr lang Vermögen über einer bestimmten Grenze (Nisab) hat, gibt davon 2,5 % als Zakat.",
+          "tr": "Bir yıl boyunca belirli bir sınırın (nisap) üzerinde malı olan kişi, bunun %2,5'ini zekât olarak verir."
+        },
+        {
+          "de": "Der Koran nennt die Empfänger, zum Beispiel Arme, Bedürftige, Verschuldete und Reisende in Not (9:60).",
+          "tr": "Kur'an zekât verilecek kişileri sayar; örneğin fakirler, yoksullar, borçlular ve yolda kalmışlar (9:60)."
+        },
+        {
+          "de": "Das Wort Zakat bedeutet auch Reinigung: Wer gibt, reinigt sein Herz von Geiz.",
+          "tr": "Zekât kelimesi aynı zamanda arınma demektir: Veren kişi kalbini cimrilikten arındırır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-nisab",
+      "type": "concept",
+      "emoji": "📏",
+      "term": {
+        "de": "der Nisab",
+        "tr": "Nisap"
+      },
+      "explanation": {
+        "de": "Die Vermögensgrenze, ab der Zakat Pflicht ist.",
+        "tr": "Zekâtın farz olduğu mal sınırı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "prozent",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viel beträgt die Zakat auf Erspartes?",
+        "tr": "Birikimlerin zekâtı ne kadardır?"
+      },
+      "options": [
+        {
+          "de": "2,5 %",
+          "tr": "%2,5"
+        },
+        {
+          "de": "50 %",
+          "tr": "%50"
+        },
+        {
+          "de": "100 %",
+          "tr": "%100"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "reinigung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zakat bedeutet auch Reinigung.",
+        "tr": "Zekât aynı zamanda arınma demektir."
+      },
+      "correct": true
+    }
+  ]
+}

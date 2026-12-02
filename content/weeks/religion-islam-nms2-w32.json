@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w32",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 32,
+  "emoji": "🤝",
+  "title": {
+    "de": "Freundschaft und Loyalität",
+    "tr": "Arkadaşlık ve sadakat"
+  },
+  "summary": {
+    "de": "Was echte Freundschaft ausmacht.",
+    "tr": "Gerçek arkadaşlığı ne oluşturur."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Merkmale echter Freundschaft nennen.",
+      "tr": "Gerçek arkadaşlığın özelliklerini sayabilirim."
+    },
+    {
+      "de": "Ich kann zwischen Loyalität und Mitmachen bei Unrecht unterscheiden.",
+      "tr": "Sadakat ile haksızlığa ortak olmayı ayırt edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Freund in der Höhle",
+        "tr": "Mağaradaki dost"
+      },
+      "paragraphs": [
+        {
+          "de": "Auf der Hidschra versteckten sich der Prophet und Abu Bakr in einer Höhle. Abu Bakr hatte Angst um seinen Freund.",
+          "tr": "Hicrette Peygamberimiz ve Ebû Bekir bir mağarada saklandılar. Ebû Bekir dostu için korkuyordu."
+        },
+        {
+          "de": "Der Prophet sagte: Sei nicht traurig, Allah ist mit uns (9:40). Echte Freunde stehen in schweren Zeiten zusammen.",
+          "tr": "Peygamberimiz: Üzülme, Allah bizimle beraberdir, dedi (9:40). Gerçek dostlar zor zamanlarda birbirine destek olur."
+        },
+        {
+          "de": "Loyalität heißt aber nicht, bei Unrecht mitzumachen. Ein echter Freund sagt auch: Stopp, das ist nicht in Ordnung.",
+          "tr": "Ama sadakat, haksızlığa ortak olmak demek değildir. Gerçek dost şunu da söyler: Dur, bu doğru değil."
+        }
+      ]
+    },
+    {
+      "id": "begriff-loyalitaet",
+      "type": "concept",
+      "emoji": "🫱",
+      "term": {
+        "de": "die Loyalität",
+        "tr": "Sadakat"
+      },
+      "explanation": {
+        "de": "Treu zu jemandem stehen – im Guten.",
+        "tr": "İyilikte birine bağlı kalmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hoehle",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagte der Prophet zu Abu Bakr in der Höhle?",
+        "tr": "Peygamberimiz mağarada Ebû Bekir'e ne dedi?"
+      },
+      "options": [
+        {
+          "de": "Sei nicht traurig, Allah ist mit uns.",
+          "tr": "Üzülme, Allah bizimle."
+        },
+        {
+          "de": "Lauf weg!",
+          "tr": "Kaç!"
+        },
+        {
+          "de": "Ich habe Angst.",
+          "tr": "Korkuyorum."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "unrecht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Loyalität bedeutet, bei jedem Unrecht des Freundes mitzumachen.",
+        "tr": "Sadakat, arkadaşın her haksızlığına ortak olmaktır."
+      },
+      "correct": false
+    }
+  ]
+}

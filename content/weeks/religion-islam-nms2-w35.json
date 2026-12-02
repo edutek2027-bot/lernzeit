@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms2-w35",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 35,
+  "emoji": "🖋️",
+  "title": {
+    "de": "Islamische Kunst",
+    "tr": "İslam sanatı"
+  },
+  "summary": {
+    "de": "Kalligrafie, Ornamente und Architektur.",
+    "tr": "Hat, süsleme ve mimari."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Merkmale islamischer Kunst nennen.",
+      "tr": "İslam sanatının özelliklerini sayabilirim."
+    },
+    {
+      "de": "Ich kann ein geometrisches Muster gestalten.",
+      "tr": "Geometrik bir desen tasarlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Schönheit, die an Allah erinnert",
+        "tr": "Allah'ı hatırlatan güzellik"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Allah ist schön und liebt die Schönheit.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah güzeldir, güzelliği sever."
+        },
+        {
+          "de": "In Moscheen findet man meist keine Bilder von Menschen, sondern Kalligrafie, geometrische Muster und Pflanzenornamente (Arabesken).",
+          "tr": "Camilerde genellikle insan resimleri değil; hat, geometrik desenler ve bitkisel süslemeler (arabesk) bulunur."
+        },
+        {
+          "de": "Berühmte Beispiele sind die Alhambra in Granada, die Süleymaniye-Moschee in Istanbul und die Gazi-Husrev-Beg-Moschee in Sarajevo.",
+          "tr": "Ünlü örnekler arasında Granada'daki Elhamra Sarayı, İstanbul'daki Süleymaniye Camii ve Saraybosna'daki Gazi Hüsrev Bey Camii vardır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-kalligrafie",
+      "type": "concept",
+      "emoji": "🖋️",
+      "term": {
+        "de": "die Kalligrafie",
+        "tr": "Hat sanatı"
+      },
+      "explanation": {
+        "de": "Die Kunst des schönen Schreibens.",
+        "tr": "Güzel yazı sanatı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bauwerke",
+      "type": "matching",
+      "prompt": {
+        "de": "Wo steht welches Bauwerk?",
+        "tr": "Hangi yapı nerede?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Alhambra",
+            "tr": "Elhamra"
+          },
+          "right": {
+            "de": "Granada",
+            "tr": "Granada"
+          }
+        },
+        {
+          "left": {
+            "de": "Süleymaniye-Moschee",
+            "tr": "Süleymaniye Camii"
+          },
+          "right": {
+            "de": "Istanbul",
+            "tr": "İstanbul"
+          }
+        },
+        {
+          "left": {
+            "de": "Gazi-Husrev-Beg-Moschee",
+            "tr": "Gazi Hüsrev Bey Camii"
+          },
+          "right": {
+            "de": "Sarajevo",
+            "tr": "Saraybosna"
+          }
+        }
+      ]
+    },
+    {
+      "id": "schoen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Hadith liebt Allah die Schönheit.",
+        "tr": "Hadise göre Allah güzelliği sever."
+      },
+      "correct": true
+    }
+  ]
+}

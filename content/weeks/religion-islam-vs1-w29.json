@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w29",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 29,
+  "emoji": "⏳",
+  "title": {
+    "de": "Geduldig warten",
+    "tr": "Sabırla beklemek"
+  },
+  "summary": {
+    "de": "Manchmal müssen wir warten. Das nennt man Geduld.",
+    "tr": "Bazen beklememiz gerekir. Buna sabır denir."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, wann ich geduldig sein muss.",
+      "tr": "Ne zaman sabırlı olmam gerektiğini söyleyebilirim."
+    },
+    {
+      "de": "Ich weiß, dass Allah die Geduldigen liebt.",
+      "tr": "Allah'ın sabredenleri sevdiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der kleine Samen",
+        "tr": "Küçük tohum"
+      },
+      "paragraphs": [
+        {
+          "de": "Lea pflanzt einen Samen. Jeden Tag schaut sie nach. Nichts passiert.",
+          "tr": "Lea bir tohum ekiyor. Her gün bakıyor. Hiçbir şey olmuyor."
+        },
+        {
+          "de": "Sie gießt ihn weiter und wartet. Nach vielen Tagen kommt ein grünes Blatt.",
+          "tr": "Sulamaya ve beklemeye devam ediyor. Birçok gün sonra yeşil bir yaprak çıkıyor."
+        },
+        {
+          "de": "Im Koran steht: Allah ist mit den Geduldigen.",
+          "tr": "Kur'an'da şöyle buyrulur: Allah sabredenlerle beraberdir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sabr",
+      "type": "concept",
+      "emoji": "🌱",
+      "term": {
+        "de": "die Geduld (Sabr)",
+        "tr": "Sabır"
+      },
+      "explanation": {
+        "de": "Geduld heißt: ruhig warten können.",
+        "tr": "Sabır, sakin bir şekilde bekleyebilmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "blatt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Lea gab auf und warf den Samen weg.",
+        "tr": "Lea vazgeçti ve tohumu attı."
+      },
+      "correct": false
+    },
+    {
+      "id": "wer",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Mit wem ist Allah?",
+        "tr": "Allah kimlerle beraberdir?"
+      },
+      "options": [
+        {
+          "de": "mit den Geduldigen",
+          "tr": "sabredenlerle"
+        },
+        {
+          "de": "mit den Lauten",
+          "tr": "bağıranlarla"
+        },
+        {
+          "de": "mit niemandem",
+          "tr": "hiç kimseyle"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

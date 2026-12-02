@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-nms4-w33",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 33,
+  "emoji": "🐏",
+  "title": {
+    "de": "Ibrahim – Hingabe und Vertrauen",
+    "tr": "Hz. İbrahim – teslimiyet ve güven"
+  },
+  "summary": {
+    "de": "Was die Geschichte des Opfers über Glauben erzählt.",
+    "tr": "Kurban kıssasının iman hakkında anlattıkları."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Opfergeschichte in Koran und Bibel vergleichen.",
+      "tr": "Kurban kıssasını Kur'an'da ve Kitab-ı Mukaddes'te karşılaştırabilirim."
+    },
+    {
+      "de": "Ich kann die Botschaft für heute deuten.",
+      "tr": "Mesajını bugün için yorumlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine Prüfung",
+        "tr": "Bir imtihan"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran sagt Ibrahim zu seinem Sohn: Ich sah im Traum, dass ich dich opfere. Was meinst du? Der Sohn antwortet: Tu, was dir befohlen wird (37:102).",
+          "tr": "Kur'an'da İbrahim oğluna şöyle der: Rüyamda seni kurban ettiğimi gördüm, ne dersin? Oğlu cevap verir: Sana ne emrediliyorsa yap (37:102)."
+        },
+        {
+          "de": "Auch die Bibel erzählt die Geschichte, dort mit Isaak. In beiden Religionen verhindert Gott das Menschenopfer.",
+          "tr": "Kitab-ı Mukaddes de bu kıssayı İshak ile anlatır. İki dinde de Allah insan kurbanını engeller."
+        },
+        {
+          "de": "Die Botschaft: Gott will kein Blutopfer von Menschen, sondern Hingabe und Vertrauen. Was bin ich bereit, für das Gute loszulassen?",
+          "tr": "Mesaj şudur: Allah insanlardan kan kurbanı değil, teslimiyet ve güven ister. İyilik için neyi bırakmaya hazırım?"
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-ibrahim-ortaokul"
+    },
+    {
+      "id": "begriff-hingabe",
+      "type": "concept",
+      "emoji": "🤲",
+      "term": {
+        "de": "die Hingabe",
+        "tr": "Teslimiyet"
+      },
+      "explanation": {
+        "de": "Sich ganz Allah anvertrauen.",
+        "tr": "Kendini tamamen Allah'a bırakmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sohn",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was antwortete der Sohn Ibrahim?",
+        "tr": "Oğlu İbrahim'e ne cevap verdi?"
+      },
+      "options": [
+        {
+          "de": "Tu, was dir befohlen wird.",
+          "tr": "Sana ne emrediliyorsa yap."
+        },
+        {
+          "de": "Ich laufe weg.",
+          "tr": "Kaçıyorum."
+        },
+        {
+          "de": "Das ist unmöglich.",
+          "tr": "Bu imkânsız."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bibel",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch die Bibel erzählt eine Opfergeschichte von Abraham.",
+        "tr": "Kitab-ı Mukaddes de İbrahim'in kurban kıssasını anlatır."
+      },
+      "correct": true
+    }
+  ]
+}

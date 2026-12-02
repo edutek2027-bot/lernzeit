@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w34",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 34,
+  "emoji": "🍽️",
+  "title": {
+    "de": "Gute Manieren beim Essen",
+    "tr": "Yemek adabı"
+  },
+  "summary": {
+    "de": "Der Prophet zeigte uns, wie man schön isst.",
+    "tr": "Peygamberimiz bize güzel yemek yemeyi gösterdi."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Tischregeln aus der Sunna.",
+      "tr": "Sünnetteki sofra adabını bilirim."
+    },
+    {
+      "de": "Ich kann sie zu Hause anwenden.",
+      "tr": "Bunları evde uygulayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Adab am Tisch",
+        "tr": "Sofra adabı"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte zu einem Jungen: Sag Bismillah, iss mit der rechten Hand und iss von dem, was vor dir ist.",
+          "tr": "Peygamberimiz bir çocuğa şöyle dedi: Bismillah de, sağ elinle ye ve önündekinden ye."
+        },
+        {
+          "de": "Er kritisierte nie das Essen. Wenn er es mochte, aß er; wenn nicht, ließ er es stehen.",
+          "tr": "Yemeği hiç eleştirmezdi. Beğenirse yer, beğenmezse bırakırdı."
+        },
+        {
+          "de": "Wir werfen kein Essen weg und sagen am Ende: Alhamdulillah.",
+          "tr": "Yemeği israf etmeyiz ve sonunda \"Elhamdülillah\" deriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-adab",
+      "type": "concept",
+      "emoji": "🍽️",
+      "term": {
+        "de": "das gute Benehmen (Adab)",
+        "tr": "Adap"
+      },
+      "explanation": {
+        "de": "Adab sind gute Manieren im Umgang mit Menschen und Dingen.",
+        "tr": "Adap, insanlarla ve eşyalarla ilişkide güzel davranışlardır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "regel",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagte der Prophet dem Jungen?",
+        "tr": "Peygamberimiz çocuğa ne dedi?"
+      },
+      "options": [
+        {
+          "de": "Sag Bismillah und iss mit der rechten Hand.",
+          "tr": "Bismillah de ve sağ elinle ye."
+        },
+        {
+          "de": "Iss so schnell du kannst.",
+          "tr": "Olabildiğince hızlı ye."
+        },
+        {
+          "de": "Iss vom Teller der anderen.",
+          "tr": "Başkalarının tabağından ye."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kritik",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet schimpfte oft über das Essen.",
+        "tr": "Peygamberimiz yemeği sık sık eleştirirdi."
+      },
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-nms1-w34",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 34,
+  "emoji": "🐋",
+  "title": {
+    "de": "Yunus – die zweite Chance",
+    "tr": "Hz. Yunus – ikinci şans"
+  },
+  "summary": {
+    "de": "Allah gibt Menschen eine zweite Chance.",
+    "tr": "Allah insanlara ikinci bir şans verir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Yunus eine zweite Chance bekam.",
+      "tr": "Hz. Yunus'un neden ikinci bir şans aldığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann anderen eine zweite Chance geben.",
+      "tr": "Başkalarına ikinci bir şans verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein ganzes Volk bereut",
+        "tr": "Bütün bir kavim pişman oluyor"
+      },
+      "paragraphs": [
+        {
+          "de": "Yunus kehrte nach seiner Rettung zu seinem Volk zurück. Diesmal glaubten über hunderttausend Menschen (37:147–148).",
+          "tr": "Yunus kurtulduktan sonra kavmine döndü. Bu kez yüz binden fazla insan iman etti (37:147–148)."
+        },
+        {
+          "de": "Das Volk von Yunus ist das einzige im Koran, das rechtzeitig bereute und gerettet wurde (10:98).",
+          "tr": "Yunus'un kavmi, Kur'an'da zamanında pişman olup kurtulan tek kavimdir (10:98)."
+        },
+        {
+          "de": "Die Geschichte zeigt: Allah gibt zweite Chancen – Propheten wie ganzen Völkern. So können auch wir anderen eine neue Chance geben.",
+          "tr": "Bu kıssa gösteriyor ki Allah ikinci şans verir; hem peygamberlere hem de bütün kavimlere. Biz de başkalarına yeni bir şans verebiliriz."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yunus-ortaokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "volk",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist besonders am Volk von Yunus?",
+        "tr": "Yunus'un kavmini özel kılan nedir?"
+      },
+      "options": [
+        {
+          "de": "Es bereute rechtzeitig und wurde gerettet.",
+          "tr": "Zamanında pişman oldu ve kurtuldu."
+        },
+        {
+          "de": "Es wohnte auf einer Insel.",
+          "tr": "Bir adada yaşıyordu."
+        },
+        {
+          "de": "Es war sehr klein.",
+          "tr": "Çok küçüktü."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "chance",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Geschichte zeigt, dass Allah zweite Chancen gibt.",
+        "tr": "Bu kıssa Allah'ın ikinci şans verdiğini gösterir."
+      },
+      "correct": true
+    }
+  ]
+}

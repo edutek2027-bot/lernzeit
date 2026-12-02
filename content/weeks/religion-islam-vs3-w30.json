@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs3-w30",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 30,
+  "emoji": "🍎",
+  "title": {
+    "de": "Gesund leben",
+    "tr": "Sağlıklı yaşamak"
+  },
+  "summary": {
+    "de": "Unser Körper ist eine Amana – wir pflegen ihn.",
+    "tr": "Bedenimiz bir emanettir; ona iyi bakarız."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Tipps des Propheten für ein gesundes Leben.",
+      "tr": "Peygamberimizin sağlıklı yaşam tavsiyelerini bilirim."
+    },
+    {
+      "de": "Ich kann einen gesunden Tag planen.",
+      "tr": "Sağlıklı bir gün planlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein starker Gläubiger",
+        "tr": "Güçlü mümin"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Der starke Gläubige ist besser und Allah lieber als der schwache – und in beiden ist Gutes.",
+          "tr": "Peygamberimiz şöyle buyurdu: Güçlü mümin, zayıf müminden daha hayırlı ve Allah'a daha sevimlidir; ama her ikisinde de hayır vardır."
+        },
+        {
+          "de": "Er empfahl, nicht zu viel zu essen, und mochte Bewegung wie Laufen und Schwimmen.",
+          "tr": "Çok yememeyi tavsiye eder, koşmak ve yüzmek gibi hareketleri severdi."
+        },
+        {
+          "de": "Ein gesunder Tag: Obst und Gemüse essen, Wasser trinken, draußen spielen und früh schlafen gehen.",
+          "tr": "Sağlıklı bir gün: meyve ve sebze yemek, su içmek, dışarıda oynamak ve erken yatmak."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "food"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gesund",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zu einem gesunden Tag?",
+        "tr": "Sağlıklı bir günde hangisi olmalı?"
+      },
+      "options": [
+        {
+          "de": "Obst essen und draußen spielen",
+          "tr": "meyve yemek ve dışarıda oynamak"
+        },
+        {
+          "de": "nur Süßigkeiten essen",
+          "tr": "sadece şeker yemek"
+        },
+        {
+          "de": "die ganze Nacht spielen",
+          "tr": "bütün gece oyun oynamak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "bewegung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet mochte Bewegung wie Laufen und Schwimmen.",
+        "tr": "Peygamberimiz koşu ve yüzme gibi hareketleri severdi."
+      },
+      "correct": true
+    }
+  ]
+}

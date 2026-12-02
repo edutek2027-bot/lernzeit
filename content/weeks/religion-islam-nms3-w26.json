@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w26",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 26,
+  "emoji": "🏰",
+  "title": {
+    "de": "Der Islam in Europa – die Osmanen und Bosnien",
+    "tr": "Avrupa'da İslam – Osmanlılar ve Bosna"
+  },
+  "summary": {
+    "de": "Wie der Islam Teil der europäischen Geschichte wurde.",
+    "tr": "İslam'ın Avrupa tarihinin bir parçası hâline gelişi."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Stationen der Geschichte des Islam in Südosteuropa nennen.",
+      "tr": "Güneydoğu Avrupa'da İslam tarihinin aşamalarını sayabilirim."
+    },
+    {
+      "de": "Ich kann Beispiele für Zusammenleben und Konflikte beschreiben.",
+      "tr": "Birlikte yaşama ve çatışmalara örnekler verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine lange gemeinsame Geschichte",
+        "tr": "Uzun bir ortak tarih"
+      },
+      "paragraphs": [
+        {
+          "de": "Ab dem 14. Jahrhundert breitete sich das Osmanische Reich auf dem Balkan aus. In Bosnien nahmen viele Menschen den Islam an.",
+          "tr": "14. yüzyıldan itibaren Osmanlı Devleti Balkanlar'a yayıldı. Bosna'da birçok insan İslam'ı kabul etti."
+        },
+        {
+          "de": "Unter osmanischer Herrschaft lebten Muslime, Christen und Juden oft nebeneinander. Sephardische Juden, die 1492 aus Spanien vertrieben wurden, fanden Zuflucht im Osmanischen Reich.",
+          "tr": "Osmanlı yönetiminde Müslümanlar, Hristiyanlar ve Yahudiler çoğu zaman yan yana yaşadı. 1492'de İspanya'dan sürülen Sefarad Yahudileri Osmanlı topraklarına sığındı."
+        },
+        {
+          "de": "Es gab auch Kriege – etwa die Belagerungen Wiens 1529 und 1683. Geschichte ist vielschichtig: Begegnung und Konflikt gehören beide dazu.",
+          "tr": "Savaşlar da oldu; örneğin 1529 ve 1683'teki Viyana kuşatmaları. Tarih çok katmanlıdır: karşılaşma da çatışma da tarihin parçasıdır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-vielschichtig",
+      "type": "concept",
+      "emoji": "📚",
+      "term": {
+        "de": "vielschichtige Geschichte",
+        "tr": "Çok katmanlı tarih"
+      },
+      "explanation": {
+        "de": "Geschichte hat viele Perspektiven und lässt sich nicht nur schwarz-weiß erzählen.",
+        "tr": "Tarihin birçok bakış açısı vardır ve sadece siyah-beyaz anlatılamaz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zuflucht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer fand 1492 Zuflucht im Osmanischen Reich?",
+        "tr": "1492'de Osmanlı topraklarına kim sığındı?"
+      },
+      "options": [
+        {
+          "de": "aus Spanien vertriebene Juden",
+          "tr": "İspanya'dan sürülen Yahudiler"
+        },
+        {
+          "de": "die Wikinger",
+          "tr": "Vikingler"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "schwarzweiss",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Geschichte lässt sich immer nur schwarz-weiß erzählen.",
+        "tr": "Tarih her zaman sadece siyah-beyaz anlatılabilir."
+      },
+      "correct": false
+    }
+  ]
+}

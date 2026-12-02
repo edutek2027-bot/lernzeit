@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-nms3-w23",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 23,
+  "emoji": "✨",
+  "title": {
+    "de": "Sure al-Qadr verstehen",
+    "tr": "Kadir Suresi'ni anlamak"
+  },
+  "summary": {
+    "de": "Was „Qadr“ bedeutet und warum diese Nacht so wertvoll ist.",
+    "tr": "\"Kadir\"in anlamı ve bu gecenin neden bu kadar değerli olduğu."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann verschiedene Bedeutungen von „Qadr“ erklären.",
+      "tr": "\"Kadir\" kelimesinin farklı anlamlarını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann die Sure mit Hilfe eines Tafsir deuten.",
+      "tr": "Sureyi bir tefsir yardımıyla yorumlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Würde, Maß, Bestimmung",
+        "tr": "Şeref, ölçü, takdir"
+      },
+      "paragraphs": [
+        {
+          "de": "Das Wort Qadr hat mehrere Bedeutungen: Würde, Maß und Bestimmung. Tafsir-Gelehrte nennen alle drei.",
+          "tr": "Kadir kelimesinin birkaç anlamı vardır: şeref, ölçü ve takdir. Tefsir âlimleri üçünü de anar."
+        },
+        {
+          "de": "Eine Nacht der Würde: Der Koran kam herab. Eine Nacht der Bestimmung: Allah bestimmt das Jahr. Eine Nacht, die so voll von Engeln ist, dass die Erde „eng“ wird.",
+          "tr": "Şeref gecesi: Kur'an indi. Takdir gecesi: Allah yılın işlerini takdir eder. Yeryüzünün meleklerle dolup \"daraldığı\" bir gece."
+        },
+        {
+          "de": "Wer verschiedene Deutungen kennt, liest den Koran tiefer.",
+          "tr": "Farklı yorumları bilen, Kur'an'ı daha derin okur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-mehrdeutig",
+      "type": "concept",
+      "emoji": "🔀",
+      "term": {
+        "de": "die Mehrdeutigkeit",
+        "tr": "Çok anlamlılık"
+      },
+      "explanation": {
+        "de": "Ein Wort kann im Arabischen mehrere Bedeutungen tragen.",
+        "tr": "Arapçada bir kelime birden fazla anlam taşıyabilir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bedeutungen",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Würde",
+            "tr": "Şeref"
+          },
+          "right": {
+            "de": "der Koran kam herab",
+            "tr": "Kur'an indi"
+          }
+        },
+        {
+          "left": {
+            "de": "Bestimmung",
+            "tr": "Takdir"
+          },
+          "right": {
+            "de": "Allah bestimmt das Jahr",
+            "tr": "Allah yılın işlerini takdir eder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mehrere",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das Wort Qadr hat mehrere Bedeutungen.",
+        "tr": "Kadir kelimesinin birden fazla anlamı vardır."
+      },
+      "correct": true
+    }
+  ]
+}

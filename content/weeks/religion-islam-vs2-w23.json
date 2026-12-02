@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w23",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 23,
+  "emoji": "✨",
+  "title": {
+    "de": "Die Nacht der Bestimmung",
+    "tr": "Kadir Gecesi"
+  },
+  "summary": {
+    "de": "In einer besonderen Nacht im Ramadan kam der Koran.",
+    "tr": "Kur'an, Ramazan'daki özel bir gecede indi."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was in der Nacht der Bestimmung geschah.",
+      "tr": "Kadir Gecesi'nde ne olduğunu bilirim."
+    },
+    {
+      "de": "Ich weiß, dass sie besser ist als tausend Monate.",
+      "tr": "Onun bin aydan hayırlı olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Laylat al-Qadr",
+        "tr": "Kadir Gecesi"
+      },
+      "paragraphs": [
+        {
+          "de": "In einer Nacht im Ramadan kam der Engel Dschibril zum Propheten Muhammad mit den ersten Worten des Koran.",
+          "tr": "Ramazan'da bir gece Cebrail, Kur'an'ın ilk ayetleriyle Peygamberimize geldi."
+        },
+        {
+          "de": "Diese Nacht heißt Laylat al-Qadr. Im Koran steht: Sie ist besser als tausend Monate.",
+          "tr": "Bu geceye Kadir Gecesi denir. Kur'an'da şöyle buyrulur: O gece bin aydan hayırlıdır."
+        },
+        {
+          "de": "Viele Muslime beten in dieser Nacht und lesen im Koran.",
+          "tr": "Birçok Müslüman bu gece dua eder ve Kur'an okur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-qadr",
+      "type": "concept",
+      "emoji": "🌌",
+      "term": {
+        "de": "Laylat al-Qadr",
+        "tr": "Kadir Gecesi"
+      },
+      "explanation": {
+        "de": "Die Nacht im Ramadan, in der der Koran zum ersten Mal herabkam.",
+        "tr": "Kur'an'ın ilk kez indiği Ramazan gecesi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "besser",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Die Nacht der Bestimmung ist besser als …",
+        "tr": "Kadir Gecesi neden daha hayırlıdır?"
+      },
+      "options": [
+        {
+          "de": "tausend Monate",
+          "tr": "bin aydan"
+        },
+        {
+          "de": "ein Tag",
+          "tr": "bir günden"
+        },
+        {
+          "de": "eine Stunde",
+          "tr": "bir saatten"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "koran",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In dieser Nacht kam der Koran zum ersten Mal.",
+        "tr": "Kur'an ilk kez bu gece indi."
+      },
+      "correct": true
+    }
+  ]
+}

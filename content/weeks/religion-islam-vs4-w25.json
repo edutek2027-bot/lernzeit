@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w25",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 25,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Ostern – was Christen und Muslime glauben",
+    "tr": "Paskalya – Hristiyanlar ve Müslümanlar neye inanır"
+  },
+  "summary": {
+    "de": "Wir vergleichen respektvoll.",
+    "tr": "Saygıyla karşılaştırıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann christliche Osterbräuche nennen.",
+      "tr": "Hristiyanların Paskalya geleneklerini sayabilirim."
+    },
+    {
+      "de": "Ich kann Gemeinsamkeiten und Unterschiede benennen.",
+      "tr": "Ortak ve farklı noktaları söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nachbarn feiern",
+        "tr": "Komşular kutluyor"
+      },
+      "paragraphs": [
+        {
+          "de": "Christen feiern zu Ostern, dass Jesus nach ihrem Glauben vom Tod auferstanden ist. Es gibt Ostereier und Gottesdienste.",
+          "tr": "Hristiyanlar Paskalya'da, inançlarına göre İsa'nın ölümden dirilişini kutlar. Paskalya yumurtaları ve ayinler vardır."
+        },
+        {
+          "de": "Auch Muslime lieben und ehren Isa. Sie glauben aber, dass er nicht gekreuzigt wurde, sondern dass Allah ihn zu sich erhob (4:157–158).",
+          "tr": "Müslümanlar da İsa'yı sever ve ona saygı duyar. Ama onun çarmıha gerilmediğine, Allah'ın onu kendi katına yükselttiğine inanırlar (4:157–158)."
+        },
+        {
+          "de": "Gemeinsam ist beiden: Hoffnung, Glaube an Gott und an ein Leben nach dem Tod.",
+          "tr": "İki inancın ortak noktaları: umut, Allah'a ve ölümden sonraki hayata iman."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hoffnung",
+      "type": "concept",
+      "emoji": "🌅",
+      "term": {
+        "de": "die Hoffnung",
+        "tr": "Umut"
+      },
+      "explanation": {
+        "de": "Hoffnung ist das Vertrauen, dass am Ende Gutes kommt.",
+        "tr": "Umut, sonunda iyi şeyler olacağına duyulan güvendir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gemeinsam",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was haben Christen und Muslime gemeinsam?",
+        "tr": "Hristiyanların ve Müslümanların ortak noktası nedir?"
+      },
+      "options": [
+        {
+          "de": "Glaube an Gott und ein Leben nach dem Tod",
+          "tr": "Allah'a ve ölümden sonraki hayata iman"
+        },
+        {
+          "de": "das gleiche Fest an Ostern",
+          "tr": "Paskalya'da aynı bayram"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "isa",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime ehren Isa als Propheten.",
+        "tr": "Müslümanlar İsa'ya peygamber olarak saygı duyar."
+      },
+      "correct": true
+    }
+  ]
+}

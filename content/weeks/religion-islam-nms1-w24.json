@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w24",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 24,
+  "emoji": "🎉",
+  "title": {
+    "de": "Eid al-Fitr – Feiern und Versöhnen",
+    "tr": "Ramazan Bayramı – kutlamak ve barışmak"
+  },
+  "summary": {
+    "de": "Das Fest ist Zeit für Freude und Neuanfang in Beziehungen.",
+    "tr": "Bayram sevinç ve ilişkilerde yeni bir başlangıç zamanıdır."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Bräuche des Festes erklären.",
+      "tr": "Bayram geleneklerini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann einen Konflikt beenden und mich versöhnen.",
+      "tr": "Bir anlaşmazlığı bitirip barışabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Keine drei Tage",
+        "tr": "Üç günden fazla değil"
+      },
+      "paragraphs": [
+        {
+          "de": "Am Festtag gehen Muslime zum Festgebet, tragen schöne Kleidung und besuchen einander.",
+          "tr": "Bayram günü Müslümanlar bayram namazına gider, güzel kıyafetler giyer ve birbirini ziyaret eder."
+        },
+        {
+          "de": "Der Prophet sagte: Es ist nicht erlaubt, dass ein Muslim mit seinem Bruder länger als drei Tage bricht. Der Bessere ist, wer zuerst grüßt.",
+          "tr": "Peygamberimiz şöyle buyurdu: Bir Müslümanın kardeşine üç günden fazla küs durması helal değildir. Hayırlı olan, önce selam verendir."
+        },
+        {
+          "de": "Das Fest ist eine gute Gelegenheit, den ersten Schritt zu machen – mit einer Nachricht, einem Anruf oder einem Besuch.",
+          "tr": "Bayram, ilk adımı atmak için güzel bir fırsattır: bir mesajla, bir telefonla ya da bir ziyaretle."
+        }
+      ]
+    },
+    {
+      "id": "begriff-musalaha",
+      "type": "concept",
+      "emoji": "🕊️",
+      "term": {
+        "de": "die Versöhnung",
+        "tr": "Barışma"
+      },
+      "explanation": {
+        "de": "Versöhnung heißt, einen Streit beenden und neu anfangen.",
+        "tr": "Barışma, bir kırgınlığı bitirip yeniden başlamaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tage",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie lange darf man laut Hadith höchstens im Streit bleiben?",
+        "tr": "Hadise göre en fazla kaç gün küs durulabilir?"
+      },
+      "options": [
+        {
+          "de": "drei Tage",
+          "tr": "üç gün"
+        },
+        {
+          "de": "ein Jahr",
+          "tr": "bir yıl"
+        },
+        {
+          "de": "für immer",
+          "tr": "sonsuza kadar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "zuerst",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Bessere ist, wer zuerst grüßt.",
+        "tr": "Hayırlı olan, önce selam verendir."
+      },
+      "correct": true
+    }
+  ]
+}

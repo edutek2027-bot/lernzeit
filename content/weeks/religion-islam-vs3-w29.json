@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w29",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 29,
+  "emoji": "🗣️",
+  "title": {
+    "de": "Lügen haben kurze Beine",
+    "tr": "Yalancının mumu yatsıya kadar yanar"
+  },
+  "summary": {
+    "de": "Warum Ehrlichkeit sich immer lohnt.",
+    "tr": "Dürüstlüğün neden her zaman kazandırdığını öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Lügen schaden.",
+      "tr": "Yalanın neden zarar verdiğini açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, was ich tun kann, wenn ich gelogen habe.",
+      "tr": "Yalan söylediysem ne yapabileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Wahrheit kommt ans Licht",
+        "tr": "Doğru ortaya çıkar"
+      },
+      "paragraphs": [
+        {
+          "de": "Tim sagt, er hat die Hausübung gemacht. Aber das stimmt nicht. Am nächsten Tag muss er wieder lügen.",
+          "tr": "Tim ödevini yaptığını söylüyor. Ama bu doğru değil. Ertesi gün yine yalan söylemek zorunda kalıyor."
+        },
+        {
+          "de": "Eine Lüge zieht oft weitere Lügen nach sich. Und andere vertrauen uns nicht mehr.",
+          "tr": "Bir yalan çoğu zaman başka yalanları getirir. Ve başkaları artık bize güvenmez."
+        },
+        {
+          "de": "Der Prophet sagte: Halte dich an die Wahrheit, denn sie führt zum Guten. Wer gelogen hat, kann es zugeben und neu anfangen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Doğruluktan ayrılmayın, çünkü doğruluk iyiliğe götürür. Yalan söyleyen kişi bunu kabul edip yeniden başlayabilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-vertrauen",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "das Vertrauen",
+        "tr": "Güven"
+      },
+      "explanation": {
+        "de": "Vertrauen heißt: sich auf jemanden verlassen können.",
+        "tr": "Güven, birine dayanabilmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "weitere",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Eine Lüge zieht oft weitere Lügen nach sich.",
+        "tr": "Bir yalan çoğu zaman başka yalanları getirir."
+      },
+      "correct": true
+    },
+    {
+      "id": "tun",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was kann ich tun, wenn ich gelogen habe?",
+        "tr": "Yalan söylediysem ne yapabilirim?"
+      },
+      "options": [
+        {
+          "de": "es zugeben und neu anfangen",
+          "tr": "kabul edip yeniden başlamak"
+        },
+        {
+          "de": "noch mehr lügen",
+          "tr": "daha çok yalan söylemek"
+        },
+        {
+          "de": "weglaufen",
+          "tr": "kaçmak"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

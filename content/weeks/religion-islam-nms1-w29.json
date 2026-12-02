@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w29",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 29,
+  "emoji": "🛑",
+  "title": {
+    "de": "Mobbing in der Schule",
+    "tr": "Okulda zorbalık"
+  },
+  "summary": {
+    "de": "Hinschauen statt wegschauen.",
+    "tr": "Görmezden gelmek yerine fark etmek."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Mobbing erkennen.",
+      "tr": "Zorbalığı tanıyabilirim."
+    },
+    {
+      "de": "Ich kenne Möglichkeiten, Betroffenen zu helfen.",
+      "tr": "Mağdurlara yardım etme yollarını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Hilf deinem Bruder",
+        "tr": "Kardeşine yardım et"
+      },
+      "paragraphs": [
+        {
+          "de": "Mobbing ist, wenn jemand immer wieder absichtlich ausgelacht, ausgeschlossen oder verletzt wird.",
+          "tr": "Zorbalık, birinin tekrar tekrar ve kasıtlı olarak alay edilmesi, dışlanması ya da incitilmesidir."
+        },
+        {
+          "de": "Der Koran sagt: Spottet nicht übereinander und gebt einander keine Schimpfnamen (49:11).",
+          "tr": "Kur'an şöyle der: Birbirinizle alay etmeyin ve birbirinize kötü lakaplar takmayın (49:11)."
+        },
+        {
+          "de": "Der Prophet sagte: Hilf deinem Bruder, ob er Unrecht tut oder Unrecht erleidet. Dem Täter hilfst du, indem du ihn stoppst.",
+          "tr": "Peygamberimiz şöyle buyurdu: Zalim de olsa mazlum da olsa kardeşine yardım et. Zalime yardım, onu zulümden alıkoymaktır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-mobbing",
+      "type": "concept",
+      "emoji": "🛑",
+      "term": {
+        "de": "das Mobbing",
+        "tr": "Zorbalık"
+      },
+      "explanation": {
+        "de": "Wiederholtes, absichtliches Verletzen einer Person.",
+        "tr": "Bir kişiyi tekrar tekrar ve kasıtlı olarak incitmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "taeter",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie hilft man laut Hadith dem, der Unrecht tut?",
+        "tr": "Hadise göre zulmedene nasıl yardım edilir?"
+      },
+      "options": [
+        {
+          "de": "indem man ihn stoppt",
+          "tr": "onu durdurarak"
+        },
+        {
+          "de": "indem man mitmacht",
+          "tr": "ona katılarak"
+        },
+        {
+          "de": "indem man wegschaut",
+          "tr": "görmezden gelerek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "spott",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Koran verbietet, einander zu verspotten.",
+        "tr": "Kur'an birbirimizle alay etmeyi yasaklar."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w20",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 20,
+  "emoji": "🌙",
+  "title": {
+    "de": "Ramadan – der Fastenmonat",
+    "tr": "Ramazan – oruç ayı"
+  },
+  "summary": {
+    "de": "Warum fasten Muslime im Ramadan?",
+    "tr": "Müslümanlar Ramazan'da neden oruç tutar?"
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass das Fasten eine Säule des Islam ist.",
+      "tr": "Orucun İslam'ın şartlarından biri olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann sagen, wann man fastet.",
+      "tr": "Ne zaman oruç tutulduğunu söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Fasten mit dem Herzen",
+        "tr": "Kalple oruç"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Ramadan fasten erwachsene Muslime von der Morgendämmerung bis zum Sonnenuntergang.",
+          "tr": "Ramazan'da yetişkin Müslümanlar tan yerinin ağarmasından güneş batana kadar oruç tutar."
+        },
+        {
+          "de": "Sie merken, wie es ist, hungrig zu sein. So denken sie an arme Menschen.",
+          "tr": "Aç olmanın nasıl bir şey olduğunu hissederler. Böylece yoksulları düşünürler."
+        },
+        {
+          "de": "Beim Fasten achten wir auch auf unsere Worte: nicht streiten und nicht lügen.",
+          "tr": "Oruçluyken sözlerimize de dikkat ederiz: kavga etmez, yalan söylemeyiz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-saum",
+      "type": "concept",
+      "emoji": "🌙",
+      "term": {
+        "de": "das Fasten (Saum)",
+        "tr": "Oruç"
+      },
+      "explanation": {
+        "de": "Fasten heißt: vom Morgen bis zum Abend nichts essen und trinken.",
+        "tr": "Oruç, sabahtan akşama kadar yiyip içmemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bis",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Bis wann fasten Muslime?",
+        "tr": "Müslümanlar ne zamana kadar oruç tutar?"
+      },
+      "options": [
+        {
+          "de": "bis zum Sonnenuntergang",
+          "tr": "güneş batana kadar"
+        },
+        {
+          "de": "bis Mittag",
+          "tr": "öğlene kadar"
+        },
+        {
+          "de": "eine Woche lang",
+          "tr": "bir hafta boyunca"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "worte",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Fasten achten wir auch auf unsere Worte.",
+        "tr": "Oruçluyken sözlerimize de dikkat ederiz."
+      },
+      "correct": true
+    }
+  ]
+}

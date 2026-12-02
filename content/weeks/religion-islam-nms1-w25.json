@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-nms1-w25",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 25,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Ostern und Pessach",
+    "tr": "Paskalya ve Hamursuz Bayramı"
+  },
+  "summary": {
+    "de": "Wir lernen Feste der Nachbarreligionen kennen.",
+    "tr": "Komşu dinlerin bayramlarını tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Ostern und Pessach erklären.",
+      "tr": "Paskalya'yı ve Hamursuz Bayramı'nı açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Verbindungen zu Geschichten im Koran herstellen.",
+      "tr": "Kur'an'daki kıssalarla bağlantı kurabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Befreiung und Hoffnung",
+        "tr": "Kurtuluş ve umut"
+      },
+      "paragraphs": [
+        {
+          "de": "Jüdische Familien feiern Pessach. Sie erinnern sich an die Befreiung aus Ägypten unter Mose – im Koran Musa.",
+          "tr": "Yahudi aileler Hamursuz Bayramı'nı (Pesah) kutlar. Musa önderliğinde Mısır'dan kurtuluşu hatırlarlar."
+        },
+        {
+          "de": "Christen feiern Ostern, die Auferstehung Jesu nach ihrem Glauben. Muslime glauben, dass Allah Isa zu sich erhob.",
+          "tr": "Hristiyanlar Paskalya'da, inançlarına göre İsa'nın dirilişini kutlar. Müslümanlar ise Allah'ın İsa'yı kendi katına yükselttiğine inanır."
+        },
+        {
+          "de": "Die Befreiung der Kinder Israels wird auch im Koran erzählt. Gemeinsame Geschichten können Brücken bauen.",
+          "tr": "İsrailoğullarının kurtuluşu Kur'an'da da anlatılır. Ortak kıssalar köprü kurabilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-pessach",
+      "type": "concept",
+      "emoji": "🍞",
+      "term": {
+        "de": "Pessach",
+        "tr": "Pesah"
+      },
+      "explanation": {
+        "de": "Jüdisches Fest zur Erinnerung an die Befreiung aus Ägypten.",
+        "tr": "Mısır'dan kurtuluşu anan Yahudi bayramı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "feste",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Pessach",
+            "tr": "Pesah"
+          },
+          "right": {
+            "de": "Befreiung aus Ägypten",
+            "tr": "Mısır'dan kurtuluş"
+          }
+        },
+        {
+          "left": {
+            "de": "Ostern",
+            "tr": "Paskalya"
+          },
+          "right": {
+            "de": "Auferstehung Jesu (christlich)",
+            "tr": "İsa'nın dirilişi (Hristiyan inancı)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "koran",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Befreiung der Kinder Israels wird auch im Koran erzählt.",
+        "tr": "İsrailoğullarının kurtuluşu Kur'an'da da anlatılır."
+      },
+      "correct": true
+    }
+  ]
+}

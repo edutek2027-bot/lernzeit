@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w22",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 22,
+  "emoji": "🏚️",
+  "title": {
+    "de": "Armut in Österreich und weltweit",
+    "tr": "Avusturya'da ve dünyada yoksulluk"
+  },
+  "summary": {
+    "de": "Was Zakat und Sozialstaat gegen Armut tun.",
+    "tr": "Zekâtın ve sosyal devletin yoksulluğa karşı yaptıkları."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Formen von Armut beschreiben.",
+      "tr": "Yoksulluğun biçimlerini anlatabilirim."
+    },
+    {
+      "de": "Ich kann Möglichkeiten nennen, mich gegen Armut zu engagieren.",
+      "tr": "Yoksulluğa karşı çaba gösterebileceğim yolları sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Unsichtbare Armut",
+        "tr": "Görünmeyen yoksulluk"
+      },
+      "paragraphs": [
+        {
+          "de": "Auch in Österreich sind viele Menschen armutsgefährdet – darunter viele Kinder. Armut ist oft unsichtbar: kein Geld für Ausflüge, eine kalte Wohnung.",
+          "tr": "Avusturya'da da birçok insan yoksulluk riski altındadır; aralarında çok sayıda çocuk vardır. Yoksulluk çoğu zaman görünmezdir: gezilere para olmaması, soğuk bir ev."
+        },
+        {
+          "de": "Der Prophet sagte: Der ist kein Gläubiger, der satt schläft, während sein Nachbar neben ihm hungert.",
+          "tr": "Peygamberimiz şöyle buyurdu: Komşusu açken tok yatan bizden değildir."
+        },
+        {
+          "de": "Engagement kann sein: bei der Tafel helfen, Kleidung spenden, Lernhilfe geben – und niemanden wegen Armut ausgrenzen.",
+          "tr": "Katkı şöyle olabilir: gıda bankasında yardım etmek, kıyafet bağışlamak, ders desteği vermek ve kimseyi yoksulluğu yüzünden dışlamamak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-armutsgefaehrdet",
+      "type": "concept",
+      "emoji": "📉",
+      "term": {
+        "de": "armutsgefährdet",
+        "tr": "Yoksulluk riski altında"
+      },
+      "explanation": {
+        "de": "Menschen mit sehr wenig Einkommen im Vergleich zum Durchschnitt.",
+        "tr": "Ortalamaya göre çok düşük geliri olan insanlar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nachbar",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt der Hadith über den hungrigen Nachbarn?",
+        "tr": "Hadis aç komşu hakkında ne der?"
+      },
+      "options": [
+        {
+          "de": "Wer satt schläft, während der Nachbar hungert, ist kein wahrer Gläubiger.",
+          "tr": "Komşusu açken tok yatan bizden değildir."
+        },
+        {
+          "de": "Das geht uns nichts an.",
+          "tr": "Bu bizi ilgilendirmez."
+        },
+        {
+          "de": "Nachbarn sind unwichtig.",
+          "tr": "Komşular önemsizdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "unsichtbar",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Armut ist oft unsichtbar.",
+        "tr": "Yoksulluk çoğu zaman görünmezdir."
+      },
+      "correct": true
+    }
+  ]
+}

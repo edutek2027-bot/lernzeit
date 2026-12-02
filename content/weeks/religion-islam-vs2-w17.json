@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w17",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 17,
+  "emoji": "👼",
+  "title": {
+    "de": "Die Engel",
+    "tr": "Melekler"
+  },
+  "summary": {
+    "de": "Engel sind Geschöpfe Allahs, die wir nicht sehen können.",
+    "tr": "Melekler, göremediğimiz Allah'ın yarattıklarıdır."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Engel aus Licht erschaffen sind.",
+      "tr": "Meleklerin nurdan yaratıldığını bilirim."
+    },
+    {
+      "de": "Ich kenne den Engel Dschibril.",
+      "tr": "Cebrail meleği bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Unsichtbare Helfer",
+        "tr": "Görünmez yardımcılar"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah hat die Engel aus Licht erschaffen. Wir können sie nicht sehen.",
+          "tr": "Allah melekleri nurdan yarattı. Onları göremeyiz."
+        },
+        {
+          "de": "Die Engel tun immer, was Allah sagt.",
+          "tr": "Melekler her zaman Allah'ın söylediğini yapar."
+        },
+        {
+          "de": "Der Engel Dschibril brachte den Propheten die Botschaft von Allah.",
+          "tr": "Cebrail meleği peygamberlere Allah'ın mesajını getirdi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-engel",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "die Engel",
+        "tr": "Melekler"
+      },
+      "explanation": {
+        "de": "Engel sind Diener Allahs aus Licht.",
+        "tr": "Melekler, Allah'ın nurdan yarattığı kullarıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "licht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woraus sind die Engel erschaffen?",
+        "tr": "Melekler neyden yaratıldı?"
+      },
+      "options": [
+        {
+          "de": "aus Licht",
+          "tr": "nurdan"
+        },
+        {
+          "de": "aus Holz",
+          "tr": "tahtadan"
+        },
+        {
+          "de": "aus Wasser",
+          "tr": "sudan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sehen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir können Engel sehen.",
+        "tr": "Melekleri görebiliriz."
+      },
+      "correct": false
+    }
+  ]
+}

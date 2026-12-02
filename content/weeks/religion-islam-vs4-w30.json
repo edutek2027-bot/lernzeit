@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w30",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 30,
+  "emoji": "💧",
+  "title": {
+    "de": "Wasser – Quelle des Lebens",
+    "tr": "Su – hayatın kaynağı"
+  },
+  "summary": {
+    "de": "Wasser ist im Islam besonders wertvoll.",
+    "tr": "Su İslam'da çok değerlidir."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Koranverse und Hadithe über Wasser.",
+      "tr": "Suyla ilgili ayet ve hadisleri bilirim."
+    },
+    {
+      "de": "Ich kann zeigen, wie ich Wasser spare.",
+      "tr": "Suyu nasıl idareli kullandığımı gösterebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nicht verschwenden",
+        "tr": "İsraf etmemek"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Wir haben aus dem Wasser alles Lebendige gemacht (21:30).",
+          "tr": "Kur'an'da şöyle buyrulur: Her canlıyı sudan yarattık (21:30)."
+        },
+        {
+          "de": "Der Prophet nutzte für die Wudu nur wenig Wasser und sagte: Verschwende kein Wasser, auch nicht an einem fließenden Fluss.",
+          "tr": "Peygamberimiz abdest için az su kullanır ve şöyle buyururdu: Akan bir nehrin kenarında olsan bile suyu israf etme."
+        },
+        {
+          "de": "Viele Menschen auf der Welt haben kein sauberes Wasser. Wasser zu spenden, zum Beispiel für einen Brunnen, ist eine große Sadaqa.",
+          "tr": "Dünyada birçok insanın temiz suyu yok. Örneğin bir kuyu için su bağışlamak büyük bir sadakadır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-israf",
+      "type": "concept",
+      "emoji": "🚱",
+      "term": {
+        "de": "die Verschwendung (Israf)",
+        "tr": "İsraf"
+      },
+      "explanation": {
+        "de": "Israf heißt, mehr zu verbrauchen als nötig.",
+        "tr": "İsraf, gerekenden fazlasını tüketmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "fluss",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch an einem Fluss soll man kein Wasser verschwenden.",
+        "tr": "Nehir kenarında bile su israf edilmemelidir."
+      },
+      "correct": true
+    },
+    {
+      "id": "sadaqa",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine große Sadaqa?",
+        "tr": "Hangisi büyük bir sadakadır?"
+      },
+      "options": [
+        {
+          "de": "für einen Brunnen spenden",
+          "tr": "bir kuyu için bağış yapmak"
+        },
+        {
+          "de": "Wasser laufen lassen",
+          "tr": "suyu boşa akıtmak"
+        },
+        {
+          "de": "Wasser verschmutzen",
+          "tr": "suyu kirletmek"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

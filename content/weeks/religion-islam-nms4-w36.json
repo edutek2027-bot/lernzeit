@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w36",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 36,
+  "emoji": "🚪",
+  "title": {
+    "de": "Hidschra – ein neuer Anfang",
+    "tr": "Hicret – yeni bir başlangıç"
+  },
+  "summary": {
+    "de": "Neubeginn nach der Mittelschule.",
+    "tr": "Ortaokuldan sonra yeni bir başlangıç."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Hidschra als Bild für Neubeginn deuten.",
+      "tr": "Hicreti yeni bir başlangıcın simgesi olarak yorumlayabilirim."
+    },
+    {
+      "de": "Ich kann Ängste und Hoffnungen für meinen nächsten Schritt benennen.",
+      "tr": "Bir sonraki adımım için korkularımı ve umutlarımı ifade edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Aufbruch",
+        "tr": "Yola çıkış"
+      },
+      "paragraphs": [
+        {
+          "de": "Mit dem Muharram beginnt das Jahr 1449. Die Hidschra erinnert an einen mutigen Aufbruch ins Unbekannte.",
+          "tr": "Muharrem ile 1449 yılı başlıyor. Hicret, bilinmeyene doğru cesur bir yola çıkışı hatırlatır."
+        },
+        {
+          "de": "Der Prophet bereitete die Reise sorgfältig vor: Er wählte einen erfahrenen Wegführer und einen sicheren Weg – und vertraute dann auf Allah.",
+          "tr": "Peygamberimiz yolculuğu dikkatle hazırladı: deneyimli bir rehber ve güvenli bir yol seçti; sonra Allah'a güvendi."
+        },
+        {
+          "de": "Bald beginnt für uns ein neuer Abschnitt: Lehre, Oberstufe, eine neue Schule. Auch wir können gut planen – und vertrauen.",
+          "tr": "Yakında bizim için yeni bir dönem başlıyor: çıraklık, lise, yeni bir okul. Biz de iyi plan yapabilir ve güvenebiliriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-aufbruch",
+      "type": "concept",
+      "emoji": "🚪",
+      "term": {
+        "de": "der Aufbruch",
+        "tr": "Yola çıkış"
+      },
+      "explanation": {
+        "de": "Der Beginn eines neuen Lebensabschnitts.",
+        "tr": "Hayatta yeni bir dönemin başlangıcı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "plan",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie bereitete der Prophet die Hidschra vor?",
+        "tr": "Peygamberimiz hicrete nasıl hazırlandı?"
+      },
+      "options": [
+        {
+          "de": "sorgfältig, mit Wegführer und sicherem Weg",
+          "tr": "dikkatle, rehber ve güvenli yol seçerek"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç hazırlanmadı"
+        },
+        {
+          "de": "ganz allein, ohne Plan",
+          "tr": "tek başına, plansız"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vertrauen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Gute Planung und Gottvertrauen gehören zusammen.",
+        "tr": "İyi planlama ve tevekkül bir aradadır."
+      },
+      "correct": true
+    }
+  ]
+}

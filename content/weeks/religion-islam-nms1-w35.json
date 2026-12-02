@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w35",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 35,
+  "emoji": "🗨️",
+  "title": {
+    "de": "Gesprächskultur – Adab beim Reden",
+    "tr": "Konuşma adabı"
+  },
+  "summary": {
+    "de": "Wie man gut spricht und gut zuhört.",
+    "tr": "Nasıl güzel konuşulur ve dinlenir."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne islamische Regeln für gutes Sprechen.",
+      "tr": "Güzel konuşmayla ilgili İslami kuralları bilirim."
+    },
+    {
+      "de": "Ich kann aktiv zuhören.",
+      "tr": "Etkin dinleme yapabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gutes sagen oder schweigen",
+        "tr": "Ya hayır söyle ya sus"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Wer an Allah und den Jüngsten Tag glaubt, soll Gutes sagen oder schweigen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah'a ve ahiret gününe inanan ya hayır söylesin ya da sussun."
+        },
+        {
+          "de": "Er sprach deutlich und langsam, sodass man seine Worte zählen konnte, und wandte sich jedem, mit dem er sprach, ganz zu.",
+          "tr": "Kelimeleri sayılabilecek kadar açık ve yavaş konuşur, konuştuğu kişiye bütünüyle yönelirdi."
+        },
+        {
+          "de": "Aktives Zuhören heißt: Blickkontakt halten, nachfragen und mit eigenen Worten wiederholen, was der andere gesagt hat.",
+          "tr": "Etkin dinleme; göz teması kurmak, soru sormak ve karşıdakinin söylediğini kendi sözlerinle tekrar etmektir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-zuhoeren",
+      "type": "concept",
+      "emoji": "👂",
+      "term": {
+        "de": "aktives Zuhören",
+        "tr": "Etkin dinleme"
+      },
+      "explanation": {
+        "de": "Ganz bei der anderen Person sein und zeigen, dass man verstanden hat.",
+        "tr": "Tamamen karşıdakine odaklanmak ve anladığını göstermek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hadith",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was soll man laut Hadith tun?",
+        "tr": "Hadise göre ne yapmalı?"
+      },
+      "options": [
+        {
+          "de": "Gutes sagen oder schweigen",
+          "tr": "ya hayır söylemek ya susmak"
+        },
+        {
+          "de": "immer reden",
+          "tr": "hep konuşmak"
+        },
+        {
+          "de": "andere unterbrechen",
+          "tr": "başkalarının sözünü kesmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "blick",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zum aktiven Zuhören gehört Blickkontakt.",
+        "tr": "Etkin dinlemenin bir parçası göz temasıdır."
+      },
+      "correct": true
+    }
+  ]
+}

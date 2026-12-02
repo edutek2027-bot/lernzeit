@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w26",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 26,
+  "emoji": "🚣",
+  "title": {
+    "de": "Musa und al-Khidr",
+    "tr": "Hz. Musa ve Hızır"
+  },
+  "summary": {
+    "de": "Musa lernt: Nicht alles versteht man sofort.",
+    "tr": "Musa her şeyin hemen anlaşılamayacağını öğrenir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Musa und al-Khidr erzählen.",
+      "tr": "Hz. Musa ile Hızır'ın kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, warum Geduld beim Lernen wichtig ist.",
+      "tr": "Öğrenirken sabrın neden önemli olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein besonderer Lehrer",
+        "tr": "Özel bir öğretmen"
+      },
+      "paragraphs": [
+        {
+          "de": "Musa wollte von einem weisen Mann lernen: al-Khidr. Dieser sagte: Du wirst nicht geduldig sein können.",
+          "tr": "Musa bilge bir kişiden, Hızır'dan öğrenmek istedi. Hızır: Bana sabredemezsin, dedi."
+        },
+        {
+          "de": "Al-Khidr machte ein Boot kaputt und baute eine Mauer ohne Lohn wieder auf. Musa verstand es nicht und fragte immer wieder.",
+          "tr": "Hızır bir gemiyi deldi ve karşılıksız bir duvarı onardı. Musa bunları anlamadı ve sürekli soru sordu."
+        },
+        {
+          "de": "Am Ende erklärte al-Khidr alles: Das Boot wurde vor einem räuberischen König geschützt, und die Mauer schützte den Schatz zweier Waisen (18:60–82).",
+          "tr": "Sonunda Hızır her şeyi açıkladı: Gemi zalim bir kraldan korunmuştu; duvar ise iki yetimin hazinesini koruyordu (18:60–82)."
+        }
+      ]
+    },
+    {
+      "id": "begriff-weisheit",
+      "type": "concept",
+      "emoji": "🦉",
+      "term": {
+        "de": "die Weisheit",
+        "tr": "Hikmet"
+      },
+      "explanation": {
+        "de": "Weisheit heißt: tiefer verstehen, was hinter den Dingen steckt.",
+        "tr": "Hikmet, olayların arkasındakini derinlemesine anlamaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "mauer",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum baute al-Khidr die Mauer auf?",
+        "tr": "Hızır duvarı neden onardı?"
+      },
+      "options": [
+        {
+          "de": "um den Schatz von zwei Waisen zu schützen",
+          "tr": "iki yetimin hazinesini korumak için"
+        },
+        {
+          "de": "für Geld",
+          "tr": "para için"
+        },
+        {
+          "de": "aus Langeweile",
+          "tr": "canı sıkıldığı için"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sofort",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Musa verstand alles sofort.",
+        "tr": "Musa her şeyi hemen anladı."
+      },
+      "correct": false
+    }
+  ]
+}

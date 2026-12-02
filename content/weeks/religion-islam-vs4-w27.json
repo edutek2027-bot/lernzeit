@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs4-w27",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 27,
+  "emoji": "👨‍👩‍👧",
+  "title": {
+    "de": "Die Familie des Propheten",
+    "tr": "Peygamberimizin ailesi"
+  },
+  "summary": {
+    "de": "Wir lernen Khadidscha, Fatima, Hasan und Husain kennen.",
+    "tr": "Hz. Hatice'yi, Hz. Fâtıma'yı, Hz. Hasan'ı ve Hz. Hüseyin'i tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Mitglieder der Familie des Propheten nennen.",
+      "tr": "Peygamberimizin aile üyelerini sayabilirim."
+    },
+    {
+      "de": "Ich weiß, wie liebevoll der Prophet mit seiner Familie war.",
+      "tr": "Peygamberimizin ailesine ne kadar sevgiyle davrandığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Liebe in der Familie",
+        "tr": "Ailede sevgi"
+      },
+      "paragraphs": [
+        {
+          "de": "Khadidscha war die erste Frau des Propheten und der erste Mensch, der an ihn glaubte.",
+          "tr": "Hz. Hatice, Peygamberimizin ilk eşi ve ona ilk inanan kişiydi."
+        },
+        {
+          "de": "Wenn seine Tochter Fatima ins Zimmer kam, stand der Prophet auf, küsste sie und gab ihr seinen Platz.",
+          "tr": "Kızı Fâtıma odaya girince Peygamberimiz ayağa kalkar, onu öper ve yerini ona verirdi."
+        },
+        {
+          "de": "Er spielte mit seinen Enkeln Hasan und Husain und ließ sie sogar beim Gebet auf seinen Rücken klettern.",
+          "tr": "Torunları Hasan ve Hüseyin ile oynar, namazda bile sırtına çıkmalarına izin verirdi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ahl-al-bait",
+      "type": "concept",
+      "emoji": "🏠",
+      "term": {
+        "de": "Ahl al-Bait",
+        "tr": "Ehl-i beyt"
+      },
+      "explanation": {
+        "de": "So nennt man die Familie des Propheten.",
+        "tr": "Peygamberimizin ailesine bu ad verilir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "familie",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer ist wer?",
+        "tr": "Kim kimdir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Khadidscha",
+            "tr": "Hatice"
+          },
+          "right": {
+            "de": "erste Frau des Propheten",
+            "tr": "Peygamberimizin ilk eşi"
+          }
+        },
+        {
+          "left": {
+            "de": "Fatima",
+            "tr": "Fâtıma"
+          },
+          "right": {
+            "de": "Tochter des Propheten",
+            "tr": "Peygamberimizin kızı"
+          }
+        },
+        {
+          "left": {
+            "de": "Hasan und Husain",
+            "tr": "Hasan ve Hüseyin"
+          },
+          "right": {
+            "de": "Enkel des Propheten",
+            "tr": "Peygamberimizin torunları"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aufstehen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet stand auf, wenn Fatima hereinkam.",
+        "tr": "Fâtıma içeri girince Peygamberimiz ayağa kalkardı."
+      },
+      "correct": true
+    }
+  ]
+}

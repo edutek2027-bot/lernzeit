@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-nms4-w30",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 30,
+  "emoji": "🌹",
+  "title": {
+    "de": "Islamische Mystik – Rumi und Yunus Emre",
+    "tr": "İslam tasavvufu – Mevlânâ ve Yunus Emre"
+  },
+  "summary": {
+    "de": "Die Sprache der Liebe im Islam.",
+    "tr": "İslam'da sevginin dili."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Rumi und Yunus Emre vorstellen.",
+      "tr": "Mevlânâ'yı ve Yunus Emre'yi tanıtabilirim."
+    },
+    {
+      "de": "Ich kann erklären, was Sufismus ist.",
+      "tr": "Tasavvufun ne olduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Weg des Herzens",
+        "tr": "Gönül yolu"
+      },
+      "paragraphs": [
+        {
+          "de": "Sufismus (Tasawwuf) ist die innere, spirituelle Dimension des Islam: Allah mit dem Herzen suchen und lieben.",
+          "tr": "Tasavvuf İslam'ın içsel, manevi boyutudur: Allah'ı gönülle aramak ve sevmek."
+        },
+        {
+          "de": "Dschalaluddin Rumi (13. Jh.) schrieb in Konya Gedichte über die göttliche Liebe. Er gehört heute zu den meistgelesenen Dichtern weltweit.",
+          "tr": "Mevlânâ Celâleddin Rûmî (13. yy) Konya'da ilahi aşk üzerine şiirler yazdı. Bugün dünyada en çok okunan şairler arasındadır."
+        },
+        {
+          "de": "Yunus Emre dichtete in einfachem Türkisch: „Wir lieben das Geschöpf um des Schöpfers willen.“",
+          "tr": "Yunus Emre sade bir Türkçeyle şöyle dedi: \"Yaratılanı severiz Yaratan'dan ötürü.\""
+        }
+      ]
+    },
+    {
+      "id": "begriff-tasawwuf",
+      "type": "concept",
+      "emoji": "🌹",
+      "term": {
+        "de": "der Sufismus (Tasawwuf)",
+        "tr": "Tasavvuf"
+      },
+      "explanation": {
+        "de": "Die mystische, auf das Herz gerichtete Seite des Islam.",
+        "tr": "İslam'ın gönle yönelik manevi yönü."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "mystiker",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer schrieb was?",
+        "tr": "Kim ne yazdı?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Rumi",
+            "tr": "Mevlânâ"
+          },
+          "right": {
+            "de": "Gedichte über die göttliche Liebe in Konya",
+            "tr": "Konya'da ilahi aşk şiirleri"
+          }
+        },
+        {
+          "left": {
+            "de": "Yunus Emre",
+            "tr": "Yunus Emre"
+          },
+          "right": {
+            "de": "Wir lieben das Geschöpf um des Schöpfers willen",
+            "tr": "Yaratılanı severiz Yaratan'dan ötürü"
+          }
+        }
+      ]
+    },
+    {
+      "id": "herz",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Sufismus betont die innere, spirituelle Seite des Islam.",
+        "tr": "Tasavvuf İslam'ın içsel, manevi yönünü öne çıkarır."
+      },
+      "correct": true
+    }
+  ]
+}

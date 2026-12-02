@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w19",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 19,
+  "emoji": "💼",
+  "title": {
+    "de": "Bewerbungen und Zukunftsangst",
+    "tr": "Başvurular ve gelecek kaygısı"
+  },
+  "summary": {
+    "de": "Mit Vertrauen in die Zukunft gehen.",
+    "tr": "Geleceğe güvenle yürümek."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann mit Absagen und Unsicherheit umgehen.",
+      "tr": "Ret cevapları ve belirsizlikle başa çıkabilirim."
+    },
+    {
+      "de": "Ich kann mich gut auf ein Bewerbungsgespräch vorbereiten.",
+      "tr": "Bir iş görüşmesine iyi hazırlanabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Vorbereitung und Vertrauen",
+        "tr": "Hazırlık ve güven"
+      },
+      "paragraphs": [
+        {
+          "de": "Viele bewerben sich jetzt für eine Lehrstelle oder eine weiterführende Schule. Absagen gehören dazu.",
+          "tr": "Birçoğu şimdi bir çıraklık yerine ya da liseye başvuruyor. Ret cevapları da sürecin parçasıdır."
+        },
+        {
+          "de": "Der Koran sagt: Vielleicht verabscheut ihr etwas, und es ist gut für euch (2:216). Eine Absage kann zu einem besseren Weg führen.",
+          "tr": "Kur'an şöyle der: Hoşlanmadığınız bir şey sizin için hayırlı olabilir (2:216). Bir ret daha iyi bir yola çıkabilir."
+        },
+        {
+          "de": "Praktisch hilft: Lebenslauf gut vorbereiten, beim AMS oder der Berufsorientierung beraten lassen, üben und sich nicht entmutigen lassen.",
+          "tr": "Pratikte şunlar yardımcı olur: özgeçmişi iyi hazırlamak, AMS'den ya da meslek yönlendirme hizmetinden destek almak, pratik yapmak ve cesaretini kaybetmemek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-zuversicht",
+      "type": "concept",
+      "emoji": "🌅",
+      "term": {
+        "de": "die Zuversicht",
+        "tr": "İyimserlik"
+      },
+      "explanation": {
+        "de": "Vertrauen, dass sich ein guter Weg findet.",
+        "tr": "İyi bir yolun bulunacağına güvenmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "vers",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 2:216?",
+        "tr": "2:216 ne der?"
+      },
+      "options": [
+        {
+          "de": "Vielleicht verabscheut ihr etwas, und es ist gut für euch.",
+          "tr": "Hoşlanmadığınız bir şey sizin için hayırlı olabilir."
+        },
+        {
+          "de": "Gebt sofort auf.",
+          "tr": "Hemen vazgeçin."
+        },
+        {
+          "de": "Alles ist vorbei.",
+          "tr": "Her şey bitti."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "absage",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Eine Absage bedeutet, dass man wertlos ist.",
+        "tr": "Bir ret değersiz olduğun anlamına gelir."
+      },
+      "correct": false
+    }
+  ]
+}

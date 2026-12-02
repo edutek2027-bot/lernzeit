@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w38",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 38,
+  "emoji": "⛱️",
+  "title": {
+    "de": "Freizeit sinnvoll nutzen",
+    "tr": "Boş zamanı değerlendirmek"
+  },
+  "summary": {
+    "de": "Gesundheit und freie Zeit sind wertvolle Gaben.",
+    "tr": "Sağlık ve boş zaman değerli nimetlerdir."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne den Hadith über Gesundheit und freie Zeit.",
+      "tr": "Sağlık ve boş zamanla ilgili hadisi bilirim."
+    },
+    {
+      "de": "Ich kann einen ausgewogenen Ferienplan machen.",
+      "tr": "Dengeli bir tatil planı yapabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zwei Gaben",
+        "tr": "İki nimet"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Zwei Gaben werden von vielen Menschen vernachlässigt: Gesundheit und freie Zeit.",
+          "tr": "Peygamberimiz şöyle buyurdu: İki nimet vardır ki insanların çoğu onlarda aldanır: sağlık ve boş vakit."
+        },
+        {
+          "de": "Freizeit ist zum Erholen da. Aber nur am Bildschirm vergeht sie oft, ohne dass man es merkt.",
+          "tr": "Boş zaman dinlenmek içindir. Ama sadece ekran başında çoğu zaman fark etmeden geçip gider."
+        },
+        {
+          "de": "Ein guter Ferienplan mischt: Bewegung, Familie, Freunde, etwas Neues lernen und Zeit für Gebet und Ruhe.",
+          "tr": "İyi bir tatil planı şunları içerir: hareket, aile, arkadaşlar, yeni bir şey öğrenmek ve ibadet ile dinlenmeye zaman."
+        }
+      ]
+    },
+    {
+      "id": "begriff-balance",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "die Balance",
+        "tr": "Denge"
+      },
+      "explanation": {
+        "de": "Balance heißt: von allem das richtige Maß.",
+        "tr": "Denge, her şeyin doğru ölçüsüdür."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gaben",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche zwei Gaben werden laut Hadith oft vernachlässigt?",
+        "tr": "Hadise göre hangi iki nimette insanlar aldanır?"
+      },
+      "options": [
+        {
+          "de": "Gesundheit und freie Zeit",
+          "tr": "sağlık ve boş vakit"
+        },
+        {
+          "de": "Geld und Gold",
+          "tr": "para ve altın"
+        },
+        {
+          "de": "Handy und Computer",
+          "tr": "telefon ve bilgisayar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "plan",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein guter Ferienplan enthält nur Bildschirmzeit.",
+        "tr": "İyi bir tatil planı sadece ekran süresinden oluşur."
+      },
+      "correct": false
+    }
+  ]
+}

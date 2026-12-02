@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w39",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 39,
+  "emoji": "☀️",
+  "title": {
+    "de": "Rückblick und Ferien",
+    "tr": "Geriye bakış ve tatil"
+  },
+  "summary": {
+    "de": "Das zweite Schuljahr ist geschafft!",
+    "tr": "İkinci sınıf tamamlandı!"
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Dinge nennen, die ich gelernt habe.",
+      "tr": "Öğrendiğim üç şeyi sayabilirim."
+    },
+    {
+      "de": "Ich kann eine Dua für die Ferien sprechen.",
+      "tr": "Tatil için dua edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Was für ein Jahr!",
+        "tr": "Ne güzel bir yıldı!"
+      },
+      "paragraphs": [
+        {
+          "de": "Wir haben über Propheten, Ramadan, Feste und gute Taten gelernt.",
+          "tr": "Peygamberler, Ramazan, bayramlar ve iyilikler hakkında öğrendik."
+        },
+        {
+          "de": "Jetzt kommen die Ferien. Wir ruhen uns aus und haben Zeit für Familie und Freunde.",
+          "tr": "Şimdi tatil başlıyor. Dinlenir, aileye ve arkadaşlara zaman ayırırız."
+        },
+        {
+          "de": "Wir beten: „Allah, beschütze uns und alle Menschen, die wir lieben.“",
+          "tr": "Dua ederiz: \"Allah'ım, bizi ve sevdiğimiz herkesi koru.\""
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "verbs"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gelernt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worüber haben wir gelernt?",
+        "tr": "Ne hakkında öğrendik?"
+      },
+      "options": [
+        {
+          "de": "über Propheten und Feste",
+          "tr": "peygamberler ve bayramlar hakkında"
+        },
+        {
+          "de": "über Dinosaurier",
+          "tr": "dinozorlar hakkında"
+        },
+        {
+          "de": "über Computer",
+          "tr": "bilgisayarlar hakkında"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ferien",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In den Ferien haben wir Zeit für Familie und Freunde.",
+        "tr": "Tatilde aileye ve arkadaşlara zaman ayırırız."
+      },
+      "correct": true
+    }
+  ]
+}

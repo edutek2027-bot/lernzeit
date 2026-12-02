@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-vs2-w26",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 26,
+  "emoji": "🌙",
+  "title": {
+    "de": "Yusuf und sein Traum",
+    "tr": "Yusuf ve rüyası"
+  },
+  "summary": {
+    "de": "Yusuf hat einen besonderen Traum.",
+    "tr": "Yusuf özel bir rüya görür."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Anfang der Geschichte von Yusuf erzählen.",
+      "tr": "Hz. Yusuf'un hikâyesinin başını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Neid nicht gut ist.",
+      "tr": "Kıskançlığın iyi olmadığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Elf Sterne",
+        "tr": "On bir yıldız"
+      },
+      "paragraphs": [
+        {
+          "de": "Yusuf träumte: Elf Sterne, die Sonne und der Mond verbeugen sich vor ihm.",
+          "tr": "Yusuf rüyasında on bir yıldızın, güneşin ve ayın önünde eğildiğini gördü."
+        },
+        {
+          "de": "Sein Vater Yaqub sagte: Erzähl das nicht deinen Brüdern. Sie könnten neidisch werden.",
+          "tr": "Babası Yakup dedi ki: Bunu kardeşlerine anlatma. Seni kıskanabilirler."
+        },
+        {
+          "de": "Die Brüder waren wirklich neidisch. Aber Allah beschützte Yusuf.",
+          "tr": "Kardeşleri gerçekten kıskandı. Ama Allah Yusuf'u korudu."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yusuf-ilkokul"
+    },
+    {
+      "id": "begriff-neid",
+      "type": "concept",
+      "emoji": "😒",
+      "term": {
+        "de": "der Neid",
+        "tr": "Kıskançlık"
+      },
+      "explanation": {
+        "de": "Neid ist, wenn man jemandem etwas nicht gönnt.",
+        "tr": "Kıskançlık, birinin sahip olduğu şeyi ona çok görmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "traum",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sah Yusuf im Traum?",
+        "tr": "Yusuf rüyasında ne gördü?"
+      },
+      "options": [
+        {
+          "de": "elf Sterne, Sonne und Mond",
+          "tr": "on bir yıldız, güneş ve ay"
+        },
+        {
+          "de": "einen Drachen",
+          "tr": "bir ejderha"
+        },
+        {
+          "de": "ein Auto",
+          "tr": "bir araba"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "neid",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Neid ist etwas Gutes.",
+        "tr": "Kıskançlık iyi bir şeydir."
+      },
+      "correct": false
+    }
+  ]
+}

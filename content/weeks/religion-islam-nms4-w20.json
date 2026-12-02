@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w20",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 20,
+  "emoji": "🌙",
+  "title": {
+    "de": "Fasten als Selbstbestimmung",
+    "tr": "Öz denetim olarak oruç"
+  },
+  "summary": {
+    "de": "Wer fastet, bestimmt selbst über seine Wünsche.",
+    "tr": "Oruç tutan, isteklerini kendisi yönetir."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Fasten als Übung in Freiheit deuten.",
+      "tr": "Orucu bir özgürlük egzersizi olarak yorumlayabilirim."
+    },
+    {
+      "de": "Ich kann einen persönlichen Ramadan-Plan erstellen.",
+      "tr": "Kişisel bir Ramazan planı yapabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Frei von Abhängigkeit",
+        "tr": "Bağımlılıktan özgür"
+      },
+      "paragraphs": [
+        {
+          "de": "Viele Gelehrte deuten das Fasten als Training der Freiheit: Wer seinen Hunger beherrscht, wird nicht von Wünschen beherrscht.",
+          "tr": "Birçok âlim orucu bir özgürlük eğitimi olarak yorumlar: Açlığına hâkim olan, isteklerinin esiri olmaz."
+        },
+        {
+          "de": "In einer Welt voller Werbung, Social Media und Konsum ist das hochaktuell.",
+          "tr": "Reklam, sosyal medya ve tüketimle dolu bir dünyada bu çok günceldir."
+        },
+        {
+          "de": "Manche Jugendliche verbinden das Fasten mit einem „digitalen Fasten“: weniger Bildschirmzeit, mehr echte Begegnungen.",
+          "tr": "Bazı gençler orucu \"dijital oruç\" ile birleştirir: daha az ekran süresi, daha çok gerçek buluşma."
+        }
+      ]
+    },
+    {
+      "id": "begriff-nafs",
+      "type": "concept",
+      "emoji": "🧠",
+      "term": {
+        "de": "das Ego (Nafs)",
+        "tr": "Nefis"
+      },
+      "explanation": {
+        "de": "Die Seite im Menschen, die nach sofortiger Befriedigung strebt.",
+        "tr": "İnsanda hemen tatmin olmak isteyen yön."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "freiheit",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum kann Fasten als Training der Freiheit gelten?",
+        "tr": "Oruç neden bir özgürlük eğitimi sayılabilir?"
+      },
+      "options": [
+        {
+          "de": "Man lernt, Wünsche zu beherrschen.",
+          "tr": "İsteklere hâkim olmayı öğrenir."
+        },
+        {
+          "de": "Man darf alles.",
+          "tr": "Her şey serbesttir."
+        },
+        {
+          "de": "Man schläft mehr.",
+          "tr": "Daha çok uyunur."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "digital",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Manche verbinden Ramadan mit weniger Bildschirmzeit.",
+        "tr": "Bazıları Ramazan'ı daha az ekran süresiyle birleştirir."
+      },
+      "correct": true
+    }
+  ]
+}

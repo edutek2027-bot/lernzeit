@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w19",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 19,
+  "emoji": "🧘",
+  "title": {
+    "de": "Leistungsdruck und Gelassenheit",
+    "tr": "Başarı baskısı ve iç huzur"
+  },
+  "summary": {
+    "de": "Wie gehe ich mit Druck um?",
+    "tr": "Baskıyla nasıl başa çıkarım?"
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Anzeichen von Stress bei mir erkennen.",
+      "tr": "Kendimdeki stres belirtilerini tanıyabilirim."
+    },
+    {
+      "de": "Ich kenne Strategien, um mit Druck umzugehen.",
+      "tr": "Baskıyla başa çıkma stratejilerini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mit der Schwierigkeit kommt Erleichterung",
+        "tr": "Zorlukla beraber kolaylık vardır"
+      },
+      "paragraphs": [
+        {
+          "de": "Zeugnisse, Erwartungen von Eltern, Vergleiche auf Social Media – viele Jugendliche fühlen sich unter Druck.",
+          "tr": "Karneler, anne babaların beklentileri, sosyal medyadaki karşılaştırmalar; birçok genç kendini baskı altında hisseder."
+        },
+        {
+          "de": "Sure ash-Sharh (94) sagt zweimal: Wahrlich, mit der Schwierigkeit kommt Erleichterung.",
+          "tr": "İnşirah Suresi (94) iki kez şöyle der: Şüphesiz zorlukla beraber bir kolaylık vardır."
+        },
+        {
+          "de": "Was hilft: Pausen, Schlaf, Bewegung, mit jemandem reden, Gebet und Dhikr. Und: Sich nicht nur über Leistung definieren. Bei anhaltendem Stress hilft die Schulpsychologie.",
+          "tr": "Yardımcı olanlar: mola, uyku, hareket, biriyle konuşmak, namaz ve zikir. Ve kendini sadece başarıyla tanımlamamak. Stres uzun sürerse okul psikoloğu yardımcı olur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gelassenheit",
+      "type": "concept",
+      "emoji": "🌊",
+      "term": {
+        "de": "die Gelassenheit (Sakina)",
+        "tr": "Sükûnet"
+      },
+      "explanation": {
+        "de": "Innere Ruhe, die Allah ins Herz legt.",
+        "tr": "Allah'ın kalbe verdiği iç huzur."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sure",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt Sure ash-Sharh?",
+        "tr": "İnşirah Suresi ne der?"
+      },
+      "options": [
+        {
+          "de": "Mit der Schwierigkeit kommt Erleichterung.",
+          "tr": "Zorlukla beraber kolaylık vardır."
+        },
+        {
+          "de": "Gib auf.",
+          "tr": "Vazgeç."
+        },
+        {
+          "de": "Nur Leistung zählt.",
+          "tr": "Sadece başarı önemlidir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hilfe",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Bei anhaltendem Stress kann man sich an die Schulpsychologie wenden.",
+        "tr": "Stres uzun sürerse okul psikoloğuna başvurulabilir."
+      },
+      "correct": true
+    }
+  ]
+}

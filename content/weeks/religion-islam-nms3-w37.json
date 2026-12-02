@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w37",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 37,
+  "emoji": "⚖️",
+  "title": {
+    "de": "Aschura – Husain und die Gerechtigkeit",
+    "tr": "Aşure – Hüseyin ve adalet"
+  },
+  "summary": {
+    "de": "Was Husains Haltung heute bedeuten kann.",
+    "tr": "Hüseyin'in duruşunun bugün ne anlama gelebileceği."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Ereignisse von Kerbela einordnen.",
+      "tr": "Kerbela olaylarını tarihsel bağlamına yerleştirebilirim."
+    },
+    {
+      "de": "Ich kann über Zivilcourage heute sprechen.",
+      "tr": "Bugün sivil cesaret hakkında konuşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nein zur Ungerechtigkeit",
+        "tr": "Zulme hayır"
+      },
+      "paragraphs": [
+        {
+          "de": "Nach dem Tod des Kalifen Muawiya forderte sein Sohn Yazid von allen den Treueeid. Husain verweigerte ihn, weil er Yazid für ungerecht hielt.",
+          "tr": "Halife Muaviye'nin ölümünden sonra oğlu Yezid herkesten biat istedi. Hüseyin, Yezid'i zalim gördüğü için biat etmedi."
+        },
+        {
+          "de": "Am 10. Muharram 680 wurde Husain mit seiner kleinen Gruppe bei Kerbela getötet. Sunniten und Schiiten trauern um ihn.",
+          "tr": "10 Muharrem 680'de Hüseyin küçük grubuyla birlikte Kerbela'da şehit edildi. Sünnîler ve Şiîler onun için yas tutar."
+        },
+        {
+          "de": "Zivilcourage heißt heute: eingreifen, wenn jemand beleidigt oder bedroht wird – ohne sich selbst in Gefahr zu bringen, zum Beispiel durch Hilfe holen.",
+          "tr": "Bugün sivil cesaret, birine hakaret edildiğinde ya da tehdit edildiğinde araya girmektir; kendini tehlikeye atmadan, örneğin yardım çağırarak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-zivilcourage",
+      "type": "concept",
+      "emoji": "🦸",
+      "term": {
+        "de": "die Zivilcourage",
+        "tr": "Sivil cesaret"
+      },
+      "explanation": {
+        "de": "Mut, im Alltag gegen Unrecht einzustehen.",
+        "tr": "Günlük hayatta haksızlığa karşı durma cesareti."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "eid",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum verweigerte Husain Yazid den Treueeid?",
+        "tr": "Hüseyin neden Yezid'e biat etmedi?"
+      },
+      "options": [
+        {
+          "de": "weil er ihn für ungerecht hielt",
+          "tr": "onu zalim gördüğü için"
+        },
+        {
+          "de": "weil er selbst reich werden wollte",
+          "tr": "kendisi zengin olmak istediği için"
+        },
+        {
+          "de": "ohne Grund",
+          "tr": "sebepsiz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gefahr",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zivilcourage kann auch heißen, Hilfe zu holen.",
+        "tr": "Sivil cesaret yardım çağırmak da olabilir."
+      },
+      "correct": true
+    }
+  ]
+}

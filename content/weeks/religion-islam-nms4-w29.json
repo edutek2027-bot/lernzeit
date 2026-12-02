@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w29",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 29,
+  "emoji": "💳",
+  "title": {
+    "de": "Geld, Schulden, Konsum",
+    "tr": "Para, borç, tüketim"
+  },
+  "summary": {
+    "de": "Verantwortungsvoll mit Geld umgehen.",
+    "tr": "Parayı sorumlu bir şekilde kullanmak."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann islamische Prinzipien zum Umgang mit Geld nennen.",
+      "tr": "Parayla ilgili İslami ilkeleri sayabilirim."
+    },
+    {
+      "de": "Ich kann Schuldenfallen erkennen.",
+      "tr": "Borç tuzaklarını fark edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Geld ist eine Amana",
+        "tr": "Para bir emanettir"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt über gute Menschen: Wenn sie ausgeben, sind sie weder verschwenderisch noch geizig – sie halten die Mitte (25:67).",
+          "tr": "Kur'an iyi insanlar hakkında şöyle der: Harcadıkları zaman ne israf ne de cimrilik ederler; ikisi arasında orta bir yol tutarlar (25:67)."
+        },
+        {
+          "de": "Der Prophet nahm Schulden sehr ernst und betete um Schutz vor ihnen. Schulden sollen aufgeschrieben und zurückgezahlt werden (2:282).",
+          "tr": "Peygamberimiz borcu çok ciddiye alır ve ondan Allah'a sığınırdı. Borçlar yazılmalı ve geri ödenmelidir (2:282)."
+        },
+        {
+          "de": "Schuldenfallen für Jugendliche: Handyverträge, Ratenkäufe, „Jetzt kaufen, später zahlen“, In-App-Käufe. Ein Budget-Plan hilft.",
+          "tr": "Gençler için borç tuzakları: telefon sözleşmeleri, taksitli alışverişler, \"şimdi al, sonra öde\", uygulama içi satın almalar. Bir bütçe planı yardımcı olur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-budget",
+      "type": "concept",
+      "emoji": "📒",
+      "term": {
+        "de": "der Budget-Plan",
+        "tr": "Bütçe planı"
+      },
+      "explanation": {
+        "de": "Ein Überblick über Einnahmen und Ausgaben.",
+        "tr": "Gelir ve giderlere genel bakış."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "falle",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine typische Schuldenfalle?",
+        "tr": "Tipik bir borç tuzağı hangisidir?"
+      },
+      "options": [
+        {
+          "de": "„Jetzt kaufen, später zahlen“",
+          "tr": "\"Şimdi al, sonra öde\""
+        },
+        {
+          "de": "Sparen",
+          "tr": "biriktirmek"
+        },
+        {
+          "de": "ein Budget-Plan",
+          "tr": "bütçe planı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mitte",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut 25:67 halten gute Menschen beim Ausgeben die Mitte.",
+        "tr": "25:67'ye göre iyi insanlar harcarken orta yolu tutar."
+      },
+      "correct": true
+    }
+  ]
+}

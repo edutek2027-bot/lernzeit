@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w25",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 25,
+  "emoji": "✝️",
+  "title": {
+    "de": "Ostern – Theologie im Vergleich",
+    "tr": "Paskalya – inançların karşılaştırılması"
+  },
+  "summary": {
+    "de": "Kreuz und Auferstehung aus christlicher und islamischer Sicht.",
+    "tr": "Hristiyan ve İslam bakış açısından çarmıh ve diriliş."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die christliche Deutung von Ostern wiedergeben.",
+      "tr": "Paskalya'nın Hristiyan yorumunu aktarabilirim."
+    },
+    {
+      "de": "Ich kann die islamische Sicht sachlich danebenstellen.",
+      "tr": "İslami bakışı tarafsız biçimde yanına koyabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zwei Antworten auf eine Frage",
+        "tr": "Bir soruya iki cevap"
+      },
+      "paragraphs": [
+        {
+          "de": "Für Christen ist Ostern das Zentrum des Glaubens: Jesus starb am Kreuz für die Sünden der Menschen und ist auferstanden.",
+          "tr": "Hristiyanlar için Paskalya inancın merkezidir: İsa insanların günahları için çarmıhta öldü ve dirildi."
+        },
+        {
+          "de": "Im Islam trägt jeder Mensch die Verantwortung für seine eigenen Taten (6:164). Vergebung schenkt Allah direkt, wenn ein Mensch bereut.",
+          "tr": "İslam'da her insan kendi yaptıklarından sorumludur (6:164). İnsan pişman olduğunda Allah doğrudan affeder."
+        },
+        {
+          "de": "Der Koran sagt, dass Isa nicht gekreuzigt wurde (4:157). Es ist möglich, diese Unterschiede klar zu benennen und einander trotzdem mit Respekt zu begegnen.",
+          "tr": "Kur'an, İsa'nın çarmıha gerilmediğini söyler (4:157). Bu farklılıkları açıkça söylemek ve yine de birbirimize saygıyla yaklaşmak mümkündür."
+        }
+      ]
+    },
+    {
+      "id": "begriff-erloesung",
+      "type": "concept",
+      "emoji": "🔑",
+      "term": {
+        "de": "die Erlösung",
+        "tr": "Kurtuluş"
+      },
+      "explanation": {
+        "de": "Christlicher Begriff: Befreiung von Sünde durch Jesus. Im Islam: Vergebung durch Allah und eigene Umkehr.",
+        "tr": "Hristiyan kavramı: İsa aracılığıyla günahtan kurtuluş. İslam'da: Allah'ın affı ve kişinin tövbesi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verantwortung",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 6:164?",
+        "tr": "6:164 ne der?"
+      },
+      "options": [
+        {
+          "de": "Jeder trägt die Verantwortung für seine eigenen Taten.",
+          "tr": "Herkes kendi yaptıklarından sorumludur."
+        },
+        {
+          "de": "Andere tragen unsere Schuld.",
+          "tr": "Başkaları bizim günahımızı taşır."
+        },
+        {
+          "de": "Niemand ist verantwortlich.",
+          "tr": "Kimse sorumlu değildir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "respekt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man kann Unterschiede klar benennen und trotzdem respektvoll sein.",
+        "tr": "Farklılıkları açıkça söyleyip yine de saygılı olabiliriz."
+      },
+      "correct": true
+    }
+  ]
+}

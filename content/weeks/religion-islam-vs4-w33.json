@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w33",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 33,
+  "emoji": "🕋",
+  "title": {
+    "de": "Haddsch und Opferfest",
+    "tr": "Hac ve Kurban Bayramı"
+  },
+  "summary": {
+    "de": "Die Pilgerfahrt folgt den Spuren von Ibrahim, Hadschar und Ismail.",
+    "tr": "Hac, İbrahim, Hacer ve İsmail'in izinden gider."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Stationen des Haddsch nennen.",
+      "tr": "Haccın aşamalarını sayabilirim."
+    },
+    {
+      "de": "Ich kenne die Geschichte von Hadschar und der Zamzam-Quelle.",
+      "tr": "Hacer'in ve Zemzem kaynağının hikâyesini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Auf den Spuren Ibrahims",
+        "tr": "İbrahim'in izinde"
+      },
+      "paragraphs": [
+        {
+          "de": "Hadschar, die Frau Ibrahims, suchte in der Wüste Wasser für ihr Baby Ismail. Sie lief siebenmal zwischen zwei Hügeln hin und her.",
+          "tr": "İbrahim'in eşi Hacer, bebeği İsmail için çölde su aradı. İki tepe arasında yedi kez gidip geldi."
+        },
+        {
+          "de": "Da ließ Allah eine Quelle sprudeln: Zamzam. Pilger laufen heute denselben Weg nach.",
+          "tr": "Bunun üzerine Allah bir kaynak fışkırttı: Zemzem. Hacılar bugün aynı yolu yürür."
+        },
+        {
+          "de": "Zum Haddsch gehören auch der Tawaf um die Kaaba und das Stehen am Berg Arafat. Danach feiern Muslime weltweit das Opferfest.",
+          "tr": "Hacca Kâbe'yi tavaf etmek ve Arafat'ta vakfe de dahildir. Ardından bütün dünyadaki Müslümanlar Kurban Bayramı'nı kutlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-zamzam",
+      "type": "concept",
+      "emoji": "💧",
+      "term": {
+        "de": "die Zamzam-Quelle",
+        "tr": "Zemzem"
+      },
+      "explanation": {
+        "de": "Die Quelle in Mekka, die Allah für Hadschar und Ismail sprudeln ließ.",
+        "tr": "Allah'ın Hacer ve İsmail için Mekke'de fışkırttığı kaynak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hadschar",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wonach suchte Hadschar?",
+        "tr": "Hacer ne arıyordu?"
+      },
+      "options": [
+        {
+          "de": "nach Wasser für Ismail",
+          "tr": "İsmail için su"
+        },
+        {
+          "de": "nach Gold",
+          "tr": "altın"
+        },
+        {
+          "de": "nach einem Weg nach Hause",
+          "tr": "eve dönüş yolu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "sieben",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Hadschar lief siebenmal zwischen zwei Hügeln.",
+        "tr": "Hacer iki tepe arasında yedi kez gidip geldi."
+      },
+      "correct": true
+    }
+  ]
+}

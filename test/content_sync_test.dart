@@ -94,8 +94,8 @@ void main() {
     expect(result.weeksAdded, (server.manifest['weeks'] as List).length);
     final allWeeks = await weeks.weeksOf('religion-islam-vs2-2026-27');
     expect(allWeeks.map((w) => w.week), [
-      for (var i = 1; i <= 16; i++) i,
-    ], reason: 'bundled weeks 1–3, 12 plus the published first semester');
+      for (var i = 1; i <= 39; i++) i,
+    ], reason: 'bundled weeks 1–3, 12 plus the published rest of the school year');
     expect(await sync.installedManifestVersion(), server.manifest['version']);
     expect(await sync.lastSuccessfulSync(), now);
 

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w17",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 17,
+  "emoji": "👂",
+  "title": {
+    "de": "Allah hört und sieht alles",
+    "tr": "Allah her şeyi işitir ve görür"
+  },
+  "summary": {
+    "de": "Allah ist immer bei uns – am Tag und in der Nacht.",
+    "tr": "Allah gece gündüz her zaman bizimledir."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Allah mich immer hört.",
+      "tr": "Allah'ın beni her zaman duyduğunu bilirim."
+    },
+    {
+      "de": "Ich kann mit eigenen Worten zu Allah beten.",
+      "tr": "Kendi sözlerimle Allah'a dua edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Allah ist nah",
+        "tr": "Allah yakındır"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah hört alles, auch wenn ich ganz leise spreche.",
+          "tr": "Allah her şeyi duyar, çok sessiz konuşsam bile."
+        },
+        {
+          "de": "Allah sieht alles, auch im Dunkeln.",
+          "tr": "Allah her şeyi görür, karanlıkta bile."
+        },
+        {
+          "de": "Ich kann Allah alles erzählen: wenn ich froh bin und wenn ich traurig bin.",
+          "tr": "Allah'a her şeyi anlatabilirim: sevinçliyken de üzgünken de."
+        }
+      ]
+    },
+    {
+      "id": "begriff-dua",
+      "type": "concept",
+      "emoji": "🤲",
+      "term": {
+        "de": "die Dua",
+        "tr": "Dua"
+      },
+      "explanation": {
+        "de": "Dua heißt: mit Allah sprechen und ihn um etwas bitten.",
+        "tr": "Dua, Allah ile konuşmak ve ondan bir şey istemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "leise",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah hört mich auch, wenn ich leise spreche.",
+        "tr": "Sessiz konuşsam da Allah beni duyar."
+      },
+      "correct": true
+    },
+    {
+      "id": "wann",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann kann ich zu Allah beten?",
+        "tr": "Allah'a ne zaman dua edebilirim?"
+      },
+      "options": [
+        {
+          "de": "immer",
+          "tr": "her zaman"
+        },
+        {
+          "de": "nur am Montag",
+          "tr": "sadece pazartesi"
+        },
+        {
+          "de": "nie",
+          "tr": "hiçbir zaman"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

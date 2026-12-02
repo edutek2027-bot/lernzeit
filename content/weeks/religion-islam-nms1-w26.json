@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-nms1-w26",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 26,
+  "emoji": "🌟",
+  "title": {
+    "de": "Yusuf – Integrität in Versuchung",
+    "tr": "Hz. Yusuf – ayartmaya karşı dürüstlük"
+  },
+  "summary": {
+    "de": "Yusuf bleibt sich treu, auch wenn es ihn ins Gefängnis bringt.",
+    "tr": "Yusuf hapse girmek pahasına da olsa kendine sadık kalır."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Integrität bedeutet.",
+      "tr": "Dürüstlüğün (bütünlüğün) ne demek olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Beispiele aus Yusufs Leben nennen.",
+      "tr": "Hz. Yusuf'un hayatından örnekler verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Lieber das Gefängnis",
+        "tr": "Zindanı tercih etmek"
+      },
+      "paragraphs": [
+        {
+          "de": "In Ägypten wurde Yusuf zu etwas Unrechtem gedrängt. Er sagte: Mein Herr, das Gefängnis ist mir lieber als das, wozu sie mich auffordern (12:33).",
+          "tr": "Mısır'da Yusuf haksız bir şeye zorlandı. Şöyle dedi: Rabbim, zindan bana onların davet ettiği şeyden daha sevimlidir (12:33)."
+        },
+        {
+          "de": "Unschuldig im Gefängnis half er anderen Gefangenen und deutete ihre Träume.",
+          "tr": "Suçsuz yere hapiste kalırken diğer mahkûmlara yardım etti ve rüyalarını yorumladı."
+        },
+        {
+          "de": "Als der König ihn freilassen wollte, bestand Yusuf darauf, dass zuerst seine Unschuld geklärt wird. Integrität heißt: auch dann ehrlich bleiben, wenn es etwas kostet.",
+          "tr": "Kral onu serbest bırakmak istediğinde Yusuf önce masumiyetinin ortaya çıkmasını istedi. Dürüstlük, bedeli olsa bile doğru kalmaktır."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-yusuf-ortaokul"
+    },
+    {
+      "id": "begriff-integritaet",
+      "type": "concept",
+      "emoji": "🧱",
+      "term": {
+        "de": "die Integrität",
+        "tr": "Dürüstlük (bütünlük)"
+      },
+      "explanation": {
+        "de": "Integrität heißt, nach den eigenen Werten zu handeln – auch wenn niemand zusieht.",
+        "tr": "Kimse bakmasa bile kendi değerlerine göre davranmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gefaengnis",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagte Yusuf über das Gefängnis?",
+        "tr": "Yusuf zindan hakkında ne dedi?"
+      },
+      "options": [
+        {
+          "de": "Es ist mir lieber als das Unrecht.",
+          "tr": "Haksızlıktan daha sevimlidir."
+        },
+        {
+          "de": "Ich will sofort raus.",
+          "tr": "Hemen çıkmak istiyorum."
+        },
+        {
+          "de": "Ich gebe auf.",
+          "tr": "Vazgeçiyorum."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "unschuld",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Yusuf wollte, dass seine Unschuld geklärt wird.",
+        "tr": "Yusuf masumiyetinin ortaya çıkmasını istedi."
+      },
+      "correct": true
+    }
+  ]
+}

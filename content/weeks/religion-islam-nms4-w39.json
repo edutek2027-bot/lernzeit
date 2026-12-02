@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w39",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 39,
+  "emoji": "🎓",
+  "title": {
+    "de": "Abschied von der Mittelschule",
+    "tr": "Ortaokula veda"
+  },
+  "summary": {
+    "de": "Dankbarkeit, Rückblick und gute Wünsche.",
+    "tr": "Şükran, geriye bakış ve iyi dilekler."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann auf meine Zeit im Religionsunterricht zurückblicken.",
+      "tr": "Din dersindeki zamanıma geriye bakabilirim."
+    },
+    {
+      "de": "Ich kann anderen gute Wünsche mit auf den Weg geben.",
+      "tr": "Başkalarına yolları için iyi dileklerde bulunabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mit Allahs Segen",
+        "tr": "Allah'ın bereketiyle"
+      },
+      "paragraphs": [
+        {
+          "de": "Vier Jahre Mittelschule gehen zu Ende. Wir haben über Glauben, Werte, Geschichte und Zusammenleben nachgedacht und diskutiert.",
+          "tr": "Dört yıllık ortaokul sona eriyor. İman, değerler, tarih ve birlikte yaşam üzerine düşündük ve tartıştık."
+        },
+        {
+          "de": "Der Prophet sagte: Wer den Menschen nicht dankt, dankt auch Allah nicht. Wir danken Lehrkräften, Familien und Freunden.",
+          "tr": "Peygamberimiz şöyle buyurdu: İnsanlara teşekkür etmeyen Allah'a da şükretmez. Öğretmenlerimize, ailelerimize ve arkadaşlarımıza teşekkür ederiz."
+        },
+        {
+          "de": "Für den weiteren Weg: „Unser Herr, gib uns im Diesseits Gutes und im Jenseits Gutes“ (2:201).",
+          "tr": "Yolumuzun devamı için: \"Rabbimiz, bize dünyada da iyilik ver, ahirette de iyilik ver\" (2:201)."
+        }
+      ]
+    },
+    {
+      "id": "begriff-dank",
+      "type": "concept",
+      "emoji": "🙏",
+      "term": {
+        "de": "der Dank",
+        "tr": "Teşekkür"
+      },
+      "explanation": {
+        "de": "Anerkennen, was andere für uns getan haben.",
+        "tr": "Başkalarının bizim için yaptıklarını takdir etmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "danken",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt der Hadith über Dank?",
+        "tr": "Hadis teşekkür hakkında ne der?"
+      },
+      "options": [
+        {
+          "de": "Wer den Menschen nicht dankt, dankt auch Allah nicht.",
+          "tr": "İnsanlara teşekkür etmeyen Allah'a da şükretmez."
+        },
+        {
+          "de": "Dank ist unwichtig.",
+          "tr": "Teşekkür önemsizdir."
+        },
+        {
+          "de": "Nur Allah soll man danken.",
+          "tr": "Sadece Allah'a şükredilmeli."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "dua",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Dua 2:201 bittet um Gutes im Diesseits und im Jenseits.",
+        "tr": "2:201 duası dünyada ve ahirette iyilik ister."
+      },
+      "correct": true
+    }
+  ]
+}

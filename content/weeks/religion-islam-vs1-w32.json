@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w32",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 32,
+  "emoji": "💐",
+  "title": {
+    "de": "Meine Mama",
+    "tr": "Annem"
+  },
+  "summary": {
+    "de": "Zum Muttertag sagen wir danke.",
+    "tr": "Anneler Günü'nde teşekkür ediyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, was meine Mama für mich tut.",
+      "tr": "Annemin benim için neler yaptığını söyleyebilirim."
+    },
+    {
+      "de": "Ich kann meiner Mama eine Freude machen.",
+      "tr": "Annemi sevindirebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Danke, Mama!",
+        "tr": "Teşekkürler anne!"
+      },
+      "paragraphs": [
+        {
+          "de": "Meine Mama hat mich lieb. Sie kocht, tröstet mich und hilft mir.",
+          "tr": "Annem beni çok seviyor. Yemek yapıyor, beni teselli ediyor ve bana yardım ediyor."
+        },
+        {
+          "de": "Ein Mann fragte den Propheten: Wen soll ich am meisten ehren? Er sagte dreimal: deine Mutter.",
+          "tr": "Bir adam Peygamberimize sordu: En çok kime iyilik etmeliyim? Peygamberimiz üç kez: Annene, dedi."
+        },
+        {
+          "de": "Ich kann Mama ein Bild malen, beim Tisch helfen oder sie einfach umarmen.",
+          "tr": "Anneme resim yapabilir, sofrayı kurmaya yardım edebilir ya da ona sarılabilirim."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "daily-life"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "dreimal",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wen nannte der Prophet dreimal?",
+        "tr": "Peygamberimiz üç kez kimi söyledi?"
+      },
+      "options": [
+        {
+          "de": "die Mutter",
+          "tr": "anneyi"
+        },
+        {
+          "de": "den Lehrer",
+          "tr": "öğretmeni"
+        },
+        {
+          "de": "den Nachbarn",
+          "tr": "komşuyu"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "freude",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ich kann meiner Mama eine Freude machen.",
+        "tr": "Annemi sevindirebilirim."
+      },
+      "correct": true
+    }
+  ]
+}

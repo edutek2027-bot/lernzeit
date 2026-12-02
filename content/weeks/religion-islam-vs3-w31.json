@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w31",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 31,
+  "emoji": "🌿",
+  "title": {
+    "de": "Ayyub – Geduld in schweren Zeiten",
+    "tr": "Hz. Eyyub – zor zamanlarda sabır"
+  },
+  "summary": {
+    "de": "Ayyub verlor viel, aber nie sein Vertrauen in Allah.",
+    "tr": "Eyyub çok şey kaybetti ama Allah'a güvenini hiç kaybetmedi."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Ayyub erzählen.",
+      "tr": "Hz. Eyyub'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, wie ich kranken Menschen beistehen kann.",
+      "tr": "Hasta insanlara nasıl destek olabileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der geduldige Prophet",
+        "tr": "Sabırlı peygamber"
+      },
+      "paragraphs": [
+        {
+          "de": "Ayyub war reich und gesund. Dann verlor er seinen Besitz und wurde sehr krank.",
+          "tr": "Eyyub zengin ve sağlıklıydı. Sonra malını kaybetti ve çok hastalandı."
+        },
+        {
+          "de": "Er beklagte sich nicht. Er betete: „Mein Herr, mich hat Leid getroffen, und du bist der Barmherzigste“ (21:83).",
+          "tr": "Hiç yakınmadı. Şöyle dua etti: \"Rabbim, başıma bu dert geldi; sen merhametlilerin en merhametlisisin\" (21:83)."
+        },
+        {
+          "de": "Allah heilte ihn und gab ihm alles doppelt zurück. Wenn jemand krank ist, besuchen wir ihn und beten für ihn.",
+          "tr": "Allah onu iyileştirdi ve her şeyini fazlasıyla geri verdi. Biri hasta olduğunda onu ziyaret eder ve onun için dua ederiz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-krankenbesuch",
+      "type": "concept",
+      "emoji": "💐",
+      "term": {
+        "de": "der Krankenbesuch",
+        "tr": "Hasta ziyareti"
+      },
+      "explanation": {
+        "de": "Kranke zu besuchen ist im Islam eine gute Tat.",
+        "tr": "Hastaları ziyaret etmek İslam'da güzel bir davranıştır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "beklagen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie reagierte Ayyub auf sein Leid?",
+        "tr": "Eyyub başına gelenlere nasıl karşılık verdi?"
+      },
+      "options": [
+        {
+          "de": "Er blieb geduldig und betete.",
+          "tr": "Sabretti ve dua etti."
+        },
+        {
+          "de": "Er wurde wütend auf alle.",
+          "tr": "Herkese kızdı."
+        },
+        {
+          "de": "Er gab auf.",
+          "tr": "Vazgeçti."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "besuch",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kranke zu besuchen ist eine gute Tat.",
+        "tr": "Hastaları ziyaret etmek güzel bir davranıştır."
+      },
+      "correct": true
+    }
+  ]
+}

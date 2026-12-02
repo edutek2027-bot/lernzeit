@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w37",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 37,
+  "emoji": "🌊",
+  "title": {
+    "de": "Aschura – Tag der Rettung",
+    "tr": "Aşure – kurtuluş günü"
+  },
+  "summary": {
+    "de": "An Aschura erinnern sich Muslime an Rettung und Dankbarkeit.",
+    "tr": "Müslümanlar Aşure gününde kurtuluşu ve şükrü hatırlar."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Aschura gefeiert wird.",
+      "tr": "Aşure'nin neden anıldığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Bräuche rund um Aschura.",
+      "tr": "Aşure ile ilgili gelenekleri bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Dankbar für Rettung",
+        "tr": "Kurtuluşa şükür"
+      },
+      "paragraphs": [
+        {
+          "de": "Am 10. Muharram erinnern sich Muslime daran, dass Allah Musa und sein Volk vor dem Pharao rettete.",
+          "tr": "10 Muharrem'de Müslümanlar, Allah'ın Musa'yı ve kavmini Firavun'dan kurtardığını hatırlar."
+        },
+        {
+          "de": "Der Prophet fastete an diesem Tag und empfahl, auch den Tag davor oder danach zu fasten.",
+          "tr": "Peygamberimiz bu gün oruç tutar ve bir gün öncesinde ya da sonrasında da oruç tutmayı tavsiye ederdi."
+        },
+        {
+          "de": "Viele kochen Aschura-Pudding aus vielen Zutaten und teilen ihn mit Nachbarn – auch mit Nichtmuslimen.",
+          "tr": "Birçok kişi çok malzemeli aşure pişirir ve komşularla, Müslüman olmayanlarla da paylaşır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-aschura",
+      "type": "concept",
+      "emoji": "🍮",
+      "term": {
+        "de": "Aschura",
+        "tr": "Aşure"
+      },
+      "explanation": {
+        "de": "Der 10. Tag des Monats Muharram.",
+        "tr": "Muharrem ayının 10. günü."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tag",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Tag ist Aschura?",
+        "tr": "Aşure hangi gündür?"
+      },
+      "options": [
+        {
+          "de": "der 10. Muharram",
+          "tr": "10 Muharrem"
+        },
+        {
+          "de": "der 1. Ramadan",
+          "tr": "1 Ramazan"
+        },
+        {
+          "de": "der 25. Dezember",
+          "tr": "25 Aralık"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "teilen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Aschura-Pudding wird mit Nachbarn geteilt.",
+        "tr": "Aşure komşularla paylaşılır."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w29",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 29,
+  "emoji": "🛡️",
+  "title": {
+    "de": "Dawud – mutig und gerecht",
+    "tr": "Hz. Davud – cesur ve adil"
+  },
+  "summary": {
+    "de": "Der junge Dawud zeigt Mut, später wird er ein gerechter König.",
+    "tr": "Genç Davud cesaret gösterir; sonra adil bir hükümdar olur."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Dawud und Dschalut erzählen.",
+      "tr": "Davud ile Câlût'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Dawud die Psalmen erhielt.",
+      "tr": "Davud'a Zebur verildiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Klein, aber mutig",
+        "tr": "Küçük ama cesur"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein riesiger Krieger namens Dschalut (Goliath) machte allen Angst. Der junge Dawud stellte sich ihm entgegen.",
+          "tr": "Câlût (Goliat) adında dev bir savaşçı herkesi korkutuyordu. Genç Davud ona karşı çıktı."
+        },
+        {
+          "de": "Mit Allahs Hilfe besiegte Dawud ihn mit einer Steinschleuder (2:251). Mut kommt nicht von der Größe, sondern vom Vertrauen.",
+          "tr": "Allah'ın yardımıyla Davud onu bir sapanla yendi (2:251). Cesaret boydan değil, güvenden gelir."
+        },
+        {
+          "de": "Später wurde Dawud König und Prophet. Allah gab ihm die Psalmen (Zabur). Er war ein gerechter Richter und arbeitete als Schmied.",
+          "tr": "Daha sonra Davud hükümdar ve peygamber oldu. Allah ona Zebur'u verdi. Adil bir hâkimdi ve demircilik yapardı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-mut",
+      "type": "concept",
+      "emoji": "🦁",
+      "term": {
+        "de": "der Mut",
+        "tr": "Cesaret"
+      },
+      "explanation": {
+        "de": "Mut heißt: das Richtige tun, auch wenn man Angst hat.",
+        "tr": "Cesaret, korksak bile doğruyu yapmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "buch",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Buch erhielt Dawud?",
+        "tr": "Davud'a hangi kitap verildi?"
+      },
+      "options": [
+        {
+          "de": "die Psalmen (Zabur)",
+          "tr": "Zebur"
+        },
+        {
+          "de": "die Tora",
+          "tr": "Tevrat"
+        },
+        {
+          "de": "den Koran",
+          "tr": "Kur'an"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "groesse",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mut hängt von der Körpergröße ab.",
+        "tr": "Cesaret boya bağlıdır."
+      },
+      "correct": false
+    }
+  ]
+}

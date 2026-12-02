@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-nms2-w33",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 33,
+  "emoji": "💧",
+  "title": {
+    "de": "Haddsch – Hadschar, Ismail und Zamzam",
+    "tr": "Hac – Hacer, İsmail ve Zemzem"
+  },
+  "summary": {
+    "de": "Die Pilgerfahrt erinnert an eine starke Mutter.",
+    "tr": "Hac, güçlü bir anneyi hatırlatır."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Hadschar erzählen.",
+      "tr": "Hz. Hacer'in hikâyesini anlatabilirim."
+    },
+    {
+      "de": "Ich kann den Sa'i beim Haddsch erklären.",
+      "tr": "Hacdaki sa'yi açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Vertrauen und Handeln",
+        "tr": "Güven ve çaba"
+      },
+      "paragraphs": [
+        {
+          "de": "Ibrahim ließ Hadschar und das Baby Ismail auf Allahs Befehl in einem trockenen Tal bei der Kaaba zurück. Hadschar fragte: Hat Allah dir das befohlen? Dann wird er uns nicht verlassen.",
+          "tr": "İbrahim, Allah'ın emriyle Hacer'i ve bebek İsmail'i Kâbe yakınlarındaki kurak bir vadide bıraktı. Hacer sordu: Bunu sana Allah mı emretti? Öyleyse o bizi yalnız bırakmaz."
+        },
+        {
+          "de": "Sie vertraute – und handelte: Sie lief siebenmal zwischen den Hügeln Safa und Marwa, um Wasser zu finden. Da sprudelte die Zamzam-Quelle.",
+          "tr": "Güvendi ve harekete geçti: Su bulmak için Safa ile Merve tepeleri arasında yedi kez koştu. Bunun üzerine Zemzem kaynağı fışkırdı."
+        },
+        {
+          "de": "Beim Haddsch gehen alle Pilger – Männer wie Frauen – ihren Weg nach. Diesen Teil nennt man Sa'i.",
+          "tr": "Hacda bütün hacılar, kadın erkek, onun yolunu yürür. Bu bölüme sa'y denir."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-ibrahim-ortaokul"
+    },
+    {
+      "id": "begriff-sai",
+      "type": "concept",
+      "emoji": "🏃",
+      "term": {
+        "de": "der Sa'i",
+        "tr": "Sa'y"
+      },
+      "explanation": {
+        "de": "Das siebenmalige Gehen zwischen Safa und Marwa beim Haddsch.",
+        "tr": "Hacda Safa ile Merve arasında yedi kez gidip gelmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sai",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "An wen erinnert der Sa'i?",
+        "tr": "Sa'y kimi hatırlatır?"
+      },
+      "options": [
+        {
+          "de": "an Hadschar",
+          "tr": "Hacer'i"
+        },
+        {
+          "de": "an Musa",
+          "tr": "Musa'yı"
+        },
+        {
+          "de": "an Sulaiman",
+          "tr": "Süleyman'ı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "handeln",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Hadschar vertraute Allah und handelte trotzdem selbst.",
+        "tr": "Hacer Allah'a güvendi ve kendisi de harekete geçti."
+      },
+      "correct": true
+    }
+  ]
+}

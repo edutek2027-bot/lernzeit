@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs3-w19",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 19,
+  "emoji": "📄",
+  "title": {
+    "de": "Zeugnis – Anstrengung zählt",
+    "tr": "Karne – çaba önemlidir"
+  },
+  "summary": {
+    "de": "Gute Noten sind schön – aber Fleiß und Ehrlichkeit zählen noch mehr.",
+    "tr": "İyi notlar güzeldir; ama çalışkanlık ve dürüstlük daha önemlidir."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann meine Stärken und Ziele benennen.",
+      "tr": "Güçlü yönlerimi ve hedeflerimi söyleyebilirim."
+    },
+    {
+      "de": "Ich kann mit einer schlechten Note umgehen.",
+      "tr": "Kötü bir notla başa çıkabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mehr als Noten",
+        "tr": "Notlardan fazlası"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Zeugnis stehen Noten. Aber sie sagen nicht alles über einen Menschen.",
+          "tr": "Karnede notlar yazar. Ama notlar bir insan hakkında her şeyi söylemez."
+        },
+        {
+          "de": "Der Prophet sagte: Allah schaut nicht auf euer Aussehen oder euren Besitz, sondern auf eure Herzen und Taten.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah dış görünüşünüze ve mallarınıza değil, kalplerinize ve amellerinize bakar."
+        },
+        {
+          "de": "Wenn eine Note schlecht ist, überlege ich: Was kann ich besser üben? Wer kann mir helfen?",
+          "tr": "Bir not kötüyse düşünürüm: Neyi daha iyi çalışabilirim? Bana kim yardım edebilir?"
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schaut",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worauf schaut Allah laut Hadith?",
+        "tr": "Hadise göre Allah neye bakar?"
+      },
+      "options": [
+        {
+          "de": "auf Herzen und Taten",
+          "tr": "kalplere ve amellere"
+        },
+        {
+          "de": "auf Kleidung",
+          "tr": "kıyafetlere"
+        },
+        {
+          "de": "auf Noten",
+          "tr": "notlara"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "alles",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Noten sagen alles über einen Menschen.",
+        "tr": "Notlar bir insan hakkında her şeyi söyler."
+      },
+      "correct": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w24",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 24,
+  "emoji": "🎉",
+  "title": {
+    "de": "Eid – Feiern und Verwandte besuchen",
+    "tr": "Bayram – kutlamak ve akrabaları ziyaret"
+  },
+  "summary": {
+    "de": "Zum Fest pflegen wir die Familienbande.",
+    "tr": "Bayramda akrabalık bağlarını güçlendiririz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was Silat ar-Rahim bedeutet.",
+      "tr": "Sıla-i rahmin ne demek olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann Verwandte anrufen oder besuchen.",
+      "tr": "Akrabalarımı arayabilir ya da ziyaret edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Bande der Familie",
+        "tr": "Aile bağları"
+      },
+      "paragraphs": [
+        {
+          "de": "Am Ramadanfest besuchen Muslime Großeltern, Tanten, Onkel und Cousins.",
+          "tr": "Ramazan Bayramı'nda Müslümanlar büyükanne ve büyükbabalarını, teyzelerini, amcalarını ve kuzenlerini ziyaret eder."
+        },
+        {
+          "de": "Der Prophet sagte: Wer möchte, dass sein Leben gesegnet ist, der soll die Verwandtschaft pflegen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Ömrünün bereketli olmasını isteyen, akrabalarını gözetsin."
+        },
+        {
+          "de": "Wer weit weg wohnt, kann anrufen oder eine Videonachricht schicken.",
+          "tr": "Uzakta yaşayanlar telefonla arayabilir ya da görüntülü mesaj gönderebilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sila",
+      "type": "concept",
+      "emoji": "👨‍👩‍👧‍👦",
+      "term": {
+        "de": "Silat ar-Rahim",
+        "tr": "Sıla-i rahim"
+      },
+      "explanation": {
+        "de": "Silat ar-Rahim heißt: die Verbindung zur Verwandtschaft pflegen.",
+        "tr": "Sıla-i rahim, akrabalarla bağı sürdürmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "anrufen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer weit weg wohnt, kann Verwandte anrufen.",
+        "tr": "Uzakta yaşayan biri akrabalarını arayabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "segen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was hilft laut Hadith, ein gesegnetes Leben zu haben?",
+        "tr": "Hadise göre bereketli bir hayat için ne yardım eder?"
+      },
+      "options": [
+        {
+          "de": "die Verwandtschaft pflegen",
+          "tr": "akrabaları gözetmek"
+        },
+        {
+          "de": "viel schlafen",
+          "tr": "çok uyumak"
+        },
+        {
+          "de": "allein bleiben",
+          "tr": "yalnız kalmak"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

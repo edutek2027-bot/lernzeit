@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-vs4-w21",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 21,
+  "emoji": "🎙️",
+  "title": {
+    "de": "Den Koran schön lesen",
+    "tr": "Kur'an'ı güzel okumak"
+  },
+  "summary": {
+    "de": "Tadschwid und das Auswendiglernen des Koran.",
+    "tr": "Tecvit ve Kur'an'ı ezberlemek."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was Tadschwid und Hafiz bedeuten.",
+      "tr": "Tecvidin ve hafızlığın ne olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann eine kurze Sure auswendig.",
+      "tr": "Kısa bir sureyi ezbere bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mit schöner Stimme",
+        "tr": "Güzel sesle"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Ramadan wird in vielen Moscheen jeden Abend ein Teil des Koran gelesen. Bis zum Ende des Monats ist der ganze Koran gelesen.",
+          "tr": "Ramazan'da birçok camide her akşam Kur'an'ın bir bölümü okunur. Ay sonunda Kur'an'ın tamamı okunmuş olur."
+        },
+        {
+          "de": "Die Regeln für das richtige und schöne Lesen heißen Tadschwid.",
+          "tr": "Kur'an'ı doğru ve güzel okumanın kurallarına tecvit denir."
+        },
+        {
+          "de": "Wer den ganzen Koran auswendig kann, heißt Hafiz. Aber jede kurze Sure, die wir lernen, ist schon wertvoll.",
+          "tr": "Kur'an'ın tamamını ezbere bilene hafız denir. Ama öğrendiğimiz her kısa sure de çok değerlidir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hafiz",
+      "type": "concept",
+      "emoji": "🧠",
+      "term": {
+        "de": "der Hafiz / die Hafiza",
+        "tr": "Hafız"
+      },
+      "explanation": {
+        "de": "Jemand, der den ganzen Koran auswendig kann.",
+        "tr": "Kur'an'ın tamamını ezbere bilen kişi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "begriffe",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Tadschwid",
+            "tr": "Tecvit"
+          },
+          "right": {
+            "de": "Regeln für schönes Lesen",
+            "tr": "güzel okuma kuralları"
+          }
+        },
+        {
+          "left": {
+            "de": "Hafiz",
+            "tr": "Hafız"
+          },
+          "right": {
+            "de": "kann den Koran auswendig",
+            "tr": "Kur'an'ı ezbere bilir"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kurz",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch eine kurze Sure zu lernen ist wertvoll.",
+        "tr": "Kısa bir sure öğrenmek de değerlidir."
+      },
+      "correct": true
+    }
+  ]
+}

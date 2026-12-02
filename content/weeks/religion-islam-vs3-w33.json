@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs3-w33",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 33,
+  "emoji": "🐏",
+  "title": {
+    "de": "Ibrahim, Ismail und das Opferfest",
+    "tr": "İbrahim, İsmail ve Kurban Bayramı"
+  },
+  "summary": {
+    "de": "Die Geschichte hinter dem Opferfest.",
+    "tr": "Kurban Bayramı'nın arkasındaki kıssa."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Ibrahim und Ismail erzählen.",
+      "tr": "Hz. İbrahim ve İsmail'in kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, was beim Opferfest gefeiert wird.",
+      "tr": "Kurban Bayramı'nda neyin kutlandığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Vertrauen auf Allah",
+        "tr": "Allah'a güven"
+      },
+      "paragraphs": [
+        {
+          "de": "Ibrahim sah im Traum, dass er seinen Sohn Ismail opfern soll. Beide vertrauten Allah.",
+          "tr": "İbrahim rüyasında oğlu İsmail'i kurban etmesi gerektiğini gördü. İkisi de Allah'a güvendi."
+        },
+        {
+          "de": "Doch Allah wollte kein Menschenopfer. Er schickte stattdessen einen Widder. Ibrahim hatte die Prüfung bestanden.",
+          "tr": "Ama Allah insan kurbanı istemedi. Onun yerine bir koç gönderdi. İbrahim imtihanı kazanmıştı."
+        },
+        {
+          "de": "Daran erinnern sich Muslime beim Opferfest. Sie teilen Fleisch mit Verwandten, Nachbarn und Armen.",
+          "tr": "Müslümanlar Kurban Bayramı'nda bunu hatırlar. Eti akrabalarla, komşularla ve yoksullarla paylaşırlar."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-ibrahim-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "widder",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was schickte Allah statt Ismail?",
+        "tr": "Allah İsmail'in yerine ne gönderdi?"
+      },
+      "options": [
+        {
+          "de": "einen Widder",
+          "tr": "bir koç"
+        },
+        {
+          "de": "einen Engel als Opfer",
+          "tr": "kurban olarak bir melek"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "menschenopfer",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah wollte kein Menschenopfer.",
+        "tr": "Allah insan kurbanı istemedi."
+      },
+      "correct": true
+    }
+  ]
+}

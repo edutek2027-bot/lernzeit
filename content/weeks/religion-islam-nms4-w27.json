@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w27",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 27,
+  "emoji": "🏛️",
+  "title": {
+    "de": "Islam und Demokratie",
+    "tr": "İslam ve demokrasi"
+  },
+  "summary": {
+    "de": "Religionsfreiheit, Rechtsstaat und Glaube.",
+    "tr": "Din özgürlüğü, hukuk devleti ve iman."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Grundprinzipien der österreichischen Demokratie nennen.",
+      "tr": "Avusturya demokrasisinin temel ilkelerini sayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, wie Muslime sie mit ihrem Glauben verbinden.",
+      "tr": "Müslümanların bunları inançlarıyla nasıl bağdaştırdığını açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Rechtsstaat und Glaube",
+        "tr": "Hukuk devleti ve iman"
+      },
+      "paragraphs": [
+        {
+          "de": "Österreich ist eine demokratische Republik. Wichtige Prinzipien sind Gewaltenteilung, Menschenrechte und Religionsfreiheit.",
+          "tr": "Avusturya demokratik bir cumhuriyettir. Önemli ilkeler arasında güçler ayrılığı, insan hakları ve din özgürlüğü vardır."
+        },
+        {
+          "de": "Der Staat ist religiös neutral, arbeitet aber mit anerkannten Religionsgemeinschaften zusammen – etwa beim Religionsunterricht.",
+          "tr": "Devlet dinler karşısında tarafsızdır ama tanınmış dinî topluluklarla, örneğin din dersi konusunda, iş birliği yapar."
+        },
+        {
+          "de": "Viele Muslime sehen Werte wie Gerechtigkeit, Beratung (Schura) und Menschenwürde in der Demokratie verwirklicht und beteiligen sich aktiv.",
+          "tr": "Birçok Müslüman adalet, istişare (şûra) ve insan onuru gibi değerlerin demokraside hayata geçtiğini görür ve aktif olarak katılır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gewaltenteilung",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "die Gewaltenteilung",
+        "tr": "Güçler ayrılığı"
+      },
+      "explanation": {
+        "de": "Gesetzgebung, Regierung und Gerichte sind voneinander unabhängig.",
+        "tr": "Yasama, yürütme ve yargı birbirinden bağımsızdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "prinzip",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Prinzip der österreichischen Demokratie?",
+        "tr": "Hangisi Avusturya demokrasisinin ilkesidir?"
+      },
+      "options": [
+        {
+          "de": "Religionsfreiheit",
+          "tr": "din özgürlüğü"
+        },
+        {
+          "de": "eine Staatsreligion",
+          "tr": "bir devlet dini"
+        },
+        {
+          "de": "keine Wahlen",
+          "tr": "seçimlerin olmaması"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "neutral",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der österreichische Staat ist religiös neutral.",
+        "tr": "Avusturya devleti dinler karşısında tarafsızdır."
+      },
+      "correct": true
+    }
+  ]
+}

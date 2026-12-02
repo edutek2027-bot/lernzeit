@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w39",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 39,
+  "emoji": "🎒",
+  "title": {
+    "de": "Rückblick auf die 1. Klasse NMS",
+    "tr": "Ortaokul 1. sınıfa geriye bakış"
+  },
+  "summary": {
+    "de": "Was hat mich dieses Jahr bewegt?",
+    "tr": "Bu yıl beni neler etkiledi?"
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei wichtige Inhalte des Jahres nennen.",
+      "tr": "Yılın üç önemli konusunu sayabilirim."
+    },
+    {
+      "de": "Ich kann Feedback zum Unterricht geben.",
+      "tr": "Ders hakkında geri bildirim verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Jahr voller Fragen",
+        "tr": "Sorularla dolu bir yıl"
+      },
+      "paragraphs": [
+        {
+          "de": "Dieses Jahr ging es um Identität, die Quellen des Islam, Propheten als Vorbilder und das Zusammenleben in Vielfalt.",
+          "tr": "Bu yıl kimlik, İslam'ın kaynakları, örnek olarak peygamberler ve farklılıklarla birlikte yaşamak konularını işledik."
+        },
+        {
+          "de": "Der Prophet sagte: Die beliebteste Tat bei Allah ist die beständige, auch wenn sie klein ist.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah'a en sevimli amel, az da olsa devamlı olanıdır."
+        },
+        {
+          "de": "Welche kleine gute Gewohnheit nehme ich mit in den Sommer?",
+          "tr": "Yaz tatiline hangi küçük güzel alışkanlığı götürüyorum?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-bestaendigkeit",
+      "type": "concept",
+      "emoji": "🔁",
+      "term": {
+        "de": "die Beständigkeit",
+        "tr": "Süreklilik"
+      },
+      "explanation": {
+        "de": "Kleine gute Taten regelmäßig tun.",
+        "tr": "Küçük iyilikleri düzenli olarak yapmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "beliebt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Tat ist Allah am liebsten?",
+        "tr": "Allah'a en sevimli amel hangisidir?"
+      },
+      "options": [
+        {
+          "de": "die beständige, auch wenn sie klein ist",
+          "tr": "az da olsa devamlı olan"
+        },
+        {
+          "de": "die größte, einmalige",
+          "tr": "en büyük ve tek seferlik olan"
+        },
+        {
+          "de": "die, die alle sehen",
+          "tr": "herkesin gördüğü"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "klein",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch kleine Gewohnheiten können viel bewirken.",
+        "tr": "Küçük alışkanlıklar da çok şey değiştirebilir."
+      },
+      "correct": true
+    }
+  ]
+}

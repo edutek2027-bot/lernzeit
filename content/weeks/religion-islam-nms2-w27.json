@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms2-w27",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 27,
+  "emoji": "👩",
+  "title": {
+    "de": "Frauen um den Propheten",
+    "tr": "Peygamberimizin çevresindeki kadınlar"
+  },
+  "summary": {
+    "de": "Khadidscha, Aischa, Umm Salama – starke Frauen der frühen Gemeinde.",
+    "tr": "Hatice, Âişe, Ümmü Seleme – ilk dönemin güçlü kadınları."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Frauen der frühen Gemeinde vorstellen.",
+      "tr": "İlk dönemden üç kadını tanıtabilirim."
+    },
+    {
+      "de": "Ich kann ihre Leistungen beschreiben.",
+      "tr": "Onların katkılarını anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Starke Stimmen",
+        "tr": "Güçlü sesler"
+      },
+      "paragraphs": [
+        {
+          "de": "Khadidscha war eine erfolgreiche Unternehmerin. Sie unterstützte den Propheten, als er die erste Offenbarung erhielt, und glaubte als Erste an ihn.",
+          "tr": "Hatice başarılı bir tüccardı. Peygamberimiz ilk vahyi aldığında onu destekledi ve ona ilk inanan oldu."
+        },
+        {
+          "de": "Aischa überlieferte über 2.000 Hadithe. Selbst große Gefährten fragten sie bei schwierigen Fragen um Rat.",
+          "tr": "Âişe 2.000'den fazla hadis rivayet etti. Büyük sahabeler bile zor konularda ona danışırdı."
+        },
+        {
+          "de": "Umm Salama gab dem Propheten bei Hudaibiya einen klugen Rat, der eine schwierige Lage löste.",
+          "tr": "Ümmü Seleme, Hudeybiye'de Peygamberimize zor bir durumu çözen akıllıca bir tavsiyede bulundu."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gelehrte",
+      "type": "concept",
+      "emoji": "📚",
+      "term": {
+        "de": "die Gelehrte",
+        "tr": "Kadın âlim"
+      },
+      "explanation": {
+        "de": "Eine Frau mit großem religiösem Wissen, die andere lehrt.",
+        "tr": "Büyük dinî bilgiye sahip ve başkalarına öğreten kadın."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "frauen",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer tat was?",
+        "tr": "Kim ne yaptı?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Khadidscha",
+            "tr": "Hatice"
+          },
+          "right": {
+            "de": "glaubte als Erste",
+            "tr": "ilk inanan oldu"
+          }
+        },
+        {
+          "left": {
+            "de": "Aischa",
+            "tr": "Âişe"
+          },
+          "right": {
+            "de": "überlieferte über 2.000 Hadithe",
+            "tr": "2.000'den fazla hadis rivayet etti"
+          }
+        },
+        {
+          "left": {
+            "de": "Umm Salama",
+            "tr": "Ümmü Seleme"
+          },
+          "right": {
+            "de": "kluger Rat bei Hudaibiya",
+            "tr": "Hudeybiye'de akıllıca tavsiye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rat",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Gefährten fragten Aischa um Rat.",
+        "tr": "Sahabeler Âişe'ye danışırdı."
+      },
+      "correct": true
+    }
+  ]
+}

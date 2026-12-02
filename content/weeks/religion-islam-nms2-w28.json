@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms2-w28",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 28,
+  "emoji": "🔬",
+  "title": {
+    "de": "Wie prüft man einen Hadith?",
+    "tr": "Bir hadis nasıl incelenir?"
+  },
+  "summary": {
+    "de": "Die Wissenschaft der Überlieferung.",
+    "tr": "Rivayet ilmi."
+  },
+  "lehrplanArea": {
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Isnad und Matn unterscheiden.",
+      "tr": "İsnadı ve metni ayırt edebilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum nicht jeder „Hadith“ im Internet echt ist.",
+      "tr": "İnternetteki her \"hadis\"in neden gerçek olmadığını açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Kette und Text",
+        "tr": "Zincir ve metin"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Hadith besteht aus zwei Teilen: der Überliefererkette (Isnad) und dem Text (Matn).",
+          "tr": "Bir hadis iki bölümden oluşur: rivayet zinciri (isnat) ve metin."
+        },
+        {
+          "de": "Gelehrte prüften jede Person in der Kette: War sie ehrlich? Hatte sie ein gutes Gedächtnis? Konnte sie die vorherige Person getroffen haben?",
+          "tr": "Âlimler zincirdeki her kişiyi inceledi: Dürüst müydü? Hafızası iyi miydi? Önceki kişiyle karşılaşmış olabilir miydi?"
+        },
+        {
+          "de": "So entstanden Kategorien wie sahih (gesund), hasan (gut) und da'if (schwach). Im Internet kursieren auch erfundene „Hadithe“ – es lohnt sich, nachzuprüfen.",
+          "tr": "Böylece sahih, hasen ve zayıf gibi kategoriler ortaya çıktı. İnternette uydurma \"hadisler\" de dolaşıyor; kontrol etmeye değer."
+        }
+      ]
+    },
+    {
+      "id": "begriff-isnad",
+      "type": "concept",
+      "emoji": "🔗",
+      "term": {
+        "de": "der Isnad",
+        "tr": "İsnat"
+      },
+      "explanation": {
+        "de": "Die Kette der Personen, die einen Hadith weitergegeben haben.",
+        "tr": "Bir hadisi aktaran kişilerin zinciri."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "teile",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Isnad",
+            "tr": "İsnat"
+          },
+          "right": {
+            "de": "Überliefererkette",
+            "tr": "rivayet zinciri"
+          }
+        },
+        {
+          "left": {
+            "de": "Matn",
+            "tr": "Metin"
+          },
+          "right": {
+            "de": "Text des Hadith",
+            "tr": "hadisin metni"
+          }
+        },
+        {
+          "left": {
+            "de": "sahih",
+            "tr": "sahih"
+          },
+          "right": {
+            "de": "gesund, verlässlich",
+            "tr": "sağlam, güvenilir"
+          }
+        }
+      ]
+    },
+    {
+      "id": "internet",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Jeder Hadith im Internet ist echt.",
+        "tr": "İnternetteki her hadis gerçektir."
+      },
+      "correct": false
+    }
+  ]
+}

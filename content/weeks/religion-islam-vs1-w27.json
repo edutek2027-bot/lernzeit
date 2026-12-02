@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w27",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 27,
+  "emoji": "💧",
+  "title": {
+    "de": "Wasser ist kostbar",
+    "tr": "Su çok değerlidir"
+  },
+  "summary": {
+    "de": "Ohne Wasser gibt es kein Leben.",
+    "tr": "Su olmadan hayat olmaz."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, wofür wir Wasser brauchen.",
+      "tr": "Suya ne için ihtiyaç duyduğumuzu bilirim."
+    },
+    {
+      "de": "Ich kann Wasser sparen.",
+      "tr": "Suyu idareli kullanabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Geschenk aus dem Himmel",
+        "tr": "Gökten gelen hediye"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Aus Wasser hat Allah alles Lebendige gemacht.",
+          "tr": "Kur'an'da şöyle buyrulur: Allah her canlıyı sudan yarattı."
+        },
+        {
+          "de": "Wir trinken Wasser, waschen uns und gießen Blumen.",
+          "tr": "Su içer, yıkanır ve çiçekleri sularız."
+        },
+        {
+          "de": "Darum drehen wir den Wasserhahn zu, wenn wir ihn nicht brauchen.",
+          "tr": "Bu yüzden ihtiyacımız yokken musluğu kapatırız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-wasser",
+      "type": "concept",
+      "emoji": "🚰",
+      "term": {
+        "de": "Wasser sparen",
+        "tr": "Suyu idareli kullanmak"
+      },
+      "explanation": {
+        "de": "Wasser sparen heißt: nur so viel nehmen, wie man braucht.",
+        "tr": "Suyu idareli kullanmak, ihtiyaç kadar almaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sparen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie spare ich Wasser?",
+        "tr": "Suyu nasıl idareli kullanırım?"
+      },
+      "options": [
+        {
+          "de": "Wasserhahn beim Zähneputzen zudrehen",
+          "tr": "diş fırçalarken musluğu kapatmak"
+        },
+        {
+          "de": "Wasser lange laufen lassen",
+          "tr": "suyu uzun süre akıtmak"
+        },
+        {
+          "de": "Wasser verschütten",
+          "tr": "suyu dökmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "leben",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Alle Lebewesen brauchen Wasser.",
+        "tr": "Bütün canlıların suya ihtiyacı vardır."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w38",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 38,
+  "emoji": "🤝",
+  "title": {
+    "de": "Streit schlichten",
+    "tr": "Arabuluculuk"
+  },
+  "summary": {
+    "de": "Wir lernen, wie man Frieden zwischen anderen stiftet.",
+    "tr": "Başkaları arasında nasıl barış sağlanacağını öğreniyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Schritte, um einen Streit zu schlichten.",
+      "tr": "Bir kavgayı yatıştırmanın adımlarını bilirim."
+    },
+    {
+      "de": "Ich weiß, dass Frieden stiften eine gute Tat ist.",
+      "tr": "Barışı sağlamanın güzel bir iş olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Brücken bauen",
+        "tr": "Köprü kurmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Soll ich euch etwas Besseres als Fasten und Spenden sagen? Frieden zwischen Menschen stiften.",
+          "tr": "Peygamberimiz şöyle buyurdu: Size oruçtan ve sadakadan daha üstün olanı söyleyeyim mi? İnsanların arasını bulmak."
+        },
+        {
+          "de": "So geht Schlichten: Beide beruhigen sich. Jeder erzählt, ohne unterbrochen zu werden.",
+          "tr": "Arabuluculuk şöyle olur: İki taraf da sakinleşir. Herkes sözü kesilmeden anlatır."
+        },
+        {
+          "de": "Dann suchen beide gemeinsam eine Lösung, mit der alle einverstanden sind.",
+          "tr": "Sonra herkesin kabul edeceği bir çözümü birlikte ararlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-islah",
+      "type": "concept",
+      "emoji": "🌉",
+      "term": {
+        "de": "Frieden stiften (Islah)",
+        "tr": "Islah"
+      },
+      "explanation": {
+        "de": "Islah heißt: Streit beenden und Menschen wieder versöhnen.",
+        "tr": "Islah, kavgayı bitirmek ve insanları yeniden barıştırmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "besser",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist laut Hadith besser als Fasten und Spenden?",
+        "tr": "Hadise göre oruçtan ve sadakadan daha üstün olan nedir?"
+      },
+      "options": [
+        {
+          "de": "Frieden zwischen Menschen stiften",
+          "tr": "insanların arasını bulmak"
+        },
+        {
+          "de": "viel schlafen",
+          "tr": "çok uyumak"
+        },
+        {
+          "de": "gewinnen",
+          "tr": "kazanmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "unterbrechen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Schlichten unterbricht man einander ständig.",
+        "tr": "Arabuluculukta sürekli birbirimizin sözünü keseriz."
+      },
+      "correct": false
+    }
+  ]
+}

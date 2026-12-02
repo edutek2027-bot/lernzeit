@@ -1,0 +1,103 @@
+{
+  "id": "religion-islam-vs1-w21",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 21,
+  "emoji": "🍽️",
+  "title": {
+    "de": "Sahur und Iftar",
+    "tr": "Sahur ve iftar"
+  },
+  "summary": {
+    "de": "Wir lernen die besonderen Mahlzeiten im Ramadan kennen.",
+    "tr": "Ramazan'daki özel yemekleri tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Sahur und Iftar erklären.",
+      "tr": "Sahuru ve iftarı açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Kinder noch nicht fasten müssen.",
+      "tr": "Çocukların henüz oruç tutmak zorunda olmadığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Früh und spät essen",
+        "tr": "Erkenden ve geç yemek"
+      },
+      "paragraphs": [
+        {
+          "de": "Ganz früh am Morgen, noch im Dunkeln, essen die Fastenden. Das heißt Sahur.",
+          "tr": "Sabah çok erken, hava daha karanlıkken oruç tutanlar yemek yer. Buna sahur denir."
+        },
+        {
+          "de": "Am Abend, wenn die Sonne untergeht, brechen sie das Fasten. Oft mit einer Dattel und Wasser. Das heißt Iftar.",
+          "tr": "Akşam güneş batınca orucu açarlar. Çoğu zaman bir hurma ve suyla. Buna iftar denir."
+        },
+        {
+          "de": "Kinder müssen noch nicht fasten. Manche üben aber schon ein bisschen, zum Beispiel bis Mittag.",
+          "tr": "Çocuklar henüz oruç tutmak zorunda değildir. Ama bazıları biraz deneme yapar; örneğin öğlene kadar."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "food"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "mahlzeiten",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Sahur",
+            "tr": "Sahur"
+          },
+          "right": {
+            "de": "Essen am frühen Morgen",
+            "tr": "sabah erkenden yemek"
+          }
+        },
+        {
+          "left": {
+            "de": "Iftar",
+            "tr": "İftar"
+          },
+          "right": {
+            "de": "Essen am Abend",
+            "tr": "akşam yemeği"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kinder",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kleine Kinder müssen den ganzen Tag fasten.",
+        "tr": "Küçük çocuklar bütün gün oruç tutmak zorundadır."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Kinder müssen noch nicht fasten.",
+        "tr": "Çocukların henüz oruç tutması gerekmez."
+      }
+    }
+  ]
+}

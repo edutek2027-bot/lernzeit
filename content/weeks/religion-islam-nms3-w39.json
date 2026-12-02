@@ -1,0 +1,104 @@
+{
+  "id": "religion-islam-nms3-w39",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 39,
+  "emoji": "🎒",
+  "title": {
+    "de": "Rückblick auf die 3. Klasse NMS",
+    "tr": "Ortaokul 3. sınıfa geriye bakış"
+  },
+  "summary": {
+    "de": "Glaube, Vernunft und Verantwortung – was bleibt?",
+    "tr": "İman, akıl ve sorumluluk – geriye ne kalıyor?"
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann zentrale Themen des Jahres reflektieren.",
+      "tr": "Yılın temel konularını değerlendirebilirim."
+    },
+    {
+      "de": "Ich kann eine eigene Frage für das nächste Jahr formulieren.",
+      "tr": "Gelecek yıl için kendi sorumu belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Fragen, die bleiben",
+        "tr": "Akılda kalan sorular"
+      },
+      "paragraphs": [
+        {
+          "de": "Dieses Jahr ging es um Glaube und Vernunft, Geschichte und Gegenwart, Ethik und Dialog.",
+          "tr": "Bu yıl iman ve akıl, tarih ve günümüz, ahlak ve diyalog konularını işledik."
+        },
+        {
+          "de": "Manche Fragen sind offen geblieben – und das ist gut. Der Koran lädt immer wieder zum Weiterdenken ein.",
+          "tr": "Bazı sorular cevapsız kaldı ve bu iyi bir şey. Kur'an sürekli düşünmeye davet eder."
+        },
+        {
+          "de": "Welche Frage möchte ich nächstes Jahr weiterverfolgen?",
+          "tr": "Gelecek yıl hangi sorunun peşine düşmek istiyorum?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-reflexion",
+      "type": "concept",
+      "emoji": "🪞",
+      "term": {
+        "de": "die Reflexion",
+        "tr": "Değerlendirme"
+      },
+      "explanation": {
+        "de": "Über das Gelernte nachdenken und Schlüsse ziehen.",
+        "tr": "Öğrenilenler üzerine düşünmek ve sonuç çıkarmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "themen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Themen prägten das Jahr?",
+        "tr": "Yılı hangi konular belirledi?"
+      },
+      "options": [
+        {
+          "de": "Glaube und Vernunft, Ethik und Dialog",
+          "tr": "iman ve akıl, ahlak ve diyalog"
+        },
+        {
+          "de": "nur Rechnen",
+          "tr": "sadece hesap"
+        },
+        {
+          "de": "nur Sport",
+          "tr": "sadece spor"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "offen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Offene Fragen sind schlecht.",
+        "tr": "Cevapsız sorular kötüdür."
+      },
+      "correct": false,
+      "explanation": {
+        "de": "Offene Fragen laden zum Weiterdenken ein.",
+        "tr": "Cevapsız sorular düşünmeye davet eder."
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w36",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 36,
+  "emoji": "🧎",
+  "title": {
+    "de": "Wir lernen beten",
+    "tr": "Namazı öğreniyoruz"
+  },
+  "summary": {
+    "de": "Wir lernen die Haltungen im Gebet kennen.",
+    "tr": "Namazdaki duruşları tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann zeigen: stehen, verbeugen, niederwerfen.",
+      "tr": "Kıyam, rükû ve secdeyi gösterebilirim."
+    },
+    {
+      "de": "Ich weiß, dass das Gebet mit „Allahu akbar“ beginnt.",
+      "tr": "Namazın \"Allahu ekber\" ile başladığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "So beten wir",
+        "tr": "Böyle namaz kılarız"
+      },
+      "paragraphs": [
+        {
+          "de": "Zuerst stehen wir und sagen: „Allahu akbar“.",
+          "tr": "Önce ayakta durur ve \"Allahu ekber\" deriz."
+        },
+        {
+          "de": "Dann verbeugen wir uns. Danach legen wir die Stirn auf den Boden.",
+          "tr": "Sonra eğiliriz. Ardından alnımızı yere koyarız."
+        },
+        {
+          "de": "Am Ende sagen wir nach rechts und links: „As-salamu alaikum“.",
+          "tr": "Sonunda sağa ve sola dönerek \"Esselâmu aleyküm\" deriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sudschud",
+      "type": "concept",
+      "emoji": "🧎",
+      "term": {
+        "de": "die Niederwerfung (Sudschud)",
+        "tr": "Secde"
+      },
+      "explanation": {
+        "de": "Bei der Niederwerfung berührt die Stirn den Boden.",
+        "tr": "Secdede alnımız yere değer."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "anfang",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen wir am Anfang des Gebets?",
+        "tr": "Namazın başında ne deriz?"
+      },
+      "options": [
+        {
+          "de": "Allahu akbar",
+          "tr": "Allahu ekber"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Hallo",
+          "tr": "Merhaba"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ende",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Am Ende des Gebets grüßen wir nach rechts und links.",
+        "tr": "Namazın sonunda sağa ve sola selam veririz."
+      },
+      "correct": true
+    }
+  ]
+}

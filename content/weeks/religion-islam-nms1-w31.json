@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-nms1-w31",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 31,
+  "emoji": "👑",
+  "title": {
+    "de": "Sulaiman – Weisheit und Urteil",
+    "tr": "Hz. Süleyman – hikmet ve hüküm"
+  },
+  "summary": {
+    "de": "Sulaiman zeigt, wie man klug und gerecht urteilt.",
+    "tr": "Süleyman akıllıca ve adil hüküm vermeyi gösterir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann eine Geschichte über Sulaimans Weisheit erzählen.",
+      "tr": "Hz. Süleyman'ın hikmetiyle ilgili bir kıssa anlatabilirim."
+    },
+    {
+      "de": "Ich kann erklären, was ein gerechtes Urteil ausmacht.",
+      "tr": "Adil bir hükmü neyin oluşturduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Weinberg",
+        "tr": "Bağ"
+      },
+      "paragraphs": [
+        {
+          "de": "Schafe waren nachts in einen fremden Weinberg gelaufen und hatten alles gefressen. Dawud und sein Sohn Sulaiman sollten urteilen (21:78–79).",
+          "tr": "Koyunlar geceleyin başkasının bağına girip her şeyi yemişti. Davud ve oğlu Süleyman'ın hüküm vermesi gerekiyordu (21:78–79)."
+        },
+        {
+          "de": "Sulaiman schlug vor: Der Weinbergbesitzer nutzt die Schafe, bis der Hirte den Weinberg wiederhergestellt hat. Dann bekommt jeder sein Eigentum zurück.",
+          "tr": "Süleyman şunu önerdi: Bağ sahibi, çoban bağı eski hâline getirene kadar koyunlardan faydalansın. Sonra herkes malını geri alsın."
+        },
+        {
+          "de": "Ein gutes Urteil schadet keinem unnötig und stellt Gerechtigkeit wieder her.",
+          "tr": "İyi bir hüküm kimseye gereksiz zarar vermez ve adaleti yeniden sağlar."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-suleyman-ortaokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "urteil",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was war Sulaimans Lösung?",
+        "tr": "Süleyman'ın çözümü neydi?"
+      },
+      "options": [
+        {
+          "de": "Der Hirte stellt den Weinberg wieder her, inzwischen nutzt der Besitzer die Schafe.",
+          "tr": "Çoban bağı onarır, bu sırada bağ sahibi koyunlardan faydalanır."
+        },
+        {
+          "de": "Die Schafe werden bestraft.",
+          "tr": "Koyunlar cezalandırılır."
+        },
+        {
+          "de": "Niemand bekommt etwas.",
+          "tr": "Kimse bir şey almaz."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "schaden",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein gutes Urteil schadet keinem unnötig.",
+        "tr": "İyi bir hüküm kimseye gereksiz zarar vermez."
+      },
+      "correct": true
+    }
+  ]
+}

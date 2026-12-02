@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w25",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 25,
+  "emoji": "📜",
+  "title": {
+    "de": "Jesus im Neuen Testament und Isa im Koran",
+    "tr": "İncil'de İsa ve Kur'an'da İsa"
+  },
+  "summary": {
+    "de": "Zu Ostern vergleichen wir zwei heilige Texte.",
+    "tr": "Paskalya zamanı iki kutsal metni karşılaştırıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann zwei Texte über Jesus/Isa vergleichen.",
+      "tr": "İsa hakkında iki metni karşılaştırabilirim."
+    },
+    {
+      "de": "Ich kann Gemeinsamkeiten und Unterschiede sachlich darstellen.",
+      "tr": "Ortak ve farklı noktaları tarafsızca anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zwei Blicke auf eine Person",
+        "tr": "Bir kişiye iki bakış"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Neuen Testament wird erzählt, wie Jesus Kranke heilt, Gleichnisse erzählt und am Kreuz stirbt. Christen glauben an seine Auferstehung.",
+          "tr": "İncil'de İsa'nın hastaları iyileştirdiği, benzetmeler anlattığı ve çarmıhta öldüğü anlatılır. Hristiyanlar onun dirilişine inanır."
+        },
+        {
+          "de": "Der Koran erzählt, wie Isa als Baby in der Wiege sprach, mit Allahs Erlaubnis Kranke heilte und dass er nicht gekreuzigt wurde (4:157).",
+          "tr": "Kur'an, İsa'nın beşikte konuştuğunu, Allah'ın izniyle hastaları iyileştirdiğini ve çarmıha gerilmediğini anlatır (4:157)."
+        },
+        {
+          "de": "Beide Texte ehren ihn sehr. Wer vergleicht, beschreibt fair und wertet die andere Religion nicht ab.",
+          "tr": "İki metin de ona büyük saygı gösterir. Karşılaştırma yapan, adil biçimde anlatır ve diğer dini küçümsemez."
+        }
+      ]
+    },
+    {
+      "id": "begriff-vergleich",
+      "type": "concept",
+      "emoji": "⚖️",
+      "term": {
+        "de": "der faire Vergleich",
+        "tr": "Adil karşılaştırma"
+      },
+      "explanation": {
+        "de": "Gemeinsamkeiten und Unterschiede benennen, ohne abzuwerten.",
+        "tr": "Küçümsemeden ortak ve farklı noktaları belirtmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wiege",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was erzählt der Koran über Isa als Baby?",
+        "tr": "Kur'an bebek İsa hakkında ne anlatır?"
+      },
+      "options": [
+        {
+          "de": "Er sprach in der Wiege.",
+          "tr": "Beşikte konuştu."
+        },
+        {
+          "de": "Er war König.",
+          "tr": "Kraldı."
+        },
+        {
+          "de": "Er lebte im Meer.",
+          "tr": "Denizde yaşadı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fair",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Bei einem fairen Vergleich wertet man die andere Religion ab.",
+        "tr": "Adil bir karşılaştırmada diğer din küçümsenir."
+      },
+      "correct": false
+    }
+  ]
+}

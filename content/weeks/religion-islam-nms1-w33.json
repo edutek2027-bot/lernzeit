@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w33",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 33,
+  "emoji": "🐏",
+  "title": {
+    "de": "Das Opferfest – Sinn des Opfers",
+    "tr": "Kurban Bayramı – kurbanın anlamı"
+  },
+  "summary": {
+    "de": "Was zählt beim Opfer wirklich?",
+    "tr": "Kurbanda gerçekten önemli olan nedir?"
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Vers 22:37 erklären.",
+      "tr": "Hac Suresi 37. ayeti açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Regeln für den Umgang mit Opfertieren.",
+      "tr": "Kurbanlık hayvanlara davranış kurallarını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nicht Fleisch und Blut",
+        "tr": "Et ve kan değil"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Nicht ihr Fleisch und nicht ihr Blut erreichen Allah, sondern eure Gottesfurcht erreicht ihn (22:37).",
+          "tr": "Kur'an'da şöyle buyrulur: Onların ne etleri ne de kanları Allah'a ulaşır; ona ulaşan sizin takvanızdır (22:37)."
+        },
+        {
+          "de": "Das Tier soll gut behandelt und ohne unnötiges Leid geschlachtet werden. Der Prophet sagte: Schärft das Messer und lasst das Tier nicht leiden.",
+          "tr": "Hayvana iyi davranılmalı ve gereksiz acı çektirilmeden kesilmelidir. Peygamberimiz şöyle buyurdu: Bıçağınızı bileyin ve hayvana eziyet etmeyin."
+        },
+        {
+          "de": "In Österreich wird meist über Organisationen gespendet, die das Fleisch an Bedürftige weltweit verteilen.",
+          "tr": "Avusturya'da kurban çoğunlukla, eti dünyanın her yerindeki ihtiyaç sahiplerine dağıtan kuruluşlar aracılığıyla bağışlanır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-qurban",
+      "type": "concept",
+      "emoji": "🐏",
+      "term": {
+        "de": "das Opfer (Qurban)",
+        "tr": "Kurban"
+      },
+      "explanation": {
+        "de": "Qurban kommt von „nahe sein“: Das Opfer soll näher zu Allah bringen.",
+        "tr": "Kurban \"yakın olmak\"tan gelir: Kurban insanı Allah'a yaklaştırmalıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "erreicht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was erreicht laut 22:37 Allah?",
+        "tr": "22:37'ye göre Allah'a ne ulaşır?"
+      },
+      "options": [
+        {
+          "de": "die Gottesfurcht",
+          "tr": "takva"
+        },
+        {
+          "de": "das Fleisch",
+          "tr": "et"
+        },
+        {
+          "de": "das Blut",
+          "tr": "kan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "leid",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das Opfertier darf unnötig leiden.",
+        "tr": "Kurbanlık hayvana gereksiz acı çektirilebilir."
+      },
+      "correct": false
+    }
+  ]
+}

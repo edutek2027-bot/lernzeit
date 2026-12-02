@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w37",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 37,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Aschura – Musa und Kerbela",
+    "tr": "Aşure – Musa ve Kerbela"
+  },
+  "summary": {
+    "de": "Ein Tag mit zwei Bedeutungen.",
+    "tr": "İki anlamı olan bir gün."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die zwei Bedeutungen von Aschura erklären.",
+      "tr": "Aşure'nin iki anlamını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann über Husains Einsatz für Gerechtigkeit sprechen.",
+      "tr": "Hüseyin'in adalet için verdiği mücadeleyi anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Rettung und Opfer",
+        "tr": "Kurtuluş ve fedakârlık"
+      },
+      "paragraphs": [
+        {
+          "de": "Aschura erinnert an die Rettung Musas vor dem Pharao. Der Prophet fastete an diesem Tag.",
+          "tr": "Aşure, Musa'nın Firavun'dan kurtuluşunu hatırlatır. Peygamberimiz bu gün oruç tuttu."
+        },
+        {
+          "de": "Im Jahr 680 weigerte sich Husain, der Enkel des Propheten, einem ungerechten Herrscher die Treue zu schwören. Bei Kerbela wurde er mit seinen Angehörigen getötet.",
+          "tr": "680 yılında Peygamberimizin torunu Hüseyin, zalim bir yöneticiye biat etmeyi reddetti. Kerbela'da yakınlarıyla birlikte şehit edildi."
+        },
+        {
+          "de": "Für Schiiten ist Aschura ein Tag der Trauer, für viele Sunniten ein Fasttag. Beide Gruppen ehren Husain als Vorbild für Mut gegen Unrecht.",
+          "tr": "Şiîler için Aşure bir yas günü, birçok Sünnî için ise oruç günüdür. Her iki grup da Hüseyin'i zulme karşı cesaretin örneği olarak anar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-husain",
+      "type": "concept",
+      "emoji": "🕯️",
+      "term": {
+        "de": "Husain",
+        "tr": "Hüseyin"
+      },
+      "explanation": {
+        "de": "Enkel des Propheten, gestorben 680 bei Kerbela.",
+        "tr": "Peygamberimizin torunu, 680'de Kerbela'da şehit oldu."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "husain",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum wird Husain als Vorbild geehrt?",
+        "tr": "Hüseyin neden örnek olarak anılır?"
+      },
+      "options": [
+        {
+          "de": "wegen seines Mutes gegen Unrecht",
+          "tr": "zulme karşı cesareti nedeniyle"
+        },
+        {
+          "de": "weil er reich war",
+          "tr": "zengin olduğu için"
+        },
+        {
+          "de": "weil er König war",
+          "tr": "kral olduğu için"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "beide",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Sowohl Sunniten als auch Schiiten ehren Husain.",
+        "tr": "Hem Sünnîler hem Şiîler Hüseyin'i saygıyla anar."
+      },
+      "correct": true
+    }
+  ]
+}

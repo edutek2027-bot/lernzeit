@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs4-w39",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 39,
+  "emoji": "🎓",
+  "title": {
+    "de": "Bereit für die Mittelschule",
+    "tr": "Ortaokula hazırım"
+  },
+  "summary": {
+    "de": "Wir schauen auf vier Jahre Volksschule zurück.",
+    "tr": "Dört yıllık ilkokula geriye bakıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann meine wichtigsten Erinnerungen teilen.",
+      "tr": "En önemli anılarımı paylaşabilirim."
+    },
+    {
+      "de": "Ich kann eine Dua für meinen neuen Weg sprechen.",
+      "tr": "Yeni yolum için dua edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Danke für vier Jahre",
+        "tr": "Dört yıl için teşekkürler"
+      },
+      "paragraphs": [
+        {
+          "de": "Vier Jahre Volksschule sind vorbei. Wir haben lesen, schreiben und rechnen gelernt – und viel über den Islam.",
+          "tr": "Dört yıllık ilkokul bitti. Okumayı, yazmayı, hesap yapmayı ve İslam hakkında çok şey öğrendik."
+        },
+        {
+          "de": "Wir danken unseren Lehrerinnen und Lehrern und unseren Freunden.",
+          "tr": "Öğretmenlerimize ve arkadaşlarımıza teşekkür ediyoruz."
+        },
+        {
+          "de": "Unsere Dua: „Mein Herr, erweitere mir meine Brust und erleichtere mir meine Aufgabe“ (20:25–26).",
+          "tr": "Duamız: \"Rabbim, göğsümü genişlet, işimi kolaylaştır\" (20:25–26)."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "dua",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worum bitten wir in der Dua?",
+        "tr": "Duada ne istiyoruz?"
+      },
+      "options": [
+        {
+          "de": "dass Allah uns die Aufgaben erleichtert",
+          "tr": "Allah'ın işlerimizi kolaylaştırmasını"
+        },
+        {
+          "de": "dass die Ferien nie enden",
+          "tr": "tatilin hiç bitmemesini"
+        },
+        {
+          "de": "um ein Handy",
+          "tr": "bir telefon"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "danke",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir danken unseren Lehrkräften und Freunden.",
+        "tr": "Öğretmenlerimize ve arkadaşlarımıza teşekkür ederiz."
+      },
+      "correct": true
+    }
+  ]
+}

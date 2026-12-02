@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w28",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 28,
+  "emoji": "📖",
+  "title": {
+    "de": "Die Sure al-Fatiha",
+    "tr": "Fâtiha Suresi"
+  },
+  "summary": {
+    "de": "Wir lernen die erste Sure des Koran kennen.",
+    "tr": "Kur'an'ın ilk suresini tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass die Fatiha die erste Sure ist.",
+      "tr": "Fâtiha'nın ilk sure olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann sagen, worum wir in der Fatiha bitten.",
+      "tr": "Fâtiha'da ne istediğimizi söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die Eröffnende",
+        "tr": "Açılış"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Fatiha ist die erste Sure im Koran. Sie hat sieben Verse.",
+          "tr": "Fâtiha, Kur'an'ın ilk suresidir. Yedi ayettir."
+        },
+        {
+          "de": "Wir loben Allah: Er ist der Herr der Welten, der Barmherzige.",
+          "tr": "Allah'a hamd ederiz: O âlemlerin Rabbidir, merhametlidir."
+        },
+        {
+          "de": "Wir bitten: Führe uns den geraden Weg. Muslime sprechen die Fatiha in jedem Gebet.",
+          "tr": "Şöyle dua ederiz: Bizi doğru yola ilet. Müslümanlar Fâtiha'yı her namazda okur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-fatiha",
+      "type": "concept",
+      "emoji": "📖",
+      "term": {
+        "de": "al-Fatiha",
+        "tr": "Fâtiha"
+      },
+      "explanation": {
+        "de": "Die erste Sure des Koran mit sieben Versen.",
+        "tr": "Kur'an'ın yedi ayetlik ilk suresi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verse",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Verse hat die Fatiha?",
+        "tr": "Fâtiha kaç ayettir?"
+      },
+      "options": [
+        {
+          "de": "sieben",
+          "tr": "yedi"
+        },
+        {
+          "de": "zwei",
+          "tr": "iki"
+        },
+        {
+          "de": "hundert",
+          "tr": "yüz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gebet",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime sprechen die Fatiha in jedem Gebet.",
+        "tr": "Müslümanlar Fâtiha'yı her namazda okur."
+      },
+      "correct": true
+    }
+  ]
+}

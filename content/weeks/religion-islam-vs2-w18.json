@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w18",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 18,
+  "emoji": "🕋",
+  "title": {
+    "de": "Die Kaaba in Mekka",
+    "tr": "Mekke'deki Kâbe"
+  },
+  "summary": {
+    "de": "Muslime auf der ganzen Welt beten in Richtung der Kaaba.",
+    "tr": "Bütün dünyadaki Müslümanlar Kâbe'ye yönelerek namaz kılar."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, wo die Kaaba steht.",
+      "tr": "Kâbe'nin nerede olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann erklären, was die Qibla ist.",
+      "tr": "Kıblenin ne olduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Das Haus Allahs",
+        "tr": "Allah'ın evi"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Kaaba ist ein großes Haus mit einem schwarzen Tuch. Sie steht in der Stadt Mekka.",
+          "tr": "Kâbe, siyah örtülü büyük bir yapıdır. Mekke şehrindedir."
+        },
+        {
+          "de": "Der Prophet Ibrahim und sein Sohn Ismail haben sie gebaut.",
+          "tr": "Onu Hz. İbrahim ve oğlu İsmail inşa etti."
+        },
+        {
+          "de": "Wenn Muslime beten, schauen sie in Richtung der Kaaba – egal ob in Wien, Istanbul oder Sarajevo.",
+          "tr": "Müslümanlar namaz kılarken Viyana'da, İstanbul'da ya da Saraybosna'da olsalar da Kâbe'ye yönelir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-kaaba",
+      "type": "concept",
+      "emoji": "🕋",
+      "term": {
+        "de": "die Kaaba",
+        "tr": "Kâbe"
+      },
+      "explanation": {
+        "de": "Die Kaaba ist das Haus Allahs in Mekka.",
+        "tr": "Kâbe, Mekke'deki Allah'ın evidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "stadt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "In welcher Stadt steht die Kaaba?",
+        "tr": "Kâbe hangi şehirdedir?"
+      },
+      "options": [
+        {
+          "de": "Mekka",
+          "tr": "Mekke"
+        },
+        {
+          "de": "Wien",
+          "tr": "Viyana"
+        },
+        {
+          "de": "Rom",
+          "tr": "Roma"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ibrahim",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ibrahim und Ismail haben die Kaaba gebaut.",
+        "tr": "Kâbe'yi İbrahim ve İsmail inşa etti."
+      },
+      "correct": true
+    }
+  ]
+}

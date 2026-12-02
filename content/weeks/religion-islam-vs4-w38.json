@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w38",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 38,
+  "emoji": "🤝",
+  "title": {
+    "de": "Freundschaft über Religionen hinweg",
+    "tr": "Dinlerin ötesinde arkadaşlık"
+  },
+  "summary": {
+    "de": "Gute Freunde können verschiedene Religionen haben.",
+    "tr": "İyi arkadaşlar farklı dinlerden olabilir."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, wie der Prophet mit Andersgläubigen umging.",
+      "tr": "Peygamberimizin farklı inançtan insanlara nasıl davrandığını anlatabilirim."
+    },
+    {
+      "de": "Ich kann Fragen über meine Religion freundlich beantworten.",
+      "tr": "Dinim hakkındaki sorulara nazikçe cevap verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gute Nachbarn, gute Freunde",
+        "tr": "İyi komşu, iyi arkadaş"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet hatte einen jüdischen Nachbarsjungen. Als dieser krank war, besuchte er ihn.",
+          "tr": "Peygamberimizin Yahudi bir komşu çocuğu vardı. Çocuk hastalanınca onu ziyaret etti."
+        },
+        {
+          "de": "Freunde in der Klasse fragen vielleicht: Warum isst du kein Schweinefleisch? Warum fastest du? Wir antworten ruhig und freundlich.",
+          "tr": "Sınıftaki arkadaşlarımız belki şunu sorar: Neden domuz eti yemiyorsun? Neden oruç tutuyorsun? Sakin ve nazik bir şekilde cevap veririz."
+        },
+        {
+          "de": "Wir fragen auch zurück und lernen voneinander.",
+          "tr": "Biz de soru sorar ve birbirimizden öğreniriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-freundschaft",
+      "type": "concept",
+      "emoji": "🫂",
+      "term": {
+        "de": "die Freundschaft",
+        "tr": "Arkadaşlık"
+      },
+      "explanation": {
+        "de": "Freundschaft heißt: einander mögen, helfen und respektieren.",
+        "tr": "Arkadaşlık; birbirini sevmek, yardım etmek ve saygı göstermektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "besuch",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wen besuchte der Prophet, als er krank war?",
+        "tr": "Peygamberimiz hastalandığında kimi ziyaret etti?"
+      },
+      "options": [
+        {
+          "de": "einen jüdischen Nachbarsjungen",
+          "tr": "Yahudi bir komşu çocuğunu"
+        },
+        {
+          "de": "niemanden",
+          "tr": "hiç kimseyi"
+        },
+        {
+          "de": "nur Muslime",
+          "tr": "sadece Müslümanları"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ruhig",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir beantworten Fragen über unsere Religion ruhig und freundlich.",
+        "tr": "Dinimiz hakkındaki soruları sakin ve nazik bir şekilde cevaplarız."
+      },
+      "correct": true
+    }
+  ]
+}

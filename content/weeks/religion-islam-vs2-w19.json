@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w19",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 19,
+  "emoji": "📄",
+  "title": {
+    "de": "Zeugnis – ich gebe mein Bestes",
+    "tr": "Karne – elimden geleni yapıyorum"
+  },
+  "summary": {
+    "de": "Wir freuen uns über das Gelernte und bleiben bescheiden.",
+    "tr": "Öğrendiklerimize seviniyor ve alçakgönüllü kalıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, worauf ich stolz bin.",
+      "tr": "Neyle gurur duyduğumu söyleyebilirim."
+    },
+    {
+      "de": "Ich weiß, dass sich Anstrengung lohnt.",
+      "tr": "Çabanın karşılıksız kalmadığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mein Bestes",
+        "tr": "Elimden gelenin en iyisi"
+      },
+      "paragraphs": [
+        {
+          "de": "Das halbe Schuljahr ist um. Jedes Kind hat Neues gelernt.",
+          "tr": "Okulun yarısı bitti. Her çocuk yeni şeyler öğrendi."
+        },
+        {
+          "de": "Der Prophet sagte: Allah liebt es, wenn jemand eine Arbeit gut macht.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah, bir işi güzel yapanı sever."
+        },
+        {
+          "de": "Wir lachen niemanden wegen seiner Noten aus. Jeder lernt anders schnell.",
+          "tr": "Kimseye notları yüzünden gülmeyiz. Herkes farklı hızda öğrenir."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "auslachen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir lachen andere wegen ihrer Noten aus.",
+        "tr": "Başkalarına notları yüzünden güleriz."
+      },
+      "correct": false
+    },
+    {
+      "id": "liebt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was liebt Allah laut Hadith?",
+        "tr": "Hadise göre Allah neyi sever?"
+      },
+      "options": [
+        {
+          "de": "wenn jemand eine Arbeit gut macht",
+          "tr": "bir işi güzel yapanı"
+        },
+        {
+          "de": "wenn jemand faul ist",
+          "tr": "tembel olanı"
+        },
+        {
+          "de": "wenn jemand angibt",
+          "tr": "böbürleneni"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

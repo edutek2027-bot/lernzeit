@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-nms3-w27",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 27,
+  "emoji": "👩‍⚕️",
+  "title": {
+    "de": "Frauen in der islamischen Geschichte",
+    "tr": "İslam tarihinde kadınlar"
+  },
+  "summary": {
+    "de": "Ärztinnen, Gelehrte, Stifterinnen.",
+    "tr": "Doktorlar, âlimler, vakıf kurucuları."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Frauen aus der islamischen Geschichte vorstellen.",
+      "tr": "İslam tarihinden üç kadını tanıtabilirim."
+    },
+    {
+      "de": "Ich kann Vorurteile über Frauen im Islam kritisch hinterfragen.",
+      "tr": "İslam'da kadınlarla ilgili ön yargıları sorgulayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Starke Frauen",
+        "tr": "Güçlü kadınlar"
+      },
+      "paragraphs": [
+        {
+          "de": "Rufaida al-Aslamiyya pflegte zur Zeit des Propheten Verletzte und richtete eine Art erstes Feldlazarett ein.",
+          "tr": "Rufeyde el-Eslemiyye, Peygamberimiz zamanında yaralılara baktı ve ilk sahra hastanesi sayılabilecek bir yer kurdu."
+        },
+        {
+          "de": "Fatima al-Fihri gründete 859 in Fes die al-Qarawiyyin, die als eine der ältesten noch bestehenden Universitäten der Welt gilt.",
+          "tr": "Fâtıma el-Fihrî 859'da Fas'ta, dünyanın hâlâ faaliyette olan en eski üniversitelerinden biri sayılan Karaviyyîn'i kurdu."
+        },
+        {
+          "de": "Viele Frauen unterrichteten Hadith – auch berühmte männliche Gelehrte lernten bei ihnen.",
+          "tr": "Birçok kadın hadis öğretti; ünlü erkek âlimler bile onlardan ders aldı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-stifterin",
+      "type": "concept",
+      "emoji": "🏛️",
+      "term": {
+        "de": "die Stifterin",
+        "tr": "Vakıf kurucusu kadın"
+      },
+      "explanation": {
+        "de": "Eine Frau, die Vermögen für einen guten Zweck dauerhaft zur Verfügung stellt.",
+        "tr": "Malını kalıcı olarak hayırlı bir amaca adayan kadın."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "frauen",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer tat was?",
+        "tr": "Kim ne yaptı?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Rufaida",
+            "tr": "Rufeyde"
+          },
+          "right": {
+            "de": "pflegte Verletzte",
+            "tr": "yaralılara baktı"
+          }
+        },
+        {
+          "left": {
+            "de": "Fatima al-Fihri",
+            "tr": "Fâtıma el-Fihrî"
+          },
+          "right": {
+            "de": "gründete eine Universität",
+            "tr": "üniversite kurdu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lehrten",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Frauen unterrichteten auch männliche Gelehrte.",
+        "tr": "Kadınlar erkek âlimlere de ders verdi."
+      },
+      "correct": true
+    }
+  ]
+}

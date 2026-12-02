@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w31",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 31,
+  "emoji": "🫀",
+  "title": {
+    "de": "Mein Körper – eine Amana",
+    "tr": "Bedenim – bir emanet"
+  },
+  "summary": {
+    "de": "Wir pflegen unseren Körper, weil er uns anvertraut ist.",
+    "tr": "Bedenimize bakarız, çünkü o bize emanettir."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum der Körper eine Amana ist.",
+      "tr": "Bedenin neden bir emanet olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Regeln für Sicherheit und Selbstschutz.",
+      "tr": "Güvenlik ve kendimi koruma kurallarını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gut aufpassen",
+        "tr": "İyi korumak"
+      },
+      "paragraphs": [
+        {
+          "de": "Unser Körper gehört uns nicht ganz allein – er ist ein Geschenk Allahs, das wir pflegen sollen.",
+          "tr": "Bedenimiz yalnızca bize ait değildir; ona bakmamız gereken bir Allah hediyesidir."
+        },
+        {
+          "de": "Dazu gehören Schlaf, Bewegung, gesunde Ernährung und Pausen von Bildschirmen.",
+          "tr": "Buna uyku, hareket, sağlıklı beslenme ve ekranlara ara vermek dahildir."
+        },
+        {
+          "de": "Niemand darf uns gegen unseren Willen berühren. Wir dürfen Nein sagen und uns Hilfe holen – zum Beispiel bei Rat auf Draht (147).",
+          "tr": "Hiç kimse isteğimiz dışında bize dokunamaz. \"Hayır\" diyebilir ve yardım isteyebiliriz; örneğin Rat auf Draht (147) hattından."
+        }
+      ]
+    },
+    {
+      "id": "begriff-schutz",
+      "type": "concept",
+      "emoji": "🛡️",
+      "term": {
+        "de": "Selbstschutz",
+        "tr": "Kendini koruma"
+      },
+      "explanation": {
+        "de": "Selbstschutz heißt: auf meine Gefühle hören und mir Hilfe holen.",
+        "tr": "Kendini koruma, duygularını dinlemek ve yardım istemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "pflege",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zur Pflege des Körpers?",
+        "tr": "Bedene bakmaya hangisi dahildir?"
+      },
+      "options": [
+        {
+          "de": "genug schlafen und sich bewegen",
+          "tr": "yeterince uyumak ve hareket etmek"
+        },
+        {
+          "de": "die ganze Nacht spielen",
+          "tr": "bütün gece oyun oynamak"
+        },
+        {
+          "de": "nur Chips essen",
+          "tr": "sadece cips yemek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "nein",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ich darf Nein sagen, wenn mich jemand berühren will.",
+        "tr": "Biri bana dokunmak isterse \"hayır\" diyebilirim."
+      },
+      "correct": true
+    }
+  ]
+}

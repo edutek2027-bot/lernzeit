@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs2-w35",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 35,
+  "emoji": "🕌",
+  "title": {
+    "de": "Die Moschee in meiner Stadt",
+    "tr": "Şehrimdeki cami"
+  },
+  "summary": {
+    "de": "Wir entdecken, was in einer Moschee alles passiert.",
+    "tr": "Bir camide neler olduğunu keşfediyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Teile einer Moschee: Minarett, Mihrab, Minbar.",
+      "tr": "Caminin bölümlerini bilirim: minare, mihrap, minber."
+    },
+    {
+      "de": "Ich weiß, wie man sich in der Moschee benimmt.",
+      "tr": "Camide nasıl davranılacağını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Besuch in der Moschee",
+        "tr": "Cami ziyareti"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Klasse besucht eine Moschee. Alle ziehen die Schuhe aus.",
+          "tr": "Sınıf bir camiyi ziyaret ediyor. Herkes ayakkabılarını çıkarıyor."
+        },
+        {
+          "de": "Vorne ist eine Nische in der Wand. Sie zeigt zur Kaaba und heißt Mihrab. Daneben ist eine Treppe für die Predigt: der Minbar.",
+          "tr": "Önde duvarda bir oyuk var. Kâbe'yi gösterir ve adı mihraptır. Yanında hutbe için bir merdiven var: minber."
+        },
+        {
+          "de": "Der Imam erzählt: Hier beten wir, lernen und feiern zusammen.",
+          "tr": "İmam anlatıyor: Burada birlikte namaz kılar, öğrenir ve kutlarız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-mihrab",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "der Mihrab",
+        "tr": "Mihrap"
+      },
+      "explanation": {
+        "de": "Der Mihrab ist die Nische, die zur Kaaba zeigt.",
+        "tr": "Mihrap, Kâbe yönünü gösteren oyuktur."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "teile",
+      "type": "matching",
+      "prompt": {
+        "de": "Was ist was?",
+        "tr": "Hangisi ne?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Minarett",
+            "tr": "Minare"
+          },
+          "right": {
+            "de": "der Turm",
+            "tr": "kule"
+          }
+        },
+        {
+          "left": {
+            "de": "Mihrab",
+            "tr": "Mihrap"
+          },
+          "right": {
+            "de": "die Nische zur Kaaba",
+            "tr": "Kâbe yönündeki oyuk"
+          }
+        },
+        {
+          "left": {
+            "de": "Minbar",
+            "tr": "Minber"
+          },
+          "right": {
+            "de": "die Treppe für die Predigt",
+            "tr": "hutbe merdiveni"
+          }
+        }
+      ]
+    },
+    {
+      "id": "schuhe",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In der Moschee behalten wir die Schuhe an.",
+        "tr": "Camide ayakkabılarımızı çıkarmayız."
+      },
+      "correct": false
+    }
+  ]
+}

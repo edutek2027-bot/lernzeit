@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w22",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 22,
+  "emoji": "🌍",
+  "title": {
+    "de": "Helfen über Grenzen hinweg",
+    "tr": "Sınır tanımayan yardım"
+  },
+  "summary": {
+    "de": "Hilfsorganisationen und Sadaqa heute.",
+    "tr": "Bugün yardım kuruluşları ve sadaka."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie Hilfsorganisationen arbeiten.",
+      "tr": "Yardım kuruluşlarının nasıl çalıştığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann prüfen, ob eine Spendenorganisation vertrauenswürdig ist.",
+      "tr": "Bir yardım kuruluşunun güvenilir olup olmadığını kontrol edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gut spenden",
+        "tr": "Doğru bağış yapmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Ramadan spenden viele Muslime an Hilfsorganisationen, die Wasser, Essen und Bildung in Krisengebiete bringen.",
+          "tr": "Ramazan'da birçok Müslüman, kriz bölgelerine su, yiyecek ve eğitim götüren yardım kuruluşlarına bağış yapar."
+        },
+        {
+          "de": "Der Prophet sagte: Die beste Sadaqa ist, wenn du gibst, während du gesund bist und selbst etwas brauchst.",
+          "tr": "Peygamberimiz şöyle buyurdu: Sadakanın en hayırlısı, sağlıklıyken ve kendin de ihtiyaç duyarken verdiğindir."
+        },
+        {
+          "de": "Vor einer Spende prüfen wir: Ist die Organisation bekannt? Zeigt sie offen, wofür das Geld verwendet wird? In Österreich hilft das Spendengütesiegel.",
+          "tr": "Bağıştan önce kontrol ederiz: Kuruluş tanınıyor mu? Paranın nereye harcandığını açıkça gösteriyor mu? Avusturya'da bağış güvenilirlik mührü (Spendengütesiegel) yardımcı olur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-transparenz",
+      "type": "concept",
+      "emoji": "🔎",
+      "term": {
+        "de": "die Transparenz",
+        "tr": "Şeffaflık"
+      },
+      "explanation": {
+        "de": "Offen zeigen, wofür Geld verwendet wird.",
+        "tr": "Paranın nereye harcandığını açıkça göstermek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "pruefen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was prüft man vor einer Spende?",
+        "tr": "Bağış yapmadan önce ne kontrol edilir?"
+      },
+      "options": [
+        {
+          "de": "ob die Organisation offenlegt, wofür das Geld verwendet wird",
+          "tr": "kuruluşun parayı nereye harcadığını açıklayıp açıklamadığı"
+        },
+        {
+          "de": "ob das Logo schön ist",
+          "tr": "logonun güzel olup olmadığı"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "beste",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die beste Sadaqa gibt man, während man selbst gesund ist.",
+        "tr": "Sadakanın en hayırlısı sağlıklıyken verilendir."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w25",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 25,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Tod und Auferstehung – zwei Perspektiven",
+    "tr": "Ölüm ve diriliş – iki bakış"
+  },
+  "summary": {
+    "de": "Was Christen und Muslime über das Leben nach dem Tod glauben.",
+    "tr": "Hristiyanların ve Müslümanların ölümden sonraki hayat hakkındaki inançları."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann christliche und islamische Jenseitsvorstellungen vergleichen.",
+      "tr": "Hristiyan ve İslami ahiret inançlarını karşılaştırabilirim."
+    },
+    {
+      "de": "Ich kann Gemeinsamkeiten für den Dialog nutzen.",
+      "tr": "Ortak noktaları diyalog için kullanabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Hoffnung über den Tod hinaus",
+        "tr": "Ölümün ötesinde umut"
+      },
+      "paragraphs": [
+        {
+          "de": "Christen feiern zu Ostern die Auferstehung Jesu und hoffen selbst auf Auferstehung.",
+          "tr": "Hristiyanlar Paskalya'da İsa'nın dirilişini kutlar ve kendileri de dirilmeyi umar."
+        },
+        {
+          "de": "Muslime glauben an die Auferstehung aller Menschen am Jüngsten Tag und an Gericht, Paradies und Hölle.",
+          "tr": "Müslümanlar ahiret gününde bütün insanların dirileceğine, hesaba, cennete ve cehenneme inanır."
+        },
+        {
+          "de": "Beide Religionen teilen die Hoffnung, dass der Tod nicht das Ende ist. Unterschiede liegen in der Rolle Jesu und im Verständnis von Erlösung.",
+          "tr": "İki din de ölümün son olmadığı umudunu paylaşır. Farklar İsa'nın rolünde ve kurtuluş anlayışındadır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-auferstehung",
+      "type": "concept",
+      "emoji": "🌅",
+      "term": {
+        "de": "die Auferstehung",
+        "tr": "Diriliş (ba's)"
+      },
+      "explanation": {
+        "de": "Das Wiederlebendigwerden nach dem Tod.",
+        "tr": "Ölümden sonra yeniden hayata dönmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gemeinsam",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was teilen Christentum und Islam?",
+        "tr": "Hristiyanlık ve İslam neyi paylaşır?"
+      },
+      "options": [
+        {
+          "de": "Hoffnung auf Leben nach dem Tod",
+          "tr": "ölümden sonra hayat umudu"
+        },
+        {
+          "de": "dieselbe Sicht auf Jesus",
+          "tr": "İsa hakkında aynı bakış"
+        },
+        {
+          "de": "gar nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "unterschied",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Unterschied liegt in der Rolle Jesu.",
+        "tr": "Farklardan biri İsa'nın rolündedir."
+      },
+      "correct": true
+    }
+  ]
+}

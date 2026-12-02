@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w38",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 38,
+  "emoji": "🧭",
+  "title": {
+    "de": "Mein Glaube – mein Weg",
+    "tr": "İnancım – yolum"
+  },
+  "summary": {
+    "de": "Was glaube ich – und warum?",
+    "tr": "Neye inanıyorum ve neden?"
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann in eigenen Worten beschreiben, was mir mein Glaube bedeutet.",
+      "tr": "İnancımın benim için ne anlama geldiğini kendi sözlerimle anlatabilirim."
+    },
+    {
+      "de": "Ich kann respektieren, dass andere andere Wege gehen.",
+      "tr": "Başkalarının farklı yollardan gittiğine saygı gösterebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein persönliches Credo",
+        "tr": "Kişisel bir inanç beyanı"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Es gibt keinen Zwang im Glauben (2:256). Glaube muss aus Überzeugung kommen.",
+          "tr": "Kur'an şöyle der: Dinde zorlama yoktur (2:256). İman bir kanaatten doğmalıdır."
+        },
+        {
+          "de": "Nach vier Jahren Religionsunterricht kann man fragen: Was bedeutet mir der Glaube? Was gibt mir Halt? Welche Fragen habe ich noch?",
+          "tr": "Dört yıllık din dersinden sonra sorulabilir: İnanç benim için ne anlama geliyor? Bana ne güç veriyor? Hâlâ hangi sorularım var?"
+        },
+        {
+          "de": "Glaube ist ein Weg, kein fertiges Ziel. Er darf wachsen, sich verändern und Fragen enthalten.",
+          "tr": "İman bitmiş bir hedef değil, bir yoldur. Büyüyebilir, değişebilir ve sorular içerebilir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-credo",
+      "type": "concept",
+      "emoji": "📝",
+      "term": {
+        "de": "das Credo",
+        "tr": "İnanç beyanı"
+      },
+      "explanation": {
+        "de": "Ein persönliches Bekenntnis dessen, was man glaubt.",
+        "tr": "İnsanın neye inandığını kişisel olarak dile getirmesi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "zwang",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt 2:256?",
+        "tr": "2:256 ne der?"
+      },
+      "options": [
+        {
+          "de": "Es gibt keinen Zwang im Glauben.",
+          "tr": "Dinde zorlama yoktur."
+        },
+        {
+          "de": "Glaube muss erzwungen werden.",
+          "tr": "İman zorla olmalıdır."
+        },
+        {
+          "de": "Glaube ist unwichtig.",
+          "tr": "İman önemsizdir."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "weg",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Glaube kann wachsen und Fragen enthalten.",
+        "tr": "İman büyüyebilir ve sorular içerebilir."
+      },
+      "correct": true
+    }
+  ]
+}

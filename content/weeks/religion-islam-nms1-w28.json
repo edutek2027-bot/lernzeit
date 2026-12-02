@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w28",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 28,
+  "emoji": "🌳",
+  "title": {
+    "de": "Der Mensch als Khalifa",
+    "tr": "Yeryüzünün halifesi olarak insan"
+  },
+  "summary": {
+    "de": "Verantwortung für Natur und Umwelt.",
+    "tr": "Doğa ve çevre için sorumluluk."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Khalifa-Idee auf Umweltschutz übertragen.",
+      "tr": "Halifelik fikrini çevre korumayla ilişkilendirebilirim."
+    },
+    {
+      "de": "Ich kann ein Umweltprojekt für die Schule vorschlagen.",
+      "tr": "Okul için bir çevre projesi önerebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Verwalter, nicht Besitzer",
+        "tr": "Sahip değil, emanetçi"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah hat den Menschen als Khalifa eingesetzt: Wir sind Verwalter der Erde, nicht ihre Besitzer.",
+          "tr": "Allah insanı halife olarak yarattı: Biz dünyanın sahibi değil, emanetçisiyiz."
+        },
+        {
+          "de": "Der Prophet erklärte Gebiete um Medina zu Schutzzonen (Hima), in denen keine Bäume gefällt und Tiere nicht gejagt werden durften.",
+          "tr": "Peygamberimiz Medine çevresinde ağaç kesilmesinin ve av yapılmasının yasak olduğu koruma alanları (hima) belirledi."
+        },
+        {
+          "de": "Heute können wir in der Schule Müll vermeiden, ein Beet anlegen oder eine Klima-AG gründen.",
+          "tr": "Bugün okulda çöpü azaltabilir, bir bahçe yapabilir ya da bir iklim kulübü kurabiliriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hima",
+      "type": "concept",
+      "emoji": "🌲",
+      "term": {
+        "de": "die Schutzzone (Hima)",
+        "tr": "Hima"
+      },
+      "explanation": {
+        "de": "Ein geschütztes Naturgebiet, wie es der Prophet einrichtete.",
+        "tr": "Peygamberimizin kurduğu gibi korunan doğal alan."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hima",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was war ein Hima?",
+        "tr": "Hima neydi?"
+      },
+      "options": [
+        {
+          "de": "eine Schutzzone für Natur",
+          "tr": "doğa için koruma alanı"
+        },
+        {
+          "de": "ein Marktplatz",
+          "tr": "bir pazar yeri"
+        },
+        {
+          "de": "eine Burg",
+          "tr": "bir kale"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "besitzer",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Islam sind Menschen die Besitzer der Erde und dürfen alles nutzen.",
+        "tr": "İslam'a göre insanlar dünyanın sahibidir ve her şeyi kullanabilir."
+      },
+      "correct": false
+    }
+  ]
+}

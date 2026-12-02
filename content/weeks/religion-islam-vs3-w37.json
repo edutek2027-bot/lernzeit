@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs3-w37",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 37,
+  "emoji": "🌊",
+  "title": {
+    "de": "Aschura – Musa wird gerettet",
+    "tr": "Aşure – Musa kurtuluyor"
+  },
+  "summary": {
+    "de": "Am 10. Muharram erinnern sich Muslime an Musas Rettung.",
+    "tr": "Müslümanlar 10 Muharrem'de Musa'nın kurtuluşunu hatırlar."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Muslime an Aschura fasten.",
+      "tr": "Müslümanların Aşure'de neden oruç tuttuğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass auch Juden diesen Tag kannten.",
+      "tr": "Yahudilerin de bu günü bildiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Tag der Rettung",
+        "tr": "Kurtuluş günü"
+      },
+      "paragraphs": [
+        {
+          "de": "Als der Prophet nach Medina kam, sah er, dass Juden an einem Tag fasteten. Sie sagten: An diesem Tag rettete Gott Musa.",
+          "tr": "Peygamberimiz Medine'ye geldiğinde Yahudilerin bir gün oruç tuttuğunu gördü. Onlar: Bu gün Allah Musa'yı kurtardı, dediler."
+        },
+        {
+          "de": "Der Prophet sagte: Wir stehen Musa auch nahe. Und er fastete an Aschura.",
+          "tr": "Peygamberimiz: Biz de Musa'ya yakınız, dedi ve Aşure günü oruç tuttu."
+        },
+        {
+          "de": "Viele Muslime fasten heute zwei Tage: den 9. und 10. oder den 10. und 11. Muharram.",
+          "tr": "Bugün birçok Müslüman iki gün oruç tutar: 9 ve 10 ya da 10 ve 11 Muharrem."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "warum",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum fastete der Prophet an Aschura?",
+        "tr": "Peygamberimiz Aşure'de neden oruç tuttu?"
+      },
+      "options": [
+        {
+          "de": "aus Dank für die Rettung Musas",
+          "tr": "Musa'nın kurtuluşuna şükür için"
+        },
+        {
+          "de": "weil es heiß war",
+          "tr": "çünkü hava sıcaktı"
+        },
+        {
+          "de": "ohne Grund",
+          "tr": "sebepsiz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "juden",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch Juden in Medina fasteten an diesem Tag.",
+        "tr": "Medine'deki Yahudiler de bu gün oruç tutuyordu."
+      },
+      "correct": true
+    }
+  ]
+}

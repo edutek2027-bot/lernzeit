@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w38",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 38,
+  "emoji": "🚦",
+  "title": {
+    "de": "Gut auf mich aufpassen",
+    "tr": "Kendime iyi bakmak"
+  },
+  "summary": {
+    "de": "Mein Körper ist ein Geschenk. Ich passe gut auf ihn auf.",
+    "tr": "Bedenim bir hediyedir. Ona iyi bakarım."
+  },
+  "lehrplanArea": {
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Regeln für den sicheren Schulweg.",
+      "tr": "Okul yolunda güvenlik kurallarını bilirim."
+    },
+    {
+      "de": "Ich weiß: Mein Körper gehört mir. Ich darf Nein sagen.",
+      "tr": "Bedenimin bana ait olduğunu ve \"hayır\" diyebileceğimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Sicher und gesund",
+        "tr": "Güvende ve sağlıklı"
+      },
+      "paragraphs": [
+        {
+          "de": "Allah hat mir meinen Körper geschenkt. Ich esse gesund und schlafe genug.",
+          "tr": "Allah bana bedenimi hediye etti. Sağlıklı beslenir ve yeterince uyurum."
+        },
+        {
+          "de": "Auf dem Schulweg gehe ich bei Grün über die Straße und schaue nach links und rechts.",
+          "tr": "Okul yolunda yeşil ışıkta karşıya geçer, sağa ve sola bakarım."
+        },
+        {
+          "de": "Mein Körper gehört mir. Wenn mir etwas komisch vorkommt, sage ich Nein und erzähle es einem Erwachsenen.",
+          "tr": "Bedenim bana aittir. Bir şey bana tuhaf gelirse \"hayır\" der ve bir büyüğüme anlatırım."
+        }
+      ]
+    },
+    {
+      "id": "begriff-nein",
+      "type": "concept",
+      "emoji": "✋",
+      "term": {
+        "de": "Nein sagen",
+        "tr": "Hayır demek"
+      },
+      "explanation": {
+        "de": "Ich darf Nein sagen, wenn sich etwas nicht gut anfühlt.",
+        "tr": "Bir şey bana iyi gelmezse \"hayır\" diyebilirim."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "strasse",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann gehe ich über die Straße?",
+        "tr": "Karşıya ne zaman geçerim?"
+      },
+      "options": [
+        {
+          "de": "bei Grün",
+          "tr": "yeşil ışıkta"
+        },
+        {
+          "de": "bei Rot",
+          "tr": "kırmızı ışıkta"
+        },
+        {
+          "de": "ohne zu schauen",
+          "tr": "bakmadan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "erzaehlen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wenn mir etwas komisch vorkommt, erzähle ich es einem Erwachsenen.",
+        "tr": "Bir şey bana tuhaf gelirse bir büyüğüme anlatırım."
+      },
+      "correct": true
+    }
+  ]
+}

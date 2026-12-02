@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w17",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 17,
+  "emoji": "🌌",
+  "title": {
+    "de": "Isra und Miradsch – das Geschenk des Gebets",
+    "tr": "İsra ve Miraç – namaz hediyesi"
+  },
+  "summary": {
+    "de": "In der Nachtreise erhielten die Muslime das fünfmalige Gebet.",
+    "tr": "Gece yolculuğunda Müslümanlara beş vakit namaz verildi."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Stationen der Nachtreise nennen.",
+      "tr": "Gece yolculuğunun duraklarını sayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, warum das Gebet besonders wertvoll ist.",
+      "tr": "Namazın neden çok değerli olduğunu açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Von fünfzig auf fünf",
+        "tr": "Elliden beşe"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet reiste in einer Nacht von Mekka nach Jerusalem und betete dort mit den früheren Propheten.",
+          "tr": "Peygamberimiz bir gece Mekke'den Kudüs'e gitti ve orada önceki peygamberlerle birlikte namaz kıldı."
+        },
+        {
+          "de": "Dann stieg er in den Himmel auf. Allah schrieb zuerst fünfzig Gebete vor. Auf Musas Rat bat der Prophet um Erleichterung, bis es fünf waren.",
+          "tr": "Sonra göklere yükseldi. Allah önce elli vakit namaz farz kıldı. Musa'nın tavsiyesiyle Peygamberimiz hafifletme istedi ve sonunda beş vakit oldu."
+        },
+        {
+          "de": "Allah sagte: Es sind fünf, aber sie zählen wie fünfzig. So zeigt Allah seine Barmherzigkeit.",
+          "tr": "Allah buyurdu: Bunlar beştir ama elli sevabındadır. Böylece Allah merhametini gösterdi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-miradsch",
+      "type": "concept",
+      "emoji": "🌌",
+      "term": {
+        "de": "der Miradsch",
+        "tr": "Miraç"
+      },
+      "explanation": {
+        "de": "Der Aufstieg des Propheten in den Himmel.",
+        "tr": "Peygamberimizin göklere yükselişi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "anzahl",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Gebete blieben am Ende?",
+        "tr": "Sonunda kaç vakit namaz kaldı?"
+      },
+      "options": [
+        {
+          "de": "fünf",
+          "tr": "beş"
+        },
+        {
+          "de": "fünfzig",
+          "tr": "elli"
+        },
+        {
+          "de": "eins",
+          "tr": "bir"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "musa",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Musa riet dem Propheten, um Erleichterung zu bitten.",
+        "tr": "Musa, Peygamberimize hafifletme istemesini tavsiye etti."
+      },
+      "correct": true
+    }
+  ]
+}

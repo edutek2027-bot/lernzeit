@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w23",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 23,
+  "emoji": "✨",
+  "title": {
+    "de": "Der Wert der Offenbarung",
+    "tr": "Vahyin değeri"
+  },
+  "summary": {
+    "de": "Was bedeutet es, dass Gott spricht?",
+    "tr": "Allah'ın konuşması ne anlama gelir?"
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum die Nacht der Bestimmung so bedeutend ist.",
+      "tr": "Kadir Gecesi'nin neden bu kadar önemli olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann meine persönliche Beziehung zum Koran beschreiben.",
+      "tr": "Kur'an ile kişisel ilişkimi anlatabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Rechtleitung für die Menschen",
+        "tr": "İnsanlara yol gösterici"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran beschreibt sich als Rechtleitung für die Menschen (2:185) und als Heilung für die Herzen (10:57).",
+          "tr": "Kur'an kendini insanlar için bir hidayet (2:185) ve gönüllere şifa (10:57) olarak tanımlar."
+        },
+        {
+          "de": "Die Nacht der Bestimmung ist so wertvoll, weil Gott sich in ihr den Menschen mitgeteilt hat.",
+          "tr": "Kadir Gecesi bu kadar değerlidir, çünkü Allah o gece insanlara kendini bildirmiştir."
+        },
+        {
+          "de": "Jede und jeder hat eine eigene Beziehung zum Koran: durch Rezitation, Übersetzung, Auswendiglernen oder Nachdenken über einzelne Verse.",
+          "tr": "Herkesin Kur'an ile kendi ilişkisi vardır: tilavet, meal, ezber ya da tek tek ayetler üzerine tefekkür yoluyla."
+        }
+      ]
+    },
+    {
+      "id": "begriff-huda",
+      "type": "concept",
+      "emoji": "🧭",
+      "term": {
+        "de": "die Rechtleitung (Huda)",
+        "tr": "Hidayet"
+      },
+      "explanation": {
+        "de": "Orientierung auf dem richtigen Weg.",
+        "tr": "Doğru yolda yön bulmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "heilung",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie beschreibt der Koran sich in 10:57?",
+        "tr": "Kur'an 10:57'de kendini nasıl tanımlar?"
+      },
+      "options": [
+        {
+          "de": "als Heilung für die Herzen",
+          "tr": "gönüllere şifa"
+        },
+        {
+          "de": "als Geschichtsbuch",
+          "tr": "bir tarih kitabı"
+        },
+        {
+          "de": "als Rätsel",
+          "tr": "bir bilmece"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "beziehung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Jeder Mensch kann eine eigene Beziehung zum Koran haben.",
+        "tr": "Her insanın Kur'an ile kendi ilişkisi olabilir."
+      },
+      "correct": true
+    }
+  ]
+}

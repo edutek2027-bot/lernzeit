@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-nms1-w37",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 37,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Aschura – zwei Erinnerungen",
+    "tr": "Aşure – iki hatıra"
+  },
+  "summary": {
+    "de": "Was Sunniten und Schiiten an Aschura erinnern.",
+    "tr": "Sünnîlerin ve Şiîlerin Aşure'de neyi andığı."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, woran Muslime an Aschura denken.",
+      "tr": "Müslümanların Aşure'de neyi hatırladığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann respektvoll über Unterschiede zwischen Sunniten und Schiiten sprechen.",
+      "tr": "Sünnî ve Şiîler arasındaki farklar hakkında saygıyla konuşabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Rettung und Trauer",
+        "tr": "Kurtuluş ve hüzün"
+      },
+      "paragraphs": [
+        {
+          "de": "An Aschura, dem 10. Muharram, erinnern sich Muslime an die Rettung Musas. Viele fasten aus Dankbarkeit.",
+          "tr": "10 Muharrem Aşure günü Müslümanlar Musa'nın kurtuluşunu hatırlar. Birçoğu şükür için oruç tutar."
+        },
+        {
+          "de": "Im Jahr 680 wurde an diesem Tag Husain, ein Enkel des Propheten, bei Kerbela getötet. Er hatte sich einem ungerechten Herrscher widersetzt.",
+          "tr": "680 yılında bu gün Peygamberimizin torunu Hüseyin Kerbela'da şehit edildi. Zalim bir yöneticiye karşı durmuştu."
+        },
+        {
+          "de": "Für Schiiten ist Aschura vor allem ein Trauertag. Auch Sunniten ehren Husain. Beide Erinnerungen verbinden sich mit dem Einsatz für Gerechtigkeit.",
+          "tr": "Şiîler için Aşure her şeyden önce bir yas günüdür. Sünnîler de Hüseyin'i saygıyla anar. İki hatıra da adalet mücadelesiyle bağlantılıdır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-kerbela",
+      "type": "concept",
+      "emoji": "🕯️",
+      "term": {
+        "de": "Kerbela",
+        "tr": "Kerbela"
+      },
+      "explanation": {
+        "de": "Ort im heutigen Irak, an dem Husain im Jahr 680 starb.",
+        "tr": "Hüseyin'in 680 yılında şehit olduğu, bugünkü Irak'taki yer."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "erinnerung",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Rettung Musas",
+            "tr": "Musa'nın kurtuluşu"
+          },
+          "right": {
+            "de": "Fasten aus Dankbarkeit",
+            "tr": "şükür orucu"
+          }
+        },
+        {
+          "left": {
+            "de": "Kerbela",
+            "tr": "Kerbela"
+          },
+          "right": {
+            "de": "Trauer um Husain",
+            "tr": "Hüseyin için yas"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ehren",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch Sunniten ehren Husain.",
+        "tr": "Sünnîler de Hüseyin'i saygıyla anar."
+      },
+      "correct": true
+    }
+  ]
+}

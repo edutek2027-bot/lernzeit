@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w19",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 19,
+  "emoji": "📄",
+  "title": {
+    "de": "Selbstwert – mehr als Noten",
+    "tr": "Öz değer – notlardan fazlası"
+  },
+  "summary": {
+    "de": "Mein Wert hängt nicht vom Zeugnis ab.",
+    "tr": "Değerim karneye bağlı değildir."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann meine Stärken jenseits von Noten benennen.",
+      "tr": "Notların dışındaki güçlü yönlerimi söyleyebilirim."
+    },
+    {
+      "de": "Ich kann ein realistisches Ziel für das 2. Semester setzen.",
+      "tr": "İkinci dönem için gerçekçi bir hedef belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Wer bin ich wirklich?",
+        "tr": "Gerçekte kimim?"
+      },
+      "paragraphs": [
+        {
+          "de": "Im ersten Mittelschulzeugnis sind manche Noten anders als in der Volksschule. Das ist normal.",
+          "tr": "Ortaokulun ilk karnesindeki bazı notlar ilkokuldakinden farklı olabilir. Bu normaldir."
+        },
+        {
+          "de": "Im Koran steht: Allah belastet niemanden über seine Kraft (2:286). Jeder Mensch hat andere Stärken.",
+          "tr": "Kur'an'da şöyle buyrulur: Allah hiç kimseye gücünün üstünde yük yüklemez (2:286). Her insanın farklı güçlü yönleri vardır."
+        },
+        {
+          "de": "Ein gutes Ziel ist konkret: „Ich übe zweimal pro Woche Mathe mit einer Freundin“ statt „Ich werde besser“.",
+          "tr": "İyi bir hedef somuttur: \"Daha iyi olacağım\" yerine \"Haftada iki kez bir arkadaşımla matematik çalışacağım\"."
+        }
+      ]
+    },
+    {
+      "id": "begriff-selbstwert",
+      "type": "concept",
+      "emoji": "💎",
+      "term": {
+        "de": "der Selbstwert",
+        "tr": "Öz değer"
+      },
+      "explanation": {
+        "de": "Selbstwert ist das Gefühl, als Mensch wertvoll zu sein.",
+        "tr": "Öz değer, bir insan olarak değerli olduğumu hissetmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ziel",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Ziel ist konkret?",
+        "tr": "Hangi hedef somuttur?"
+      },
+      "options": [
+        {
+          "de": "zweimal pro Woche Mathe üben",
+          "tr": "haftada iki kez matematik çalışmak"
+        },
+        {
+          "de": "einfach besser werden",
+          "tr": "sadece daha iyi olmak"
+        },
+        {
+          "de": "alles perfekt machen",
+          "tr": "her şeyi mükemmel yapmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "kraft",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Koran belastet Allah niemanden über seine Kraft.",
+        "tr": "Kur'an'a göre Allah kimseye gücünün üstünde yük yüklemez."
+      },
+      "correct": true
+    }
+  ]
+}

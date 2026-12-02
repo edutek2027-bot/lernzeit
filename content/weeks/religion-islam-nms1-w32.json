@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w32",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 32,
+  "emoji": "💐",
+  "title": {
+    "de": "Dank an die Eltern",
+    "tr": "Anne babaya şükran"
+  },
+  "summary": {
+    "de": "„Sei dankbar mir und deinen Eltern“ (31:14).",
+    "tr": "\"Bana ve anne babana şükret\" (31:14)."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum der Koran Dank an Allah und Eltern verbindet.",
+      "tr": "Kur'an'ın Allah'a ve anne babaya şükrü neden birlikte andığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann respektvoll meine Meinung sagen, auch wenn ich anders denke.",
+      "tr": "Farklı düşünsem de fikrimi saygıyla söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Dankbarkeit und eigene Meinung",
+        "tr": "Şükran ve kendi fikrin"
+      },
+      "paragraphs": [
+        {
+          "de": "In Sure Luqman steht: Sei dankbar mir und deinen Eltern (31:14). Dank an Eltern ist eng mit dem Dank an Allah verbunden.",
+          "tr": "Lokman Suresi'nde şöyle buyrulur: Bana ve anne babana şükret (31:14). Anne babaya şükran, Allah'a şükürle yakından bağlantılıdır."
+        },
+        {
+          "de": "In der Pubertät hat man oft andere Meinungen als die Eltern. Das ist normal.",
+          "tr": "Ergenlikte insan çoğu zaman anne babasından farklı düşünür. Bu normaldir."
+        },
+        {
+          "de": "Man kann widersprechen, ohne respektlos zu werden: ruhig sprechen, zuhören und Kompromisse suchen.",
+          "tr": "Saygısızlık yapmadan farklı düşündüğünü söyleyebilirsin: sakin konuşmak, dinlemek ve uzlaşma aramak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-kompromiss",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "der Kompromiss",
+        "tr": "Uzlaşma"
+      },
+      "explanation": {
+        "de": "Eine Lösung, bei der beide Seiten etwas nachgeben.",
+        "tr": "İki tarafın da biraz taviz verdiği çözüm."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "normal",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Andere Meinungen als die Eltern zu haben, ist in der Pubertät normal.",
+        "tr": "Ergenlikte anne babadan farklı düşünmek normaldir."
+      },
+      "correct": true
+    },
+    {
+      "id": "wie",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie widerspricht man respektvoll?",
+        "tr": "Saygılı bir şekilde nasıl itiraz edilir?"
+      },
+      "options": [
+        {
+          "de": "ruhig sprechen und zuhören",
+          "tr": "sakin konuşarak ve dinleyerek"
+        },
+        {
+          "de": "Türen knallen",
+          "tr": "kapıları çarparak"
+        },
+        {
+          "de": "schreien",
+          "tr": "bağırarak"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

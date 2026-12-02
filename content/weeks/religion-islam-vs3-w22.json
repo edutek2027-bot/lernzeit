@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w22",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 22,
+  "emoji": "✨",
+  "title": {
+    "de": "Sure al-Qadr",
+    "tr": "Kadir Suresi"
+  },
+  "summary": {
+    "de": "Eine kurze Sure über die wichtigste Nacht.",
+    "tr": "En önemli geceyi anlatan kısa bir sure."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne den Inhalt der Sure al-Qadr.",
+      "tr": "Kadir Suresi'nin anlamını bilirim."
+    },
+    {
+      "de": "Ich weiß, wann die Nacht der Bestimmung ist.",
+      "tr": "Kadir Gecesi'nin ne zaman olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Besser als tausend Monate",
+        "tr": "Bin aydan hayırlı"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Sure al-Qadr (97) sagt: Wir haben ihn (den Koran) in der Nacht der Bestimmung herabgesandt.",
+          "tr": "Kadir Suresi (97) şöyle der: Biz onu (Kur'an'ı) Kadir Gecesi'nde indirdik."
+        },
+        {
+          "de": "Die Nacht der Bestimmung ist besser als tausend Monate. Die Engel kommen herab, und Frieden ist bis zum Morgen.",
+          "tr": "Kadir Gecesi bin aydan hayırlıdır. O gece melekler iner; tan yeri ağarana kadar esenlik vardır."
+        },
+        {
+          "de": "Sie liegt in den letzten zehn Nächten des Ramadan. Viele Muslime feiern sie in der 27. Nacht.",
+          "tr": "Ramazan'ın son on gecesindedir. Birçok Müslüman onu 27. gecede ihya eder."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sure-qadr",
+      "type": "concept",
+      "emoji": "🌌",
+      "term": {
+        "de": "die Sure al-Qadr",
+        "tr": "Kadir Suresi"
+      },
+      "explanation": {
+        "de": "Die 97. Sure des Koran über die Nacht der Bestimmung.",
+        "tr": "Kur'an'ın Kadir Gecesi'ni anlatan 97. suresi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wann",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann ist die Nacht der Bestimmung?",
+        "tr": "Kadir Gecesi ne zamandır?"
+      },
+      "options": [
+        {
+          "de": "in den letzten zehn Nächten des Ramadan",
+          "tr": "Ramazan'ın son on gecesinde"
+        },
+        {
+          "de": "an Silvester",
+          "tr": "yılbaşı gecesinde"
+        },
+        {
+          "de": "im Sommer",
+          "tr": "yazın"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frieden",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In dieser Nacht ist Frieden bis zum Morgen.",
+        "tr": "O gece tan yeri ağarana kadar esenlik vardır."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w33",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 33,
+  "emoji": "🐏",
+  "title": {
+    "de": "Opferfest – Opfer, Tierwohl und Teilen",
+    "tr": "Kurban Bayramı – kurban, hayvan refahı ve paylaşmak"
+  },
+  "summary": {
+    "de": "Ethische Fragen rund um das Opfer.",
+    "tr": "Kurbanla ilgili etik sorular."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die islamischen Regeln für das Opfer erklären.",
+      "tr": "Kurbanla ilgili İslami kuralları açıklayabilirim."
+    },
+    {
+      "de": "Ich kann über Tierwohl und Teilen diskutieren.",
+      "tr": "Hayvan refahı ve paylaşmak hakkında tartışabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zwischen Tradition und Verantwortung",
+        "tr": "Gelenek ve sorumluluk arasında"
+      },
+      "paragraphs": [
+        {
+          "de": "Beim Opfer gilt: Das Tier muss gesund sein, gut behandelt werden und darf andere Tiere nicht sterben sehen.",
+          "tr": "Kurbanda şu kurallar geçerlidir: Hayvan sağlıklı olmalı, ona iyi davranılmalı ve başka hayvanların kesilişini görmemelidir."
+        },
+        {
+          "de": "In Österreich darf nur in genehmigten Schlachtstätten geschlachtet werden. Viele Muslime spenden daher ihr Opfer über Organisationen.",
+          "tr": "Avusturya'da yalnızca izinli kesimhanelerde kesim yapılabilir. Bu yüzden birçok Müslüman kurbanını kuruluşlar aracılığıyla bağışlar."
+        },
+        {
+          "de": "Der Sinn bleibt derselbe: Dankbarkeit, Hingabe an Allah und Teilen mit Bedürftigen.",
+          "tr": "Anlam aynı kalır: şükür, Allah'a teslimiyet ve ihtiyaç sahipleriyle paylaşmak."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tierwohl",
+      "type": "concept",
+      "emoji": "🐄",
+      "term": {
+        "de": "das Tierwohl",
+        "tr": "Hayvan refahı"
+      },
+      "explanation": {
+        "de": "Das körperliche und seelische Wohlergehen von Tieren.",
+        "tr": "Hayvanların bedensel ve ruhsal iyiliği."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sehen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Das Opfertier soll andere Tiere nicht sterben sehen.",
+        "tr": "Kurbanlık hayvan başka hayvanların kesilişini görmemelidir."
+      },
+      "correct": true
+    },
+    {
+      "id": "oesterreich",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo darf in Österreich geschlachtet werden?",
+        "tr": "Avusturya'da kesim nerede yapılabilir?"
+      },
+      "options": [
+        {
+          "de": "in genehmigten Schlachtstätten",
+          "tr": "izinli kesimhanelerde"
+        },
+        {
+          "de": "im Garten",
+          "tr": "bahçede"
+        },
+        {
+          "de": "überall",
+          "tr": "her yerde"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

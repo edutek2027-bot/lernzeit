@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w20",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 20,
+  "emoji": "🩺",
+  "title": {
+    "de": "Fasten und Gesundheit",
+    "tr": "Oruç ve sağlık"
+  },
+  "summary": {
+    "de": "Fasten ja – aber nicht auf Kosten der Gesundheit.",
+    "tr": "Oruç evet, ama sağlık pahasına değil."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wann Fasten der Gesundheit schadet.",
+      "tr": "Orucun sağlığa ne zaman zarar verdiğini açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Tipps für gesundes Fasten.",
+      "tr": "Sağlıklı oruç için ipuçları bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Keinen Schaden zufügen",
+        "tr": "Zarar vermemek"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Grundsatz des Islam lautet: Kein Schaden und keine Schädigung. Wer durch Fasten krank würde, soll nicht fasten.",
+          "tr": "İslam'ın bir ilkesi şudur: Zarar vermek de zarara zararla karşılık vermek de yoktur. Oruç yüzünden hastalanacak kişi oruç tutmamalıdır."
+        },
+        {
+          "de": "Bei Krankheiten wie Diabetes sollte man vorher mit einer Ärztin oder einem Arzt sprechen.",
+          "tr": "Şeker hastalığı gibi durumlarda önceden doktorla konuşmak gerekir."
+        },
+        {
+          "de": "Tipps: beim Sahur Vollkorn und Eiweiß essen, zwischen Iftar und Sahur viel Wasser trinken, wenig Zucker und Frittiertes.",
+          "tr": "İpuçları: sahurda tam tahıl ve protein yemek, iftarla sahur arasında bol su içmek, az şeker ve kızartma tüketmek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-darar",
+      "type": "concept",
+      "emoji": "🩺",
+      "term": {
+        "de": "„Kein Schaden“",
+        "tr": "\"Zarar yoktur\""
+      },
+      "explanation": {
+        "de": "Ein Grundsatz: Religiöse Pflichten sollen niemandem gesundheitlich schaden.",
+        "tr": "İlke: Dinî görevler kimsenin sağlığına zarar vermemelidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tipp",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein guter Tipp für das Fasten?",
+        "tr": "Oruç için iyi bir ipucu hangisidir?"
+      },
+      "options": [
+        {
+          "de": "zwischen Iftar und Sahur viel Wasser trinken",
+          "tr": "iftarla sahur arasında bol su içmek"
+        },
+        {
+          "de": "Sahur auslassen",
+          "tr": "sahuru atlamak"
+        },
+        {
+          "de": "nur Süßes essen",
+          "tr": "sadece tatlı yemek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "krank",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer durch Fasten krank würde, muss trotzdem fasten.",
+        "tr": "Oruç yüzünden hastalanacak kişi yine de oruç tutmalıdır."
+      },
+      "correct": false
+    }
+  ]
+}

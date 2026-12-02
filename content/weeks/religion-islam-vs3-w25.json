@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w25",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 25,
+  "emoji": "🕯️",
+  "title": {
+    "de": "Isa und das Osterfest",
+    "tr": "Hz. İsa ve Paskalya"
+  },
+  "summary": {
+    "de": "Christen feiern Ostern. Was glauben Muslime über Isa?",
+    "tr": "Hristiyanlar Paskalya'yı kutlar. Müslümanlar İsa hakkında neye inanır?"
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Christen Ostern feiern.",
+      "tr": "Hristiyanların Paskalya'yı neden kutladığını açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Isa im Islam ein großer Prophet ist.",
+      "tr": "Hz. İsa'nın İslam'da büyük bir peygamber olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Fest der Christen",
+        "tr": "Hristiyanların bayramı"
+      },
+      "paragraphs": [
+        {
+          "de": "Ostern ist das wichtigste Fest der Christen. Sie glauben, dass Jesus gestorben und wieder auferstanden ist.",
+          "tr": "Paskalya, Hristiyanların en önemli bayramıdır. İsa'nın öldüğüne ve yeniden dirildiğine inanırlar."
+        },
+        {
+          "de": "Muslime glauben, dass Isa ein großer Prophet ist und dass Allah ihn zu sich erhoben hat.",
+          "tr": "Müslümanlar İsa'nın büyük bir peygamber olduğuna ve Allah'ın onu kendi katına yükselttiğine inanır."
+        },
+        {
+          "de": "Wir haben verschiedene Glaubensansichten und respektieren einander trotzdem.",
+          "tr": "İnançlarımız farklıdır ama yine de birbirimize saygı gösteririz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-isa",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "der Prophet Isa",
+        "tr": "Hz. İsa"
+      },
+      "explanation": {
+        "de": "Isa ist im Islam ein Prophet, dem Allah das Evangelium gab.",
+        "tr": "Hz. İsa, İslam'da Allah'ın İncil'i verdiği bir peygamberdir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ostern",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Ostern?",
+        "tr": "Paskalya nedir?"
+      },
+      "options": [
+        {
+          "de": "das wichtigste Fest der Christen",
+          "tr": "Hristiyanların en önemli bayramı"
+        },
+        {
+          "de": "ein islamisches Fest",
+          "tr": "İslami bir bayram"
+        },
+        {
+          "de": "ein Sportfest",
+          "tr": "bir spor şenliği"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "respekt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man kann verschieden glauben und sich trotzdem respektieren.",
+        "tr": "Farklı inansak da birbirimize saygı gösterebiliriz."
+      },
+      "correct": true
+    }
+  ]
+}

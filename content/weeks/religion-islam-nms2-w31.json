@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w31",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 31,
+  "emoji": "🌿",
+  "title": {
+    "de": "Ayyub – Geduld in Krankheit",
+    "tr": "Hz. Eyyub – hastalıkta sabır"
+  },
+  "summary": {
+    "de": "Wie Glaube in schweren Zeiten trägt.",
+    "tr": "İman zor zamanlarda nasıl destek olur."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Ayyub erzählen.",
+      "tr": "Hz. Eyyub'un kıssasını anlatabilirim."
+    },
+    {
+      "de": "Ich kann erklären, wie man kranke Menschen unterstützt.",
+      "tr": "Hasta insanlara nasıl destek olunacağını açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein vorbildlicher Diener",
+        "tr": "Örnek bir kul"
+      },
+      "paragraphs": [
+        {
+          "de": "Ayyub verlor seinen Besitz, seine Familie und seine Gesundheit. Er blieb geduldig und dankbar.",
+          "tr": "Eyyub malını, ailesini ve sağlığını kaybetti. Sabırlı ve şükreden biri olarak kaldı."
+        },
+        {
+          "de": "Er betete: Mich hat Leid getroffen, und du bist der Barmherzigste (21:83). Allah nannte ihn einen vortrefflichen Diener (38:44).",
+          "tr": "Şöyle dua etti: Başıma bu dert geldi, sen merhametlilerin en merhametlisisin (21:83). Allah onu ne güzel kul diye övdü (38:44)."
+        },
+        {
+          "de": "Geduld heißt nicht, Schmerz zu verstecken. Man darf klagen – bei Allah und bei vertrauten Menschen. Kranke zu besuchen und zu unterstützen, ist eine wichtige Tat.",
+          "tr": "Sabır acıyı saklamak demek değildir. Allah'a ve güvenilen insanlara derdini açabilirsin. Hastaları ziyaret etmek ve desteklemek önemli bir iştir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sabr-krank",
+      "type": "concept",
+      "emoji": "🌿",
+      "term": {
+        "de": "Geduld im Leid",
+        "tr": "Musibette sabır"
+      },
+      "explanation": {
+        "de": "Im Leid auf Allah vertrauen, ohne die Hoffnung zu verlieren.",
+        "tr": "Sıkıntıda ümidi kaybetmeden Allah'a güvenmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "klagen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Geduld bedeutet, man darf niemandem von seinem Schmerz erzählen.",
+        "tr": "Sabır, acını kimseye anlatamamak demektir."
+      },
+      "correct": false
+    },
+    {
+      "id": "diener",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nannte Allah Ayyub?",
+        "tr": "Allah Eyyub'u nasıl övdü?"
+      },
+      "options": [
+        {
+          "de": "einen vortrefflichen Diener",
+          "tr": "ne güzel kul"
+        },
+        {
+          "de": "einen König",
+          "tr": "bir kral"
+        },
+        {
+          "de": "einen Händler",
+          "tr": "bir tüccar"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

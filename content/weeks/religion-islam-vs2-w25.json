@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w25",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 25,
+  "emoji": "🌱",
+  "title": {
+    "de": "Die Erde wird lebendig",
+    "tr": "Toprak canlanıyor"
+  },
+  "summary": {
+    "de": "Im Frühling zeigt Allah uns neues Leben.",
+    "tr": "İlkbaharda Allah bize yeni hayatı gösterir."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann beschreiben, wie im Frühling Neues wächst.",
+      "tr": "İlkbaharda yeni şeylerin nasıl büyüdüğünü anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, warum Christen Ostern feiern.",
+      "tr": "Hristiyanların Paskalya'yı neden kutladığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Neues Leben",
+        "tr": "Yeni hayat"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Winter sehen viele Bäume tot aus. Im Frühling bekommen sie neue Blätter.",
+          "tr": "Kışın birçok ağaç ölü gibi görünür. İlkbaharda yeni yapraklar açarlar."
+        },
+        {
+          "de": "Im Koran steht: Schau auf die Spuren von Allahs Barmherzigkeit – wie er die Erde lebendig macht (30:50).",
+          "tr": "Kur'an'da şöyle buyrulur: Allah'ın rahmetinin izlerine bak; toprağı nasıl diriltiyor (30:50)."
+        },
+        {
+          "de": "Christen feiern jetzt Ostern. Sie freuen sich über neues Leben. Wir wünschen ihnen ein schönes Fest.",
+          "tr": "Hristiyanlar şimdi Paskalya'yı kutluyor. Yeni hayata seviniyorlar. Onlara güzel bir bayram dileriz."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "de-das-kleine-samenkorn"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "blaetter",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Frühling bekommen Bäume neue Blätter.",
+        "tr": "İlkbaharda ağaçlar yeni yapraklar açar."
+      },
+      "correct": true
+    },
+    {
+      "id": "ostern",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer feiert Ostern?",
+        "tr": "Paskalya'yı kimler kutlar?"
+      },
+      "options": [
+        {
+          "de": "Christen",
+          "tr": "Hristiyanlar"
+        },
+        {
+          "de": "nur Muslime",
+          "tr": "sadece Müslümanlar"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

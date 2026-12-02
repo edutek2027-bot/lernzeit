@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs3-w21",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 21,
+  "emoji": "🧒",
+  "title": {
+    "de": "Fasten für Kinder",
+    "tr": "Çocuklar için oruç"
+  },
+  "summary": {
+    "de": "Wer muss fasten – und wer nicht?",
+    "tr": "Kim oruç tutmalı, kim tutmamalı?"
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, wer nicht fasten muss.",
+      "tr": "Kimlerin oruç tutmak zorunda olmadığını bilirim."
+    },
+    {
+      "de": "Ich kann erklären, wie Kinder das Fasten üben können.",
+      "tr": "Çocukların orucu nasıl deneyebileceğini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Allah macht es leicht",
+        "tr": "Allah kolaylaştırır"
+      },
+      "paragraphs": [
+        {
+          "de": "Fasten müssen nur gesunde Erwachsene. Kinder, Kranke und Reisende müssen nicht fasten.",
+          "tr": "Yalnızca sağlıklı yetişkinler oruç tutmakla yükümlüdür. Çocuklar, hastalar ve yolcular oruç tutmak zorunda değildir."
+        },
+        {
+          "de": "Im Koran steht: Allah will es euch leicht machen, nicht schwer (2:185).",
+          "tr": "Kur'an'da şöyle buyrulur: Allah sizin için kolaylık ister, zorluk istemez (2:185)."
+        },
+        {
+          "de": "Viele Kinder üben: ein halber Tag oder ein Wochenende. Wichtig ist: genug trinken beim Iftar und auf den Körper hören.",
+          "tr": "Birçok çocuk deneme yapar: yarım gün ya da bir hafta sonu. Önemli olan iftarda yeterince su içmek ve bedenini dinlemektir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-leicht",
+      "type": "concept",
+      "emoji": "🪶",
+      "term": {
+        "de": "die Erleichterung",
+        "tr": "Kolaylık"
+      },
+      "explanation": {
+        "de": "Der Islam macht Ausnahmen, damit niemand Schaden nimmt.",
+        "tr": "İslam, kimse zarar görmesin diye istisnalar tanır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wer",
+      "type": "matching",
+      "prompt": {
+        "de": "Muss fasten oder nicht?",
+        "tr": "Oruç tutmalı mı?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "gesunde Erwachsene",
+            "tr": "sağlıklı yetişkinler"
+          },
+          "right": {
+            "de": "ja",
+            "tr": "evet"
+          }
+        },
+        {
+          "left": {
+            "de": "kleine Kinder",
+            "tr": "küçük çocuklar"
+          },
+          "right": {
+            "de": "nein",
+            "tr": "hayır"
+          }
+        },
+        {
+          "left": {
+            "de": "Kranke",
+            "tr": "hastalar"
+          },
+          "right": {
+            "de": "nein",
+            "tr": "hayır"
+          }
+        }
+      ]
+    },
+    {
+      "id": "leicht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah will es den Menschen leicht machen.",
+        "tr": "Allah insanlar için kolaylık ister."
+      },
+      "correct": true
+    }
+  ]
+}

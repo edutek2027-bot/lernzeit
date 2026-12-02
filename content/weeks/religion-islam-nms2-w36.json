@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w36",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 36,
+  "emoji": "📅",
+  "title": {
+    "de": "Der Hidschri-Kalender",
+    "tr": "Hicri takvim"
+  },
+  "summary": {
+    "de": "Wie Mond und Kalender zusammenhängen.",
+    "tr": "Ay ile takvim arasındaki ilişki."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Unterschied zwischen Mond- und Sonnenkalender erklären.",
+      "tr": "Ay takvimi ile güneş takvimi arasındaki farkı açıklayabilirim."
+    },
+    {
+      "de": "Ich kann berechnen, wie sich Ramadan verschiebt.",
+      "tr": "Ramazan'ın nasıl kaydığını hesaplayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "354 Tage",
+        "tr": "354 gün"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Hidschri-Kalender richtet sich nach dem Mond. Ein Monat hat 29 oder 30 Tage, ein Jahr etwa 354 Tage.",
+          "tr": "Hicri takvim aya göre düzenlenir. Bir ay 29 ya da 30 gündür; bir yıl yaklaşık 354 gündür."
+        },
+        {
+          "de": "Darum wandert der Ramadan jedes Jahr etwa 11 Tage nach vorne. In etwa 33 Jahren durchläuft er alle Jahreszeiten.",
+          "tr": "Bu yüzden Ramazan her yıl yaklaşık 11 gün öne kayar. Yaklaşık 33 yılda bütün mevsimleri dolaşır."
+        },
+        {
+          "de": "Im Jahr 2027 beginnt Ramadan um den 8. Februar – im Jahr 2030 schon im Jänner.",
+          "tr": "2027'de Ramazan 8 Şubat civarında başlar; 2030'da ise ocak ayında."
+        }
+      ]
+    },
+    {
+      "id": "begriff-mondjahr",
+      "type": "concept",
+      "emoji": "🌙",
+      "term": {
+        "de": "das Mondjahr",
+        "tr": "Kameri yıl"
+      },
+      "explanation": {
+        "de": "Ein Jahr aus 12 Mondmonaten, etwa 354 Tage lang.",
+        "tr": "12 kameri aydan oluşan, yaklaşık 354 gün süren yıl."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tage",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie lang ist ein Mondjahr ungefähr?",
+        "tr": "Kameri yıl yaklaşık kaç gündür?"
+      },
+      "options": [
+        {
+          "de": "354 Tage",
+          "tr": "354 gün"
+        },
+        {
+          "de": "365 Tage",
+          "tr": "365 gün"
+        },
+        {
+          "de": "400 Tage",
+          "tr": "400 gün"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wandern",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Ramadan durchläuft in etwa 33 Jahren alle Jahreszeiten.",
+        "tr": "Ramazan yaklaşık 33 yılda bütün mevsimleri dolaşır."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w23",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 23,
+  "emoji": "🌾",
+  "title": {
+    "de": "Zakat al-Fitr – die Festgabe",
+    "tr": "Fitre – bayram sadakası"
+  },
+  "summary": {
+    "de": "Vor dem Fest geben Muslime eine Gabe für Bedürftige.",
+    "tr": "Bayramdan önce Müslümanlar ihtiyaç sahiplerine fitre verir."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Zakat al-Fitr ist.",
+      "tr": "Fitrenin ne olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich weiß, warum alle das Fest feiern sollen.",
+      "tr": "Bayramı herkesin kutlayabilmesi gerektiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Damit alle feiern können",
+        "tr": "Herkes bayram yapabilsin diye"
+      },
+      "paragraphs": [
+        {
+          "de": "Am Ende des Ramadan gibt jede muslimische Familie für jedes Familienmitglied eine kleine Gabe: die Zakat al-Fitr.",
+          "tr": "Ramazan'ın sonunda her Müslüman aile, her aile üyesi için küçük bir bağış verir: fitre."
+        },
+        {
+          "de": "Früher gab man Datteln oder Getreide, heute meist Geld.",
+          "tr": "Eskiden hurma ya da tahıl verilirdi, bugün çoğunlukla para verilir."
+        },
+        {
+          "de": "Die Gabe muss vor dem Festgebet ankommen, damit auch arme Familien feiern können.",
+          "tr": "Fitre bayram namazından önce ulaşmalıdır ki yoksul aileler de bayram yapabilsin."
+        }
+      ]
+    },
+    {
+      "id": "begriff-fitr",
+      "type": "concept",
+      "emoji": "🌾",
+      "term": {
+        "de": "die Zakat al-Fitr",
+        "tr": "Fitre"
+      },
+      "explanation": {
+        "de": "Eine Pflichtgabe am Ende des Ramadan für Bedürftige.",
+        "tr": "Ramazan sonunda ihtiyaç sahiplerine verilen zorunlu bağış."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "wann",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann soll die Zakat al-Fitr ankommen?",
+        "tr": "Fitre ne zaman ulaşmalıdır?"
+      },
+      "options": [
+        {
+          "de": "vor dem Festgebet",
+          "tr": "bayram namazından önce"
+        },
+        {
+          "de": "nach einem Jahr",
+          "tr": "bir yıl sonra"
+        },
+        {
+          "de": "nie",
+          "tr": "hiçbir zaman"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jeder",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Zakat al-Fitr wird für jedes Familienmitglied gegeben.",
+        "tr": "Fitre her aile üyesi için verilir."
+      },
+      "correct": true
+    }
+  ]
+}

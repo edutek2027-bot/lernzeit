@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w20",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 20,
+  "emoji": "🌙",
+  "title": {
+    "de": "Warum fasten Muslime?",
+    "tr": "Müslümanlar neden oruç tutar?"
+  },
+  "summary": {
+    "de": "Fasten ist eine Säule des Islam und stärkt das Herz.",
+    "tr": "Oruç İslam'ın şartlarındandır ve kalbi güçlendirir."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei Gründe für das Fasten nennen.",
+      "tr": "Oruç tutmanın üç sebebini sayabilirim."
+    },
+    {
+      "de": "Ich kenne den Koranvers zum Fasten.",
+      "tr": "Oruçla ilgili ayeti bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Fasten macht stark",
+        "tr": "Oruç güçlendirir"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Euch ist das Fasten vorgeschrieben, wie es denen vor euch vorgeschrieben war, damit ihr gottesbewusst werdet (2:183).",
+          "tr": "Kur'an'da şöyle buyrulur: Oruç, sizden öncekilere farz kılındığı gibi size de farz kılındı; umulur ki sakınırsınız (2:183)."
+        },
+        {
+          "de": "Beim Fasten lernen wir, Nein zu sagen – zu Hunger, zu bösen Worten und zu Streit.",
+          "tr": "Oruçla açlığa, kötü sözlere ve kavgaya \"hayır\" demeyi öğreniriz."
+        },
+        {
+          "de": "Wir spüren, wie sich hungrige Menschen fühlen, und werden dankbarer.",
+          "tr": "Aç insanların ne hissettiğini anlar ve daha çok şükrederiz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-taqwa",
+      "type": "concept",
+      "emoji": "💚",
+      "term": {
+        "de": "das Gottesbewusstsein (Taqwa)",
+        "tr": "Takva"
+      },
+      "explanation": {
+        "de": "Taqwa heißt: immer daran denken, dass Allah uns sieht.",
+        "tr": "Takva, Allah'ın bizi gördüğünü her zaman hatırlamaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "grund",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Grund für das Fasten?",
+        "tr": "Orucun sebeplerinden biri hangisidir?"
+      },
+      "options": [
+        {
+          "de": "an hungrige Menschen denken",
+          "tr": "aç insanları düşünmek"
+        },
+        {
+          "de": "abnehmen",
+          "tr": "kilo vermek"
+        },
+        {
+          "de": "Schule schwänzen",
+          "tr": "okulu asmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frueher",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch Menschen vor den Muslimen haben gefastet.",
+        "tr": "Müslümanlardan önceki insanlar da oruç tuttu."
+      },
+      "correct": true
+    }
+  ]
+}

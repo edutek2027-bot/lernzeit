@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w36",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 36,
+  "emoji": "📅",
+  "title": {
+    "de": "Muharram – das neue Jahr",
+    "tr": "Muharrem – yeni yıl"
+  },
+  "summary": {
+    "de": "Mit dem Muharram beginnt das Jahr 1449.",
+    "tr": "Muharrem ile 1449 yılı başlıyor."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Entstehung des Hidschri-Kalenders erklären.",
+      "tr": "Hicri takvimin nasıl oluştuğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne die vier heiligen Monate.",
+      "tr": "Dört haram ayı bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Heilige Monate",
+        "tr": "Haram aylar"
+      },
+      "paragraphs": [
+        {
+          "de": "Unter dem Kalifen Umar wurde beschlossen, die Jahre ab der Hidschra zu zählen. Das Jahr 622 ist das Jahr 1.",
+          "tr": "Halife Ömer döneminde yılların hicretten itibaren sayılmasına karar verildi. 622 yılı 1. yıldır."
+        },
+        {
+          "de": "Der Koran nennt vier heilige Monate (9:36): Muharram, Radschab, Dhul-Qa'da und Dhul-Hiddscha. In ihnen war Kämpfen verboten.",
+          "tr": "Kur'an dört haram aydan söz eder (9:36): Muharrem, Recep, Zilkade ve Zilhicce. Bu aylarda savaşmak yasaktı."
+        },
+        {
+          "de": "Das neue Jahr ist eine Gelegenheit, über das vergangene nachzudenken und gute Vorsätze zu fassen.",
+          "tr": "Yeni yıl, geçen yılı düşünmek ve güzel niyetler belirlemek için bir fırsattır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-haram-monate",
+      "type": "concept",
+      "emoji": "🕊️",
+      "term": {
+        "de": "die heiligen Monate",
+        "tr": "Haram aylar"
+      },
+      "explanation": {
+        "de": "Vier Monate im islamischen Jahr, in denen Frieden besonders geboten ist.",
+        "tr": "Hicri yılda barışın özellikle emredildiği dört ay."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "jahr1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welches Jahr ist das Jahr 1 im Hidschri-Kalender?",
+        "tr": "Hicri takvimde 1. yıl hangisidir?"
+      },
+      "options": [
+        {
+          "de": "622",
+          "tr": "622"
+        },
+        {
+          "de": "1",
+          "tr": "1"
+        },
+        {
+          "de": "1912",
+          "tr": "1912"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "heilig",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muharram ist einer der vier heiligen Monate.",
+        "tr": "Muharrem dört haram aydan biridir."
+      },
+      "correct": true
+    }
+  ]
+}

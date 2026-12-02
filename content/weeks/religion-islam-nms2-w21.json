@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms2-w21",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 21,
+  "emoji": "📖",
+  "title": {
+    "de": "Fasten im Koran – 2:183–185",
+    "tr": "Kur'an'da oruç – 2:183–185"
+  },
+  "summary": {
+    "de": "Wir lesen die Fastenverse genau.",
+    "tr": "Oruç ayetlerini dikkatle okuyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Hauptaussagen der Fastenverse wiedergeben.",
+      "tr": "Oruç ayetlerinin ana mesajlarını aktarabilirim."
+    },
+    {
+      "de": "Ich kann einen Koranvers mit Hilfe von Fragen erschließen.",
+      "tr": "Bir ayeti sorular yardımıyla anlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Drei Verse",
+        "tr": "Üç ayet"
+      },
+      "paragraphs": [
+        {
+          "de": "2:183: Das Fasten ist vorgeschrieben wie den Früheren, damit ihr gottesbewusst werdet.",
+          "tr": "2:183: Oruç sizden öncekilere farz kılındığı gibi size de farz kılındı; umulur ki sakınırsınız."
+        },
+        {
+          "de": "2:184: Wer krank oder auf Reisen ist, holt die Tage später nach. Wer nicht kann, gibt einem Armen zu essen.",
+          "tr": "2:184: Hasta ya da yolcu olan, tutamadığı günleri sonra tutar. Gücü yetmeyen bir yoksulu doyurur."
+        },
+        {
+          "de": "2:185: Im Ramadan wurde der Koran herabgesandt. Allah will für euch Erleichterung, nicht Erschwernis.",
+          "tr": "2:185: Kur'an Ramazan ayında indirildi. Allah sizin için kolaylık ister, zorluk istemez."
+        }
+      ]
+    },
+    {
+      "id": "begriff-erschliessen",
+      "type": "concept",
+      "emoji": "🔍",
+      "term": {
+        "de": "einen Vers erschließen",
+        "tr": "Bir ayeti anlamak"
+      },
+      "explanation": {
+        "de": "Fragen helfen: Wer spricht? Zu wem? Was ist die Hauptaussage? Was bedeutet es heute?",
+        "tr": "Sorular yardımcı olur: Kim konuşuyor? Kime? Ana mesaj ne? Bugün ne anlama geliyor?"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "verse",
+      "type": "matching",
+      "prompt": {
+        "de": "Welcher Vers sagt was?",
+        "tr": "Hangi ayet ne diyor?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "2:183",
+            "tr": "2:183"
+          },
+          "right": {
+            "de": "Fasten wie die Früheren",
+            "tr": "öncekiler gibi oruç"
+          }
+        },
+        {
+          "left": {
+            "de": "2:184",
+            "tr": "2:184"
+          },
+          "right": {
+            "de": "Ausnahmen für Kranke und Reisende",
+            "tr": "hasta ve yolcular için istisna"
+          }
+        },
+        {
+          "left": {
+            "de": "2:185",
+            "tr": "2:185"
+          },
+          "right": {
+            "de": "Koran im Ramadan, Erleichterung",
+            "tr": "Ramazan'da Kur'an, kolaylık"
+          }
+        }
+      ]
+    },
+    {
+      "id": "schwer",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut 2:185 will Allah es den Menschen schwer machen.",
+        "tr": "2:185'e göre Allah insanlara zorluk ister."
+      },
+      "correct": false
+    }
+  ]
+}

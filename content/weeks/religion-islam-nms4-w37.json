@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w37",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 37,
+  "emoji": "⚖️",
+  "title": {
+    "de": "Kerbela – Einsatz für Gerechtigkeit",
+    "tr": "Kerbela – adalet için mücadele"
+  },
+  "summary": {
+    "de": "Was bedeutet es, für Gerechtigkeit einzustehen?",
+    "tr": "Adalet için durmak ne anlama gelir?"
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Ereignisse von Kerbela und ihre Bedeutung erklären.",
+      "tr": "Kerbela olaylarını ve anlamlarını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Formen gewaltfreien Einsatzes für Gerechtigkeit nennen.",
+      "tr": "Adalet için şiddetsiz mücadele biçimlerini sayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Würde statt Unterwerfung",
+        "tr": "Boyun eğmek yerine onur"
+      },
+      "paragraphs": [
+        {
+          "de": "Husain sagte nach der Überlieferung: Ein Leben mit Unterdrückern ist nichts als Kummer. Er weigerte sich, ungerechte Herrschaft zu legitimieren.",
+          "tr": "Rivayete göre Hüseyin şöyle dedi: Zalimlerle yaşamak sıkıntıdan başka bir şey değildir. Zalim bir yönetimi meşru saymayı reddetti."
+        },
+        {
+          "de": "Kerbela wurde für Muslime – besonders für Schiiten – zum Symbol für Widerstand gegen Unrecht.",
+          "tr": "Kerbela Müslümanlar için, özellikle Şiîler için, haksızlığa direnişin sembolü oldu."
+        },
+        {
+          "de": "Heute kann man sich gewaltfrei für Gerechtigkeit einsetzen: Menschenrechtsarbeit, Journalismus, Zivilcourage, Engagement gegen Diskriminierung.",
+          "tr": "Bugün adalet için şiddetsiz çaba gösterilebilir: insan hakları çalışmaları, gazetecilik, sivil cesaret, ayrımcılığa karşı mücadele."
+        }
+      ]
+    },
+    {
+      "id": "begriff-widerstand",
+      "type": "concept",
+      "emoji": "✊",
+      "term": {
+        "de": "gewaltfreier Widerstand",
+        "tr": "Şiddetsiz direniş"
+      },
+      "explanation": {
+        "de": "Sich ohne Gewalt gegen Unrecht stellen.",
+        "tr": "Şiddet kullanmadan haksızlığa karşı durmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "symbol",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wofür wurde Kerbela zum Symbol?",
+        "tr": "Kerbela neyin sembolü oldu?"
+      },
+      "options": [
+        {
+          "de": "für Widerstand gegen Unrecht",
+          "tr": "haksızlığa direnişin"
+        },
+        {
+          "de": "für Reichtum",
+          "tr": "zenginliğin"
+        },
+        {
+          "de": "für Bequemlichkeit",
+          "tr": "rahatlığın"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gewaltfrei",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man kann sich auch gewaltfrei für Gerechtigkeit einsetzen.",
+        "tr": "Adalet için şiddet kullanmadan da çaba gösterilebilir."
+      },
+      "correct": true
+    }
+  ]
+}

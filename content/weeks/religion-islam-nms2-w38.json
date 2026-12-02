@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w38",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 38,
+  "emoji": "💧",
+  "title": {
+    "de": "Wasser – Zamzam und Klimaschutz",
+    "tr": "Su – Zemzem ve iklim koruma"
+  },
+  "summary": {
+    "de": "Wasser ist ein Gemeingut.",
+    "tr": "Su ortak bir maldır."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, warum Wasser im Islam ein Gemeingut ist.",
+      "tr": "Suyun İslam'da neden ortak mal olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne meinen eigenen Wasserverbrauch.",
+      "tr": "Kendi su tüketimimi bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Drei Dinge gehören allen",
+        "tr": "Üç şey herkesindir"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Die Menschen sind Teilhaber an drei Dingen: Wasser, Weide und Feuer.",
+          "tr": "Peygamberimiz şöyle buyurdu: İnsanlar üç şeyde ortaktır: su, mera ve ateş."
+        },
+        {
+          "de": "Als in Medina Wasser knapp war, kaufte Uthman einen Brunnen und stellte ihn allen kostenlos zur Verfügung.",
+          "tr": "Medine'de su kıt olduğunda Osman bir kuyu satın aldı ve herkesin ücretsiz kullanımına açtı."
+        },
+        {
+          "de": "In Österreich verbraucht ein Mensch etwa 130 Liter Wasser pro Tag. Kürzer duschen und Leitungswasser trinken spart Wasser und Plastik.",
+          "tr": "Avusturya'da bir kişi günde yaklaşık 130 litre su kullanır. Daha kısa duş almak ve musluk suyu içmek hem su hem plastik tasarrufu sağlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gemeingut",
+      "type": "concept",
+      "emoji": "🌊",
+      "term": {
+        "de": "das Gemeingut",
+        "tr": "Ortak mal"
+      },
+      "explanation": {
+        "de": "Etwas, das allen gehört und das alle schützen müssen.",
+        "tr": "Herkese ait olan ve herkesin koruması gereken şey."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "uthman",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tat Uthman, als Wasser knapp war?",
+        "tr": "Su kıt olduğunda Osman ne yaptı?"
+      },
+      "options": [
+        {
+          "de": "Er kaufte einen Brunnen für alle.",
+          "tr": "Herkes için bir kuyu satın aldı."
+        },
+        {
+          "de": "Er verkaufte Wasser teuer.",
+          "tr": "Suyu pahalıya sattı."
+        },
+        {
+          "de": "Er zog weg.",
+          "tr": "Başka yere taşındı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "teilhaber",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Hadith sind Menschen Teilhaber am Wasser.",
+        "tr": "Hadise göre insanlar suda ortaktır."
+      },
+      "correct": true
+    }
+  ]
+}

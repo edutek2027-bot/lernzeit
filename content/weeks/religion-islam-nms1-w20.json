@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w20",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 20,
+  "emoji": "🌙",
+  "title": {
+    "de": "Ramadan – Empathie und Selbstkontrolle",
+    "tr": "Ramazan – empati ve öz denetim"
+  },
+  "summary": {
+    "de": "Was das Fasten in uns verändert.",
+    "tr": "Orucun içimizde neleri değiştirdiği."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie Fasten Empathie fördert.",
+      "tr": "Orucun empatiyi nasıl geliştirdiğini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Selbstkontrolle im Alltag üben.",
+      "tr": "Günlük hayatta öz denetim çalışabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Schild",
+        "tr": "Bir kalkan"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Das Fasten ist ein Schild. Wenn jemand euch beschimpft, sagt: Ich faste.",
+          "tr": "Peygamberimiz şöyle buyurdu: Oruç bir kalkandır. Biri size sövecek olursa \"Ben oruçluyum\" deyin."
+        },
+        {
+          "de": "Wer fastet, übt, Impulsen nicht sofort nachzugeben – eine Fähigkeit, die auch beim Lernen und im Streit hilft.",
+          "tr": "Oruç tutan kişi, isteklerine hemen uymamayı öğrenir; bu beceri ders çalışırken ve tartışmalarda da işe yarar."
+        },
+        {
+          "de": "Wer selbst Hunger spürt, versteht besser, wie es Menschen in Armut geht.",
+          "tr": "Açlığı kendisi hisseden, yoksulluk içindeki insanların durumunu daha iyi anlar."
+        }
+      ]
+    },
+    {
+      "id": "begriff-empathie",
+      "type": "concept",
+      "emoji": "💞",
+      "term": {
+        "de": "die Empathie",
+        "tr": "Empati"
+      },
+      "explanation": {
+        "de": "Empathie heißt: sich in andere hineinversetzen können.",
+        "tr": "Empati, kendini başkalarının yerine koyabilmektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schild",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was soll ein Fastender sagen, wenn er beschimpft wird?",
+        "tr": "Oruçlu biri kendisine sövüldüğünde ne demeli?"
+      },
+      "options": [
+        {
+          "de": "Ich faste.",
+          "tr": "Ben oruçluyum."
+        },
+        {
+          "de": "Zurückschimpfen.",
+          "tr": "Karşılık olarak sövmek."
+        },
+        {
+          "de": "Nichts und zuschlagen.",
+          "tr": "Hiçbir şey demeden vurmak."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lernen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Selbstkontrolle hilft auch beim Lernen.",
+        "tr": "Öz denetim ders çalışırken de yardımcı olur."
+      },
+      "correct": true
+    }
+  ]
+}

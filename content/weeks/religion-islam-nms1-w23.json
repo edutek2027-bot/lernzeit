@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w23",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 23,
+  "emoji": "✨",
+  "title": {
+    "de": "Laylat al-Qadr – Sure 97",
+    "tr": "Kadir Gecesi – 97. sure"
+  },
+  "summary": {
+    "de": "Die Nacht, in der der Koran herabkam.",
+    "tr": "Kur'an'ın indiği gece."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Sure al-Qadr inhaltlich wiedergeben.",
+      "tr": "Kadir Suresi'nin anlamını aktarabilirim."
+    },
+    {
+      "de": "Ich kann erklären, wie Muslime diese Nacht verbringen.",
+      "tr": "Müslümanların bu geceyi nasıl geçirdiğini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Frieden bis zum Morgengrauen",
+        "tr": "Tan yeri ağarıncaya kadar esenlik"
+      },
+      "paragraphs": [
+        {
+          "de": "Sure 97 sagt: Die Nacht der Bestimmung ist besser als tausend Monate. Die Engel und der Geist steigen herab. Frieden ist sie bis zum Anbruch der Morgendämmerung.",
+          "tr": "97. sure şöyle der: Kadir Gecesi bin aydan hayırlıdır. Melekler ve Ruh iner. O gece tan yeri ağarıncaya kadar esenliktir."
+        },
+        {
+          "de": "Tausend Monate sind über 83 Jahre – ein ganzes Menschenleben.",
+          "tr": "Bin ay, 83 yıldan fazladır; bir insan ömrü kadar."
+        },
+        {
+          "de": "Muslime verbringen die Nacht mit Gebet, Koranlesen, Dua und Nachdenken – viele in der 27. Nacht des Ramadan.",
+          "tr": "Müslümanlar bu geceyi namaz, Kur'an, dua ve tefekkürle geçirir; birçoğu Ramazan'ın 27. gecesinde."
+        }
+      ]
+    },
+    {
+      "id": "begriff-qadr",
+      "type": "concept",
+      "emoji": "🌌",
+      "term": {
+        "de": "al-Qadr",
+        "tr": "Kadir"
+      },
+      "explanation": {
+        "de": "Qadr bedeutet Bestimmung, Wert oder Würde.",
+        "tr": "Kadir; takdir, değer ya da şeref demektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "jahre",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Jahre sind tausend Monate ungefähr?",
+        "tr": "Bin ay yaklaşık kaç yıldır?"
+      },
+      "options": [
+        {
+          "de": "über 83 Jahre",
+          "tr": "83 yıldan fazla"
+        },
+        {
+          "de": "10 Jahre",
+          "tr": "10 yıl"
+        },
+        {
+          "de": "1000 Jahre",
+          "tr": "1000 yıl"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "frieden",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Sure 97 herrscht in dieser Nacht Frieden bis zum Morgen.",
+        "tr": "97. sureye göre bu gece sabaha kadar esenliktir."
+      },
+      "correct": true
+    }
+  ]
+}

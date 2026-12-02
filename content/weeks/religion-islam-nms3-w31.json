@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-nms3-w31",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 31,
+  "emoji": "🌊",
+  "title": {
+    "de": "Mose, Musa, Moses – ein Prophet in drei Religionen",
+    "tr": "Musa – üç dinde bir peygamber"
+  },
+  "summary": {
+    "de": "Wie Judentum, Christentum und Islam Musa sehen.",
+    "tr": "Yahudilik, Hristiyanlık ve İslam Musa'yı nasıl görür."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Bedeutung Musas in drei Religionen vergleichen.",
+      "tr": "Musa'nın üç dindeki önemini karşılaştırabilirim."
+    },
+    {
+      "de": "Ich kann die Zehn Gebote und Koranverse vergleichen.",
+      "tr": "On Emir ile ayetleri karşılaştırabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der meistgenannte Prophet",
+        "tr": "En çok anılan peygamber"
+      },
+      "paragraphs": [
+        {
+          "de": "Musa ist der Prophet, der im Koran am häufigsten mit Namen genannt wird – über 130-mal.",
+          "tr": "Musa, Kur'an'da adı en çok geçen peygamberdir; 130'dan fazla."
+        },
+        {
+          "de": "Für das Judentum ist Mose der wichtigste Prophet; er erhielt die Tora mit den Zehn Geboten. Auch Christen ehren ihn.",
+          "tr": "Yahudilik için Musa en önemli peygamberdir; On Emir'i içeren Tevrat ona verildi. Hristiyanlar da ona saygı duyar."
+        },
+        {
+          "de": "Viele der Zehn Gebote finden sich auch im Koran, zum Beispiel: nur einen Gott anbeten, Eltern ehren, nicht töten, nicht stehlen (17:22–37).",
+          "tr": "On Emir'in birçoğu Kur'an'da da bulunur; örneğin: yalnızca tek Allah'a ibadet etmek, anne babaya iyilik etmek, öldürmemek, çalmamak (17:22–37)."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ortaokul"
+    },
+    {
+      "id": "begriff-zehn-gebote",
+      "type": "concept",
+      "emoji": "📜",
+      "term": {
+        "de": "die Zehn Gebote",
+        "tr": "On Emir"
+      },
+      "explanation": {
+        "de": "Grundregeln, die Mose am Berg Sinai erhielt.",
+        "tr": "Musa'ya Sina Dağı'nda verilen temel kurallar."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "haeufig",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Prophet wird im Koran am häufigsten mit Namen genannt?",
+        "tr": "Kur'an'da adı en çok geçen peygamber kimdir?"
+      },
+      "options": [
+        {
+          "de": "Musa",
+          "tr": "Musa"
+        },
+        {
+          "de": "Nuh",
+          "tr": "Nuh"
+        },
+        {
+          "de": "Yunus",
+          "tr": "Yunus"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gebote",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Viele der Zehn Gebote finden sich auch im Koran.",
+        "tr": "On Emir'in birçoğu Kur'an'da da bulunur."
+      },
+      "correct": true
+    }
+  ]
+}

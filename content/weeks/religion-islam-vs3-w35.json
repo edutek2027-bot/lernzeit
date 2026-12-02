@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs3-w35",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 35,
+  "emoji": "🕌",
+  "title": {
+    "de": "Die Prophetenmoschee in Medina",
+    "tr": "Medine'deki Mescid-i Nebevi"
+  },
+  "summary": {
+    "de": "Die Moschee des Propheten war Gebetsort, Schule und Treffpunkt.",
+    "tr": "Peygamberimizin mescidi namaz yeri, okul ve buluşma yeriydi."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, wie die erste Moschee in Medina gebaut wurde.",
+      "tr": "Medine'deki ilk mescidin nasıl yapıldığını bilirim."
+    },
+    {
+      "de": "Ich kann sagen, wofür die Moschee genutzt wurde.",
+      "tr": "Mescidin ne için kullanıldığını söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gemeinsam gebaut",
+        "tr": "Birlikte inşa edildi"
+      },
+      "paragraphs": [
+        {
+          "de": "In Medina bauten der Prophet und seine Gefährten gemeinsam eine einfache Moschee aus Lehm und Palmstämmen.",
+          "tr": "Medine'de Peygamberimiz ve arkadaşları kerpiç ve hurma kütüklerinden sade bir mescidi birlikte yaptılar."
+        },
+        {
+          "de": "Der Prophet trug selbst Steine. Niemand war sich zu fein zum Helfen.",
+          "tr": "Peygamberimiz taşları kendisi taşıdı. Kimse kendini yardım etmekten üstün görmedi."
+        },
+        {
+          "de": "Dort wurde gebetet, gelernt, beraten, und Arme fanden einen Platz zum Schlafen.",
+          "tr": "Orada namaz kılındı, ders yapıldı, istişare edildi ve yoksullar kalacak bir yer buldu."
+        }
+      ]
+    },
+    {
+      "id": "begriff-nabawi",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "die Prophetenmoschee",
+        "tr": "Mescid-i Nebevi"
+      },
+      "explanation": {
+        "de": "Die Moschee des Propheten in Medina.",
+        "tr": "Peygamberimizin Medine'deki mescidi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "steine",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet half selbst beim Bauen.",
+        "tr": "Peygamberimiz inşaata kendisi de yardım etti."
+      },
+      "correct": true
+    },
+    {
+      "id": "wofuer",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wofür wurde die Moschee genutzt?",
+        "tr": "Mescit ne için kullanılırdı?"
+      },
+      "options": [
+        {
+          "de": "Beten, Lernen und Beraten",
+          "tr": "namaz, ders ve istişare"
+        },
+        {
+          "de": "nur zum Einkaufen",
+          "tr": "sadece alışveriş"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç kullanılmazdı"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

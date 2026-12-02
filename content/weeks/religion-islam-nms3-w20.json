@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w20",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 20,
+  "emoji": "🌙",
+  "title": {
+    "de": "Ramadan – Spiritualität und Disziplin",
+    "tr": "Ramazan – maneviyat ve disiplin"
+  },
+  "summary": {
+    "de": "Fasten als Training für Körper und Seele.",
+    "tr": "Beden ve ruh için bir egzersiz olarak oruç."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die spirituelle Dimension des Fastens erklären.",
+      "tr": "Orucun manevi boyutunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann einen persönlichen Ramadan-Vorsatz formulieren.",
+      "tr": "Kişisel bir Ramazan niyeti belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Für mich allein",
+        "tr": "Yalnızca benim için"
+      },
+      "paragraphs": [
+        {
+          "de": "In einem Hadith Qudsi sagt Allah: Jede Tat des Menschen ist für ihn – außer dem Fasten. Es ist für mich, und ich belohne es.",
+          "tr": "Bir kutsi hadiste Allah şöyle buyurur: İnsanoğlunun her ameli kendisi içindir; oruç hariç. O benim içindir ve onun karşılığını ben veririm."
+        },
+        {
+          "de": "Fasten sieht niemand. Es ist eine Übung in Ehrlichkeit vor Allah und vor sich selbst.",
+          "tr": "Orucu kimse görmez. Allah'a ve kendine karşı dürüstlüğün bir egzersizidir."
+        },
+        {
+          "de": "Viele nutzen den Ramadan, um eine Gewohnheit zu ändern: weniger Handy, mehr lesen, regelmäßiger beten.",
+          "tr": "Birçok kişi Ramazan'ı bir alışkanlığını değiştirmek için kullanır: daha az telefon, daha çok okuma, daha düzenli namaz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-hadith-qudsi",
+      "type": "concept",
+      "emoji": "✨",
+      "term": {
+        "de": "der Hadith Qudsi",
+        "tr": "Kutsi hadis"
+      },
+      "explanation": {
+        "de": "Ein Hadith, in dem der Prophet Worte Allahs wiedergibt, die nicht Teil des Koran sind.",
+        "tr": "Peygamberimizin, Kur'an'ın parçası olmayan Allah sözlerini aktardığı hadis."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "sieht",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum ist Fasten eine Übung in Ehrlichkeit?",
+        "tr": "Oruç neden bir dürüstlük egzersizidir?"
+      },
+      "options": [
+        {
+          "de": "Weil niemand sieht, ob man fastet.",
+          "tr": "Çünkü kimse oruç tutup tutmadığını göremez."
+        },
+        {
+          "de": "Weil man viel redet.",
+          "tr": "Çünkü çok konuşulur."
+        },
+        {
+          "de": "Weil es kurz ist.",
+          "tr": "Çünkü kısadır."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "gewohnheit",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Ramadan kann helfen, eine Gewohnheit zu ändern.",
+        "tr": "Ramazan bir alışkanlığı değiştirmeye yardım edebilir."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w32",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 32,
+  "emoji": "👴",
+  "title": {
+    "de": "Generationen verbinden",
+    "tr": "Kuşakları birleştirmek"
+  },
+  "summary": {
+    "de": "Eltern und Großeltern im Alter.",
+    "tr": "Yaşlılıkta anne babalar ve büyükanne-büyükbabalar."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, welche Verantwortung Kinder für alte Eltern haben.",
+      "tr": "Çocukların yaşlı anne babalarına karşı sorumluluğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann ein Gespräch mit einer älteren Person über ihr Leben führen.",
+      "tr": "Yaşlı biriyle hayatı hakkında sohbet edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Füreinander da",
+        "tr": "Birbirimiz için varız"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Wenn einer von ihnen oder beide bei dir ein hohes Alter erreichen, sag nicht „Uff“ zu ihnen und sprich ehrerbietig mit ihnen (17:23).",
+          "tr": "Kur'an şöyle der: Onlardan biri ya da ikisi senin yanında yaşlanırsa onlara \"öf\" bile deme ve onlara tatlı söz söyle (17:23)."
+        },
+        {
+          "de": "In vielen Familien pflegen Kinder später ihre Eltern. Auch Pflegeheime und mobile Pflege können eine gute Lösung sein – wichtig sind Zuwendung und Besuche.",
+          "tr": "Birçok ailede çocuklar daha sonra anne babalarına bakar. Bakımevleri ve evde bakım da iyi bir çözüm olabilir; önemli olan ilgi ve ziyarettir."
+        },
+        {
+          "de": "Ältere Menschen sind Schatzkammern von Erfahrungen. Ein Interview mit Oma oder Opa kann Familiengeschichte bewahren.",
+          "tr": "Yaşlılar birer tecrübe hazinesidir. Büyükanne ya da büyükbabayla yapılacak bir röportaj aile tarihini korur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-generationen",
+      "type": "concept",
+      "emoji": "👨‍👩‍👧‍👦",
+      "term": {
+        "de": "der Generationenvertrag",
+        "tr": "Kuşaklar arası sözleşme"
+      },
+      "explanation": {
+        "de": "Die gegenseitige Verantwortung von Jung und Alt.",
+        "tr": "Gençlerle yaşlıların birbirine karşı sorumluluğu."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "uff",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was soll man laut 17:23 zu alten Eltern nicht sagen?",
+        "tr": "17:23'e göre yaşlı anne babaya ne dememeli?"
+      },
+      "options": [
+        {
+          "de": "„Uff“",
+          "tr": "\"Öf\""
+        },
+        {
+          "de": "„Danke“",
+          "tr": "\"Teşekkürler\""
+        },
+        {
+          "de": "„Ich hab dich lieb“",
+          "tr": "\"Seni seviyorum\""
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "schatz",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ältere Menschen haben viele Erfahrungen, von denen wir lernen können.",
+        "tr": "Yaşlıların öğrenebileceğimiz birçok tecrübesi vardır."
+      },
+      "correct": true
+    }
+  ]
+}

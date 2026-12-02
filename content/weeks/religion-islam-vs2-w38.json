@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w38",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 38,
+  "emoji": "🌍",
+  "title": {
+    "de": "Unsere Erde schützen",
+    "tr": "Dünyamızı korumak"
+  },
+  "summary": {
+    "de": "Allah hat uns die Erde anvertraut.",
+    "tr": "Allah dünyayı bize emanet etti."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, wie ich die Umwelt schütze.",
+      "tr": "Çevreyi nasıl koruduğumu söyleyebilirim."
+    },
+    {
+      "de": "Ich kann Müll richtig trennen.",
+      "tr": "Çöpleri doğru ayırabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gute Hüter",
+        "tr": "İyi bekçiler"
+      },
+      "paragraphs": [
+        {
+          "de": "Die Erde ist ein Geschenk von Allah. Wir sollen gut auf sie aufpassen.",
+          "tr": "Dünya Allah'ın bir hediyesidir. Ona iyi bakmalıyız."
+        },
+        {
+          "de": "Wir trennen Müll: Papier, Plastik, Glas und Restmüll.",
+          "tr": "Çöpleri ayırırız: kâğıt, plastik, cam ve diğer çöpler."
+        },
+        {
+          "de": "Wir gehen zu Fuß oder fahren Rad und schalten das Licht aus, wenn wir es nicht brauchen.",
+          "tr": "Yürür ya da bisiklete bineriz ve ihtiyacımız yokken ışığı kapatırız."
+        }
+      ]
+    },
+    {
+      "id": "begriff-umwelt",
+      "type": "concept",
+      "emoji": "♻️",
+      "term": {
+        "de": "die Umwelt schützen",
+        "tr": "Çevreyi korumak"
+      },
+      "explanation": {
+        "de": "Die Umwelt schützen heißt: Natur, Wasser und Luft sauber halten.",
+        "tr": "Çevreyi korumak; doğayı, suyu ve havayı temiz tutmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "trennen",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin kommt eine leere Glasflasche?",
+        "tr": "Boş bir cam şişe nereye atılır?"
+      },
+      "options": [
+        {
+          "de": "in den Glascontainer",
+          "tr": "cam kutusuna"
+        },
+        {
+          "de": "in den Wald",
+          "tr": "ormana"
+        },
+        {
+          "de": "in den Fluss",
+          "tr": "nehre"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "licht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir lassen das Licht immer an.",
+        "tr": "Işığı her zaman açık bırakırız."
+      },
+      "correct": false
+    }
+  ]
+}

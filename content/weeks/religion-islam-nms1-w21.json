@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms1-w21",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 21,
+  "emoji": "📖",
+  "title": {
+    "de": "Koran im Ramadan – Tarawih",
+    "tr": "Ramazan'da Kur'an – teravih"
+  },
+  "summary": {
+    "de": "Im Ramadan steht der Koran im Mittelpunkt.",
+    "tr": "Ramazan'da Kur'an merkezdedir."
+  },
+  "lehrplanArea": {
+    "de": "Der Koran",
+    "tr": "Kur'an"
+  },
+  "goals": [
+    {
+      "de": "Ich kann das Tarawih-Gebet beschreiben.",
+      "tr": "Teravih namazını anlatabilirim."
+    },
+    {
+      "de": "Ich kenne die Tradition der Muqabala/Hatim.",
+      "tr": "Mukabele ve hatim geleneğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nächte mit dem Koran",
+        "tr": "Kur'an'la geçen geceler"
+      },
+      "paragraphs": [
+        {
+          "de": "Jedes Jahr im Ramadan wiederholte der Engel Dschibril mit dem Propheten den Koran.",
+          "tr": "Her yıl Ramazan'da Cebrail, Peygamberimizle birlikte Kur'an'ı tekrar ederdi."
+        },
+        {
+          "de": "Nach dem Nachtgebet beten viele Muslime das Tarawih-Gebet in der Moschee. Oft wird dabei jeden Abend ein Dschuz gelesen.",
+          "tr": "Yatsı namazından sonra birçok Müslüman camide teravih namazı kılar. Çoğu zaman her akşam bir cüz okunur."
+        },
+        {
+          "de": "In türkischen Moscheen heißt das gemeinsame Mitlesen Mukabele. Wer den Koran ganz durchliest, macht ein Hatim.",
+          "tr": "Türk camilerinde birlikte takip ederek okumaya mukabele denir. Kur'an'ı baştan sona okumaya hatim denir."
+        }
+      ]
+    },
+    {
+      "id": "begriff-tarawih",
+      "type": "concept",
+      "emoji": "🌙",
+      "term": {
+        "de": "das Tarawih-Gebet",
+        "tr": "Teravih namazı"
+      },
+      "explanation": {
+        "de": "Ein freiwilliges Nachtgebet im Ramadan.",
+        "tr": "Ramazan'da kılınan gönüllü gece namazı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "dschibril",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tat Dschibril jedes Jahr im Ramadan?",
+        "tr": "Cebrail her yıl Ramazan'da ne yapardı?"
+      },
+      "options": [
+        {
+          "de": "Er wiederholte mit dem Propheten den Koran.",
+          "tr": "Peygamberimizle Kur'an'ı tekrar ederdi."
+        },
+        {
+          "de": "Er brachte Datteln.",
+          "tr": "Hurma getirirdi."
+        },
+        {
+          "de": "Nichts Besonderes.",
+          "tr": "Özel bir şey yapmazdı."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "hatim",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Hatim bedeutet, den ganzen Koran zu lesen.",
+        "tr": "Hatim, Kur'an'ın tamamını okumaktır."
+      },
+      "correct": true
+    }
+  ]
+}

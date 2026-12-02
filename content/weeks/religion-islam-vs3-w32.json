@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs3-w32",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 32,
+  "emoji": "💐",
+  "title": {
+    "de": "Das Paradies liegt unter den Füßen der Mütter",
+    "tr": "Cennet annelerin ayakları altındadır"
+  },
+  "summary": {
+    "de": "Zum Muttertag denken wir über die Rolle der Mütter nach.",
+    "tr": "Anneler Günü'nde annelerin önemi üzerine düşünüyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne den Hadith über die Mütter.",
+      "tr": "Annelerle ilgili hadisi bilirim."
+    },
+    {
+      "de": "Ich kann zeigen, wie ich meine Mutter ehre.",
+      "tr": "Anneme nasıl saygı gösterdiğimi gösterebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Danke, Mama",
+        "tr": "Teşekkürler anne"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran erinnert daran: Die Mutter trug ihr Kind unter Mühen und zog es groß (31:14).",
+          "tr": "Kur'an şunu hatırlatır: Annesi onu zahmet üstüne zahmetle taşıdı ve büyüttü (31:14)."
+        },
+        {
+          "de": "Ein Mann wollte in den Kampf ziehen. Der Prophet fragte: Lebt deine Mutter? Dann bleib bei ihr, denn das Paradies liegt unter ihren Füßen.",
+          "tr": "Bir adam savaşa gitmek istedi. Peygamberimiz sordu: Annen hayatta mı? O hâlde onun yanında kal, çünkü cennet onun ayakları altındadır."
+        },
+        {
+          "de": "Auch wer keine Mutter mehr hat oder bei Pflegeeltern lebt, kann für sie beten und Menschen ehren, die für ihn sorgen.",
+          "tr": "Annesi hayatta olmayan ya da koruyucu ailede yaşayan biri de onun için dua edebilir ve kendisine bakan insanlara saygı gösterebilir."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "daily-life"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "muehe",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Koran trug die Mutter ihr Kind unter Mühen.",
+        "tr": "Kur'an'a göre anne çocuğunu zahmetle taşıdı."
+      },
+      "correct": true
+    },
+    {
+      "id": "paradies",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo liegt laut Hadith das Paradies?",
+        "tr": "Hadise göre cennet nerededir?"
+      },
+      "options": [
+        {
+          "de": "unter den Füßen der Mütter",
+          "tr": "annelerin ayakları altında"
+        },
+        {
+          "de": "auf einem Berg",
+          "tr": "bir dağın üstünde"
+        },
+        {
+          "de": "im Meer",
+          "tr": "denizde"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

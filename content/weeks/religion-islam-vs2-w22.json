@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w22",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 22,
+  "emoji": "🎁",
+  "title": {
+    "de": "Gute Taten im Ramadan",
+    "tr": "Ramazan'da iyilikler"
+  },
+  "summary": {
+    "de": "Im Ramadan sammeln wir besonders viele gute Taten.",
+    "tr": "Ramazan'da özellikle çok iyilik yaparız."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann drei gute Taten für den Ramadan planen.",
+      "tr": "Ramazan için üç iyilik planlayabilirim."
+    },
+    {
+      "de": "Ich weiß, was Sadaqa ist.",
+      "tr": "Sadakanın ne olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mein Ramadan-Kalender",
+        "tr": "Ramazan takvimim"
+      },
+      "paragraphs": [
+        {
+          "de": "Emir macht einen Ramadan-Kalender. Für jeden Tag schreibt er eine gute Tat auf.",
+          "tr": "Emir bir Ramazan takvimi yapıyor. Her gün için bir iyilik yazıyor."
+        },
+        {
+          "de": "Montag: der Oma helfen. Dienstag: ein Spielzeug spenden. Mittwoch: jemanden trösten.",
+          "tr": "Pazartesi: nineme yardım etmek. Salı: bir oyuncak bağışlamak. Çarşamba: birini teselli etmek."
+        },
+        {
+          "de": "Jede gute Tat für andere ist eine Sadaqa – auch ein Lächeln.",
+          "tr": "Başkası için yapılan her iyilik bir sadakadır; bir gülümseme bile."
+        }
+      ]
+    },
+    {
+      "id": "begriff-sadaqa",
+      "type": "concept",
+      "emoji": "😊",
+      "term": {
+        "de": "die Sadaqa",
+        "tr": "Sadaka"
+      },
+      "explanation": {
+        "de": "Sadaqa ist eine gute Tat oder Gabe für andere.",
+        "tr": "Sadaka, başkaları için yapılan iyilik ya da bağıştır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "laecheln",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch ein Lächeln kann Sadaqa sein.",
+        "tr": "Bir gülümseme de sadaka olabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "gut",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche ist eine gute Tat?",
+        "tr": "Hangisi bir iyiliktir?"
+      },
+      "options": [
+        {
+          "de": "ein Spielzeug spenden",
+          "tr": "oyuncak bağışlamak"
+        },
+        {
+          "de": "jemanden ärgern",
+          "tr": "birini kızdırmak"
+        },
+        {
+          "de": "Müll liegen lassen",
+          "tr": "çöpü yerde bırakmak"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-nms4-w35",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 35,
+  "emoji": "⛵",
+  "title": {
+    "de": "Nuh – Verantwortung für die Zukunft",
+    "tr": "Hz. Nuh – gelecek için sorumluluk"
+  },
+  "summary": {
+    "de": "Die Arche als Bild für Klimaverantwortung.",
+    "tr": "Klima sorumluluğunun simgesi olarak gemi."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte von Nuh auf heutige Herausforderungen beziehen.",
+      "tr": "Hz. Nuh'un kıssasını bugünkü sorunlarla ilişkilendirebilirim."
+    },
+    {
+      "de": "Ich kann einen eigenen Beitrag zum Klimaschutz planen.",
+      "tr": "İklimi korumak için kendi katkımı planlayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Vorsorge statt Spott",
+        "tr": "Alay yerine önlem"
+      },
+      "paragraphs": [
+        {
+          "de": "Nuh warnte sein Volk lange. Sie hörten nicht, bis es zu spät war. Er aber baute vorausschauend die Arche.",
+          "tr": "Nuh kavmini uzun süre uyardı. Ama çok geç olana kadar dinlemediler. O ise ileriyi görerek gemiyi yaptı."
+        },
+        {
+          "de": "Heute warnen Forscherinnen und Forscher vor der Klimakrise. Wie bei Nuh geht es um Vorsorge für kommende Generationen.",
+          "tr": "Bugün bilim insanları iklim krizine karşı uyarıyor. Nuh'ta olduğu gibi mesele gelecek kuşaklar için önlem almaktır."
+        },
+        {
+          "de": "Jede und jeder kann beitragen: weniger fliegen, regional essen, Energie sparen, sich politisch für Klimaschutz einsetzen.",
+          "tr": "Herkes katkıda bulunabilir: daha az uçmak, yerel ürünler yemek, enerji tasarrufu yapmak, iklim için siyasi olarak çaba göstermek."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-nuh-ortaokul"
+    },
+    {
+      "id": "begriff-vorsorge",
+      "type": "concept",
+      "emoji": "🛟",
+      "term": {
+        "de": "die Vorsorge",
+        "tr": "Önlem"
+      },
+      "explanation": {
+        "de": "Heute handeln, um morgen Schaden zu vermeiden.",
+        "tr": "Yarın zarar görmemek için bugünden harekete geçmek."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "parallele",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was verbindet die Geschichte von Nuh mit der Klimakrise?",
+        "tr": "Nuh kıssasını iklim kriziyle ne birleştirir?"
+      },
+      "options": [
+        {
+          "de": "Vorsorge für kommende Generationen",
+          "tr": "gelecek kuşaklar için önlem"
+        },
+        {
+          "de": "Spaß an Booten",
+          "tr": "teknelere ilgi"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "beitrag",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Jede Person kann zum Klimaschutz beitragen.",
+        "tr": "Herkes iklimi korumaya katkıda bulunabilir."
+      },
+      "correct": true
+    }
+  ]
+}

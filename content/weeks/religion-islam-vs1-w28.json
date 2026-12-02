@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w28",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 28,
+  "emoji": "✅",
+  "title": {
+    "de": "Ich bin ehrlich",
+    "tr": "Ben dürüstüm"
+  },
+  "summary": {
+    "de": "Die Wahrheit sagen – auch wenn es schwer ist.",
+    "tr": "Zor olsa da doğruyu söylemek."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, warum Ehrlichkeit wichtig ist.",
+      "tr": "Dürüstlüğün neden önemli olduğunu bilirim."
+    },
+    {
+      "de": "Ich kann einen Fehler zugeben.",
+      "tr": "Bir hatamı kabul edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die kaputte Vase",
+        "tr": "Kırık vazo"
+      },
+      "paragraphs": [
+        {
+          "de": "Beim Spielen fällt Alis Ball gegen die Vase. Die Vase ist kaputt.",
+          "tr": "Oynarken Ali'nin topu vazoya çarpıyor. Vazo kırılıyor."
+        },
+        {
+          "de": "Ali hat Angst. Aber er sagt: „Mama, das war ich. Es tut mir leid.“",
+          "tr": "Ali korkuyor. Ama \"Anne, ben yaptım. Özür dilerim\" diyor."
+        },
+        {
+          "de": "Mama umarmt ihn: „Danke, dass du ehrlich bist.“ Der Prophet Muhammad hat immer die Wahrheit gesagt.",
+          "tr": "Annesi ona sarılıyor: \"Dürüst olduğun için teşekkürler.\" Peygamberimiz her zaman doğruyu söylerdi."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ehrlich",
+      "type": "concept",
+      "emoji": "✅",
+      "term": {
+        "de": "ehrlich sein",
+        "tr": "Dürüst olmak"
+      },
+      "explanation": {
+        "de": "Ehrlich sein heißt: die Wahrheit sagen.",
+        "tr": "Dürüst olmak, doğruyu söylemektir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ali",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was macht Ali?",
+        "tr": "Ali ne yapıyor?"
+      },
+      "options": [
+        {
+          "de": "Er sagt die Wahrheit.",
+          "tr": "Doğruyu söylüyor."
+        },
+        {
+          "de": "Er versteckt sich.",
+          "tr": "Saklanıyor."
+        },
+        {
+          "de": "Er sagt, es war die Katze.",
+          "tr": "Kedinin yaptığını söylüyor."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "prophet",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet Muhammad hat immer die Wahrheit gesagt.",
+        "tr": "Peygamberimiz her zaman doğruyu söylerdi."
+      },
+      "correct": true
+    }
+  ]
+}

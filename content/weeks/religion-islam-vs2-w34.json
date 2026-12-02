@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w34",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 34,
+  "emoji": "🕊️",
+  "title": {
+    "de": "Verzeihen können",
+    "tr": "Affedebilmek"
+  },
+  "summary": {
+    "de": "Verzeihen macht das Herz leicht.",
+    "tr": "Affetmek kalbi hafifletir."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann jemandem verzeihen.",
+      "tr": "Birini affedebilirim."
+    },
+    {
+      "de": "Ich kann mich entschuldigen.",
+      "tr": "Özür dileyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Streit im Pausenhof",
+        "tr": "Teneffüste kavga"
+      },
+      "paragraphs": [
+        {
+          "de": "Jonas hat Amira geschubst. Amira ist wütend und traurig.",
+          "tr": "Jonas, Amira'yı itti. Amira hem kızgın hem üzgün."
+        },
+        {
+          "de": "Später kommt Jonas und sagt: „Es tut mir leid.“ Amira überlegt kurz und sagt: „Okay, ich verzeihe dir.“",
+          "tr": "Sonra Jonas gelip \"Özür dilerim\" diyor. Amira biraz düşünüyor ve \"Tamam, seni affediyorum\" diyor."
+        },
+        {
+          "de": "Im Koran steht: Sie sollen verzeihen. Wollt ihr nicht, dass Allah euch verzeiht?",
+          "tr": "Kur'an'da şöyle buyrulur: Affetsinler. Allah'ın sizi affetmesini istemez misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-verzeihen",
+      "type": "concept",
+      "emoji": "🕊️",
+      "term": {
+        "de": "verzeihen",
+        "tr": "Affetmek"
+      },
+      "explanation": {
+        "de": "Verzeihen heißt: nicht mehr böse sein, wenn jemand sich entschuldigt.",
+        "tr": "Affetmek, biri özür dilediğinde artık kızgın olmamaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "jonas",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt Jonas?",
+        "tr": "Jonas ne diyor?"
+      },
+      "options": [
+        {
+          "de": "Es tut mir leid.",
+          "tr": "Özür dilerim."
+        },
+        {
+          "de": "Selber schuld!",
+          "tr": "Kendi suçun!"
+        },
+        {
+          "de": "Gar nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "leicht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Verzeihen kann das Herz leicht machen.",
+        "tr": "Affetmek kalbi hafifletebilir."
+      },
+      "correct": true
+    }
+  ]
+}

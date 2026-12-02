@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w26",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 26,
+  "emoji": "🧺",
+  "title": {
+    "de": "Musa im Körbchen",
+    "tr": "Sepetteki Musa"
+  },
+  "summary": {
+    "de": "Allah beschützt das Baby Musa.",
+    "tr": "Allah bebek Musa'yı korur."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann die Geschichte vom Baby Musa erzählen.",
+      "tr": "Bebek Musa'nın hikâyesini anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass Allah uns beschützt.",
+      "tr": "Allah'ın bizi koruduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Im Fluss",
+        "tr": "Nehirde"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein böser König wollte den kleinen Jungen schaden. Musas Mutter hatte Angst.",
+          "tr": "Kötü bir kral küçük erkek çocuklara zarar vermek istiyordu. Musa'nın annesi korktu."
+        },
+        {
+          "de": "Allah sagte ihr: Leg Musa in ein Körbchen auf den Fluss. Ich passe auf ihn auf.",
+          "tr": "Allah ona dedi ki: Musa'yı bir sepete koy ve nehre bırak. Ben onu korurum."
+        },
+        {
+          "de": "Eine freundliche Frau fand das Körbchen. Und bald war Musa wieder bei seiner Mutter.",
+          "tr": "İyi kalpli bir kadın sepeti buldu. Kısa süre sonra Musa yeniden annesine kavuştu."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ilkokul"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "korb",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin legte die Mutter Musa?",
+        "tr": "Annesi Musa'yı nereye koydu?"
+      },
+      "options": [
+        {
+          "de": "in ein Körbchen auf dem Fluss",
+          "tr": "nehirdeki bir sepete"
+        },
+        {
+          "de": "in ein Bett",
+          "tr": "bir yatağa"
+        },
+        {
+          "de": "in ein Auto",
+          "tr": "bir arabaya"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "mutter",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Musa kam wieder zu seiner Mutter zurück.",
+        "tr": "Musa yeniden annesine kavuştu."
+      },
+      "correct": true
+    }
+  ]
+}

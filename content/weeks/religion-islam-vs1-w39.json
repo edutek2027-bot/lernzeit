@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w39",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 39,
+  "emoji": "☀️",
+  "title": {
+    "de": "Hurra, Sommerferien!",
+    "tr": "Yaşasın, yaz tatili!"
+  },
+  "summary": {
+    "de": "Wir schauen zurück und wünschen uns schöne Ferien.",
+    "tr": "Geriye bakıyor ve birbirimize güzel bir tatil diliyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, was mir im Religionsunterricht gefallen hat.",
+      "tr": "Din dersinde neyi sevdiğimi söyleyebilirim."
+    },
+    {
+      "de": "Ich kann eine Dua für die Ferien sprechen.",
+      "tr": "Tatil için dua edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein tolles Jahr",
+        "tr": "Harika bir yıl"
+      },
+      "paragraphs": [
+        {
+          "de": "Das erste Schuljahr ist vorbei! Wir haben viel über Allah, die Propheten und gute Taten gelernt.",
+          "tr": "Birinci sınıf bitti! Allah, peygamberler ve güzel davranışlar hakkında çok şey öğrendik."
+        },
+        {
+          "de": "In den Ferien spielen wir, besuchen Familie und ruhen uns aus.",
+          "tr": "Tatilde oynar, aileyi ziyaret eder ve dinleniriz."
+        },
+        {
+          "de": "Wir beten: „Allah, beschütze uns in den Ferien und lass uns gesund wiederkommen.“",
+          "tr": "Dua ederiz: \"Allah'ım, tatilde bizi koru ve sağlıkla geri dönmemizi nasip et.\""
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gelernt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worüber haben wir gelernt?",
+        "tr": "Ne hakkında öğrendik?"
+      },
+      "options": [
+        {
+          "de": "über Allah und die Propheten",
+          "tr": "Allah ve peygamberler hakkında"
+        },
+        {
+          "de": "über Autos",
+          "tr": "arabalar hakkında"
+        },
+        {
+          "de": "über Raketen",
+          "tr": "roketler hakkında"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "ferien",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In den Ferien können wir uns ausruhen.",
+        "tr": "Tatilde dinlenebiliriz."
+      },
+      "correct": true
+    }
+  ]
+}

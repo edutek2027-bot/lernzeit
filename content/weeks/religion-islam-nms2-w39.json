@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w39",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 39,
+  "emoji": "🎒",
+  "title": {
+    "de": "Rückblick auf die 2. Klasse NMS",
+    "tr": "Ortaokul 2. sınıfa geriye bakış"
+  },
+  "summary": {
+    "de": "Werte, die mich durch das Jahr begleitet haben.",
+    "tr": "Yıl boyunca bana eşlik eden değerler."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann zentrale Werte des Jahres nennen.",
+      "tr": "Yılın temel değerlerini sayabilirim."
+    },
+    {
+      "de": "Ich kann einen Vorsatz für das nächste Jahr formulieren.",
+      "tr": "Gelecek yıl için bir niyet belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ehrlich, gerecht, geduldig",
+        "tr": "Dürüst, adil, sabırlı"
+      },
+      "paragraphs": [
+        {
+          "de": "Dieses Jahr standen Werte im Mittelpunkt: Ehrlichkeit, Gerechtigkeit, Geduld und Respekt im Dialog.",
+          "tr": "Bu yıl değerler merkezdeydi: dürüstlük, adalet, sabır ve diyalogda saygı."
+        },
+        {
+          "de": "Wir haben Propheten als Vorbilder kennengelernt – und Menschen wie Bilal, Aischa und Husain.",
+          "tr": "Peygamberleri örnek olarak tanıdık; Bilal, Âişe ve Hüseyin gibi insanları da."
+        },
+        {
+          "de": "Welcher dieser Werte ist mir am wichtigsten – und wie will ich ihn nächstes Jahr leben?",
+          "tr": "Bu değerlerden hangisi benim için en önemlisi ve gelecek yıl onu nasıl yaşamak istiyorum?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-vorbild",
+      "type": "concept",
+      "emoji": "🌟",
+      "term": {
+        "de": "das Vorbild",
+        "tr": "Örnek insan"
+      },
+      "explanation": {
+        "de": "Ein Mensch, dessen Verhalten uns inspiriert.",
+        "tr": "Davranışlarıyla bize ilham veren insan."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "werte",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Werte standen im Mittelpunkt?",
+        "tr": "Hangi değerler merkezdeydi?"
+      },
+      "options": [
+        {
+          "de": "Ehrlichkeit, Gerechtigkeit, Geduld",
+          "tr": "dürüstlük, adalet, sabır"
+        },
+        {
+          "de": "Reichtum und Ruhm",
+          "tr": "zenginlik ve şöhret"
+        },
+        {
+          "de": "Macht und Stärke",
+          "tr": "güç ve kuvvet"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vorsatz",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Einen guten Vorsatz kann man konkret planen.",
+        "tr": "Güzel bir niyet somut olarak planlanabilir."
+      },
+      "correct": true
+    }
+  ]
+}

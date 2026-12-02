@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs4-w28",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 28,
+  "emoji": "📱",
+  "title": {
+    "de": "Ehrlich auch online",
+    "tr": "İnternette de dürüst olmak"
+  },
+  "summary": {
+    "de": "Islamische Werte gelten auch im Internet.",
+    "tr": "İslami değerler internette de geçerlidir."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Regeln für faires Verhalten im Netz.",
+      "tr": "İnternette adil davranma kurallarını bilirim."
+    },
+    {
+      "de": "Ich weiß, was ich bei gemeinen Nachrichten tue.",
+      "tr": "Kötü mesajlar alınca ne yapacağımı bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Gute Worte – auch im Chat",
+        "tr": "Güzel söz – sohbette de"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Sprecht zu den Menschen auf schöne Weise (2:83). Das gilt auch in Chats und Spielen.",
+          "tr": "Kur'an'da şöyle buyrulur: İnsanlara güzel söz söyleyin (2:83). Bu, sohbetlerde ve oyunlarda da geçerlidir."
+        },
+        {
+          "de": "Wir geben uns online nicht als jemand anderer aus und teilen keine Fotos ohne Erlaubnis.",
+          "tr": "İnternette başkası gibi davranmayız ve izin almadan fotoğraf paylaşmayız."
+        },
+        {
+          "de": "Wenn jemand gemein schreibt: nicht antworten, Screenshot machen und einem Erwachsenen zeigen.",
+          "tr": "Biri kötü bir şey yazarsa: cevap vermemek, ekran görüntüsü almak ve bir büyüğe göstermek."
+        }
+      ]
+    },
+    {
+      "id": "begriff-netiquette",
+      "type": "concept",
+      "emoji": "💻",
+      "term": {
+        "de": "faires Verhalten im Netz",
+        "tr": "İnternette adil davranış"
+      },
+      "explanation": {
+        "de": "Im Internet gelten dieselben Werte wie im echten Leben.",
+        "tr": "İnternette de gerçek hayattaki değerler geçerlidir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gemein",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was tue ich bei einer gemeinen Nachricht?",
+        "tr": "Kötü bir mesaj alınca ne yaparım?"
+      },
+      "options": [
+        {
+          "de": "Screenshot machen und einem Erwachsenen zeigen",
+          "tr": "ekran görüntüsü alıp bir büyüğe göstermek"
+        },
+        {
+          "de": "gemein zurückschreiben",
+          "tr": "kötü bir cevap yazmak"
+        },
+        {
+          "de": "an alle weiterleiten",
+          "tr": "herkese iletmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "foto",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fotos von anderen teilen wir nur mit Erlaubnis.",
+        "tr": "Başkalarının fotoğraflarını sadece izinle paylaşırız."
+      },
+      "correct": true
+    }
+  ]
+}

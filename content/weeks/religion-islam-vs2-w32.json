@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w32",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 32,
+  "emoji": "💐",
+  "title": {
+    "de": "Mama und Papa ehren",
+    "tr": "Anne babaya saygı"
+  },
+  "summary": {
+    "de": "Wir zeigen unseren Eltern, dass wir sie lieben.",
+    "tr": "Anne babamıza onları sevdiğimizi gösteriyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, was der Koran über die Eltern sagt.",
+      "tr": "Kur'an'ın anne baba hakkında ne dediğini bilirim."
+    },
+    {
+      "de": "Ich kann meinen Eltern eine Freude machen.",
+      "tr": "Anne babamı sevindirebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Mit Liebe",
+        "tr": "Sevgiyle"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Seid gut zu euren Eltern und sprecht freundlich mit ihnen.",
+          "tr": "Kur'an'da şöyle buyrulur: Anne babanıza iyilik edin ve onlarla güzel konuşun."
+        },
+        {
+          "de": "Am Muttertag malen viele Kinder ein Bild oder pflücken Blumen.",
+          "tr": "Anneler Günü'nde birçok çocuk resim yapar ya da çiçek toplar."
+        },
+        {
+          "de": "Aber wir können unseren Eltern jeden Tag danke sagen – mit Worten und mit Taten.",
+          "tr": "Ama anne babamıza her gün teşekkür edebiliriz: sözlerimizle ve davranışlarımızla."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "daily-life"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "koran",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagt der Koran über die Eltern?",
+        "tr": "Kur'an anne baba hakkında ne der?"
+      },
+      "options": [
+        {
+          "de": "Seid gut zu ihnen.",
+          "tr": "Onlara iyilik edin."
+        },
+        {
+          "de": "Hört nie auf sie.",
+          "tr": "Onları hiç dinlemeyin."
+        },
+        {
+          "de": "Nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "jeden",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir können unseren Eltern jeden Tag danke sagen.",
+        "tr": "Anne babamıza her gün teşekkür edebiliriz."
+      },
+      "correct": true
+    }
+  ]
+}

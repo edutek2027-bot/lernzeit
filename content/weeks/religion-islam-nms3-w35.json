@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w35",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 35,
+  "emoji": "🗨️",
+  "title": {
+    "de": "Konflikte gewaltfrei lösen",
+    "tr": "Çatışmaları şiddetsiz çözmek"
+  },
+  "summary": {
+    "de": "Mit Worten statt mit Fäusten.",
+    "tr": "Yumrukla değil sözle."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Schritte der gewaltfreien Kommunikation.",
+      "tr": "Şiddetsiz iletişimin adımlarını bilirim."
+    },
+    {
+      "de": "Ich kann sie in einem Rollenspiel anwenden.",
+      "tr": "Bunları bir canlandırmada uygulayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Das Gute abwehren",
+        "tr": "Kötülüğü iyilikle savmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran sagt: Wehre das Schlechte mit dem ab, was besser ist – dann wird dein Feind wie ein enger Freund (41:34).",
+          "tr": "Kur'an şöyle der: Kötülüğü en güzel şekilde sav; o zaman aranızda düşmanlık bulunan kişi sıcak bir dost gibi olur (41:34)."
+        },
+        {
+          "de": "Gewaltfreie Kommunikation hat vier Schritte: Beobachten ohne zu bewerten, Gefühle benennen, Bedürfnisse ausdrücken, eine Bitte formulieren.",
+          "tr": "Şiddetsiz iletişimin dört adımı vardır: yargılamadan gözlemlemek, duyguları söylemek, ihtiyaçları ifade etmek, bir rica dile getirmek."
+        },
+        {
+          "de": "Beispiel: „Als du mein Heft genommen hast, war ich wütend, weil ich es brauche. Bitte frag mich vorher.“",
+          "tr": "Örnek: \"Defterimi aldığında kızdım, çünkü ona ihtiyacım var. Lütfen önce bana sor.\""
+        }
+      ]
+    },
+    {
+      "id": "begriff-gfk",
+      "type": "concept",
+      "emoji": "🗨️",
+      "term": {
+        "de": "gewaltfreie Kommunikation",
+        "tr": "Şiddetsiz iletişim"
+      },
+      "explanation": {
+        "de": "Eine Methode, Konflikte durch ehrliches und respektvolles Sprechen zu lösen.",
+        "tr": "Çatışmaları dürüst ve saygılı konuşarak çözme yöntemi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "schritt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist ein Schritt der gewaltfreien Kommunikation?",
+        "tr": "Hangisi şiddetsiz iletişimin bir adımıdır?"
+      },
+      "options": [
+        {
+          "de": "Gefühle benennen",
+          "tr": "duyguları söylemek"
+        },
+        {
+          "de": "den anderen beleidigen",
+          "tr": "karşıdakine hakaret etmek"
+        },
+        {
+          "de": "schweigen und schmollen",
+          "tr": "susup küsmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vers",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut 41:34 kann aus einem Feind ein Freund werden.",
+        "tr": "41:34'e göre düşman dosta dönüşebilir."
+      },
+      "correct": true
+    }
+  ]
+}

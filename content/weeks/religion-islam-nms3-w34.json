@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms3-w34",
+  "version": 1,
+  "courseId": "religion-islam-nms3-2026-27",
+  "week": 34,
+  "emoji": "🗳️",
+  "title": {
+    "de": "Schura und Demokratie",
+    "tr": "Şûra ve demokrasi"
+  },
+  "summary": {
+    "de": "Mitbestimmung im Islam und im demokratischen Staat.",
+    "tr": "İslam'da ve demokratik devlette katılım."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann das Prinzip der Schura erklären.",
+      "tr": "Şûra ilkesini açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Verbindungen zur Demokratie in Österreich herstellen.",
+      "tr": "Avusturya'daki demokrasiyle bağlantı kurabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Beratet euch",
+        "tr": "Danışın"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran beschreibt die Gläubigen als Menschen, deren Angelegenheiten durch gegenseitige Beratung geregelt werden (42:38).",
+          "tr": "Kur'an, müminleri işlerini aralarında danışarak yürüten insanlar olarak tanımlar (42:38)."
+        },
+        {
+          "de": "Der Prophet beriet sich oft mit seinen Gefährten – auch mit Frauen – und folgte manchmal ihrer Meinung statt seiner eigenen.",
+          "tr": "Peygamberimiz sık sık arkadaşlarıyla, kadınlar dahil, istişare eder ve bazen kendi görüşü yerine onların görüşüne uyardı."
+        },
+        {
+          "de": "In Österreich können Jugendliche ab 16 wählen. Auch in der Schule gibt es Mitbestimmung, etwa durch Klassen- und Schulsprecher.",
+          "tr": "Avusturya'da gençler 16 yaşından itibaren oy kullanabilir. Okulda da sınıf ve okul temsilcileri aracılığıyla katılım vardır."
+        }
+      ]
+    },
+    {
+      "id": "begriff-schura",
+      "type": "concept",
+      "emoji": "🗣️",
+      "term": {
+        "de": "die Schura",
+        "tr": "Şûra"
+      },
+      "explanation": {
+        "de": "Gegenseitige Beratung bei gemeinsamen Angelegenheiten.",
+        "tr": "Ortak işlerde karşılıklı danışma."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "alter",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Ab welchem Alter darf man in Österreich wählen?",
+        "tr": "Avusturya'da kaç yaşından itibaren oy kullanılabilir?"
+      },
+      "options": [
+        {
+          "de": "ab 16",
+          "tr": "16"
+        },
+        {
+          "de": "ab 21",
+          "tr": "21"
+        },
+        {
+          "de": "ab 12",
+          "tr": "12"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "beratung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Der Prophet beriet sich oft mit seinen Gefährten.",
+        "tr": "Peygamberimiz sık sık arkadaşlarıyla istişare ederdi."
+      },
+      "correct": true
+    }
+  ]
+}

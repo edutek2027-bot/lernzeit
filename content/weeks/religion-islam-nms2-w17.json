@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-nms2-w17",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 17,
+  "emoji": "🕌",
+  "title": {
+    "de": "Jerusalem – heilige Stadt",
+    "tr": "Kudüs – kutsal şehir"
+  },
+  "summary": {
+    "de": "Die Nachtreise und die Bedeutung Jerusalems für drei Religionen.",
+    "tr": "Gece yolculuğu ve Kudüs'ün üç din için önemi."
+  },
+  "lehrplanArea": {
+    "de": "Religionen im Dialog",
+    "tr": "Dinler arası diyalog"
+  },
+  "goals": [
+    {
+      "de": "Ich kann heilige Orte Jerusalems den Religionen zuordnen.",
+      "tr": "Kudüs'teki kutsal yerleri dinlerle eşleştirebilirim."
+    },
+    {
+      "de": "Ich kann den Vertrag Umars mit Jerusalem erklären.",
+      "tr": "Ömer'in Kudüs halkıyla yaptığı anlaşmayı açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine Stadt, drei Religionen",
+        "tr": "Bir şehir, üç din"
+      },
+      "paragraphs": [
+        {
+          "de": "In Jerusalem stehen die Westmauer (Klagemauer) der Juden, die Grabeskirche der Christen sowie der Felsendom und die al-Aqsa-Moschee der Muslime.",
+          "tr": "Kudüs'te Yahudilerin Batı Duvarı (Ağlama Duvarı), Hristiyanların Kutsal Kabir Kilisesi, Müslümanların Kubbetü's-Sahra'sı ve Mescid-i Aksa'sı bulunur."
+        },
+        {
+          "de": "Von hier aus stieg der Prophet bei der Nachtreise in den Himmel auf.",
+          "tr": "Peygamberimiz gece yolculuğunda buradan göklere yükseldi."
+        },
+        {
+          "de": "Als Umar 638 nach Jerusalem kam, garantierte er den Christen Schutz für ihre Kirchen und ihr Leben. Er betete bewusst außerhalb der Grabeskirche, damit niemand sie später zur Moschee machte.",
+          "tr": "Ömer 638'de Kudüs'e geldiğinde Hristiyanlara kiliselerinin ve canlarının güvencesini verdi. Kimse daha sonra burayı camiye çevirmesin diye bilerek Kutsal Kabir Kilisesi'nin dışında namaz kıldı."
+        }
+      ]
+    },
+    {
+      "id": "begriff-felsendom",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "der Felsendom",
+        "tr": "Kubbetü's-Sahra"
+      },
+      "explanation": {
+        "de": "Ein Bauwerk über dem Felsen, von dem der Prophet aufgestiegen sein soll.",
+        "tr": "Peygamberimizin yükseldiği kabul edilen kayanın üzerindeki yapı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "orte",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Westmauer",
+            "tr": "Batı Duvarı"
+          },
+          "right": {
+            "de": "Judentum",
+            "tr": "Yahudilik"
+          }
+        },
+        {
+          "left": {
+            "de": "Grabeskirche",
+            "tr": "Kutsal Kabir Kilisesi"
+          },
+          "right": {
+            "de": "Christentum",
+            "tr": "Hristiyanlık"
+          }
+        },
+        {
+          "left": {
+            "de": "al-Aqsa-Moschee",
+            "tr": "Mescid-i Aksa"
+          },
+          "right": {
+            "de": "Islam",
+            "tr": "İslam"
+          }
+        }
+      ]
+    },
+    {
+      "id": "umar",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Umar garantierte den Christen in Jerusalem Schutz.",
+        "tr": "Ömer Kudüs'teki Hristiyanlara güvence verdi."
+      },
+      "correct": true
+    }
+  ]
+}

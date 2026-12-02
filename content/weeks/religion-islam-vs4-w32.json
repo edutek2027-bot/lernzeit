@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs4-w32",
+  "version": 1,
+  "courseId": "religion-islam-vs4-2026-27",
+  "week": 32,
+  "emoji": "💐",
+  "title": {
+    "de": "Eltern ehren – mit Worten und Taten",
+    "tr": "Anne babaya saygı – söz ve davranışla"
+  },
+  "summary": {
+    "de": "Wir überlegen, wie wir unseren Eltern danken.",
+    "tr": "Anne babamıza nasıl teşekkür edeceğimizi düşünüyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne die Dua für die Eltern aus dem Koran.",
+      "tr": "Kur'an'daki anne baba duasını bilirim."
+    },
+    {
+      "de": "Ich kann einen Dankesbrief schreiben.",
+      "tr": "Bir teşekkür mektubu yazabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Rabbi rhamhuma",
+        "tr": "Rabbi'rhamhumâ"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Koran lehrt eine Dua: „Mein Herr, erbarme dich ihrer, so wie sie mich aufgezogen haben, als ich klein war“ (17:24).",
+          "tr": "Kur'an bir dua öğretir: \"Rabbim, onlar beni küçükken nasıl yetiştirdilerse sen de onlara öyle merhamet et\" (17:24)."
+        },
+        {
+          "de": "Eltern ehren heißt: freundlich sprechen, zuhören, im Haushalt helfen und auch für sie beten.",
+          "tr": "Anne babaya saygı; güzel konuşmak, dinlemek, ev işlerine yardım etmek ve onlar için dua etmektir."
+        },
+        {
+          "de": "Zum Muttertag schreiben wir einen Brief: Wofür bin ich dankbar?",
+          "tr": "Anneler Günü için bir mektup yazıyoruz: Neler için minnettarım?"
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "daily-life"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "dua",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Worum bitten wir in der Dua für die Eltern?",
+        "tr": "Anne baba duasında ne isteriz?"
+      },
+      "options": [
+        {
+          "de": "um Allahs Erbarmen für sie",
+          "tr": "onlara Allah'ın merhametini"
+        },
+        {
+          "de": "um neue Spielsachen",
+          "tr": "yeni oyuncaklar"
+        },
+        {
+          "de": "um mehr Taschengeld",
+          "tr": "daha fazla harçlık"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "helfen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Haushalt helfen ist eine Art, Eltern zu ehren.",
+        "tr": "Ev işlerine yardım etmek anne babaya saygının bir yoludur."
+      },
+      "correct": true
+    }
+  ]
+}

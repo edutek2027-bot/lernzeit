@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w18",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 18,
+  "emoji": "👁️",
+  "title": {
+    "de": "Das Unsichtbare – Ghaib",
+    "tr": "Gayb – görünmeyen"
+  },
+  "summary": {
+    "de": "Glauben an das, was man nicht sieht.",
+    "tr": "Görmediğimiz şeylere iman."
+  },
+  "lehrplanArea": {
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was „Ghaib“ bedeutet.",
+      "tr": "\"Gayb\"ın ne demek olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kann Beispiele für Unsichtbares im Alltag nennen.",
+      "tr": "Günlük hayattan görünmeyen şeylere örnek verebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Glauben ohne Sehen",
+        "tr": "Görmeden inanmak"
+      },
+      "paragraphs": [
+        {
+          "de": "Gleich am Anfang von Sure al-Baqara werden die Gläubigen beschrieben als die, die an das Verborgene (Ghaib) glauben (2:3).",
+          "tr": "Bakara Suresi'nin hemen başında müminler gayba inananlar olarak tanımlanır (2:3)."
+        },
+        {
+          "de": "Zum Ghaib gehören Allah, die Engel, das Jenseits und die Zukunft.",
+          "tr": "Gayba Allah, melekler, ahiret ve gelecek dahildir."
+        },
+        {
+          "de": "Auch im Alltag vertrauen wir auf Unsichtbares: Liebe, Gedanken, Gravitation oder WLAN. Man sieht sie nicht, aber ihre Wirkung.",
+          "tr": "Günlük hayatta da görünmeyen şeylere güveniriz: sevgi, düşünceler, yer çekimi ya da kablosuz internet. Onları görmeyiz ama etkilerini görürüz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ghaib",
+      "type": "concept",
+      "emoji": "🌫️",
+      "term": {
+        "de": "das Verborgene (Ghaib)",
+        "tr": "Gayb"
+      },
+      "explanation": {
+        "de": "Alles, was den Sinnen verborgen ist und nur Allah ganz kennt.",
+        "tr": "Duyulardan gizli olan ve tamamını yalnızca Allah'ın bildiği her şey."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gehoert",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zum Ghaib?",
+        "tr": "Hangisi gayba dahildir?"
+      },
+      "options": [
+        {
+          "de": "die Engel",
+          "tr": "melekler"
+        },
+        {
+          "de": "ein Tisch",
+          "tr": "bir masa"
+        },
+        {
+          "de": "ein Baum",
+          "tr": "bir ağaç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "wirkung",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Manches Unsichtbare erkennen wir an seiner Wirkung.",
+        "tr": "Görünmeyen bazı şeyleri etkilerinden tanırız."
+      },
+      "correct": true
+    }
+  ]
+}

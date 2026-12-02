@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w24",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 24,
+  "emoji": "🎉",
+  "title": {
+    "de": "Bayram – das Ramadanfest",
+    "tr": "Bayram – Ramazan Bayramı"
+  },
+  "summary": {
+    "de": "Nach dem Ramadan feiern Muslime ein großes Fest.",
+    "tr": "Ramazan'dan sonra Müslümanlar büyük bir bayram kutlar."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erzählen, wie wir das Ramadanfest feiern.",
+      "tr": "Ramazan Bayramı'nı nasıl kutladığımızı anlatabilirim."
+    },
+    {
+      "de": "Ich kenne den Festgruß „Eid Mubarak“.",
+      "tr": "\"Bayramınız mübarek olsun\" selamını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein froher Tag",
+        "tr": "Sevinçli bir gün"
+      },
+      "paragraphs": [
+        {
+          "de": "Am Morgen ziehen wir schöne Kleider an. Viele gehen zum Festgebet in die Moschee.",
+          "tr": "Sabah güzel kıyafetlerimizi giyeriz. Birçok kişi bayram namazına camiye gider."
+        },
+        {
+          "de": "Wir besuchen Oma und Opa, essen Süßes und bekommen kleine Geschenke.",
+          "tr": "Büyükanne ve büyükbabamızı ziyaret eder, tatlı yer ve küçük hediyeler alırız."
+        },
+        {
+          "de": "Wir sagen: „Eid Mubarak!“ – Gesegnetes Fest!",
+          "tr": "\"Bayramınız mübarek olsun!\" deriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-eid",
+      "type": "concept",
+      "emoji": "🎈",
+      "term": {
+        "de": "Eid Mubarak",
+        "tr": "Bayramınız mübarek olsun"
+      },
+      "explanation": {
+        "de": "So wünschen sich Muslime ein gesegnetes Fest.",
+        "tr": "Müslümanlar bayramda birbirlerine böyle iyi dilekte bulunur."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gruss",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen Muslime zum Fest?",
+        "tr": "Müslümanlar bayramda ne der?"
+      },
+      "options": [
+        {
+          "de": "Eid Mubarak!",
+          "tr": "Bayramınız mübarek olsun!"
+        },
+        {
+          "de": "Gute Nacht!",
+          "tr": "İyi geceler!"
+        },
+        {
+          "de": "Frohe Ostern!",
+          "tr": "Mutlu Paskalyalar!"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "besuch",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Am Fest besuchen wir die Familie.",
+        "tr": "Bayramda aileyi ziyaret ederiz."
+      },
+      "correct": true
+    }
+  ]
+}

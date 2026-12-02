@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w33",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 33,
+  "emoji": "🐑",
+  "title": {
+    "de": "Das Opferfest",
+    "tr": "Kurban Bayramı"
+  },
+  "summary": {
+    "de": "Beim Opferfest teilen Muslime mit armen Menschen.",
+    "tr": "Kurban Bayramı'nda Müslümanlar yoksullarla paylaşır."
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne das zweite große Fest der Muslime.",
+      "tr": "Müslümanların ikinci büyük bayramını bilirim."
+    },
+    {
+      "de": "Ich weiß, dass wir beim Opferfest teilen.",
+      "tr": "Kurban Bayramı'nda paylaştığımızı bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Fest zum Teilen",
+        "tr": "Paylaşma bayramı"
+      },
+      "paragraphs": [
+        {
+          "de": "Das Opferfest ist das zweite große Fest der Muslime.",
+          "tr": "Kurban Bayramı, Müslümanların ikinci büyük bayramıdır."
+        },
+        {
+          "de": "Viele Familien teilen Fleisch: einen Teil für sich, einen Teil für Verwandte und einen Teil für arme Menschen.",
+          "tr": "Birçok aile eti paylaşır: bir kısmı kendileri için, bir kısmı akrabalar için, bir kısmı da yoksullar için."
+        },
+        {
+          "de": "Wir besuchen die Familie und sagen wieder: „Eid Mubarak!“",
+          "tr": "Aileyi ziyaret eder ve yine \"Bayramınız mübarek olsun!\" deriz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-opferfest",
+      "type": "concept",
+      "emoji": "🐑",
+      "term": {
+        "de": "das Opferfest",
+        "tr": "Kurban Bayramı"
+      },
+      "explanation": {
+        "de": "Das Opferfest ist ein Fest, an dem Muslime mit Bedürftigen teilen.",
+        "tr": "Kurban Bayramı, Müslümanların ihtiyaç sahipleriyle paylaştığı bir bayramdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "teilen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Beim Opferfest bekommen auch arme Menschen etwas.",
+        "tr": "Kurban Bayramı'nda yoksullar da pay alır."
+      },
+      "correct": true
+    },
+    {
+      "id": "feste",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele große Feste haben Muslime?",
+        "tr": "Müslümanların kaç büyük bayramı vardır?"
+      },
+      "options": [
+        {
+          "de": "zwei",
+          "tr": "iki"
+        },
+        {
+          "de": "zehn",
+          "tr": "on"
+        },
+        {
+          "de": "keins",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w30",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 30,
+  "emoji": "🧎",
+  "title": {
+    "de": "Konzentration im Gebet – Chuschu",
+    "tr": "Namazda huşu"
+  },
+  "summary": {
+    "de": "Mit dem Herzen beten, nicht nur mit dem Körper.",
+    "tr": "Sadece bedenle değil, kalple namaz kılmak."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, was Chuschu bedeutet.",
+      "tr": "Huşunun ne demek olduğunu açıklayabilirim."
+    },
+    {
+      "de": "Ich kenne Tipps für mehr Konzentration im Gebet.",
+      "tr": "Namazda daha fazla odaklanmak için ipuçları bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Erfolgreich sind die Gläubigen",
+        "tr": "Müminler kurtuluşa ermiştir"
+      },
+      "paragraphs": [
+        {
+          "de": "Sure al-Mu'minun beginnt: Erfolgreich sind die Gläubigen, die in ihrem Gebet demütig sind (23:1–2). Diese Demut heißt Chuschu.",
+          "tr": "Mü'minûn Suresi şöyle başlar: Müminler kurtuluşa ermiştir; onlar namazlarında huşu içindedir (23:1–2)."
+        },
+        {
+          "de": "Abgelenkt sein ist menschlich. Tipps: das Handy weglegen, ruhig beginnen, die Bedeutung der Worte kennen.",
+          "tr": "Dikkatin dağılması insanidir. İpuçları: telefonu bırakmak, sakin başlamak, okunan sözlerin anlamını bilmek."
+        },
+        {
+          "de": "Der Prophet sagte: Bete, als wäre es dein letztes Gebet.",
+          "tr": "Peygamberimiz şöyle buyurdu: Son namazını kılıyormuş gibi namaz kıl."
+        }
+      ]
+    },
+    {
+      "id": "begriff-chuschu",
+      "type": "concept",
+      "emoji": "🤍",
+      "term": {
+        "de": "die Demut im Gebet (Chuschu)",
+        "tr": "Huşu"
+      },
+      "explanation": {
+        "de": "Innere Ruhe und Aufmerksamkeit im Gebet.",
+        "tr": "Namazda iç huzur ve dikkat."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "tipp",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was hilft bei der Konzentration im Gebet?",
+        "tr": "Namazda odaklanmaya ne yardım eder?"
+      },
+      "options": [
+        {
+          "de": "die Bedeutung der Worte kennen",
+          "tr": "sözlerin anlamını bilmek"
+        },
+        {
+          "de": "nebenbei chatten",
+          "tr": "aynı anda mesajlaşmak"
+        },
+        {
+          "de": "sehr schnell beten",
+          "tr": "çok hızlı kılmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "menschlich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Abgelenkt zu sein ist menschlich.",
+        "tr": "Dikkatin dağılması insanidir."
+      },
+      "correct": true
+    }
+  ]
+}

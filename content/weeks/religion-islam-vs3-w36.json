@@ -1,0 +1,117 @@
+{
+  "id": "religion-islam-vs3-w36",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 36,
+  "emoji": "📅",
+  "title": {
+    "de": "Das neue Hidschri-Jahr",
+    "tr": "Yeni hicri yıl"
+  },
+  "summary": {
+    "de": "Wir lernen die Monate des islamischen Kalenders kennen.",
+    "tr": "Hicri takvimin aylarını tanıyoruz."
+  },
+  "lehrplanArea": {
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
+  },
+  "goals": [
+    {
+      "de": "Ich kann vier islamische Monate nennen.",
+      "tr": "Dört hicri ayın adını sayabilirim."
+    },
+    {
+      "de": "Ich weiß, warum der Kalender mit der Hidschra beginnt.",
+      "tr": "Takvimin neden hicretle başladığını bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Zwölf Monate",
+        "tr": "On iki ay"
+      },
+      "paragraphs": [
+        {
+          "de": "Das islamische Jahr 1449 hat begonnen. Der erste Monat heißt Muharram.",
+          "tr": "Hicri 1449 yılı başladı. İlk ayın adı Muharrem'dir."
+        },
+        {
+          "de": "Weitere Monate sind Radschab, Schaban, Ramadan und Dhul-Hiddscha, der Monat der Pilgerfahrt.",
+          "tr": "Diğer aylardan bazıları Recep, Şaban, Ramazan ve hac ayı olan Zilhicce'dir."
+        },
+        {
+          "de": "Der Kalif Umar ließ die Zählung mit der Hidschra beginnen, weil damit eine neue Gemeinschaft in Medina entstand.",
+          "tr": "Halife Ömer, sayımın hicretle başlamasını istedi, çünkü hicretle Medine'de yeni bir toplum doğdu."
+        }
+      ]
+    },
+    {
+      "id": "begriff-muharram",
+      "type": "concept",
+      "emoji": "📅",
+      "term": {
+        "de": "der Muharram",
+        "tr": "Muharrem"
+      },
+      "explanation": {
+        "de": "Der erste Monat des islamischen Jahres.",
+        "tr": "Hicri yılın ilk ayı."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "monate",
+      "type": "matching",
+      "prompt": {
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Muharram",
+            "tr": "Muharrem"
+          },
+          "right": {
+            "de": "erster Monat",
+            "tr": "ilk ay"
+          }
+        },
+        {
+          "left": {
+            "de": "Ramadan",
+            "tr": "Ramazan"
+          },
+          "right": {
+            "de": "Fastenmonat",
+            "tr": "oruç ayı"
+          }
+        },
+        {
+          "left": {
+            "de": "Dhul-Hiddscha",
+            "tr": "Zilhicce"
+          },
+          "right": {
+            "de": "Monat der Pilgerfahrt",
+            "tr": "hac ayı"
+          }
+        }
+      ]
+    },
+    {
+      "id": "umar",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Umar ließ den Kalender mit der Hidschra beginnen.",
+        "tr": "Takvimin hicretle başlamasını Ömer istedi."
+      },
+      "correct": true
+    }
+  ]
+}

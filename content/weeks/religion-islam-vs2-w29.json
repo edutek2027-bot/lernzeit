@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs2-w29",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 29,
+  "emoji": "🏘️",
+  "title": {
+    "de": "Gute Nachbarn",
+    "tr": "İyi komşular"
+  },
+  "summary": {
+    "de": "Der Prophet hat gesagt: Sei gut zu deinen Nachbarn.",
+    "tr": "Peygamberimiz komşulara iyi davranmayı öğütledi."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, wie ich ein guter Nachbar bin.",
+      "tr": "Nasıl iyi bir komşu olabileceğimi söyleyebilirim."
+    },
+    {
+      "de": "Ich weiß, dass das für alle Nachbarn gilt.",
+      "tr": "Bunun bütün komşular için geçerli olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nebenan",
+        "tr": "Yan komşu"
+      },
+      "paragraphs": [
+        {
+          "de": "Frau Huber wohnt neben uns. Sie ist alt und geht langsam.",
+          "tr": "Huber Hanım yanımızda oturuyor. Yaşlı ve yavaş yürüyor."
+        },
+        {
+          "de": "Selim trägt ihr die Einkaufstasche. Frau Huber lacht und sagt: „Danke, du bist ein Schatz!“",
+          "tr": "Selim onun alışveriş çantasını taşıyor. Huber Hanım gülüyor: \"Teşekkürler, sen bir tanesin!\""
+        },
+        {
+          "de": "Der Prophet sagte: Wer an Allah glaubt, soll gut zu seinem Nachbarn sein.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah'a inanan, komşusuna iyi davransın."
+        }
+      ]
+    },
+    {
+      "id": "begriff-nachbar",
+      "type": "concept",
+      "emoji": "🏡",
+      "term": {
+        "de": "der Nachbar",
+        "tr": "Komşu"
+      },
+      "explanation": {
+        "de": "Nachbarn wohnen neben uns. Wir helfen einander.",
+        "tr": "Komşular yakınımızda oturur. Birbirimize yardım ederiz."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "selim",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie hilft Selim?",
+        "tr": "Selim nasıl yardım ediyor?"
+      },
+      "options": [
+        {
+          "de": "Er trägt die Einkaufstasche.",
+          "tr": "Alışveriş çantasını taşıyor."
+        },
+        {
+          "de": "Er klingelt und läuft weg.",
+          "tr": "Zili çalıp kaçıyor."
+        },
+        {
+          "de": "Er ist laut.",
+          "tr": "Gürültü yapıyor."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "alle",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir sind zu allen Nachbarn freundlich.",
+        "tr": "Bütün komşulara nazik davranırız."
+      },
+      "correct": true
+    }
+  ]
+}

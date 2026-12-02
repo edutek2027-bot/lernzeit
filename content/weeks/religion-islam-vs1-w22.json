@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs1-w22",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 22,
+  "emoji": "🥣",
+  "title": {
+    "de": "Teilen im Ramadan",
+    "tr": "Ramazan'da paylaşmak"
+  },
+  "summary": {
+    "de": "Im Ramadan denken wir besonders an andere.",
+    "tr": "Ramazan'da başkalarını özellikle düşünürüz."
+  },
+  "lehrplanArea": {
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
+  },
+  "goals": [
+    {
+      "de": "Ich kann sagen, wie ich im Ramadan teilen kann.",
+      "tr": "Ramazan'da nasıl paylaşabileceğimi söyleyebilirim."
+    },
+    {
+      "de": "Ich weiß, dass Teilen Freude macht.",
+      "tr": "Paylaşmanın sevindirdiğini bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Teller für die Nachbarn",
+        "tr": "Komşuya bir tabak"
+      },
+      "paragraphs": [
+        {
+          "de": "Mama kocht eine Suppe für den Iftar. Elif bringt einen Teller zur Nachbarin.",
+          "tr": "Annem iftar için çorba yapıyor. Elif komşumuza bir tabak götürüyor."
+        },
+        {
+          "de": "Die Nachbarin freut sich sehr. Elif freut sich auch.",
+          "tr": "Komşumuz çok seviniyor. Elif de seviniyor."
+        },
+        {
+          "de": "Im Ramadan teilen Muslime gern: Essen, Kleidung und Zeit.",
+          "tr": "Ramazan'da Müslümanlar seve seve paylaşır: yemek, kıyafet ve zaman."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-paylasmayi-ogrenen-sincap"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "bringt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bringt Elif zur Nachbarin?",
+        "tr": "Elif komşusuna ne götürüyor?"
+      },
+      "options": [
+        {
+          "de": "einen Teller Suppe",
+          "tr": "bir tabak çorba"
+        },
+        {
+          "de": "einen Ball",
+          "tr": "bir top"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "freude",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Teilen macht beide froh.",
+        "tr": "Paylaşmak iki tarafı da sevindirir."
+      },
+      "correct": true
+    }
+  ]
+}

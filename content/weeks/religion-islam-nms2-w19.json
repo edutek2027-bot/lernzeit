@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w19",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 19,
+  "emoji": "🔄",
+  "title": {
+    "de": "Fehler als Chance",
+    "tr": "Fırsat olarak hata"
+  },
+  "summary": {
+    "de": "Aus Fehlern lernen – ein islamischer Blick.",
+    "tr": "Hatalardan öğrenmek – İslami bir bakış."
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann erklären, wie der Islam mit Fehlern umgeht.",
+      "tr": "İslam'ın hatalara nasıl yaklaştığını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann aus einem eigenen Fehler etwas lernen.",
+      "tr": "Kendi hatamdan bir şey öğrenebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Jeder Mensch irrt",
+        "tr": "Her insan hata yapar"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet sagte: Alle Kinder Adams machen Fehler. Die Besten unter denen, die Fehler machen, sind die, die umkehren.",
+          "tr": "Peygamberimiz şöyle buyurdu: Âdemoğlunun hepsi hata yapar. Hata yapanların en hayırlısı tövbe edenlerdir."
+        },
+        {
+          "de": "Auch Gelehrte, die sich bemühen, bekommen laut Hadith Lohn, selbst wenn sie sich irren – doppelten, wenn sie richtig liegen.",
+          "tr": "Bir hadise göre çaba gösteren âlim yanılsa bile sevap alır; doğruyu bulursa iki kat sevap alır."
+        },
+        {
+          "de": "Ein Zeugnis mit Fehlern ist kein Urteil über mich, sondern eine Rückmeldung: Wo kann ich wachsen?",
+          "tr": "Hatalarla dolu bir karne benim hakkımda bir hüküm değil, bir geri bildirimdir: Nerede gelişebilirim?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-ruecksmeldung",
+      "type": "concept",
+      "emoji": "📈",
+      "term": {
+        "de": "die Rückmeldung",
+        "tr": "Geri bildirim"
+      },
+      "explanation": {
+        "de": "Eine Information darüber, was gut lief und was ich verbessern kann.",
+        "tr": "Neyin iyi gittiğine ve neyi geliştirebileceğime dair bilgi."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "beste",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer sind laut Hadith die Besten unter denen, die Fehler machen?",
+        "tr": "Hadise göre hata yapanların en hayırlısı kimlerdir?"
+      },
+      "options": [
+        {
+          "de": "die, die umkehren",
+          "tr": "tövbe edenler"
+        },
+        {
+          "de": "die, die es verstecken",
+          "tr": "saklayanlar"
+        },
+        {
+          "de": "die, die anderen die Schuld geben",
+          "tr": "başkalarını suçlayanlar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "lohn",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer sich ehrlich bemüht und irrt, bekommt laut Hadith trotzdem Lohn.",
+        "tr": "Hadise göre içtenlikle çabalayıp yanılan yine de sevap alır."
+      },
+      "correct": true
+    }
+  ]
+}

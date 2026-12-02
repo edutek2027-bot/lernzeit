@@ -1,0 +1,105 @@
+{
+  "id": "religion-islam-nms1-w27",
+  "version": 1,
+  "courseId": "religion-islam-nms1-2026-27",
+  "week": 27,
+  "emoji": "🌊",
+  "title": {
+    "de": "Musa – Verantwortung übernehmen",
+    "tr": "Hz. Musa – sorumluluk almak"
+  },
+  "summary": {
+    "de": "Musa lernt, Führung und Verantwortung zu tragen.",
+    "tr": "Musa liderlik ve sorumluluk taşımayı öğrenir."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann Stationen aus Musas Leben ordnen.",
+      "tr": "Hz. Musa'nın hayatındaki olayları sıralayabilirim."
+    },
+    {
+      "de": "Ich kann erklären, wie Musa um Unterstützung bat.",
+      "tr": "Hz. Musa'nın nasıl destek istediğini açıklayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Nicht allein",
+        "tr": "Yalnız değil"
+      },
+      "paragraphs": [
+        {
+          "de": "Musa wuchs im Palast des Pharao auf, floh nach Madyan und arbeitete dort als Hirte.",
+          "tr": "Musa Firavun'un sarayında büyüdü, Medyen'e kaçtı ve orada çobanlık yaptı."
+        },
+        {
+          "de": "Am Berg Tur sprach Allah zu ihm und gab ihm eine große Aufgabe. Musa sagte ehrlich: Ich kann nicht gut reden.",
+          "tr": "Tur Dağı'nda Allah onunla konuştu ve ona büyük bir görev verdi. Musa açık yüreklilikle: Ben iyi konuşamıyorum, dedi."
+        },
+        {
+          "de": "Er bat darum, dass sein Bruder Harun ihm helfen darf (20:29–32). Gute Führung heißt auch, Hilfe anzunehmen und im Team zu arbeiten.",
+          "tr": "Kardeşi Harun'un ona yardım etmesini istedi (20:29–32). İyi liderlik, yardım kabul etmek ve ekip olarak çalışmaktır."
+        }
+      ]
+    },
+    {
+      "id": "geschichte",
+      "type": "story",
+      "storyId": "tr-kissa-musa-ortaokul"
+    },
+    {
+      "id": "begriff-fuehrung",
+      "type": "concept",
+      "emoji": "🧭",
+      "term": {
+        "de": "gute Führung",
+        "tr": "İyi liderlik"
+      },
+      "explanation": {
+        "de": "Gute Führung heißt: Verantwortung übernehmen und andere einbeziehen.",
+        "tr": "İyi liderlik, sorumluluk almak ve başkalarını sürece katmaktır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "harun",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Um wessen Hilfe bat Musa?",
+        "tr": "Musa kimin yardımını istedi?"
+      },
+      "options": [
+        {
+          "de": "seines Bruders Harun",
+          "tr": "kardeşi Harun'un"
+        },
+        {
+          "de": "des Pharao",
+          "tr": "Firavun'un"
+        },
+        {
+          "de": "niemandes",
+          "tr": "hiç kimsenin"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "team",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Gute Führung bedeutet, alles allein zu machen.",
+        "tr": "İyi liderlik her şeyi tek başına yapmaktır."
+      },
+      "correct": false
+    }
+  ]
+}

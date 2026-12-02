@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms4-w31",
+  "version": 1,
+  "courseId": "religion-islam-nms4-2026-27",
+  "week": 31,
+  "emoji": "🧎",
+  "title": {
+    "de": "Beten im Alltag",
+    "tr": "Günlük hayatta namaz"
+  },
+  "summary": {
+    "de": "Schule, Arbeit, Reisen – und fünf Gebete.",
+    "tr": "Okul, iş, yolculuk ve beş vakit namaz."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne Erleichterungen beim Gebet.",
+      "tr": "Namazdaki kolaylıkları bilirim."
+    },
+    {
+      "de": "Ich kann das Gebet in meinen Alltag einplanen.",
+      "tr": "Namazı günlük hayatıma yerleştirebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der Islam ist leicht",
+        "tr": "Din kolaylıktır"
+      },
+      "paragraphs": [
+        {
+          "de": "Auf Reisen dürfen Gebete verkürzt und zusammengelegt werden. Wer nicht stehen kann, betet im Sitzen.",
+          "tr": "Yolculukta namazlar kısaltılabilir ve birleştirilebilir. Ayakta duramayan oturarak kılar."
+        },
+        {
+          "de": "Viele Muslime beten in Schule oder Betrieb in einem ruhigen Raum. Ein offenes Gespräch mit Lehrkräften oder Vorgesetzten hilft oft.",
+          "tr": "Birçok Müslüman okulda ya da iş yerinde sessiz bir odada namaz kılar. Öğretmenlerle ya da yöneticilerle açık bir konuşma çoğu zaman yardımcı olur."
+        },
+        {
+          "de": "Der Prophet sagte: Die Religion ist leicht. Wer sie übertreibt, den überwältigt sie.",
+          "tr": "Peygamberimiz şöyle buyurdu: Din kolaydır. Dinde aşırı giden ona yenik düşer."
+        }
+      ]
+    },
+    {
+      "id": "begriff-qasr",
+      "type": "concept",
+      "emoji": "✂️",
+      "term": {
+        "de": "das Verkürzen (Qasr)",
+        "tr": "Kasr"
+      },
+      "explanation": {
+        "de": "Auf Reisen werden Gebete mit vier Einheiten auf zwei verkürzt.",
+        "tr": "Yolculukta dört rekâtlı namazlar iki rekâta indirilir."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "reise",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist auf Reisen beim Gebet erlaubt?",
+        "tr": "Yolculukta namazla ilgili ne serbesttir?"
+      },
+      "options": [
+        {
+          "de": "verkürzen und zusammenlegen",
+          "tr": "kısaltmak ve birleştirmek"
+        },
+        {
+          "de": "ganz weglassen",
+          "tr": "tamamen bırakmak"
+        },
+        {
+          "de": "nur einmal pro Woche beten",
+          "tr": "haftada bir kılmak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "leicht",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Hadith ist die Religion leicht.",
+        "tr": "Hadise göre din kolaydır."
+      },
+      "correct": true
+    }
+  ]
+}

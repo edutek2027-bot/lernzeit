@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs2-w30",
+  "version": 1,
+  "courseId": "religion-islam-vs2-2026-27",
+  "week": 30,
+  "emoji": "🐦",
+  "title": {
+    "de": "Tiere sind Allahs Geschöpfe",
+    "tr": "Hayvanlar Allah'ın yarattıklarıdır"
+  },
+  "summary": {
+    "de": "Wir behandeln Tiere gut.",
+    "tr": "Hayvanlara iyi davranırız."
+  },
+  "lehrplanArea": {
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
+  },
+  "goals": [
+    {
+      "de": "Ich kenne die Geschichte vom durstigen Hund.",
+      "tr": "Susuz köpek hikâyesini bilirim."
+    },
+    {
+      "de": "Ich kann Tieren helfen.",
+      "tr": "Hayvanlara yardım edebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Der durstige Hund",
+        "tr": "Susuz köpek"
+      },
+      "paragraphs": [
+        {
+          "de": "Der Prophet erzählte: Ein Mann sah einen Hund, der vor Durst hechelte.",
+          "tr": "Peygamberimiz anlattı: Bir adam susuzluktan dili dışarıda bir köpek gördü."
+        },
+        {
+          "de": "Der Mann stieg in einen Brunnen, holte Wasser mit seinem Schuh und gab dem Hund zu trinken.",
+          "tr": "Adam bir kuyuya indi, ayakkabısıyla su çıkardı ve köpeğe içirdi."
+        },
+        {
+          "de": "Allah freute sich darüber und vergab dem Mann. Auch wir können Tieren helfen: Vögeln im Winter Futter geben oder Wasser hinstellen.",
+          "tr": "Allah bundan hoşnut oldu ve adamı bağışladı. Biz de hayvanlara yardım edebiliriz: kışın kuşlara yem vermek ya da su koymak gibi."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hund",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gab der Mann dem Hund?",
+        "tr": "Adam köpeğe ne verdi?"
+      },
+      "options": [
+        {
+          "de": "Wasser",
+          "tr": "su"
+        },
+        {
+          "de": "einen Ball",
+          "tr": "top"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "allah",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah freute sich über die gute Tat des Mannes.",
+        "tr": "Allah adamın iyiliğinden hoşnut oldu."
+      },
+      "correct": true
+    }
+  ]
+}

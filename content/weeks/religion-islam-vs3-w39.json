@@ -1,0 +1,92 @@
+{
+  "id": "religion-islam-vs3-w39",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 39,
+  "emoji": "🎒",
+  "title": {
+    "de": "Rückblick auf die 3. Klasse",
+    "tr": "Üçüncü sınıfa geriye bakış"
+  },
+  "summary": {
+    "de": "Was haben wir gelernt – und was nehmen wir mit?",
+    "tr": "Neler öğrendik ve yanımızda ne götürüyoruz?"
+  },
+  "lehrplanArea": {
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
+  },
+  "goals": [
+    {
+      "de": "Ich kann meine Lieblingsgeschichte aus dem Jahr erzählen.",
+      "tr": "Bu yılki en sevdiğim kıssayı anlatabilirim."
+    },
+    {
+      "de": "Ich kann einen guten Vorsatz für die Ferien finden.",
+      "tr": "Tatil için güzel bir niyet belirleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Ein Jahr voller Wissen",
+        "tr": "Bilgi dolu bir yıl"
+      },
+      "paragraphs": [
+        {
+          "de": "Wir haben die Säulen des Islam, die Glaubensgrundsätze und viele Propheten kennengelernt.",
+          "tr": "İslam'ın şartlarını, imanın esaslarını ve birçok peygamberi tanıdık."
+        },
+        {
+          "de": "Wir haben über Ramadan, Feste und das Zusammenleben mit anderen gesprochen.",
+          "tr": "Ramazan, bayramlar ve başkalarıyla birlikte yaşamak hakkında konuştuk."
+        },
+        {
+          "de": "Für die Ferien nehmen wir uns etwas Gutes vor: zum Beispiel jeden Tag jemandem eine Freude machen.",
+          "tr": "Tatil için güzel bir niyet ediyoruz: örneğin her gün birini sevindirmek."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "type": "memory",
+      "packId": "animals"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "gelernt",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was haben wir dieses Jahr kennengelernt?",
+        "tr": "Bu yıl neleri tanıdık?"
+      },
+      "options": [
+        {
+          "de": "die Säulen des Islam und viele Propheten",
+          "tr": "İslam'ın şartlarını ve birçok peygamberi"
+        },
+        {
+          "de": "nur Fußballregeln",
+          "tr": "sadece futbol kurallarını"
+        },
+        {
+          "de": "nichts",
+          "tr": "hiçbir şey"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "vorsatz",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch in den Ferien kann man Gutes tun.",
+        "tr": "Tatilde de iyilik yapılabilir."
+      },
+      "correct": true
+    }
+  ]
+}

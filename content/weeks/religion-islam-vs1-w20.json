@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-vs1-w20",
+  "version": 1,
+  "courseId": "religion-islam-vs1-2026-27",
+  "week": 20,
+  "emoji": "🌙",
+  "title": {
+    "de": "Der Ramadan kommt!",
+    "tr": "Ramazan geliyor!"
+  },
+  "summary": {
+    "de": "Ein besonderer Monat beginnt.",
+    "tr": "Özel bir ay başlıyor."
+  },
+  "lehrplanArea": {
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
+  },
+  "goals": [
+    {
+      "de": "Ich weiß, dass Muslime im Ramadan fasten.",
+      "tr": "Müslümanların Ramazan'da oruç tuttuğunu bilirim."
+    },
+    {
+      "de": "Ich kann sagen, wie der Ramadan beginnt.",
+      "tr": "Ramazan'ın nasıl başladığını söyleyebilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Die neue Mondsichel",
+        "tr": "Yeni hilal"
+      },
+      "paragraphs": [
+        {
+          "de": "Wenn die dünne, neue Mondsichel am Himmel steht, beginnt der Ramadan.",
+          "tr": "Gökyüzünde ince, yeni hilal görününce Ramazan başlar."
+        },
+        {
+          "de": "Im Ramadan fasten die Großen: Vom Morgen bis zum Abend essen und trinken sie nichts.",
+          "tr": "Ramazan'da büyükler oruç tutar: Sabahtan akşama kadar yiyip içmezler."
+        },
+        {
+          "de": "Wir sind besonders freundlich, beten und helfen anderen.",
+          "tr": "Özellikle nazik oluruz, dua eder ve başkalarına yardım ederiz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-ramadan",
+      "type": "concept",
+      "emoji": "🌙",
+      "term": {
+        "de": "der Ramadan",
+        "tr": "Ramazan"
+      },
+      "explanation": {
+        "de": "Ramadan ist der Fastenmonat der Muslime.",
+        "tr": "Ramazan, Müslümanların oruç ayıdır."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "beginn",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann beginnt der Ramadan?",
+        "tr": "Ramazan ne zaman başlar?"
+      },
+      "options": [
+        {
+          "de": "wenn die neue Mondsichel zu sehen ist",
+          "tr": "yeni hilal görününce"
+        },
+        {
+          "de": "wenn es schneit",
+          "tr": "kar yağınca"
+        },
+        {
+          "de": "an meinem Geburtstag",
+          "tr": "doğum günümde"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "fasten",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Ramadan fasten die Großen.",
+        "tr": "Ramazan'da büyükler oruç tutar."
+      },
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "religion-islam-nms2-w29",
+  "version": 1,
+  "courseId": "religion-islam-nms2-2026-27",
+  "week": 29,
+  "emoji": "🛍️",
+  "title": {
+    "de": "Konsum und Verschwendung",
+    "tr": "Tüketim ve israf"
+  },
+  "summary": {
+    "de": "Brauche ich das wirklich?",
+    "tr": "Buna gerçekten ihtiyacım var mı?"
+  },
+  "lehrplanArea": {
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
+  },
+  "goals": [
+    {
+      "de": "Ich kann den Begriff Israf erklären.",
+      "tr": "İsraf kavramını açıklayabilirim."
+    },
+    {
+      "de": "Ich kann mein eigenes Konsumverhalten hinterfragen.",
+      "tr": "Kendi tüketim alışkanlıklarımı sorgulayabilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Esst und trinkt, aber verschwendet nicht",
+        "tr": "Yiyin için ama israf etmeyin"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran steht: Esst und trinkt, aber verschwendet nicht. Allah liebt die Verschwender nicht (7:31).",
+          "tr": "Kur'an'da şöyle buyrulur: Yiyin, için ama israf etmeyin. Allah israf edenleri sevmez (7:31)."
+        },
+        {
+          "de": "Werbung und Influencer erzeugen oft den Wunsch nach Dingen, die man nicht braucht: das neueste Handy, Marken-Sneaker, In-Game-Käufe.",
+          "tr": "Reklamlar ve fenomenler çoğu zaman ihtiyaç duymadığımız şeyler için istek uyandırır: en yeni telefon, markalı spor ayakkabı, oyun içi satın almalar."
+        },
+        {
+          "de": "Vor einem Kauf helfen drei Fragen: Brauche ich es? Habe ich schon etwas Ähnliches? Kann ich es leihen, tauschen oder gebraucht kaufen?",
+          "tr": "Bir şey almadan önce üç soru yardımcı olur: İhtiyacım var mı? Benzeri bende var mı? Ödünç alabilir, takas edebilir ya da ikinci el alabilir miyim?"
+        }
+      ]
+    },
+    {
+      "id": "begriff-konsum",
+      "type": "concept",
+      "emoji": "🛍️",
+      "term": {
+        "de": "der Konsum",
+        "tr": "Tüketim"
+      },
+      "explanation": {
+        "de": "Das Kaufen und Verbrauchen von Waren.",
+        "tr": "Mal satın almak ve kullanmak."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "frage",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Frage hilft vor einem Kauf?",
+        "tr": "Bir şey almadan önce hangi soru yardımcı olur?"
+      },
+      "options": [
+        {
+          "de": "Brauche ich das wirklich?",
+          "tr": "Buna gerçekten ihtiyacım var mı?"
+        },
+        {
+          "de": "Haben es alle?",
+          "tr": "Herkeste var mı?"
+        },
+        {
+          "de": "Ist es teuer genug?",
+          "tr": "Yeterince pahalı mı?"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "liebt",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut 7:31 liebt Allah die Verschwender nicht.",
+        "tr": "7:31'e göre Allah israf edenleri sevmez."
+      },
+      "correct": true
+    }
+  ]
+}

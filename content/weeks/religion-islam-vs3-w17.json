@@ -1,0 +1,107 @@
+{
+  "id": "religion-islam-vs3-w17",
+  "version": 1,
+  "courseId": "religion-islam-vs3-2026-27",
+  "week": 17,
+  "emoji": "🌌",
+  "title": {
+    "de": "Die Nachtreise des Propheten",
+    "tr": "İsra ve Miraç"
+  },
+  "summary": {
+    "de": "In einer Nacht reiste der Prophet nach Jerusalem und in den Himmel.",
+    "tr": "Bir gece Peygamberimiz Kudüs'e ve göklere yolculuk etti."
+  },
+  "lehrplanArea": {
+    "de": "Propheten",
+    "tr": "Peygamberler"
+  },
+  "goals": [
+    {
+      "de": "Ich kann von Isra und Miradsch erzählen.",
+      "tr": "İsra ve Miraç'ı anlatabilirim."
+    },
+    {
+      "de": "Ich weiß, dass das Gebet ein Geschenk dieser Nacht ist.",
+      "tr": "Namazın bu gecenin bir hediyesi olduğunu bilirim."
+    }
+  ],
+  "materials": [
+    {
+      "id": "lesetext",
+      "type": "text",
+      "title": {
+        "de": "Eine wunderbare Reise",
+        "tr": "Harika bir yolculuk"
+      },
+      "paragraphs": [
+        {
+          "de": "In einer Nacht reiste der Prophet Muhammad von Mekka nach Jerusalem zur al-Aqsa-Moschee. Das heißt Isra.",
+          "tr": "Bir gece Peygamberimiz Mekke'den Kudüs'teki Mescid-i Aksa'ya gitti. Buna İsra denir."
+        },
+        {
+          "de": "Von dort stieg er in den Himmel auf und traf frühere Propheten. Das heißt Miradsch.",
+          "tr": "Oradan göklere yükseldi ve önceki peygamberlerle karşılaştı. Buna Miraç denir."
+        },
+        {
+          "de": "In dieser Nacht schenkte Allah den Muslimen die fünf täglichen Gebete.",
+          "tr": "Bu gece Allah Müslümanlara beş vakit namazı hediye etti."
+        }
+      ]
+    },
+    {
+      "id": "begriff-aqsa",
+      "type": "concept",
+      "emoji": "🕌",
+      "term": {
+        "de": "die al-Aqsa-Moschee",
+        "tr": "Mescid-i Aksa"
+      },
+      "explanation": {
+        "de": "Eine wichtige Moschee in Jerusalem; dorthin führte die Nachtreise.",
+        "tr": "Kudüs'te önemli bir mescit; gece yolculuğu oraya oldu."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "id": "reise",
+      "type": "matching",
+      "prompt": {
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
+      },
+      "pairs": [
+        {
+          "left": {
+            "de": "Isra",
+            "tr": "İsra"
+          },
+          "right": {
+            "de": "Reise nach Jerusalem",
+            "tr": "Kudüs'e yolculuk"
+          }
+        },
+        {
+          "left": {
+            "de": "Miradsch",
+            "tr": "Miraç"
+          },
+          "right": {
+            "de": "Aufstieg in den Himmel",
+            "tr": "göklere yükseliş"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gebet",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In dieser Nacht wurden die fünf Gebete geschenkt.",
+        "tr": "Beş vakit namaz bu gece hediye edildi."
+      },
+      "correct": true
+    }
+  ]
+}
