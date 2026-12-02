@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs4-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 12,
-  "emoji": "🌙",
+  "emoji": "🕌",
   "title": {
-    "de": "Der islamische Kalender",
-    "tr": "Hicri takvim"
+    "de": "Sunna-Gebete und Du'a nach dem Gebet",
+    "tr": "Sünnet namazları ve namaz sonrası dua"
   },
   "summary": {
-    "de": "Muslime zählen die Monate nach dem Mond.",
-    "tr": "Müslümanlar ayları aya göre sayar."
+    "de": "Neben den Pflichtgebeten gibt es freiwillige Gebete.",
+    "tr": "Farz namazların yanında nafile namazlar da vardır."
   },
   "lehrplanArea": {
-    "de": "Glaube im Alltag",
-    "tr": "Günlük hayatta inanç"
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
   },
   "goals": [
     {
-      "de": "Ich weiß, warum sich der Ramadan jedes Jahr verschiebt.",
-      "tr": "Ramazan'ın neden her yıl kaydığını bilirim."
+      "de": "Ich kann Pflicht-, Sunna- und freiwillige Gebete unterscheiden.",
+      "tr": "Farz, sünnet ve nafile namazları ayırt edebilirim."
     },
     {
-      "de": "Ich kann einige islamische Monate nennen.",
-      "tr": "Bazı hicri ayların adını sayabilirim."
+      "de": "Ich kenne eine Du'a nach dem Gebet.",
+      "tr": "Namazdan sonra okunan bir duayı bilirim."
     }
   ],
   "materials": [
@@ -31,87 +31,87 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein Kalender nach dem Mond",
-        "tr": "Aya göre bir takvim"
+        "de": "Mehr als die Pflicht",
+        "tr": "Farzdan fazlası"
       },
       "paragraphs": [
         {
-          "de": "Der islamische Kalender richtet sich nach dem Mond. Ein Monat beginnt, wenn die neue Mondsichel zu sehen ist.",
-          "tr": "Hicri takvim aya göre düzenlenir. Bir ay, yeni hilal göründüğünde başlar."
+          "de": "Die fünf täglichen Gebete sind Pflicht (Fard). Der Prophet betete oft zusätzlich davor oder danach. Diese Gebete heißen Sunna-Gebete.",
+          "tr": "Günlük beş vakit namaz farzdır. Peygamberimiz çoğu zaman öncesinde ya da sonrasında ek namaz kılardı. Bunlara sünnet namazı denir."
         },
         {
-          "de": "Ein Mondjahr ist etwa 11 Tage kürzer als ein Sonnenjahr. Darum ist der Ramadan jedes Jahr etwas früher.",
-          "tr": "Bir kameri yıl, güneş yılından yaklaşık 11 gün kısadır. Bu yüzden Ramazan her yıl biraz daha erken gelir."
+          "de": "Andere freiwillige Gebete heißen Nawafil. Sie schenken eine besondere Nähe zu Allah.",
+          "tr": "Diğer gönüllü namazlara nafile denir. Allah'a özel bir yakınlık kazandırır."
         },
         {
-          "de": "Das Jahr hat 12 Monate, zum Beispiel Muharram, Ramadan und Dhul-Hiddscha.",
-          "tr": "Yılda 12 ay vardır; örneğin Muharrem, Ramazan ve Zilhicce."
-        },
-        {
-          "de": "Die Zählung beginnt mit der Hidschra im Jahr 622.",
-          "tr": "Takvim 622 yılındaki hicretle başlar."
+          "de": "Nach dem Gebet sprechen viele 33-mal Subhanallah, Alhamdulillah und Allahu akbar und bitten: „Unser Herr, gib uns Gutes im Diesseits und im Jenseits“ (2:201).",
+          "tr": "Namazdan sonra birçok kişi 33'er kez Sübhanallah, Elhamdülillah ve Allahu ekber der ve şöyle dua eder: \"Rabbimiz, bize dünyada da ahirette de iyilik ver\" (2:201)."
         }
       ]
     },
     {
-      "id": "begriff-hilal",
+      "id": "begriff-nafila",
       "type": "concept",
-      "emoji": "🌙",
+      "emoji": "🎁",
       "term": {
-        "de": "die Mondsichel (Hilal)",
-        "tr": "Hilal"
+        "de": "das freiwillige Gebet (Nafila)",
+        "tr": "Nafile namaz"
       },
       "explanation": {
-        "de": "Der Hilal ist die dünne, neue Mondsichel. Mit ihm beginnt ein islamischer Monat.",
-        "tr": "Hilal, yeni doğan ince aydır. Hicri ay onunla başlar."
+        "de": "Ein Gebet, das nicht Pflicht ist, aber Allah gefällt.",
+        "tr": "Farz olmayan ama Allah'ın hoşnut olduğu namaz."
       }
     }
   ],
   "exercises": [
     {
-      "id": "kuerzer",
-      "type": "multipleChoice",
+      "id": "gebete",
+      "type": "matching",
       "prompt": {
-        "de": "Um wie viele Tage ist ein Mondjahr kürzer?",
-        "tr": "Kameri yıl kaç gün daha kısadır?"
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "etwa 11 Tage",
-          "tr": "yaklaşık 11 gün"
+          "left": {
+            "de": "Fard",
+            "tr": "Farz"
+          },
+          "right": {
+            "de": "Pflichtgebet",
+            "tr": "zorunlu namaz"
+          }
         },
         {
-          "de": "etwa 100 Tage",
-          "tr": "yaklaşık 100 gün"
+          "left": {
+            "de": "Sunna",
+            "tr": "Sünnet"
+          },
+          "right": {
+            "de": "wie der Prophet zusätzlich betete",
+            "tr": "Peygamberimizin ek kıldığı namaz"
+          }
         },
         {
-          "de": "gar nicht",
-          "tr": "hiç değil"
+          "left": {
+            "de": "Nawafil",
+            "tr": "Nafile"
+          },
+          "right": {
+            "de": "freiwillige Gebete",
+            "tr": "gönüllü namazlar"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "ramadan",
+      "id": "dua",
       "type": "trueFalse",
       "statement": {
-        "de": "Ramadan ist ein Monat im islamischen Kalender.",
-        "tr": "Ramazan hicri takvimde bir aydır."
+        "de": "Nach dem Gebet kann man Du'a machen.",
+        "tr": "Namazdan sonra dua edilebilir."
       },
       "correct": true
-    },
-    {
-      "id": "monate",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Das islamische Jahr hat 10 Monate.",
-        "tr": "Hicri yılda 10 ay vardır."
-      },
-      "correct": false,
-      "explanation": {
-        "de": "Es hat 12 Monate.",
-        "tr": "12 ay vardır."
-      }
     }
   ]
 }
