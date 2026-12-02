@@ -55,7 +55,8 @@ class TestApp {
       store: IoMediaFileStore(Directory('${dir.path}/media')),
       speech: silentSpeech,
       audio: audio,
-      client: client ?? MockClient((_) async => http.Response('offline', 503)),
+      // No network by default: content sync fails fast, without retries.
+      client: client ?? MockClient((_) async => throw const SocketException('no network')),
       engines: (s, m) => VoiceOnlyStoryEngineFactory(speech: s, media: m),
       contentBaseUrl: contentBaseUrl ?? 'https://cdn.example.org/content/',
     );

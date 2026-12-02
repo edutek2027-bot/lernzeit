@@ -221,6 +221,26 @@ void main() {
     expect(await service().installedManifestVersion(), 0, reason: 'retried on the next sync');
   });
 
+  test('a host that keeps failing stops the sync early', () async {
+    final entries = (server.manifest['weeks'] as List).cast<Map>();
+    for (final e in entries) {
+      server.busy[e['url'] as String] = (99, 503, null);
+    }
+
+    final result = await service().sync();
+
+    expect(result.errors, contains(contains('stopped after')));
+    final weekRequests = server.requests.where((u) => u.contains('/weeks/')).length;
+    expect(
+      weekRequests,
+      lessThanOrEqualTo(
+        (ContentSyncService.maxItemErrors + ContentSyncService.parallelDownloads) *
+            (1 + ContentSyncService.maxRetries),
+      ),
+    );
+    expect(weekRequests, lessThan(entries.length * (1 + ContentSyncService.maxRetries)));
+  });
+
   test('items whose id or version do not match the manifest are rejected', () async {
     final m = server.manifest;
     (m['stories'] as List).first['id'] = 'something-else';

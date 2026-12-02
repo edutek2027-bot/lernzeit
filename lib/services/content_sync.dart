@@ -104,6 +104,10 @@ class ContentSyncService extends ChangeNotifier {
   static const maxRetryWait = Duration(seconds: 30);
   static const _retryStatus = {429, 500, 502, 503, 504};
 
+  /// After this many failed items the host is treated as down: the rest
+  /// waits for the next sync instead of being retried one by one.
+  static const maxItemErrors = 20;
+
   /// Automatic checks happen at most this often.
   static const autoInterval = Duration(hours: 24);
 
@@ -376,6 +380,13 @@ class _Section<T extends Object> {
     _Offline? offline;
     Future<void> worker() async {
       while (offline == null && next < todo.length) {
+        if (errors.length >= ContentSyncService.maxItemErrors) {
+          errors.add(
+            '$label: stopped after ${errors.length} errors, the rest waits for the next sync',
+          );
+          next = todo.length;
+          break;
+        }
         final i = next++;
         final entry = todo[i];
         try {
