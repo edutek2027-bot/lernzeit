@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-musa-ortaokul",
-  "version": 2,
+  "version": 3,
   "language": "tr",
   "levels": [
     "secondary"
@@ -60,13 +60,13 @@
       "newParagraph": true
     },
     {
-      "text": "Kızıldeniz'in kıyısına geldiklerinde arkalarından Firavun'un ordusu yetişti."
+      "text": "Kızıldeniz'in kıyısına geldiklerinde arkalarından Firavun ve adamları yetişti."
     },
     {
       "text": "Musa, \"Asla! Rabbim benimle, bana yol gösterecek\" dedi ve asasını denize vurdu."
     },
     {
-      "text": "Deniz ikiye ayrıldı; inananlar geçti, sular kapanınca Firavun ve ordusu boğuldu."
+      "text": "Deniz ikiye ayrıldı; inananlar geçti, sular kapanınca Firavun ve adamları sulara gömüldü."
     },
     {
       "text": "Bu kıssa; zulüm karşısında hakkı savunmayı, en sert insana bile önce yumuşak sözle gitmeyi ve Allah'a güvenmeyi öğretir.",

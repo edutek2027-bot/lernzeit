@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-muhammed-ortaokul",
-  "version": 2,
+  "version": 3,
   "language": "tr",
   "levels": [
     "secondary"
@@ -53,7 +53,7 @@
       "newParagraph": true
     },
     {
-      "text": "\"Size bu dağın arkasında bir düşman ordusu var desem bana inanır mısınız?\""
+      "text": "\"Size bu dağın arkasında bir tehlike var desem bana inanır mısınız?\""
     },
     {
       "text": "Hepsi, \"Evet, senin yalan söylediğini hiç görmedik\" dedi. Sonra onları Allah'a inanmaya çağırdı."

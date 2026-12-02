@@ -1,6 +1,6 @@
 {
   "id": "tr-kissa-suleyman-ortaokul",
-  "version": 2,
+  "version": 3,
   "language": "tr",
   "levels": [
     "secondary"
@@ -26,11 +26,11 @@
       "text": "O ise bunların hepsini Allah'ın bir lütfu olarak görür ve şükrederdi."
     },
     {
-      "text": "Bir gün ordusu bir karınca vadisine geldi.",
+      "text": "Bir gün Süleyman ve yanındakiler bir karınca vadisine geldi.",
       "newParagraph": true
     },
     {
-      "text": "Bir karınca, \"Ey karıncalar! Yuvalarınıza girin; Süleyman ve ordusu farkında olmadan sizi ezmesin\" dedi."
+      "text": "Bir karınca, \"Ey karıncalar! Yuvalarınıza girin; Süleyman ve yanındakiler farkında olmadan sizi ezmesin\" dedi."
     },
     {
       "text": "Süleyman gülümsedi ve dua etti: \"Rabbim, bana ve anne babama verdiğin nimetlere şükretmemi ve razı olacağın iyi işler yapmamı nasip et.\""
