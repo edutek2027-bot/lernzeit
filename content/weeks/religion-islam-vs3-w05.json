@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-vs3-w05",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 5,
-  "emoji": "🌙",
+  "emoji": "⏳",
   "title": {
-    "de": "Die Sure al-Fatiha",
-    "tr": "Fâtiha Suresi"
+    "de": "Sure al-Asr – Glaube und gute Taten",
+    "tr": "Asr Suresi – iman ve güzel işler"
   },
   "summary": {
-    "de": "Die erste Sure des Koran sprechen wir in jedem Gebet.",
-    "tr": "Kur'an'ın ilk suresini her namazda okuruz."
+    "de": "Glaube und gute Taten gehören zusammen.",
+    "tr": "İman ve güzel işler birbirine bağlıdır."
   },
   "lehrplanArea": {
     "de": "Der Koran",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich weiß, dass al-Fatiha die erste Sure ist.",
-      "tr": "Fâtiha'nın ilk sure olduğunu bilirim."
+      "de": "Ich kann die Botschaft der Sure al-Asr erklären.",
+      "tr": "Asr Suresi'nin mesajını açıklayabilirim."
     },
     {
-      "de": "Ich kann sagen, worum wir Allah in der Fatiha bitten.",
-      "tr": "Fâtiha'da Allah'tan ne istediğimizi söyleyebilirim."
+      "de": "Ich weiß, dass Wahrheit und Geduld zum Glauben gehören.",
+      "tr": "Doğruluğun ve sabrın imana dahil olduğunu bilirim."
     }
   ],
   "materials": [
@@ -31,39 +31,35 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Die Eröffnende",
-        "tr": "Açılış suresi"
+        "de": "Bei der Zeit!",
+        "tr": "Zamana andolsun!"
       },
       "paragraphs": [
         {
-          "de": "Al-Fatiha heißt „die Eröffnende“. Mit ihr beginnt der Koran.",
-          "tr": "Fâtiha \"açan\" demektir. Kur'an onunla başlar."
+          "de": "Die Sure al-Asr (103) hat nur drei Verse.",
+          "tr": "Asr Suresi (103) yalnızca üç ayettir."
         },
         {
-          "de": "Sie hat sieben Verse. Muslime sprechen sie in jedem Gebet.",
-          "tr": "Yedi ayettir. Müslümanlar onu her namazda okur."
+          "de": "Sie sagt: Gut leben die Menschen, die glauben, Gutes tun, einander zur Wahrheit und zur Geduld ermuntern.",
+          "tr": "Şöyle der: İman eden, iyi işler yapan, birbirine hakkı ve sabrı tavsiye edenler kazançlıdır."
         },
         {
-          "de": "In der Fatiha loben wir Allah, den Herrn der Welten, den Barmherzigen.",
-          "tr": "Fâtiha'da âlemlerin Rabbi, merhametli olan Allah'a hamd ederiz."
-        },
-        {
-          "de": "Wir bitten Allah: „Führe uns den geraden Weg.“",
-          "tr": "Allah'tan şunu isteriz: \"Bizi doğru yola ilet.\""
+          "de": "Glaube ist also nicht nur im Herzen – er zeigt sich in unseren Taten.",
+          "tr": "Yani iman sadece kalpte değildir; davranışlarımızda görünür."
         }
       ]
     },
     {
-      "id": "begriff-aya",
+      "id": "begriff-amal",
       "type": "concept",
-      "emoji": "✍️",
+      "emoji": "🤲",
       "term": {
-        "de": "der Vers (Aya)",
-        "tr": "Ayet"
+        "de": "die gute Tat (Amal salih)",
+        "tr": "Salih amel"
       },
       "explanation": {
-        "de": "Eine Aya ist ein Vers des Koran. Viele Verse bilden eine Sure.",
-        "tr": "Ayet, Kur'an'ın cümlelerinden her biridir. Ayetler sureleri oluşturur."
+        "de": "Eine Handlung, die anderen und mir guttut und Allah gefällt.",
+        "tr": "Başkalarına ve bana iyi gelen, Allah'ın hoşnut olduğu davranış."
       }
     }
   ],
@@ -72,17 +68,17 @@
       "id": "verse",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wie viele Verse hat die Fatiha?",
-        "tr": "Fâtiha kaç ayettir?"
+        "de": "Wie viele Verse hat die Sure al-Asr?",
+        "tr": "Asr Suresi kaç ayettir?"
       },
       "options": [
         {
-          "de": "sieben",
-          "tr": "yedi"
-        },
-        {
           "de": "drei",
           "tr": "üç"
+        },
+        {
+          "de": "zehn",
+          "tr": "on"
         },
         {
           "de": "hundert",
@@ -92,34 +88,11 @@
       "correct": 0
     },
     {
-      "id": "bitte",
-      "type": "multipleChoice",
-      "prompt": {
-        "de": "Worum bitten wir Allah in der Fatiha?",
-        "tr": "Fâtiha'da Allah'tan ne isteriz?"
-      },
-      "options": [
-        {
-          "de": "um den geraden Weg",
-          "tr": "doğru yolu"
-        },
-        {
-          "de": "um ein neues Spielzeug",
-          "tr": "yeni bir oyuncak"
-        },
-        {
-          "de": "um schönes Wetter",
-          "tr": "güzel hava"
-        }
-      ],
-      "correct": 0
-    },
-    {
-      "id": "gebet",
+      "id": "taten",
       "type": "trueFalse",
       "statement": {
-        "de": "Die Fatiha wird in jedem Gebet gesprochen.",
-        "tr": "Fâtiha her namazda okunur."
+        "de": "Glaube zeigt sich in guten Taten.",
+        "tr": "İman güzel davranışlarda görünür."
       },
       "correct": true
     }

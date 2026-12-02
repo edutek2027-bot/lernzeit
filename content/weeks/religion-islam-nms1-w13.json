@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms1-w13",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 13,
-  "emoji": "🍽️",
+  "emoji": "🌍",
   "title": {
-    "de": "Halal essen",
-    "tr": "Helal beslenme"
+    "de": "Muslime in Österreich – viele Kulturen",
+    "tr": "Avusturya'da Müslümanlar – birçok kültür"
   },
   "summary": {
-    "de": "Was Muslime essen und warum.",
-    "tr": "Müslümanlar ne yer ve neden?"
+    "de": "Aus welchen Kulturen stammen Muslime in Österreich?",
+    "tr": "Avusturya'daki Müslümanlar hangi kültürlerden geliyor?"
   },
   "lehrplanArea": {
-    "de": "Glaube im Alltag",
-    "tr": "Günlük hayatta inanç"
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
   },
   "goals": [
     {
-      "de": "Ich kann erklären, welche Speisen im Islam verboten sind.",
-      "tr": "İslam'da hangi yiyeceklerin yasak olduğunu açıklayabilirim."
+      "de": "Ich kann Herkunftskulturen von Muslimen in Österreich nennen.",
+      "tr": "Avusturya'daki Müslümanların kökenlerini sayabilirim."
     },
     {
-      "de": "Ich weiß, dass Maßhalten beim Essen wichtig ist.",
-      "tr": "Yemekte ölçülü olmanın önemli olduğunu bilirim."
+      "de": "Ich kann meine eigene Familiengeschichte erzählen.",
+      "tr": "Kendi aile hikâyemi anlatabilirim."
     }
   ],
   "materials": [
@@ -31,74 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Gut und erlaubt",
-        "tr": "Temiz ve helal"
+        "de": "Eine bunte Gemeinschaft",
+        "tr": "Rengârenk bir topluluk"
       },
       "paragraphs": [
         {
-          "de": "Der Koran sagt: Esst von den guten Dingen, die Allah euch gegeben hat (2:172).",
-          "tr": "Kur'an şöyle der: Allah'ın size verdiği temiz şeylerden yiyin (2:172)."
+          "de": "Muslime in Österreich haben Wurzeln in Bosnien, der Türkei, Albanien und dem Kosovo, in Tschetschenien, Afghanistan, Syrien, Ägypten und vielen anderen Ländern.",
+          "tr": "Avusturya'daki Müslümanların kökleri Bosna'da, Türkiye'de, Arnavutluk ve Kosova'da, Çeçenistan'da, Afganistan'da, Suriye'de, Mısır'da ve daha birçok ülkededir."
         },
         {
-          "de": "Verboten sind zum Beispiel Schweinefleisch, Blut und Alkohol. Fleisch soll von Tieren stammen, die auf erlaubte Weise geschlachtet wurden.",
-          "tr": "Örneğin domuz eti, kan ve alkol yasaktır. Et, uygun şekilde kesilmiş hayvanlardan olmalıdır."
+          "de": "Viele sind in Österreich geboren. Manche Österreicherinnen und Österreicher haben den Islam als Erwachsene angenommen.",
+          "tr": "Birçoğu Avusturya'da doğdu. Bazı Avusturyalılar da İslam'ı yetişkinken kabul etti."
         },
         {
-          "de": "Wer etwas Verbotenes aus Not essen muss, weil er sonst Schaden nimmt, dem wird vergeben.",
-          "tr": "Zorda kalan ve yemezse zarar görecek olan kişi haram bir şey yerse, Allah onu bağışlar."
-        },
-        {
-          "de": "Der Prophet empfahl Maß: Ein Drittel des Magens für Essen, ein Drittel für Trinken, ein Drittel für Luft.",
-          "tr": "Peygamberimiz ölçüyü tavsiye etti: midenin üçte biri yemeğe, üçte biri içeceğe, üçte biri nefese."
+          "de": "Sie sprechen verschiedene Sprachen, kochen verschiedene Gerichte und feiern dieselben Feste.",
+          "tr": "Farklı diller konuşur, farklı yemekler pişirir ve aynı bayramları kutlarlar."
         }
       ]
     },
     {
-      "id": "begriff-halal-essen",
+      "id": "begriff-vielfalt",
       "type": "concept",
-      "emoji": "🥗",
+      "emoji": "🌍",
       "term": {
-        "de": "halal (beim Essen)",
-        "tr": "Helal (yiyecekte)"
+        "de": "die Vielfalt",
+        "tr": "Çeşitlilik"
       },
       "explanation": {
-        "de": "Halal sind Speisen, die erlaubt, rein und gut sind.",
-        "tr": "Helal yiyecekler, izin verilen, temiz ve iyi olanlardır."
+        "de": "Viele Kulturen in einer Gemeinschaft.",
+        "tr": "Bir topluluk içinde birçok kültür."
       }
     }
   ],
   "exercises": [
     {
-      "id": "verboten",
+      "id": "geboren",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Viele Muslime in Österreich sind hier geboren.",
+        "tr": "Avusturya'daki birçok Müslüman burada doğdu."
+      },
+      "correct": true
+    },
+    {
+      "id": "gemeinsam",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was ist im Islam verboten?",
-        "tr": "İslam'da hangisi yasaktır?"
+        "de": "Was haben sie gemeinsam?",
+        "tr": "Ortak noktaları nedir?"
       },
       "options": [
         {
-          "de": "Alkohol",
-          "tr": "alkol"
+          "de": "dieselben Feste",
+          "tr": "aynı bayramlar"
         },
         {
-          "de": "Äpfel",
-          "tr": "elma"
+          "de": "dieselbe Sprache",
+          "tr": "aynı dil"
         },
         {
-          "de": "Brot",
-          "tr": "ekmek"
+          "de": "dasselbe Herkunftsland",
+          "tr": "aynı köken ülke"
         }
       ],
       "correct": 0
-    },
-    {
-      "id": "mass",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Der Prophet empfahl, beim Essen Maß zu halten.",
-        "tr": "Peygamberimiz yemekte ölçülü olmayı tavsiye etti."
-      },
-      "correct": true
     }
   ]
 }

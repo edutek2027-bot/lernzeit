@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w33",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 33,
   "emoji": "🕋",
@@ -46,6 +46,10 @@
         {
           "de": "Zum Haddsch gehören auch der Tawaf um die Kaaba und das Stehen am Berg Arafat. Danach feiern Muslime weltweit das Opferfest.",
           "tr": "Hacca Kâbe'yi tavaf etmek ve Arafat'ta vakfe de dahildir. Ardından bütün dünyadaki Müslümanlar Kurban Bayramı'nı kutlar."
+        },
+        {
+          "de": "Neben dem Haddsch gibt es die Umra, eine kleinere Pilgerfahrt, die man das ganze Jahr machen kann. Viele besuchen danach auch die Moschee des Propheten in Medina (Ziyara).",
+          "tr": "Haccın yanında, yılın her zamanı yapılabilen daha küçük bir ziyaret olan umre de vardır. Birçok kişi ardından Medine'de Peygamberimizin mescidini de ziyaret eder."
         }
       ]
     },

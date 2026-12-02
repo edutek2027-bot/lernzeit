@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms3-w30",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 30,
-  "emoji": "🎵",
+  "emoji": "🎙️",
   "title": {
-    "de": "Kunst, Musik und Islam",
-    "tr": "Sanat, müzik ve İslam"
+    "de": "Den Koran schön rezitieren – Tadschwid",
+    "tr": "Kur'an'ı güzel okumak – tecvit"
   },
   "summary": {
-    "de": "Eine Frage mit verschiedenen Antworten.",
-    "tr": "Farklı cevapları olan bir soru."
+    "de": "Grundregeln für eine schöne Rezitation.",
+    "tr": "Güzel okumanın temel kuralları."
   },
   "lehrplanArea": {
-    "de": "Glaube im Alltag",
-    "tr": "Günlük hayatta inanç"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann verschiedene muslimische Positionen zur Musik darstellen.",
-      "tr": "Müziğe dair farklı Müslüman görüşleri aktarabilirim."
+      "de": "Ich kenne vier Grundregeln des Tadschwid.",
+      "tr": "Tecvidin dört temel kuralını bilirim."
     },
     {
-      "de": "Ich kann respektvoll mit Meinungsvielfalt umgehen.",
-      "tr": "Görüş çeşitliliğine saygıyla yaklaşabilirim."
+      "de": "Ich kann eine kurze Sure mit Regeln rezitieren.",
+      "tr": "Kısa bir sureyi kurallarına uygun okuyabilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,85 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Verschiedene Sichtweisen",
-        "tr": "Farklı bakış açıları"
+        "de": "Schmückt den Koran mit euren Stimmen",
+        "tr": "Kur'an'ı seslerinizle süsleyin"
       },
       "paragraphs": [
         {
-          "de": "Ob Musik erlaubt ist, wird unter Muslimen unterschiedlich beantwortet. Manche Gelehrte sind streng, viele erlauben Musik mit guten Inhalten.",
-          "tr": "Müziğin caiz olup olmadığı konusunda Müslümanlar farklı cevaplar verir. Bazı âlimler katıdır, birçoğu ise içeriği güzel olan müziğe izin verir."
+          "de": "Tadschwid heißt: den Koran richtig und schön lesen.",
+          "tr": "Tecvit, Kur'an'ı doğru ve güzel okumak demektir."
         },
         {
-          "de": "In der islamischen Welt entstanden reiche Musiktraditionen: Ilahis, Sufi-Musik, Sevdalinka in Bosnien oder der osmanische Makam.",
-          "tr": "İslam dünyasında zengin müzik gelenekleri doğdu: ilahiler, tasavvuf musikisi, Bosna'da sevdalinka ya da Osmanlı makam müziği."
+          "de": "Wichtige Regeln: jeden Laut an der richtigen Stelle bilden (Makharidsch), lange Vokale dehnen (Madd), Nasallaute summen (Ghunna) und an den richtigen Stellen pausieren (Waqf).",
+          "tr": "Önemli kurallar: her harfi doğru yerinden çıkarmak (mahreç), uzun ünlüleri uzatmak (med), genizden okumak (gunne) ve doğru yerde durmak (vakf)."
         },
         {
-          "de": "Wichtig ist: Bei Fragen mit verschiedenen gelehrten Meinungen soll man niemanden verurteilen, der eine andere Ansicht vertritt.",
-          "tr": "Önemli olan şudur: Âlimlerin farklı görüşler bildirdiği konularda başka bir görüşü benimseyen kimse kınanmamalıdır."
+          "de": "Der Prophet sagte: Schmückt den Koran mit euren Stimmen. Regelmäßige Rezitation belebt das Herz.",
+          "tr": "Peygamberimiz şöyle buyurdu: Kur'an'ı seslerinizle süsleyin. Düzenli okumak kalbi canlandırır."
         }
       ]
     },
     {
-      "id": "begriff-ikhtilaf",
+      "id": "begriff-tadschwid",
       "type": "concept",
-      "emoji": "🔀",
+      "emoji": "🎙️",
       "term": {
-        "de": "die Meinungsvielfalt (Ichtilaf)",
-        "tr": "İhtilaf"
+        "de": "der Tadschwid",
+        "tr": "Tecvit"
       },
       "explanation": {
-        "de": "Unterschiedliche Meinungen unter Gelehrten zu einer Frage.",
-        "tr": "Bir konuda âlimler arasındaki farklı görüşler."
+        "de": "Die Regeln für eine richtige und schöne Koranrezitation.",
+        "tr": "Kur'an'ı doğru ve güzel okumanın kuralları."
       }
     }
   ],
   "exercises": [
     {
-      "id": "umgang",
-      "type": "multipleChoice",
+      "id": "regeln",
+      "type": "matching",
       "prompt": {
-        "de": "Wie geht man mit unterschiedlichen gelehrten Meinungen um?",
-        "tr": "Âlimlerin farklı görüşlerine nasıl yaklaşılır?"
+        "de": "Was bedeutet die Regel?",
+        "tr": "Kural ne anlama gelir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "Andere Ansichten nicht verurteilen",
-          "tr": "farklı görüşleri kınamamak"
+          "left": {
+            "de": "Madd",
+            "tr": "Med"
+          },
+          "right": {
+            "de": "Dehnung",
+            "tr": "uzatma"
+          }
         },
         {
-          "de": "Alle anderen beschimpfen",
-          "tr": "herkese hakaret etmek"
+          "left": {
+            "de": "Ghunna",
+            "tr": "Gunne"
+          },
+          "right": {
+            "de": "Nasallaut",
+            "tr": "genizden okuma"
+          }
         },
         {
-          "de": "Nie darüber reden",
-          "tr": "hiç konuşmamak"
+          "left": {
+            "de": "Waqf",
+            "tr": "Vakf"
+          },
+          "right": {
+            "de": "Pause",
+            "tr": "durma"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "tradition",
+      "id": "schmueckt",
       "type": "trueFalse",
       "statement": {
-        "de": "In der islamischen Welt gibt es reiche Musiktraditionen.",
-        "tr": "İslam dünyasında zengin müzik gelenekleri vardır."
+        "de": "Der Prophet empfahl, den Koran schön zu rezitieren.",
+        "tr": "Peygamberimiz Kur'an'ı güzel okumayı tavsiye etti."
       },
       "correct": true
     }

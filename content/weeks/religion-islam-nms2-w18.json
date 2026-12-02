@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-nms2-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 18,
-  "emoji": "👁️",
+  "emoji": "👼",
   "title": {
-    "de": "Das Unsichtbare – Ghaib",
-    "tr": "Gayb – görünmeyen"
+    "de": "Die Engel – Namen und Aufgaben",
+    "tr": "Melekler – isimleri ve görevleri"
   },
   "summary": {
-    "de": "Glauben an das, was man nicht sieht.",
-    "tr": "Görmediğimiz şeylere iman."
+    "de": "Wir lernen die Engel und ihre Aufgaben kennen.",
+    "tr": "Melekleri ve görevlerini tanıyoruz."
   },
   "lehrplanArea": {
     "de": "Glaube an Allah",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann erklären, was „Ghaib“ bedeutet.",
-      "tr": "\"Gayb\"ın ne demek olduğunu açıklayabilirim."
+      "de": "Ich kann vier Engel und ihre Aufgaben nennen.",
+      "tr": "Dört meleği ve görevlerini sayabilirim."
     },
     {
-      "de": "Ich kann Beispiele für Unsichtbares im Alltag nennen.",
-      "tr": "Günlük hayattan görünmeyen şeylere örnek verebilirim."
+      "de": "Ich kann über das Wort „Engel“ im Alltag nachdenken.",
+      "tr": "Günlük dilde \"melek\" kelimesinin kullanımını düşünebilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,85 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Glauben ohne Sehen",
-        "tr": "Görmeden inanmak"
+        "de": "Allahs gehorsame Diener",
+        "tr": "Allah'ın itaatkâr kulları"
       },
       "paragraphs": [
         {
-          "de": "Gleich am Anfang von Sure al-Baqara werden die Gläubigen beschrieben als die, die an das Verborgene (Ghaib) glauben (2:3).",
-          "tr": "Bakara Suresi'nin hemen başında müminler gayba inananlar olarak tanımlanır (2:3)."
+          "de": "Engel sind aus Licht erschaffen, gehorchen Allah und haben verschiedene Aufgaben.",
+          "tr": "Melekler nurdan yaratılmıştır, Allah'a itaat eder ve farklı görevleri vardır."
         },
         {
-          "de": "Zum Ghaib gehören Allah, die Engel, das Jenseits und die Zukunft.",
-          "tr": "Gayba Allah, melekler, ahiret ve gelecek dahildir."
+          "de": "Dschibril bringt die Offenbarung, Mikail ist für Regen und Versorgung zuständig, Israfil wird am Ende der Zeit die Posaune blasen, und zwei Engel schreiben unsere Taten auf.",
+          "tr": "Cebrail vahiy getirir, Mikail yağmur ve rızıkla görevlidir, İsrafil zamanın sonunda sûra üfleyecektir, iki melek de yaptıklarımızı yazar."
         },
         {
-          "de": "Auch im Alltag vertrauen wir auf Unsichtbares: Liebe, Gedanken, Gravitation oder WLAN. Man sieht sie nicht, aber ihre Wirkung.",
-          "tr": "Günlük hayatta da görünmeyen şeylere güveniriz: sevgi, düşünceler, yer çekimi ya da kablosuz internet. Onları görmeyiz ama etkilerini görürüz."
+          "de": "Im Alltag sagen wir „Du bist ein Engel!“, wenn jemand hilft. Das zeigt: Religiöse Wörter prägen unsere Sprache.",
+          "tr": "Günlük hayatta biri yardım edince \"Sen bir meleksin!\" deriz. Bu, dinî kelimelerin dilimizi etkilediğini gösterir."
         }
       ]
     },
     {
-      "id": "begriff-ghaib",
+      "id": "begriff-malaika",
       "type": "concept",
-      "emoji": "🌫️",
+      "emoji": "✨",
       "term": {
-        "de": "das Verborgene (Ghaib)",
-        "tr": "Gayb"
+        "de": "die Engel (Malaika)",
+        "tr": "Melekler"
       },
       "explanation": {
-        "de": "Alles, was den Sinnen verborgen ist und nur Allah ganz kennt.",
-        "tr": "Duyulardan gizli olan ve tamamını yalnızca Allah'ın bildiği her şey."
+        "de": "Geschöpfe aus Licht, die Allah dienen.",
+        "tr": "Allah'a hizmet eden, nurdan yaratılmış varlıklar."
       }
     }
   ],
   "exercises": [
     {
-      "id": "gehoert",
-      "type": "multipleChoice",
+      "id": "aufgaben",
+      "type": "matching",
       "prompt": {
-        "de": "Was gehört zum Ghaib?",
-        "tr": "Hangisi gayba dahildir?"
+        "de": "Welcher Engel hat welche Aufgabe?",
+        "tr": "Hangi meleğin görevi ne?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "die Engel",
-          "tr": "melekler"
+          "left": {
+            "de": "Dschibril",
+            "tr": "Cebrail"
+          },
+          "right": {
+            "de": "Offenbarung",
+            "tr": "vahiy"
+          }
         },
         {
-          "de": "ein Tisch",
-          "tr": "bir masa"
+          "left": {
+            "de": "Mikail",
+            "tr": "Mikail"
+          },
+          "right": {
+            "de": "Regen und Versorgung",
+            "tr": "yağmur ve rızık"
+          }
         },
         {
-          "de": "ein Baum",
-          "tr": "bir ağaç"
+          "left": {
+            "de": "Israfil",
+            "tr": "İsrafil"
+          },
+          "right": {
+            "de": "Posaune am Ende der Zeit",
+            "tr": "zamanın sonunda sûr"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "wirkung",
+      "id": "licht",
       "type": "trueFalse",
       "statement": {
-        "de": "Manches Unsichtbare erkennen wir an seiner Wirkung.",
-        "tr": "Görünmeyen bazı şeyleri etkilerinden tanırız."
+        "de": "Engel sind aus Licht erschaffen.",
+        "tr": "Melekler nurdan yaratılmıştır."
       },
       "correct": true
     }

@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w16",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 16,
-  "emoji": "🌙",
+  "emoji": "👼",
   "title": {
-    "de": "Tag und Nacht",
-    "tr": "Gece ve gündüz"
+    "de": "Meine Schutzengel",
+    "tr": "Koruyucu meleklerim"
   },
   "summary": {
-    "de": "Allah hat die Sonne für den Tag und den Mond für die Nacht erschaffen.",
-    "tr": "Allah gündüz için güneşi, gece için ayı yarattı."
+    "de": "Allah hat Engel erschaffen, die uns begleiten.",
+    "tr": "Allah bize eşlik eden melekler yarattı."
   },
   "lehrplanArea": {
-    "de": "Schöpfung",
-    "tr": "Yaratılış"
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
   },
   "goals": [
     {
-      "de": "Ich weiß, was wir am Tag und in der Nacht tun.",
-      "tr": "Gündüz ve gece ne yaptığımızı bilirim."
+      "de": "Ich weiß, dass Engel aus Licht erschaffen sind.",
+      "tr": "Meleklerin nurdan yaratıldığını bilirim."
     },
     {
-      "de": "Ich kann sagen, wer Sonne und Mond erschaffen hat.",
-      "tr": "Güneşi ve ayı kimin yarattığını söyleyebilirim."
+      "de": "Ich weiß, dass Engel mich begleiten.",
+      "tr": "Meleklerin bana eşlik ettiğini bilirim."
     }
   ],
   "materials": [
@@ -31,81 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Sonne und Mond",
-        "tr": "Güneş ve ay"
+        "de": "Unsichtbare Begleiter",
+        "tr": "Görünmeyen yol arkadaşları"
       },
       "paragraphs": [
         {
-          "de": "Am Tag scheint die Sonne. Wir spielen, lernen und helfen.",
-          "tr": "Gündüz güneş parlar. Oynar, öğrenir ve yardım ederiz."
+          "de": "Allah hat die Engel aus Licht erschaffen. Wir können sie nicht sehen.",
+          "tr": "Allah melekleri nurdan yarattı. Onları göremeyiz."
         },
         {
-          "de": "In der Nacht leuchten Mond und Sterne. Wir schlafen und ruhen uns aus.",
-          "tr": "Gece ay ve yıldızlar parlar. Uyur ve dinleniriz."
+          "de": "Im Koran steht: Jeder Mensch hat Engel, die ihn begleiten und behüten (13:11).",
+          "tr": "Kur'an'da şöyle buyrulur: Her insanın onu koruyan, ona eşlik eden melekleri vardır (13:11)."
         },
         {
-          "de": "Allah hat Tag und Nacht erschaffen. Beides ist gut für uns.",
-          "tr": "Allah geceyi ve gündüzü yarattı. İkisi de bizim için iyidir."
-        },
-        {
-          "de": "Vor dem Schlafen sagen wir „Bismillah“.",
-          "tr": "Uyumadan önce \"Bismillah\" deriz."
+          "de": "Zwei Engel schreiben auf, was wir tun – das Gute und das weniger Gute (82:10–11).",
+          "tr": "İki melek yaptıklarımızı yazar; iyileri de, iyi olmayanları da (82:10–11)."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "de-der-mond-der-nicht-schlafen-konnte"
+      "id": "begriff-malak",
+      "type": "concept",
+      "emoji": "👼",
+      "term": {
+        "de": "der Engel (Malak)",
+        "tr": "Melek"
+      },
+      "explanation": {
+        "de": "Ein Engel ist ein Diener Allahs aus Licht.",
+        "tr": "Melek, Allah'ın nurdan yarattığı bir kuludur."
+      }
     }
   ],
   "exercises": [
     {
-      "id": "tagnacht",
-      "type": "matching",
+      "id": "licht",
+      "type": "multipleChoice",
       "prompt": {
-        "de": "Was gehört zusammen?",
-        "tr": "Hangileri eşleşir?"
+        "de": "Woraus sind Engel erschaffen?",
+        "tr": "Melekler neyden yaratıldı?"
       },
-      "pairs": [
+      "options": [
         {
-          "left": {
-            "de": "☀️ die Sonne",
-            "tr": "☀️ güneş"
-          },
-          "right": {
-            "de": "der Tag",
-            "tr": "gündüz"
-          }
+          "de": "aus Licht",
+          "tr": "nurdan"
         },
         {
-          "left": {
-            "de": "🌙 der Mond",
-            "tr": "🌙 ay"
-          },
-          "right": {
-            "de": "die Nacht",
-            "tr": "gece"
-          }
+          "de": "aus Erde",
+          "tr": "topraktan"
         },
         {
-          "left": {
-            "de": "😴 schlafen",
-            "tr": "😴 uyumak"
-          },
-          "right": {
-            "de": "in der Nacht",
-            "tr": "gece"
-          }
+          "de": "aus Holz",
+          "tr": "tahtadan"
         }
-      ]
+      ],
+      "correct": 0
     },
     {
-      "id": "schoepfer",
+      "id": "begleiten",
       "type": "trueFalse",
       "statement": {
-        "de": "Allah hat Sonne und Mond erschaffen.",
-        "tr": "Güneşi ve ayı Allah yarattı."
+        "de": "Engel begleiten jeden Menschen.",
+        "tr": "Melekler her insana eşlik eder."
       },
       "correct": true
     }

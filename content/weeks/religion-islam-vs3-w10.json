@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-vs3-w10",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 10,
-  "emoji": "🐜",
+  "emoji": "🐋",
   "title": {
-    "de": "Sulaiman und die Ameise",
-    "tr": "Hz. Süleyman ve karınca"
+    "de": "Yunus – Sorge, Angst und Geduld",
+    "tr": "Hz. Yunus – endişe, korku ve sabır"
   },
   "summary": {
-    "de": "Ein mächtiger König hört auf eine kleine Ameise.",
-    "tr": "Güçlü bir hükümdar küçük bir karıncayı dinler."
+    "de": "Auch Propheten hatten Sorgen. Yunus fand Ruhe im Gebet.",
+    "tr": "Peygamberlerin de endişeleri vardı. Yunus duada huzur buldu."
   },
   "lehrplanArea": {
     "de": "Propheten",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann die Geschichte von Sulaiman und der Ameise erzählen.",
-      "tr": "Hz. Süleyman ile karıncanın kıssasını anlatabilirim."
+      "de": "Ich kann die Geschichte von Yunus erzählen.",
+      "tr": "Hz. Yunus'un kıssasını anlatabilirim."
     },
     {
-      "de": "Ich weiß, dass wir auch kleine Tiere achten.",
-      "tr": "Küçük hayvanlara da saygı göstermemiz gerektiğini bilirim."
+      "de": "Ich kann sagen, was mir hilft, wenn ich Angst habe.",
+      "tr": "Korktuğumda bana neyin iyi geldiğini söyleyebilirim."
     }
   ],
   "materials": [
@@ -31,75 +31,62 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Im Tal der Ameisen",
-        "tr": "Karınca vadisinde"
+        "de": "In der Dunkelheit",
+        "tr": "Karanlıkta"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet Sulaiman war ein König. Allah schenkte ihm, die Sprache der Tiere zu verstehen.",
-          "tr": "Hz. Süleyman bir hükümdardı. Allah ona hayvanların dilini anlama yeteneği verdi."
+          "de": "Yunus wurde ungeduldig, weil sein Volk nicht zuhörte, und ging fort.",
+          "tr": "Yunus, kavmi onu dinlemediği için sabırsızlandı ve oradan ayrıldı."
         },
         {
-          "de": "Einmal zog er mit seinen Begleitern durch ein Tal. Eine Ameise rief: „Ameisen, geht in eure Wohnungen, damit ihr nicht zertreten werdet!“",
-          "tr": "Bir gün yanındakilerle bir vadiden geçiyordu. Bir karınca \"Ey karıncalar, ezilmemek için yuvalarınıza girin!\" diye seslendi."
+          "de": "Im Bauch eines großen Fisches hatte er Angst. Er betete: „Es gibt keinen Gott außer dir“ (21:87).",
+          "tr": "Büyük bir balığın karnında korktu. \"Senden başka ilah yoktur\" diye dua etti (21:87)."
         },
         {
-          "de": "Sulaiman lächelte und dankte Allah. Er achtete darauf, dass den Ameisen nichts geschah.",
-          "tr": "Süleyman gülümsedi ve Allah'a şükretti. Karıncalara bir şey olmamasına dikkat etti."
-        },
-        {
-          "de": "Diese Geschichte steht in der Sure an-Naml – „die Ameisen“.",
-          "tr": "Bu kıssa Neml (Karınca) Suresi'nde geçer."
+          "de": "Allah half ihm. Wenn wir Angst haben, dürfen wir das sagen, beten und mit Menschen sprechen, denen wir vertrauen.",
+          "tr": "Allah ona yardım etti. Korktuğumuzda bunu söyleyebilir, dua edebilir ve güvendiğimiz insanlarla konuşabiliriz."
         }
       ]
     },
     {
       "id": "geschichte",
       "type": "story",
-      "storyId": "tr-kissa-suleyman-ilkokul"
-    },
-    {
-      "id": "memory",
-      "type": "memory",
-      "packId": "animals"
+      "storyId": "tr-kissa-yunus-ilkokul"
     }
   ],
   "exercises": [
     {
-      "id": "sure",
+      "id": "hilft",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wie heißt die Sure mit dieser Geschichte?",
-        "tr": "Bu kıssa hangi surede geçer?"
+        "de": "Was kann helfen, wenn ich Angst habe?",
+        "tr": "Korktuğumda bana ne yardım edebilir?"
       },
       "options": [
         {
-          "de": "an-Naml – die Ameisen",
-          "tr": "Neml – karınca"
+          "de": "beten und mit Vertrauten sprechen",
+          "tr": "dua etmek ve güvendiğim biriyle konuşmak"
         },
         {
-          "de": "al-Fatiha",
-          "tr": "Fâtiha"
+          "de": "alles verstecken",
+          "tr": "her şeyi saklamak"
         },
         {
-          "de": "al-Asr",
-          "tr": "Asr"
+          "de": "niemandem etwas sagen",
+          "tr": "kimseye bir şey söylememek"
         }
       ],
       "correct": 0
     },
     {
-      "id": "klein",
+      "id": "angst",
       "type": "trueFalse",
       "statement": {
-        "de": "Kleine Tiere sind nicht wichtig.",
-        "tr": "Küçük hayvanlar önemli değildir."
+        "de": "Auch Propheten kannten Sorge und Angst.",
+        "tr": "Peygamberler de endişe ve korkuyu bilirdi."
       },
-      "correct": false,
-      "explanation": {
-        "de": "Alle Geschöpfe Allahs verdienen Achtung.",
-        "tr": "Allah'ın bütün yarattıkları saygıyı hak eder."
-      }
+      "correct": true
     }
   ]
 }

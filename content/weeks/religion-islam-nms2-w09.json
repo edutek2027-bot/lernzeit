@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 9,
-  "emoji": "🐋",
+  "emoji": "📚",
   "title": {
-    "de": "Yunus – Fehler eingestehen",
-    "tr": "Hz. Yunus – hatayı kabul etmek"
+    "de": "Imam al-Bukhari und Imam Malik",
+    "tr": "İmam Buhârî ve İmam Mâlik"
   },
   "summary": {
-    "de": "Yunus zeigt, dass man nach einem Fehler neu anfangen kann.",
-    "tr": "Yunus, hatadan sonra yeniden başlanabileceğini gösterir."
+    "de": "Zwei große Gelehrte, die Hadithe sammelten.",
+    "tr": "Hadis toplayan iki büyük âlim."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
   },
   "goals": [
     {
-      "de": "Ich kann das Gebet von Yunus erklären.",
-      "tr": "Hz. Yunus'un duasını açıklayabilirim."
+      "de": "Ich kann Imam Malik und Imam al-Bukhari vorstellen.",
+      "tr": "İmam Mâlik'i ve İmam Buhârî'yi tanıtabilirim."
     },
     {
-      "de": "Ich kann beschreiben, wie man einen Fehler wiedergutmacht.",
-      "tr": "Bir hatanın nasıl telafi edileceğini anlatabilirim."
+      "de": "Ich weiß, wie sorgfältig sie arbeiteten.",
+      "tr": "Ne kadar titiz çalıştıklarını bilirim."
     }
   ],
   "materials": [
@@ -31,77 +31,75 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Aus der Tiefe",
-        "tr": "Derinliklerden"
+        "de": "Reisen für ein Wort",
+        "tr": "Bir söz için yolculuk"
       },
       "paragraphs": [
         {
-          "de": "Yunus verließ sein Volk zu früh, ohne auf Allahs Erlaubnis zu warten.",
-          "tr": "Yunus, Allah'ın iznini beklemeden kavmini erkenden terk etti."
+          "de": "Imam Malik lebte in Medina (gest. 795). Sein Buch al-Muwatta ist eine der ältesten Hadith-Sammlungen.",
+          "tr": "İmam Mâlik Medine'de yaşadı (öl. 795). Muvatta adlı eseri en eski hadis kitaplarından biridir."
         },
         {
-          "de": "In der Dunkelheit des Fisches gab er seinen Fehler zu: „Es gibt keinen Gott außer dir, gepriesen seist du, ich war einer der Unrecht Tuenden“ (21:87).",
-          "tr": "Balığın karnındaki karanlıkta hatasını kabul etti: \"Senden başka ilah yoktur, seni tenzih ederim, ben zalimlerden oldum\" (21:87)."
+          "de": "Imam al-Bukhari (810–870) reiste viele Jahre, um Hadithe zu hören. Er prüfte jeden Überlieferer genau.",
+          "tr": "İmam Buhârî (810–870) hadis dinlemek için yıllarca yolculuk etti. Her raviyi dikkatle inceledi."
         },
         {
-          "de": "Er gab nicht anderen die Schuld. Allah rettete ihn, und Yunus kehrte zurück, um seine Aufgabe zu erfüllen.",
-          "tr": "Suçu başkasına atmadı. Allah onu kurtardı ve Yunus görevini tamamlamak için geri döndü."
-        },
-        {
-          "de": "Einen Fehler wiedergutmachen heißt: ihn zugeben, sich entschuldigen, den Schaden beheben und es besser machen.",
-          "tr": "Hatayı telafi etmek; onu kabul etmek, özür dilemek, zararı gidermek ve daha iyisini yapmaktır."
+          "de": "Seine Sammlung „Sahih al-Bukhari“ gilt bei Sunniten als eine der verlässlichsten. Vor jedem Eintrag soll er ein Gebet verrichtet haben.",
+          "tr": "\"Sahîh-i Buhârî\" adlı eseri Sünnîlere göre en güvenilir kitaplardan biridir. Her hadisi yazmadan önce namaz kıldığı rivayet edilir."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-yunus-ortaokul"
-    },
-    {
-      "id": "begriff-tawba",
+      "id": "begriff-sahih",
       "type": "concept",
-      "emoji": "🌱",
+      "emoji": "✅",
       "term": {
-        "de": "die Umkehr (Tawba)",
-        "tr": "Tövbe"
+        "de": "sahih",
+        "tr": "Sahih"
       },
       "explanation": {
-        "de": "Tawba ist die ehrliche Umkehr zu Allah nach einem Fehler.",
-        "tr": "Tövbe, bir hatadan sonra içtenlikle Allah'a yönelmektir."
+        "de": "Ein Hadith mit verlässlicher Überlieferung.",
+        "tr": "Güvenilir yolla aktarılmış hadis."
       }
     }
   ],
   "exercises": [
     {
-      "id": "schritte",
-      "type": "multipleChoice",
+      "id": "gelehrte",
+      "type": "matching",
       "prompt": {
-        "de": "Was gehört zum Wiedergutmachen?",
-        "tr": "Telafi etmenin bir parçası hangisidir?"
+        "de": "Wer schrieb was?",
+        "tr": "Kim ne yazdı?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "den Fehler zugeben und sich entschuldigen",
-          "tr": "hatayı kabul edip özür dilemek"
+          "left": {
+            "de": "Imam Malik",
+            "tr": "İmam Mâlik"
+          },
+          "right": {
+            "de": "al-Muwatta",
+            "tr": "Muvatta"
+          }
         },
         {
-          "de": "anderen die Schuld geben",
-          "tr": "başkalarını suçlamak"
-        },
-        {
-          "de": "so tun, als wäre nichts",
-          "tr": "hiçbir şey olmamış gibi davranmak"
+          "left": {
+            "de": "Imam al-Bukhari",
+            "tr": "İmam Buhârî"
+          },
+          "right": {
+            "de": "Sahih al-Bukhari",
+            "tr": "Sahîh-i Buhârî"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "zurueck",
+      "id": "reisen",
       "type": "trueFalse",
       "statement": {
-        "de": "Yunus kehrte zurück, um seine Aufgabe zu erfüllen.",
-        "tr": "Yunus görevini tamamlamak için geri döndü."
+        "de": "Al-Bukhari reiste, um Hadithe zu sammeln.",
+        "tr": "Buhârî hadis toplamak için yolculuk etti."
       },
       "correct": true
     }

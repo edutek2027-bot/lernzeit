@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w16",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 16,
-  "emoji": "🐪",
+  "emoji": "🧬",
   "title": {
-    "de": "Gottvertrauen und eigene Anstrengung",
-    "tr": "Tevekkül ve çaba"
+    "de": "Gentechnik – Verantwortung für die Schöpfung",
+    "tr": "Gen teknolojisi – yaratılışa karşı sorumluluk"
   },
   "summary": {
-    "de": "„Binde dein Kamel an und vertraue auf Allah.“",
-    "tr": "\"Deveni bağla, sonra Allah'a tevekkül et.\""
+    "de": "Was dürfen Menschen verändern?",
+    "tr": "İnsanlar neyi değiştirebilir?"
   },
   "lehrplanArea": {
-    "de": "Glaube an Allah",
-    "tr": "Allah'a iman"
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
   },
   "goals": [
     {
-      "de": "Ich kann erklären, was Tawakkul bedeutet.",
-      "tr": "Tevekkülün ne demek olduğunu açıklayabilirim."
+      "de": "Ich kann Chancen und Risiken der Gentechnik nennen.",
+      "tr": "Gen teknolojisinin fırsatlarını ve risklerini sayabilirim."
     },
     {
-      "de": "Ich kann für ein Ziel im neuen Jahr Schritte planen.",
-      "tr": "Yeni yıldaki bir hedefim için adımlar planlayabilirim."
+      "de": "Ich kann einen eigenen Standpunkt begründen.",
+      "tr": "Kendi görüşümü gerekçelendirebilirim."
     }
   ],
   "materials": [
@@ -31,74 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Das Kamel anbinden",
-        "tr": "Deveyi bağlamak"
+        "de": "Ein anvertrautes Gut",
+        "tr": "Bir emanet"
       },
       "paragraphs": [
         {
-          "de": "Ein Mann fragte den Propheten: Soll ich mein Kamel anbinden und auf Allah vertrauen, oder es frei lassen und auf Allah vertrauen?",
-          "tr": "Bir adam Peygamberimize sordu: Devemi bağlayıp mı tevekkül edeyim, yoksa salıverip mi tevekkül edeyim?"
+          "de": "Mit Gentechnik kann man Erbanlagen von Pflanzen, Tieren oder Menschen verändern – zum Beispiel für Medikamente wie Insulin.",
+          "tr": "Gen teknolojisiyle bitkilerin, hayvanların ya da insanların genleri değiştirilebilir; örneğin insülin gibi ilaçlar için."
         },
         {
-          "de": "Der Prophet antwortete: Binde es an und vertraue auf Allah.",
-          "tr": "Peygamberimiz şöyle cevap verdi: Onu bağla, sonra tevekkül et."
+          "de": "Es gibt auch Risiken: Folgen für die Natur sind oft schwer abzuschätzen.",
+          "tr": "Riskleri de vardır: Doğaya etkilerini önceden kestirmek çoğu zaman zordur."
         },
         {
-          "de": "Tawakkul heißt nicht, nichts zu tun. Wir lernen für die Schularbeit – und vertrauen dann auf Allah.",
-          "tr": "Tevekkül hiçbir şey yapmamak değildir. Sınava çalışırız, sonra Allah'a güveniriz."
-        },
-        {
-          "de": "Für das neue Jahr hilft ein Plan: ein klares Ziel, kleine Schritte und Geduld, wenn etwas nicht sofort gelingt.",
-          "tr": "Yeni yıl için bir plan yardımcı olur: net bir hedef, küçük adımlar ve bir şey hemen olmazsa sabır."
+          "de": "Der Koran nennt die Schöpfung eine Amana (33:72). Der Prophet sagte: Kein Schaden und keine Schädigung. Daraus ergibt sich: Nutzen ja, aber mit Vorsicht und Verantwortung.",
+          "tr": "Kur'an yaratılışı bir emanet olarak anar (33:72). Peygamberimiz şöyle buyurdu: Zarar vermek de, zarara zararla karşılık vermek de yoktur. Buradan şu çıkar: Faydalanmak evet, ama dikkat ve sorumlulukla."
         }
       ]
     },
     {
-      "id": "begriff-tawakkul",
+      "id": "begriff-amana",
       "type": "concept",
       "emoji": "🤲",
       "term": {
-        "de": "das Gottvertrauen (Tawakkul)",
-        "tr": "Tevekkül"
+        "de": "die Amana",
+        "tr": "Emanet"
       },
       "explanation": {
-        "de": "Tawakkul heißt: sein Bestes tun und das Ergebnis Allah anvertrauen.",
-        "tr": "Tevekkül, elinden geleni yapıp sonucu Allah'a bırakmaktır."
+        "de": "Etwas Anvertrautes, auf das wir gut aufpassen müssen.",
+        "tr": "İyi korumamız gereken, bize güvenilerek bırakılan şey."
       }
     }
   ],
   "exercises": [
     {
-      "id": "kamel",
+      "id": "chance",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was riet der Prophet dem Mann?",
-        "tr": "Peygamberimiz adama ne tavsiye etti?"
+        "de": "Was ist eine Chance der Gentechnik?",
+        "tr": "Gen teknolojisinin fırsatlarından biri hangisidir?"
       },
       "options": [
         {
-          "de": "Binde es an und vertraue auf Allah.",
-          "tr": "Onu bağla, sonra tevekkül et."
+          "de": "Medikamente wie Insulin herstellen",
+          "tr": "insülin gibi ilaçlar üretmek"
         },
         {
-          "de": "Lass es frei.",
-          "tr": "Onu serbest bırak."
+          "de": "die Natur ohne Grenzen verändern",
+          "tr": "doğayı sınırsızca değiştirmek"
         },
         {
-          "de": "Verkaufe es.",
-          "tr": "Onu sat."
+          "de": "keine",
+          "tr": "hiçbiri"
         }
       ],
       "correct": 0
     },
     {
-      "id": "nichts",
+      "id": "schaden",
       "type": "trueFalse",
       "statement": {
-        "de": "Tawakkul heißt, nichts zu tun und abzuwarten.",
-        "tr": "Tevekkül, hiçbir şey yapmadan beklemektir."
+        "de": "Laut Hadith soll man keinen Schaden anrichten.",
+        "tr": "Hadise göre zarar verilmemelidir."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

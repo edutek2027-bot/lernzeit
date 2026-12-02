@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w29",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 29,
-  "emoji": "⏳",
+  "emoji": "🌙",
   "title": {
-    "de": "Geduldig warten",
-    "tr": "Sabırla beklemek"
+    "de": "Die Schutzsuren vor dem Schlafen",
+    "tr": "Uyumadan önce koruyucu sureler"
   },
   "summary": {
-    "de": "Manchmal müssen wir warten. Das nennt man Geduld.",
-    "tr": "Bazen beklememiz gerekir. Buna sabır denir."
+    "de": "Mit al-Falaq und an-Nas bitten wir Allah um Schutz.",
+    "tr": "Felak ve Nâs ile Allah'tan korunma isteriz."
   },
   "lehrplanArea": {
-    "de": "Werte und Zusammenleben",
-    "tr": "Değerler ve birlikte yaşam"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann sagen, wann ich geduldig sein muss.",
-      "tr": "Ne zaman sabırlı olmam gerektiğini söyleyebilirim."
+      "de": "Ich kenne die zwei Schutzsuren.",
+      "tr": "İki koruyucu sureyi bilirim."
     },
     {
-      "de": "Ich weiß, dass Allah die Geduldigen liebt.",
-      "tr": "Allah'ın sabredenleri sevdiğini bilirim."
+      "de": "Ich weiß, wann ich sie spreche.",
+      "tr": "Onları ne zaman okuyacağımı bilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Der kleine Samen",
-        "tr": "Küçük tohum"
+        "de": "Allah beschützt mich",
+        "tr": "Allah beni korur"
       },
       "paragraphs": [
         {
-          "de": "Lea pflanzt einen Samen. Jeden Tag schaut sie nach. Nichts passiert.",
-          "tr": "Lea bir tohum ekiyor. Her gün bakıyor. Hiçbir şey olmuyor."
+          "de": "Die Sure al-Falaq und die Sure an-Nas heißen Schutzsuren.",
+          "tr": "Felak ve Nâs surelerine koruyucu sureler denir."
         },
         {
-          "de": "Sie gießt ihn weiter und wartet. Nach vielen Tagen kommt ein grünes Blatt.",
-          "tr": "Sulamaya ve beklemeye devam ediyor. Birçok gün sonra yeşil bir yaprak çıkıyor."
+          "de": "Beide beginnen mit: „Sag: Ich suche Schutz beim Herrn …“",
+          "tr": "İkisi de şöyle başlar: \"De ki: Rabbime sığınırım…\""
         },
         {
-          "de": "Im Koran steht: Allah ist mit den Geduldigen.",
-          "tr": "Kur'an'da şöyle buyrulur: Allah sabredenlerle beraberdir."
+          "de": "Der Prophet sprach sie jeden Abend vor dem Schlafen. Auch ich kann das tun.",
+          "tr": "Peygamberimiz onları her akşam uyumadan önce okurdu. Ben de okuyabilirim."
         }
       ]
     },
     {
-      "id": "begriff-sabr",
+      "id": "begriff-schutz",
       "type": "concept",
-      "emoji": "🌱",
+      "emoji": "🛡️",
       "term": {
-        "de": "die Geduld (Sabr)",
-        "tr": "Sabır"
+        "de": "Schutz suchen",
+        "tr": "Sığınmak"
       },
       "explanation": {
-        "de": "Geduld heißt: ruhig warten können.",
-        "tr": "Sabır, sakin bir şekilde bekleyebilmektir."
+        "de": "Allah um Schutz bitten, wenn ich Angst habe oder schlafen gehe.",
+        "tr": "Korktuğumda ya da yatarken Allah'tan korunma istemek."
       }
     }
   ],
   "exercises": [
     {
-      "id": "blatt",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Lea gab auf und warf den Samen weg.",
-        "tr": "Lea vazgeçti ve tohumu attı."
-      },
-      "correct": false
-    },
-    {
-      "id": "wer",
+      "id": "wann",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Mit wem ist Allah?",
-        "tr": "Allah kimlerle beraberdir?"
+        "de": "Wann sprach der Prophet die Schutzsuren?",
+        "tr": "Peygamberimiz koruyucu sureleri ne zaman okurdu?"
       },
       "options": [
         {
-          "de": "mit den Geduldigen",
-          "tr": "sabredenlerle"
+          "de": "vor dem Schlafen",
+          "tr": "uyumadan önce"
         },
         {
-          "de": "mit den Lauten",
-          "tr": "bağıranlarla"
+          "de": "beim Fußballspielen",
+          "tr": "futbol oynarken"
         },
         {
-          "de": "mit niemandem",
-          "tr": "hiç kimseyle"
+          "de": "nie",
+          "tr": "hiç"
         }
       ],
       "correct": 0
+    },
+    {
+      "id": "zwei",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Es gibt zwei Schutzsuren: al-Falaq und an-Nas.",
+        "tr": "İki koruyucu sure vardır: Felak ve Nâs."
+      },
+      "correct": true
     }
   ]
 }

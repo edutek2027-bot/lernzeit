@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms3-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 38,
-  "emoji": "🏞️",
+  "emoji": "👥",
   "title": {
-    "de": "Tafakkur – Natur erleben",
-    "tr": "Tefekkür – doğayı yaşamak"
+    "de": "Die wichtigsten Hadith-Überlieferer",
+    "tr": "En önemli hadis râvileri"
   },
   "summary": {
-    "de": "Im Sommer die Schöpfung bewusst wahrnehmen.",
-    "tr": "Yazın yaratılışı bilinçli olarak fark etmek."
+    "de": "Frauen und Männer, die uns die Worte des Propheten überliefert haben.",
+    "tr": "Peygamberimizin sözlerini bize aktaran kadınlar ve erkekler."
   },
   "lehrplanArea": {
-    "de": "Schöpfung",
-    "tr": "Yaratılış"
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
   },
   "goals": [
     {
-      "de": "Ich kann erklären, was Tafakkur ist.",
-      "tr": "Tefekkürün ne olduğunu açıklayabilirim."
+      "de": "Ich kann wichtige Überlieferer nennen.",
+      "tr": "Önemli râvileri sayabilirim."
     },
     {
-      "de": "Ich kann eine Tafakkur-Übung in der Natur machen.",
-      "tr": "Doğada bir tefekkür alıştırması yapabilirim."
+      "de": "Ich weiß, dass auch Frauen bedeutende Überlieferinnen waren.",
+      "tr": "Kadınların da önemli râviler olduğunu bilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,85 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Eine Stunde Nachdenken",
-        "tr": "Bir saatlik tefekkür"
+        "de": "Augenzeugen des Propheten",
+        "tr": "Peygamberimizin tanıkları"
       },
       "paragraphs": [
         {
-          "de": "Ein Ausspruch, der früheren Gelehrten zugeschrieben wird, lautet: Eine Stunde Nachdenken ist besser als eine Nacht voller Gebet.",
-          "tr": "Önceki âlimlere atfedilen bir söz şöyledir: Bir saatlik tefekkür, bir gecelik nafile ibadetten daha hayırlıdır."
+          "de": "Abu Huraira überlieferte über 5.000 Hadithe. Er war fast immer in der Nähe des Propheten.",
+          "tr": "Ebû Hüreyre 5.000'den fazla hadis rivayet etti. Neredeyse her zaman Peygamberimizin yanındaydı."
         },
         {
-          "de": "Der Koran fordert immer wieder auf: Schaut auf die Kamele, den Himmel, die Berge und die Erde (88:17–20).",
-          "tr": "Kur'an sürekli şuna çağırır: Develere, göğe, dağlara ve yeryüzüne bakın (88:17–20)."
+          "de": "Aischa überlieferte über 2.000 Hadithe und war eine gefragte Lehrerin. Auch Umm Salama gab viel Wissen weiter.",
+          "tr": "Âişe 2.000'den fazla hadis rivayet etti ve aranan bir öğretmendi. Ümmü Seleme de çok bilgi aktardı."
         },
         {
-          "de": "Übung für die Ferien: zehn Minuten draußen still sitzen, beobachten, was man sieht, hört und riecht – und darüber staunen.",
-          "tr": "Tatil için alıştırma: on dakika dışarıda sessizce oturmak, görülen, duyulan ve koklananları fark etmek ve hayran kalmak."
+          "de": "Ibn Abbas und Ibn Umar waren junge Gefährten, die später große Gelehrte wurden.",
+          "tr": "İbn Abbas ve İbn Ömer, daha sonra büyük âlim olan genç sahabelerdi."
         }
       ]
     },
     {
-      "id": "begriff-tafakkur",
+      "id": "begriff-rawi",
       "type": "concept",
-      "emoji": "🏞️",
+      "emoji": "🗣️",
       "term": {
-        "de": "das Nachdenken (Tafakkur)",
-        "tr": "Tefekkür"
+        "de": "der Überlieferer (Rawi)",
+        "tr": "Râvi"
       },
       "explanation": {
-        "de": "Bewusstes Nachdenken über die Schöpfung.",
-        "tr": "Yaratılış üzerine bilinçli düşünmek."
+        "de": "Jemand, der einen Hadith weitergibt.",
+        "tr": "Bir hadisi aktaran kişi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "schaut",
-      "type": "multipleChoice",
+      "id": "ueberlieferer",
+      "type": "matching",
       "prompt": {
-        "de": "Worauf fordert 88:17–20 zu schauen?",
-        "tr": "88:17–20 neye bakmaya çağırır?"
+        "de": "Wer ist wer?",
+        "tr": "Kim kimdir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "Kamele, Himmel, Berge, Erde",
-          "tr": "develer, gök, dağlar, yeryüzü"
+          "left": {
+            "de": "Abu Huraira",
+            "tr": "Ebû Hüreyre"
+          },
+          "right": {
+            "de": "über 5.000 Hadithe",
+            "tr": "5.000'den fazla hadis"
+          }
         },
         {
-          "de": "Bildschirme",
-          "tr": "ekranlar"
+          "left": {
+            "de": "Aischa",
+            "tr": "Âişe"
+          },
+          "right": {
+            "de": "gefragte Lehrerin",
+            "tr": "aranan öğretmen"
+          }
         },
         {
-          "de": "Geld",
-          "tr": "para"
+          "left": {
+            "de": "Ibn Abbas",
+            "tr": "İbn Abbas"
+          },
+          "right": {
+            "de": "junger Gefährte, später Gelehrter",
+            "tr": "genç sahabe, sonra âlim"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "uebung",
+      "id": "frauen",
       "type": "trueFalse",
       "statement": {
-        "de": "Tafakkur kann man auch draußen in der Natur üben.",
-        "tr": "Tefekkür doğada da yapılabilir."
+        "de": "Auch Frauen waren bedeutende Hadith-Überlieferinnen.",
+        "tr": "Kadınlar da önemli hadis râvileriydi."
       },
       "correct": true
     }

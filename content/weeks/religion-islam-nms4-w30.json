@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms4-w30",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 30,
-  "emoji": "🌹",
+  "emoji": "🌧️",
   "title": {
-    "de": "Islamische Mystik – Rumi und Yunus Emre",
-    "tr": "İslam tasavvufu – Mevlânâ ve Yunus Emre"
+    "de": "Wasser – Regen bringt Segen",
+    "tr": "Su – yağmur bereket getirir"
   },
   "summary": {
-    "de": "Die Sprache der Liebe im Islam.",
-    "tr": "İslam'da sevginin dili."
+    "de": "Wasser als Quelle allen Lebens und unsere Verantwortung.",
+    "tr": "Bütün hayatın kaynağı olarak su ve sorumluluğumuz."
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Schöpfung",
+    "tr": "Yaratılış"
   },
   "goals": [
     {
-      "de": "Ich kann Rumi und Yunus Emre vorstellen.",
-      "tr": "Mevlânâ'yı ve Yunus Emre'yi tanıtabilirim."
+      "de": "Ich kann Koranverse über Wasser und Regen nennen.",
+      "tr": "Su ve yağmurla ilgili ayetleri sayabilirim."
     },
     {
-      "de": "Ich kann erklären, was Sufismus ist.",
-      "tr": "Tasavvufun ne olduğunu açıklayabilirim."
+      "de": "Ich kann ein kleines Wasserprojekt planen.",
+      "tr": "Küçük bir su projesi planlayabilirim."
     }
   ],
   "materials": [
@@ -31,75 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Der Weg des Herzens",
-        "tr": "Gönül yolu"
+        "de": "Aus Wasser erschaffen",
+        "tr": "Sudan yaratılmış"
       },
       "paragraphs": [
         {
-          "de": "Sufismus (Tasawwuf) ist die innere, spirituelle Dimension des Islam: Allah mit dem Herzen suchen und lieben.",
-          "tr": "Tasavvuf İslam'ın içsel, manevi boyutudur: Allah'ı gönülle aramak ve sevmek."
+          "de": "Im Koran steht: Allah erschuf alle Lebewesen aus Wasser (24:45). An über 20 Stellen spricht der Koran vom Segen des Regens.",
+          "tr": "Kur'an'da şöyle buyrulur: Allah bütün canlıları sudan yarattı (24:45). Kur'an yirmiden fazla yerde yağmurun bereketinden söz eder."
         },
         {
-          "de": "Dschalaluddin Rumi (13. Jh.) schrieb in Konya Gedichte über die göttliche Liebe. Er gehört heute zu den meistgelesenen Dichtern weltweit.",
-          "tr": "Mevlânâ Celâleddin Rûmî (13. yy) Konya'da ilahi aşk üzerine şiirler yazdı. Bugün dünyada en çok okunan şairler arasındadır."
+          "de": "Verschmutzte Luft kann zu „saurem Regen“ führen, der Wälder und Gewässer schädigt.",
+          "tr": "Kirli hava, ormanlara ve sulara zarar veren \"asit yağmuru\"na yol açabilir."
         },
         {
-          "de": "Yunus Emre dichtete in einfachem Türkisch: „Wir lieben das Geschöpf um des Schöpfers willen.“",
-          "tr": "Yunus Emre sade bir Türkçeyle şöyle dedi: \"Yaratılanı severiz Yaratan'dan ötürü.\""
+          "de": "Projektidee: Woher kommt unser Trinkwasser? Ein Besuch im Wasserwerk und ein Plakat mit Tipps zum Wassersparen.",
+          "tr": "Proje fikri: İçme suyumuz nereden geliyor? Su arıtma tesisine bir ziyaret ve su tasarrufu ipuçlarıyla bir afiş."
         }
       ]
     },
     {
-      "id": "begriff-tasawwuf",
+      "id": "begriff-saurer-regen",
       "type": "concept",
-      "emoji": "🌹",
+      "emoji": "🌧️",
       "term": {
-        "de": "der Sufismus (Tasawwuf)",
-        "tr": "Tasavvuf"
+        "de": "der saure Regen",
+        "tr": "Asit yağmuru"
       },
       "explanation": {
-        "de": "Die mystische, auf das Herz gerichtete Seite des Islam.",
-        "tr": "İslam'ın gönle yönelik manevi yönü."
+        "de": "Regen, der durch Luftverschmutzung schädlich wird.",
+        "tr": "Hava kirliliği nedeniyle zararlı hâle gelen yağmur."
       }
     }
   ],
   "exercises": [
     {
-      "id": "mystiker",
-      "type": "matching",
+      "id": "vers",
+      "type": "multipleChoice",
       "prompt": {
-        "de": "Wer schrieb was?",
-        "tr": "Kim ne yazdı?"
+        "de": "Was sagt 24:45?",
+        "tr": "24:45 ne der?"
       },
-      "pairs": [
+      "options": [
         {
-          "left": {
-            "de": "Rumi",
-            "tr": "Mevlânâ"
-          },
-          "right": {
-            "de": "Gedichte über die göttliche Liebe in Konya",
-            "tr": "Konya'da ilahi aşk şiirleri"
-          }
+          "de": "Allah erschuf alle Lebewesen aus Wasser.",
+          "tr": "Allah bütün canlıları sudan yarattı."
         },
         {
-          "left": {
-            "de": "Yunus Emre",
-            "tr": "Yunus Emre"
-          },
-          "right": {
-            "de": "Wir lieben das Geschöpf um des Schöpfers willen",
-            "tr": "Yaratılanı severiz Yaratan'dan ötürü"
-          }
+          "de": "Wasser ist unwichtig.",
+          "tr": "Su önemsizdir."
+        },
+        {
+          "de": "Regen ist eine Strafe.",
+          "tr": "Yağmur bir cezadır."
         }
-      ]
+      ],
+      "correct": 0
     },
     {
-      "id": "herz",
+      "id": "sauer",
       "type": "trueFalse",
       "statement": {
-        "de": "Der Sufismus betont die innere, spirituelle Seite des Islam.",
-        "tr": "Tasavvuf İslam'ın içsel, manevi yönünü öne çıkarır."
+        "de": "Luftverschmutzung kann sauren Regen verursachen.",
+        "tr": "Hava kirliliği asit yağmuruna yol açabilir."
       },
       "correct": true
     }

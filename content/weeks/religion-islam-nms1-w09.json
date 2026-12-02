@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-nms1-w09",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 9,
-  "emoji": "⛵",
+  "emoji": "🐫",
   "title": {
-    "de": "Nuh – standhaft bleiben",
-    "tr": "Hz. Nuh – kararlı olmak"
+    "de": "Sira I – von der Geburt bis zur Offenbarung",
+    "tr": "Siyer I – doğumdan vahye"
   },
   "summary": {
-    "de": "Nuh blieb 950 Jahre lang geduldig bei seiner Botschaft.",
-    "tr": "Nuh, mesajını 950 yıl boyunca sabırla anlattı."
+    "de": "Das junge Leben des Propheten Muhammad.",
+    "tr": "Peygamberimizin gençlik yılları."
   },
   "lehrplanArea": {
     "de": "Propheten",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann erklären, warum Nuh als Vorbild für Geduld gilt.",
-      "tr": "Hz. Nuh'un neden sabır örneği olduğunu açıklayabilirim."
+      "de": "Ich kann Stationen im Leben des Propheten bis 610 ordnen.",
+      "tr": "Peygamberimizin 610 yılına kadarki hayatını sıralayabilirim."
     },
     {
-      "de": "Ich kann Situationen nennen, in denen ich standhaft sein muss.",
-      "tr": "Kararlı olmam gereken durumları sayabilirim."
+      "de": "Ich kann erklären, warum er Vorbild ist.",
+      "tr": "Neden örnek olduğunu açıklayabilirim."
     }
   ],
   "materials": [
@@ -31,77 +31,90 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Gegen den Spott",
-        "tr": "Alaylara rağmen"
+        "de": "Ein Waisenkind wird Prophet",
+        "tr": "Bir yetim peygamber oluyor"
       },
       "paragraphs": [
         {
-          "de": "Nuh rief sein Volk sehr lange auf, an Allah zu glauben und gerecht zu sein. Nur wenige hörten auf ihn.",
-          "tr": "Nuh kavmini çok uzun süre Allah'a inanmaya ve adaletli olmaya çağırdı. Çok azı onu dinledi."
+          "de": "Muhammad wurde um 570 im Jahr des Elefanten in Mekka geboren. Sein Vater starb vor seiner Geburt, seine Mutter Amina, als er sechs war.",
+          "tr": "Muhammed 570 civarında, fil yılında Mekke'de doğdu. Babası o doğmadan, annesi Âmine ise o altı yaşındayken vefat etti."
         },
         {
-          "de": "Als er auf trockenem Land ein riesiges Schiff baute, lachten die Leute ihn aus.",
-          "tr": "Kuru bir arazide dev bir gemi yaparken insanlar onunla alay etti."
+          "de": "Er wuchs bei seinem Großvater und seinem Onkel Abu Talib auf, hütete Schafe und wurde ein ehrlicher Kaufmann – „al-Amin“.",
+          "tr": "Dedesi ve amcası Ebû Tâlib'in yanında büyüdü, koyun güttü ve dürüst bir tüccar oldu: \"el-Emin\"."
         },
         {
-          "de": "Nuh ließ sich nicht beirren. Er vertraute Allah und blieb freundlich.",
-          "tr": "Nuh yolundan dönmedi. Allah'a güvendi ve nazik kaldı."
-        },
-        {
-          "de": "Auch heute braucht es Mut, das Richtige zu tun, wenn andere lachen – etwa wenn man nicht bei Mobbing mitmacht.",
-          "tr": "Bugün de başkaları gülerken doğruyu yapmak cesaret ister; örneğin zorbalığa katılmamak gibi."
+          "de": "Mit 25 heiratete er Khadidscha. Mit 40 erhielt er in der Höhle Hira die erste Offenbarung.",
+          "tr": "25 yaşında Hatice ile evlendi. 40 yaşında Hira mağarasında ilk vahyi aldı."
         }
       ]
     },
     {
       "id": "geschichte",
       "type": "story",
-      "storyId": "tr-kissa-nuh-ortaokul"
+      "storyId": "tr-kissa-muhammed-ortaokul"
     },
     {
-      "id": "begriff-istiqama",
+      "id": "begriff-sira",
       "type": "concept",
-      "emoji": "🧱",
+      "emoji": "📖",
       "term": {
-        "de": "die Standhaftigkeit (Istiqama)",
-        "tr": "İstikamet"
+        "de": "die Sira",
+        "tr": "Siyer"
       },
       "explanation": {
-        "de": "Istiqama heißt: beim Richtigen bleiben, auch wenn es schwer ist.",
-        "tr": "İstikamet, zor olsa bile doğru yolda kalmaktır."
+        "de": "Die Lebensgeschichte des Propheten Muhammad.",
+        "tr": "Peygamberimizin hayat hikâyesi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "spott",
-      "type": "multipleChoice",
+      "id": "stationen",
+      "type": "matching",
       "prompt": {
-        "de": "Wie reagierte Nuh auf den Spott?",
-        "tr": "Nuh alaylara nasıl karşılık verdi?"
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "Er blieb geduldig und baute weiter.",
-          "tr": "Sabırla gemiyi yapmaya devam etti."
+          "left": {
+            "de": "um 570",
+            "tr": "570 civarı"
+          },
+          "right": {
+            "de": "Geburt in Mekka",
+            "tr": "Mekke'de doğum"
+          }
         },
         {
-          "de": "Er gab auf.",
-          "tr": "Vazgeçti."
+          "left": {
+            "de": "mit 25",
+            "tr": "25 yaşında"
+          },
+          "right": {
+            "de": "Heirat mit Khadidscha",
+            "tr": "Hatice ile evlilik"
+          }
         },
         {
-          "de": "Er spottete zurück.",
-          "tr": "O da alay etti."
+          "left": {
+            "de": "mit 40",
+            "tr": "40 yaşında"
+          },
+          "right": {
+            "de": "erste Offenbarung",
+            "tr": "ilk vahiy"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "mobbing",
+      "id": "waise",
       "type": "trueFalse",
       "statement": {
-        "de": "Nicht bei Mobbing mitzumachen kann Mut erfordern.",
-        "tr": "Zorbalığa katılmamak cesaret gerektirebilir."
+        "de": "Der Prophet wuchs als Waisenkind auf.",
+        "tr": "Peygamberimiz yetim olarak büyüdü."
       },
       "correct": true
     }

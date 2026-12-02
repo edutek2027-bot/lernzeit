@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms1-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 38,
-  "emoji": "⛱️",
+  "emoji": "🖋️",
   "title": {
-    "de": "Freizeit sinnvoll nutzen",
-    "tr": "Boş zamanı değerlendirmek"
+    "de": "Mein Name in arabischer Schrift",
+    "tr": "Adım Arap harfleriyle"
   },
   "summary": {
-    "de": "Gesundheit und freie Zeit sind wertvolle Gaben.",
-    "tr": "Sağlık ve boş zaman değerli nimetlerdir."
+    "de": "Wir schreiben unsere Namen und lernen Kalligrafie kennen.",
+    "tr": "Adlarımızı yazıyor ve hat sanatını tanıyoruz."
   },
   "lehrplanArea": {
-    "de": "Glaube im Alltag",
-    "tr": "Günlük hayatta inanç"
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
   },
   "goals": [
     {
-      "de": "Ich kenne den Hadith über Gesundheit und freie Zeit.",
-      "tr": "Sağlık ve boş zamanla ilgili hadisi bilirim."
+      "de": "Ich kann meinen Namen in arabischer Schrift schreiben.",
+      "tr": "Adımı Arap harfleriyle yazabilirim."
     },
     {
-      "de": "Ich kann einen ausgewogenen Ferienplan machen.",
-      "tr": "Dengeli bir tatil planı yapabilirim."
+      "de": "Ich weiß, was Kalligrafie ist.",
+      "tr": "Hat sanatının ne olduğunu bilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Zwei Gaben",
-        "tr": "İki nimet"
+        "de": "Schöne Schrift",
+        "tr": "Güzel yazı"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet sagte: Zwei Gaben werden von vielen Menschen vernachlässigt: Gesundheit und freie Zeit.",
-          "tr": "Peygamberimiz şöyle buyurdu: İki nimet vardır ki insanların çoğu onlarda aldanır: sağlık ve boş vakit."
+          "de": "Viele Namen kann man mit arabischen Buchstaben schreiben. Für manche Laute wie „p“ oder „v“ gibt es ähnliche Buchstaben.",
+          "tr": "Birçok isim Arap harfleriyle yazılabilir. \"p\" ya da \"v\" gibi bazı sesler için benzer harfler kullanılır."
         },
         {
-          "de": "Freizeit ist zum Erholen da. Aber nur am Bildschirm vergeht sie oft, ohne dass man es merkt.",
-          "tr": "Boş zaman dinlenmek içindir. Ama sadece ekran başında çoğu zaman fark etmeden geçip gider."
+          "de": "Die Kunst des schönen Schreibens heißt Kalligrafie. In Moscheen sieht man oft kunstvoll geschriebene Verse.",
+          "tr": "Güzel yazı sanatına hat denir. Camilerde çoğu zaman sanatla yazılmış ayetler görülür."
         },
         {
-          "de": "Ein guter Ferienplan mischt: Bewegung, Familie, Freunde, etwas Neues lernen und Zeit für Gebet und Ruhe.",
-          "tr": "İyi bir tatil planı şunları içerir: hareket, aile, arkadaşlar, yeni bir şey öğrenmek ve ibadet ile dinlenmeye zaman."
+          "de": "Der Prophet sagte: Allah ist schön und liebt die Schönheit.",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah güzeldir, güzelliği sever."
         }
       ]
     },
     {
-      "id": "begriff-balance",
+      "id": "begriff-kalligrafie",
       "type": "concept",
-      "emoji": "⚖️",
+      "emoji": "🖋️",
       "term": {
-        "de": "die Balance",
-        "tr": "Denge"
+        "de": "die Kalligrafie",
+        "tr": "Hat sanatı"
       },
       "explanation": {
-        "de": "Balance heißt: von allem das richtige Maß.",
-        "tr": "Denge, her şeyin doğru ölçüsüdür."
+        "de": "Die Kunst des schönen Schreibens.",
+        "tr": "Güzel yazı sanatı."
       }
     }
   ],
   "exercises": [
     {
-      "id": "gaben",
+      "id": "schoen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Hadith liebt Allah die Schönheit.",
+        "tr": "Hadise göre Allah güzelliği sever."
+      },
+      "correct": true
+    },
+    {
+      "id": "kunst",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Welche zwei Gaben werden laut Hadith oft vernachlässigt?",
-        "tr": "Hadise göre hangi iki nimette insanlar aldanır?"
+        "de": "Wie heißt die Kunst des schönen Schreibens?",
+        "tr": "Güzel yazı sanatına ne denir?"
       },
       "options": [
         {
-          "de": "Gesundheit und freie Zeit",
-          "tr": "sağlık ve boş vakit"
+          "de": "Kalligrafie",
+          "tr": "hat"
         },
         {
-          "de": "Geld und Gold",
-          "tr": "para ve altın"
+          "de": "Geografie",
+          "tr": "coğrafya"
         },
         {
-          "de": "Handy und Computer",
-          "tr": "telefon ve bilgisayar"
+          "de": "Biologie",
+          "tr": "biyoloji"
         }
       ],
       "correct": 0
-    },
-    {
-      "id": "plan",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Ein guter Ferienplan enthält nur Bildschirmzeit.",
-        "tr": "İyi bir tatil planı sadece ekran süresinden oluşur."
-      },
-      "correct": false
     }
   ]
 }

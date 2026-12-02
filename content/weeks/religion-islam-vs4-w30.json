@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs4-w30",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 30,
-  "emoji": "💧",
+  "emoji": "🤐",
   "title": {
-    "de": "Wasser – Quelle des Lebens",
-    "tr": "Su – hayatın kaynağı"
+    "de": "Sure al-Humaza – nicht lästern",
+    "tr": "Hümeze Suresi – kimseyi çekiştirmemek"
   },
   "summary": {
-    "de": "Wasser ist im Islam besonders wertvoll.",
-    "tr": "Su İslam'da çok değerlidir."
+    "de": "Die Sure warnt vor Spott und Gier.",
+    "tr": "Sure alaycılığa ve hırsa karşı uyarır."
   },
   "lehrplanArea": {
-    "de": "Schöpfung",
-    "tr": "Yaratılış"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kenne Koranverse und Hadithe über Wasser.",
-      "tr": "Suyla ilgili ayet ve hadisleri bilirim."
+      "de": "Ich kann die Botschaft der Sure al-Humaza erklären.",
+      "tr": "Hümeze Suresi'nin mesajını açıklayabilirim."
     },
     {
-      "de": "Ich kann zeigen, wie ich Wasser spare.",
-      "tr": "Suyu nasıl idareli kullandığımı gösterebilirim."
+      "de": "Ich spreche nicht schlecht über andere.",
+      "tr": "Başkaları hakkında kötü konuşmam."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Nicht verschwenden",
-        "tr": "İsraf etmemek"
+        "de": "Wehe dem Spötter",
+        "tr": "Vay haline alaycının"
       },
       "paragraphs": [
         {
-          "de": "Im Koran steht: Wir haben aus dem Wasser alles Lebendige gemacht (21:30).",
-          "tr": "Kur'an'da şöyle buyrulur: Her canlıyı sudan yarattık (21:30)."
+          "de": "Die Sure al-Humaza (104) warnt Menschen, die andere verspotten und schlecht über sie reden.",
+          "tr": "Hümeze Suresi (104), başkalarıyla alay eden ve onları çekiştiren insanları uyarır."
         },
         {
-          "de": "Der Prophet nutzte für die Wudu nur wenig Wasser und sagte: Verschwende kein Wasser, auch nicht an einem fließenden Fluss.",
-          "tr": "Peygamberimiz abdest için az su kullanır ve şöyle buyururdu: Akan bir nehrin kenarında olsan bile suyu israf etme."
+          "de": "Sie warnt auch davor, nur Geld zu sammeln und zu zählen, als würde es ewig bleiben.",
+          "tr": "Sadece para toplayıp saymaya ve onun sonsuza kadar kalacağını sanmaya karşı da uyarır."
         },
         {
-          "de": "Viele Menschen auf der Welt haben kein sauberes Wasser. Wasser zu spenden, zum Beispiel für einen Brunnen, ist eine große Sadaqa.",
-          "tr": "Dünyada birçok insanın temiz suyu yok. Örneğin bir kuyu için su bağışlamak büyük bir sadakadır."
+          "de": "Ein zufriedener Mensch braucht keinen Spott. Er freut sich über das, was er hat, und ist freundlich.",
+          "tr": "Halinden memnun bir insanın alaya ihtiyacı yoktur. Sahip olduklarına sevinir ve nazik davranır."
         }
       ]
     },
     {
-      "id": "begriff-israf",
+      "id": "begriff-humaza",
       "type": "concept",
-      "emoji": "🚱",
+      "emoji": "🤐",
       "term": {
-        "de": "die Verschwendung (Israf)",
-        "tr": "İsraf"
+        "de": "al-Humaza",
+        "tr": "Hümeze"
       },
       "explanation": {
-        "de": "Israf heißt, mehr zu verbrauchen als nötig.",
-        "tr": "İsraf, gerekenden fazlasını tüketmektir."
+        "de": "Jemand, der andere verspottet und schlecht über sie redet.",
+        "tr": "Başkalarıyla alay eden ve onları çekiştiren kişi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "fluss",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Auch an einem Fluss soll man kein Wasser verschwenden.",
-        "tr": "Nehir kenarında bile su israf edilmemelidir."
-      },
-      "correct": true
-    },
-    {
-      "id": "sadaqa",
+      "id": "warnt",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was ist eine große Sadaqa?",
-        "tr": "Hangisi büyük bir sadakadır?"
+        "de": "Wovor warnt die Sure al-Humaza?",
+        "tr": "Hümeze Suresi neye karşı uyarır?"
       },
       "options": [
         {
-          "de": "für einen Brunnen spenden",
-          "tr": "bir kuyu için bağış yapmak"
+          "de": "vor Spott und Gier",
+          "tr": "alaycılık ve hırsa"
         },
         {
-          "de": "Wasser laufen lassen",
-          "tr": "suyu boşa akıtmak"
+          "de": "vor dem Lernen",
+          "tr": "öğrenmeye"
         },
         {
-          "de": "Wasser verschmutzen",
-          "tr": "suyu kirletmek"
+          "de": "vor dem Helfen",
+          "tr": "yardım etmeye"
         }
       ],
       "correct": 0
+    },
+    {
+      "id": "laestern",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Über andere zu lästern ist in Ordnung.",
+        "tr": "Başkalarını çekiştirmek sorun değildir."
+      },
+      "correct": false
     }
   ]
 }

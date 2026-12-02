@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-nms2-w36",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 36,
-  "emoji": "📅",
+  "emoji": "🏛️",
   "title": {
-    "de": "Der Hidschri-Kalender",
-    "tr": "Hicri takvim"
+    "de": "Die vier rechtgeleiteten Kalifen",
+    "tr": "Dört halife"
   },
   "summary": {
-    "de": "Wie Mond und Kalender zusammenhängen.",
-    "tr": "Ay ile takvim arasındaki ilişki."
+    "de": "Abu Bakr, Umar, Uthman und Ali führten die Gemeinschaft nach dem Propheten.",
+    "tr": "Ebû Bekir, Ömer, Osman ve Ali Peygamberimizden sonra toplumu yönetti."
   },
   "lehrplanArea": {
     "de": "Islamische Geschichte",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann den Unterschied zwischen Mond- und Sonnenkalender erklären.",
-      "tr": "Ay takvimi ile güneş takvimi arasındaki farkı açıklayabilirim."
+      "de": "Ich kann die vier Kalifen in der richtigen Reihenfolge nennen.",
+      "tr": "Dört halifeyi doğru sırayla sayabilirim."
     },
     {
-      "de": "Ich kann berechnen, wie sich Ramadan verschiebt.",
-      "tr": "Ramazan'ın nasıl kaydığını hesaplayabilirim."
+      "de": "Ich kenne je eine Leistung.",
+      "tr": "Her birinin bir hizmetini bilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,95 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "354 Tage",
-        "tr": "354 gün"
+        "de": "Nachfolger des Propheten",
+        "tr": "Peygamberimizin halefleri"
       },
       "paragraphs": [
         {
-          "de": "Der Hidschri-Kalender richtet sich nach dem Mond. Ein Monat hat 29 oder 30 Tage, ein Jahr etwa 354 Tage.",
-          "tr": "Hicri takvim aya göre düzenlenir. Bir ay 29 ya da 30 gündür; bir yıl yaklaşık 354 gündür."
+          "de": "Abu Bakr ließ den Koran zum ersten Mal vollständig sammeln.",
+          "tr": "Ebû Bekir, Kur'an'ı ilk kez eksiksiz olarak bir araya getirtti."
         },
         {
-          "de": "Darum wandert der Ramadan jedes Jahr etwa 11 Tage nach vorne. In etwa 33 Jahren durchläuft er alle Jahreszeiten.",
-          "tr": "Bu yüzden Ramazan her yıl yaklaşık 11 gün öne kayar. Yaklaşık 33 yılda bütün mevsimleri dolaşır."
+          "de": "Umar war für seine Gerechtigkeit bekannt und führte den Hidschri-Kalender ein. Uthman ließ einheitliche Koran-Abschriften verschicken.",
+          "tr": "Ömer adaletiyle tanınırdı ve hicri takvimi başlattı. Osman, Kur'an'ın standart nüshalarını gönderdi."
         },
         {
-          "de": "Im Jahr 2027 beginnt Ramadan um den 8. Februar – im Jahr 2030 schon im Jänner.",
-          "tr": "2027'de Ramazan 8 Şubat civarında başlar; 2030'da ise ocak ayında."
+          "de": "Ali war für sein Wissen und seine Weisheit berühmt. Zum neuen Hidschri-Jahr erinnern wir uns an diese Zeit.",
+          "tr": "Ali, ilmi ve hikmetiyle meşhurdu. Yeni hicri yılda bu dönemi hatırlarız."
         }
       ]
     },
     {
-      "id": "begriff-mondjahr",
+      "id": "begriff-kalif",
       "type": "concept",
-      "emoji": "🌙",
+      "emoji": "🏛️",
       "term": {
-        "de": "das Mondjahr",
-        "tr": "Kameri yıl"
+        "de": "der Kalif",
+        "tr": "Halife"
       },
       "explanation": {
-        "de": "Ein Jahr aus 12 Mondmonaten, etwa 354 Tage lang.",
-        "tr": "12 kameri aydan oluşan, yaklaşık 354 gün süren yıl."
+        "de": "Nachfolger des Propheten in der Leitung der Gemeinschaft.",
+        "tr": "Toplumun yönetiminde Peygamberimizin halefi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "tage",
-      "type": "multipleChoice",
+      "id": "kalifen",
+      "type": "matching",
       "prompt": {
-        "de": "Wie lang ist ein Mondjahr ungefähr?",
-        "tr": "Kameri yıl yaklaşık kaç gündür?"
+        "de": "Wer tat was?",
+        "tr": "Kim ne yaptı?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "354 Tage",
-          "tr": "354 gün"
+          "left": {
+            "de": "Abu Bakr",
+            "tr": "Ebû Bekir"
+          },
+          "right": {
+            "de": "ließ den Koran sammeln",
+            "tr": "Kur'an'ı topladı"
+          }
         },
         {
-          "de": "365 Tage",
-          "tr": "365 gün"
+          "left": {
+            "de": "Umar",
+            "tr": "Ömer"
+          },
+          "right": {
+            "de": "Hidschri-Kalender",
+            "tr": "hicri takvim"
+          }
         },
         {
-          "de": "400 Tage",
-          "tr": "400 gün"
+          "left": {
+            "de": "Uthman",
+            "tr": "Osman"
+          },
+          "right": {
+            "de": "einheitliche Abschriften",
+            "tr": "standart nüshalar"
+          }
+        },
+        {
+          "left": {
+            "de": "Ali",
+            "tr": "Ali"
+          },
+          "right": {
+            "de": "Wissen und Weisheit",
+            "tr": "ilim ve hikmet"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "wandern",
+      "id": "erster",
       "type": "trueFalse",
       "statement": {
-        "de": "Der Ramadan durchläuft in etwa 33 Jahren alle Jahreszeiten.",
-        "tr": "Ramazan yaklaşık 33 yılda bütün mevsimleri dolaşır."
+        "de": "Abu Bakr war der erste Kalif.",
+        "tr": "İlk halife Ebû Bekir'di."
       },
       "correct": true
     }

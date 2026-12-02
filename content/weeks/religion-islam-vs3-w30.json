@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-vs3-w30",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 30,
-  "emoji": "🍎",
+  "emoji": "🧼",
   "title": {
-    "de": "Gesund leben",
-    "tr": "Sağlıklı yaşamak"
+    "de": "Sauber, ordentlich, gepflegt",
+    "tr": "Temiz, düzenli, bakımlı"
   },
   "summary": {
-    "de": "Unser Körper ist eine Amana – wir pflegen ihn.",
-    "tr": "Bedenimiz bir emanettir; ona iyi bakarız."
+    "de": "Sauberkeit und Ordnung gehören zum Glauben.",
+    "tr": "Temizlik ve düzen imandandır."
   },
   "lehrplanArea": {
     "de": "Glaube im Alltag",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kenne Tipps des Propheten für ein gesundes Leben.",
-      "tr": "Peygamberimizin sağlıklı yaşam tavsiyelerini bilirim."
+      "de": "Ich kann Regeln für Sauberkeit und Körperpflege nennen.",
+      "tr": "Temizlik ve beden bakımı kurallarını sayabilirim."
     },
     {
-      "de": "Ich kann einen gesunden Tag planen.",
-      "tr": "Sağlıklı bir gün planlayabilirim."
+      "de": "Ich halte meine Sachen in Ordnung.",
+      "tr": "Eşyalarımı düzenli tutarım."
     }
   ],
   "materials": [
@@ -31,60 +31,77 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein starker Gläubiger",
-        "tr": "Güçlü mümin"
+        "de": "Sauberkeit kommt vom Glauben",
+        "tr": "Temizlik imandandır"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet sagte: Der starke Gläubige ist besser und Allah lieber als der schwache – und in beiden ist Gutes.",
-          "tr": "Peygamberimiz şöyle buyurdu: Güçlü mümin, zayıf müminden daha hayırlı ve Allah'a daha sevimlidir; ama her ikisinde de hayır vardır."
+          "de": "Der Prophet sagte: Sauberkeit ist ein Teil des Glaubens.",
+          "tr": "Peygamberimiz şöyle buyurdu: Temizlik imanın bir parçasıdır."
         },
         {
-          "de": "Er empfahl, nicht zu viel zu essen, und mochte Bewegung wie Laufen und Schwimmen.",
-          "tr": "Çok yememeyi tavsiye eder, koşmak ve yüzmek gibi hareketleri severdi."
+          "de": "Er putzte seine Zähne gern, wusch sich regelmäßig und pflegte Haare und Kleidung.",
+          "tr": "Dişlerini fırçalamayı severdi, düzenli olarak yıkanır, saçına ve kıyafetine özen gösterirdi."
         },
         {
-          "de": "Ein gesunder Tag: Obst und Gemüse essen, Wasser trinken, draußen spielen und früh schlafen gehen.",
-          "tr": "Sağlıklı bir gün: meyve ve sebze yemek, su içmek, dışarıda oynamak ve erken yatmak."
+          "de": "Ordnung hilft beim Lernen: Schultasche packen, Zimmer aufräumen und die Zeit gut einteilen.",
+          "tr": "Düzen öğrenmeye yardım eder: okul çantasını hazırlamak, odayı toplamak ve zamanı iyi planlamak."
         }
       ]
     },
     {
       "id": "memory",
       "type": "memory",
-      "packId": "food"
+      "packId": "daily-life"
     }
   ],
   "exercises": [
     {
-      "id": "gesund",
-      "type": "multipleChoice",
+      "id": "pflege",
+      "type": "matching",
       "prompt": {
-        "de": "Was gehört zu einem gesunden Tag?",
-        "tr": "Sağlıklı bir günde hangisi olmalı?"
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "Obst essen und draußen spielen",
-          "tr": "meyve yemek ve dışarıda oynamak"
+          "left": {
+            "de": "Zähne",
+            "tr": "Dişler"
+          },
+          "right": {
+            "de": "putzen",
+            "tr": "fırçalamak"
+          }
         },
         {
-          "de": "nur Süßigkeiten essen",
-          "tr": "sadece şeker yemek"
+          "left": {
+            "de": "Zimmer",
+            "tr": "Oda"
+          },
+          "right": {
+            "de": "aufräumen",
+            "tr": "toplamak"
+          }
         },
         {
-          "de": "die ganze Nacht spielen",
-          "tr": "bütün gece oyun oynamak"
+          "left": {
+            "de": "Schultasche",
+            "tr": "Okul çantası"
+          },
+          "right": {
+            "de": "packen",
+            "tr": "hazırlamak"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "bewegung",
+      "id": "glauben",
       "type": "trueFalse",
       "statement": {
-        "de": "Der Prophet mochte Bewegung wie Laufen und Schwimmen.",
-        "tr": "Peygamberimiz koşu ve yüzme gibi hareketleri severdi."
+        "de": "Sauberkeit ist ein Teil des Glaubens.",
+        "tr": "Temizlik imanın bir parçasıdır."
       },
       "correct": true
     }

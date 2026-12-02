@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w32",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 32,
-  "emoji": "🤝",
+  "emoji": "🐪",
   "title": {
-    "de": "Freundschaft und Loyalität",
-    "tr": "Arkadaşlık ve sadakat"
+    "de": "Umar und die Kamele seines Sohnes",
+    "tr": "Hz. Ömer ve oğlunun develeri"
   },
   "summary": {
-    "de": "Was echte Freundschaft ausmacht.",
-    "tr": "Gerçek arkadaşlığı ne oluşturur."
+    "de": "Gerechtigkeit gilt auch für die eigene Familie.",
+    "tr": "Adalet kişinin kendi ailesi için de geçerlidir."
   },
   "lehrplanArea": {
-    "de": "Werte und Zusammenleben",
-    "tr": "Değerler ve birlikte yaşam"
+    "de": "Ethik und Verantwortung",
+    "tr": "Ahlak ve sorumluluk"
   },
   "goals": [
     {
-      "de": "Ich kann Merkmale echter Freundschaft nennen.",
-      "tr": "Gerçek arkadaşlığın özelliklerini sayabilirim."
+      "de": "Ich kann die Geschichte von Umar und seinem Sohn erzählen.",
+      "tr": "Hz. Ömer ile oğlunun hikâyesini anlatabilirim."
     },
     {
-      "de": "Ich kann zwischen Loyalität und Mitmachen bei Unrecht unterscheiden.",
-      "tr": "Sadakat ile haksızlığa ortak olmayı ayırt edebilirim."
+      "de": "Ich kann erklären, warum niemand Vorteile wegen seiner Familie bekommen soll.",
+      "tr": "Kimsenin ailesi yüzünden ayrıcalık görmemesi gerektiğini açıklayabilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Der Freund in der Höhle",
-        "tr": "Mağaradaki dost"
+        "de": "Keine Vorteile für den Sohn des Kalifen",
+        "tr": "Halifenin oğluna ayrıcalık yok"
       },
       "paragraphs": [
         {
-          "de": "Auf der Hidschra versteckten sich der Prophet und Abu Bakr in einer Höhle. Abu Bakr hatte Angst um seinen Freund.",
-          "tr": "Hicrette Peygamberimiz ve Ebû Bekir bir mağarada saklandılar. Ebû Bekir dostu için korkuyordu."
+          "de": "Der Kalif Umar sah eines Tages besonders gut genährte Kamele. Sie gehörten seinem Sohn Abdullah.",
+          "tr": "Halife Ömer bir gün çok iyi beslenmiş develer gördü. Bunlar oğlu Abdullah'ındı."
         },
         {
-          "de": "Der Prophet sagte: Sei nicht traurig, Allah ist mit uns (9:40). Echte Freunde stehen in schweren Zeiten zusammen.",
-          "tr": "Peygamberimiz: Üzülme, Allah bizimle beraberdir, dedi (9:40). Gerçek dostlar zor zamanlarda birbirine destek olur."
+          "de": "Umar fragte: Haben die Leute ihnen die beste Weide überlassen, weil sie dem Sohn des Kalifen gehören?",
+          "tr": "Ömer sordu: İnsanlar, halifenin oğlunun develeri diye onlara en iyi merayı mı bıraktı?"
         },
         {
-          "de": "Loyalität heißt aber nicht, bei Unrecht mitzumachen. Ein echter Freund sagt auch: Stopp, das ist nicht in Ordnung.",
-          "tr": "Ama sadakat, haksızlığa ortak olmak demek değildir. Gerçek dost şunu da söyler: Dur, bu doğru değil."
+          "de": "Er ließ die Kamele verkaufen. Abdullah durfte nur behalten, was er bezahlt hatte; der Gewinn ging an die Gemeinschaft. Gerechtigkeit gilt für alle (5:8).",
+          "tr": "Develeri sattırdı. Abdullah yalnızca kendi ödediğini alabildi; kazanç topluma kaldı. Adalet herkes içindir (5:8)."
         }
       ]
     },
     {
-      "id": "begriff-loyalitaet",
+      "id": "begriff-adl",
       "type": "concept",
-      "emoji": "🫱",
+      "emoji": "⚖️",
       "term": {
-        "de": "die Loyalität",
-        "tr": "Sadakat"
+        "de": "die Gerechtigkeit (Adl)",
+        "tr": "Adalet"
       },
       "explanation": {
-        "de": "Treu zu jemandem stehen – im Guten.",
-        "tr": "İyilikte birine bağlı kalmak."
+        "de": "Jedem gerecht werden – ohne Vorteile für Verwandte.",
+        "tr": "Akrabaya ayrıcalık tanımadan herkese hakkını vermek."
       }
     }
   ],
   "exercises": [
     {
-      "id": "hoehle",
+      "id": "warum",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was sagte der Prophet zu Abu Bakr in der Höhle?",
-        "tr": "Peygamberimiz mağarada Ebû Bekir'e ne dedi?"
+        "de": "Warum ließ Umar die Kamele verkaufen?",
+        "tr": "Ömer develeri neden sattırdı?"
       },
       "options": [
         {
-          "de": "Sei nicht traurig, Allah ist mit uns.",
-          "tr": "Üzülme, Allah bizimle."
+          "de": "weil sie Vorteile als Kamele des Kalifensohns hatten",
+          "tr": "halifenin oğlunun develeri olarak ayrıcalık gördükleri için"
         },
         {
-          "de": "Lauf weg!",
-          "tr": "Kaç!"
+          "de": "weil sie krank waren",
+          "tr": "hasta oldukları için"
         },
         {
-          "de": "Ich habe Angst.",
-          "tr": "Korkuyorum."
+          "de": "weil er Geld brauchte",
+          "tr": "paraya ihtiyacı olduğu için"
         }
       ],
       "correct": 0
     },
     {
-      "id": "unrecht",
+      "id": "alle",
       "type": "trueFalse",
       "statement": {
-        "de": "Loyalität bedeutet, bei jedem Unrecht des Freundes mitzumachen.",
-        "tr": "Sadakat, arkadaşın her haksızlığına ortak olmaktır."
+        "de": "Gerechtigkeit gilt auch für die eigene Familie.",
+        "tr": "Adalet kişinin kendi ailesi için de geçerlidir."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

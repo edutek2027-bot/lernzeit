@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w31",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 31,
-  "emoji": "🐋",
+  "emoji": "🤲",
   "title": {
-    "de": "Yunus und der große Fisch",
-    "tr": "Yunus ve büyük balık"
+    "de": "Al-Fatiha – Alhamdulillah",
+    "tr": "Fâtiha – Elhamdülillah"
   },
   "summary": {
-    "de": "Yunus betet in der Dunkelheit, und Allah hilft ihm.",
-    "tr": "Yunus karanlıkta dua eder ve Allah ona yardım eder."
+    "de": "Mit der ersten Sure loben und danken wir Allah.",
+    "tr": "İlk sureyle Allah'ı över ve ona şükrederiz."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann die Geschichte von Yunus erzählen.",
-      "tr": "Hz. Yunus'un hikâyesini anlatabilirim."
+      "de": "Ich weiß, dass al-Fatiha die erste Sure ist.",
+      "tr": "Fâtiha'nın ilk sure olduğunu bilirim."
     },
     {
-      "de": "Ich weiß, dass ich Allah immer um Hilfe bitten kann.",
-      "tr": "Allah'tan her zaman yardım isteyebileceğimi bilirim."
+      "de": "Ich weiß, dass wir sie in jedem Gebet sprechen.",
+      "tr": "Onu her namazda okuduğumuzu bilirim."
     }
   ],
   "materials": [
@@ -31,60 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Im Bauch des Fisches",
-        "tr": "Balığın karnında"
+        "de": "Die erste Sure",
+        "tr": "İlk sure"
       },
       "paragraphs": [
         {
-          "de": "Yunus fuhr auf einem Schiff. Ein großer Sturm kam, und Yunus fiel ins Meer.",
-          "tr": "Yunus bir gemideydi. Büyük bir fırtına çıktı ve Yunus denize düştü."
+          "de": "Al-Fatiha ist die erste Sure im Koran.",
+          "tr": "Fâtiha Kur'an'ın ilk suresidir."
         },
         {
-          "de": "Ein großer Fisch verschluckte ihn. Im Bauch des Fisches war es dunkel.",
-          "tr": "Büyük bir balık onu yuttu. Balığın karnı karanlıktı."
+          "de": "Sie beginnt mit „Alhamdulillah“ – Lob und Dank sei Allah.",
+          "tr": "\"Elhamdülillah\" ile başlar: Hamd Allah'a mahsustur."
         },
         {
-          "de": "Yunus betete zu Allah. Allah half ihm, und der Fisch brachte ihn ans Ufer.",
-          "tr": "Yunus Allah'a dua etti. Allah ona yardım etti ve balık onu kıyıya bıraktı."
+          "de": "Muslime sprechen sie in jedem Gebet. Wir bitten: Zeig uns den guten Weg.",
+          "tr": "Müslümanlar onu her namazda okur. Şöyle dua ederiz: Bize doğru yolu göster."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-yunus-ilkokul"
+      "id": "begriff-fatiha",
+      "type": "concept",
+      "emoji": "📖",
+      "term": {
+        "de": "al-Fatiha",
+        "tr": "Fâtiha"
+      },
+      "explanation": {
+        "de": "Die erste Sure. Sie heißt „die Eröffnende“.",
+        "tr": "İlk suredir. Adı \"açan\" demektir."
+      }
     }
   ],
   "exercises": [
     {
-      "id": "wo",
+      "id": "beginn",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wo war Yunus?",
-        "tr": "Yunus neredeydi?"
+        "de": "Mit welchem Wort beginnt die Fatiha?",
+        "tr": "Fâtiha hangi kelimeyle başlar?"
       },
       "options": [
         {
-          "de": "im Bauch eines Fisches",
-          "tr": "bir balığın karnında"
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
         },
         {
-          "de": "auf einem Baum",
-          "tr": "bir ağaçta"
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
         },
         {
-          "de": "in einem Haus",
-          "tr": "bir evde"
+          "de": "Tschüss",
+          "tr": "Hoşça kal"
         }
       ],
       "correct": 0
     },
     {
-      "id": "hilfe",
+      "id": "gebet",
       "type": "trueFalse",
       "statement": {
-        "de": "Allah half Yunus.",
-        "tr": "Allah Yunus'a yardım etti."
+        "de": "Wir sprechen die Fatiha in jedem Gebet.",
+        "tr": "Fâtiha'yı her namazda okuruz."
       },
       "correct": true
     }

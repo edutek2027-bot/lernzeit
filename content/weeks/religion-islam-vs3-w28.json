@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs3-w28",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 28,
-  "emoji": "🏜️",
+  "emoji": "🌳",
   "title": {
-    "de": "Hud und Salih",
-    "tr": "Hz. Hûd ve Hz. Salih"
+    "de": "Das gute Wort ist wie ein guter Baum",
+    "tr": "Güzel söz güzel bir ağaç gibidir"
   },
   "summary": {
-    "de": "Zwei Propheten, die zu stolzen Völkern geschickt wurden.",
-    "tr": "Kibirli kavimlere gönderilen iki peygamber."
+    "de": "Wir achten auf unsere Worte (14:24).",
+    "tr": "Sözlerimize dikkat ederiz (14:24)."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann zwei weitere Propheten nennen.",
-      "tr": "İki peygamberin daha adını sayabilirim."
+      "de": "Ich kann das Gleichnis vom guten Baum erklären.",
+      "tr": "Güzel ağaç benzetmesini açıklayabilirim."
     },
     {
-      "de": "Ich weiß, warum Hochmut nicht gut ist.",
-      "tr": "Kibrin neden iyi olmadığını bilirim."
+      "de": "Ich kann gute Worte für andere finden.",
+      "tr": "Başkaları için güzel sözler bulabilirim."
     }
   ],
   "materials": [
@@ -31,77 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Stolze Völker",
-        "tr": "Kibirli kavimler"
+        "de": "Kalima tayyiba",
+        "tr": "Kelime-i tayyibe"
       },
       "paragraphs": [
         {
-          "de": "Hud wurde zum Volk der Ad geschickt. Sie bauten große Gebäude und waren sehr stolz.",
-          "tr": "Hûd, Âd kavmine gönderildi. Onlar büyük binalar yapar ve çok kibirliydiler."
+          "de": "Im Koran steht: Ein gutes Wort ist wie ein guter Baum. Seine Wurzeln sind fest, seine Äste reichen in den Himmel, und er trägt immer Früchte (14:24–25).",
+          "tr": "Kur'an'da şöyle buyrulur: Güzel söz, kökü sağlam, dalları gökte olan ve her zaman meyve veren güzel bir ağaç gibidir (14:24–25)."
         },
         {
-          "de": "Salih wurde zum Volk der Thamud geschickt. Sie wohnten in Häusern, die in Felsen gehauen waren.",
-          "tr": "Salih, Semûd kavmine gönderildi. Onlar kayalara oyulmuş evlerde yaşıyordu."
+          "de": "Gute Worte machen andere froh und wachsen weiter – so wie ein Baum.",
+          "tr": "Güzel sözler başkalarını sevindirir ve bir ağaç gibi büyümeye devam eder."
         },
         {
-          "de": "Beide Propheten sagten: Glaubt an Allah und seid nicht hochmütig. Wer dankbar und bescheiden ist, dem geht es gut.",
-          "tr": "İki peygamber de şöyle dedi: Allah'a inanın ve kibirlenmeyin. Şükreden ve alçakgönüllü olan kazanır."
+          "de": "Böse Worte tun weh. Darum überlegen wir, bevor wir sprechen.",
+          "tr": "Kötü sözler incitir. Bu yüzden konuşmadan önce düşünürüz."
         }
       ]
     },
     {
-      "id": "begriff-hochmut",
+      "id": "begriff-kalima",
       "type": "concept",
-      "emoji": "🦚",
+      "emoji": "🌳",
       "term": {
-        "de": "der Hochmut (Kibr)",
-        "tr": "Kibir"
+        "de": "das gute Wort (Kalima tayyiba)",
+        "tr": "Güzel söz (kelime-i tayyibe)"
       },
       "explanation": {
-        "de": "Hochmut heißt: sich für besser halten als andere.",
-        "tr": "Kibir, kendini başkalarından üstün görmektir."
+        "de": "Ein freundliches, ehrliches Wort, das Gutes bewirkt.",
+        "tr": "İyilik getiren nazik ve dürüst söz."
       }
     }
   ],
   "exercises": [
     {
-      "id": "propheten",
-      "type": "matching",
+      "id": "baum",
+      "type": "multipleChoice",
       "prompt": {
-        "de": "Wer wurde zu wem geschickt?",
-        "tr": "Kim kime gönderildi?"
+        "de": "Womit vergleicht der Koran ein gutes Wort?",
+        "tr": "Kur'an güzel sözü neye benzetir?"
       },
-      "pairs": [
+      "options": [
         {
-          "left": {
-            "de": "Hud",
-            "tr": "Hûd"
-          },
-          "right": {
-            "de": "Volk der Ad",
-            "tr": "Âd kavmi"
-          }
+          "de": "mit einem guten Baum",
+          "tr": "güzel bir ağaca"
         },
         {
-          "left": {
-            "de": "Salih",
-            "tr": "Salih"
-          },
-          "right": {
-            "de": "Volk der Thamud",
-            "tr": "Semûd kavmi"
-          }
+          "de": "mit einem Stein",
+          "tr": "bir taşa"
+        },
+        {
+          "de": "mit dem Wind",
+          "tr": "rüzgâra"
         }
-      ]
+      ],
+      "correct": 0
     },
     {
-      "id": "hochmut",
+      "id": "weh",
       "type": "trueFalse",
       "statement": {
-        "de": "Hochmut ist eine gute Eigenschaft.",
-        "tr": "Kibir iyi bir özelliktir."
+        "de": "Böse Worte können wehtun.",
+        "tr": "Kötü sözler incitebilir."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

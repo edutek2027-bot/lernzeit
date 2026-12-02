@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms4-w06",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 6,
-  "emoji": "🌈",
+  "emoji": "📨",
   "title": {
-    "de": "Vielfalt im Islam",
-    "tr": "İslam'da çeşitlilik"
+    "de": "Iman an die Propheten – Rasul und Nabi",
+    "tr": "Peygamberlere iman – resul ve nebi"
   },
   "summary": {
-    "de": "Sunniten, Schiiten, Rechtsschulen – Einheit in Vielfalt.",
-    "tr": "Sünnîler, Şiîler, mezhepler – çeşitlilik içinde birlik."
+    "de": "Was ist ein Prophet, und was ist ein Gesandter?",
+    "tr": "Peygamber nedir, resul nedir?"
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Propheten",
+    "tr": "Peygamberler"
   },
   "goals": [
     {
-      "de": "Ich kann Sunniten und Schiiten und die vier sunnitischen Rechtsschulen nennen.",
-      "tr": "Sünnî ve Şiîleri ve dört Sünnî mezhebi sayabilirim."
+      "de": "Ich kann Rasul und Nabi unterscheiden.",
+      "tr": "Resul ile nebiyi ayırt edebilirim."
     },
     {
-      "de": "Ich kann erklären, was alle Muslime verbindet.",
-      "tr": "Bütün Müslümanları neyin birleştirdiğini açıklayabilirim."
+      "de": "Ich kann Eigenschaften der Propheten nennen.",
+      "tr": "Peygamberlerin sıfatlarını sayabilirim."
     }
   ],
   "materials": [
@@ -31,72 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Viele Wege, eine Qibla",
-        "tr": "Birçok yol, tek kıble"
+        "de": "Für jede Gemeinschaft ein Gesandter",
+        "tr": "Her topluluğa bir elçi"
       },
       "paragraphs": [
         {
-          "de": "Die meisten Muslime sind Sunniten, eine große Minderheit sind Schiiten. Die Trennung begann mit der Frage, wer die Gemeinschaft nach dem Propheten leiten soll.",
-          "tr": "Müslümanların çoğu Sünnî, büyük bir azınlığı Şiîdir. Ayrılık, Peygamberimizden sonra toplumu kimin yöneteceği sorusuyla başladı."
+          "de": "Ein Nabi (Prophet) empfängt Offenbarung. Ein Rasul (Gesandter) bringt zusätzlich eine neue Botschaft, oft ein Buch. Jeder Rasul ist auch ein Nabi.",
+          "tr": "Nebi vahiy alan peygamberdir. Resul ise ayrıca yeni bir mesaj, çoğu zaman bir kitap getirir. Her resul aynı zamanda nebidir."
         },
         {
-          "de": "Unter Sunniten gibt es vier Rechtsschulen: hanafitisch, malikitisch, schafiitisch und hanbalitisch. Sie unterscheiden sich in Details, etwa beim Gebet.",
-          "tr": "Sünnîler arasında dört mezhep vardır: Hanefî, Mâlikî, Şâfiî ve Hanbelî. Namaz gibi konularda ayrıntılarda farklılık gösterirler."
+          "de": "Der Koran sagt: Es gibt keine Gemeinschaft, zu der nicht ein Warner kam (35:24). 25 Propheten werden mit Namen genannt.",
+          "tr": "Kur'an şöyle der: Hiçbir topluluk yoktur ki ona bir uyarıcı gelmemiş olsun (35:24). 25 peygamberin adı geçer."
         },
         {
-          "de": "Alle Muslime glauben an den einen Gott, den Propheten Muhammad, den Koran und beten in Richtung der Kaaba.",
-          "tr": "Bütün Müslümanlar tek Allah'a, Peygamber Muhammed'e ve Kur'an'a inanır ve Kâbe'ye yönelerek namaz kılar."
-        },
-        {
-          "de": "Unterschiede sind kein Grund für Feindschaft. Der Koran sagt: Haltet alle fest am Seil Allahs und spaltet euch nicht (3:103).",
-          "tr": "Farklılıklar düşmanlık sebebi değildir. Kur'an şöyle der: Hep birlikte Allah'ın ipine sımsıkı sarılın, ayrılığa düşmeyin (3:103)."
+          "de": "Propheten waren ehrlich, vertrauenswürdig, klug und überbrachten die Botschaft vollständig. „Wir machen keinen Unterschied zwischen ihnen“ (2:285).",
+          "tr": "Peygamberler doğru sözlü, güvenilir ve akıllıydı; mesajı eksiksiz ulaştırdılar. \"Onlar arasında ayrım yapmayız\" (2:285)."
         }
       ]
     },
     {
-      "id": "begriff-madhhab",
+      "id": "begriff-rasul-nabi",
       "type": "concept",
-      "emoji": "🏫",
+      "emoji": "📨",
       "term": {
-        "de": "die Rechtsschule (Madhhab)",
-        "tr": "Mezhep"
+        "de": "Rasul und Nabi",
+        "tr": "Resul ve nebi"
       },
       "explanation": {
-        "de": "Eine Madhhab ist eine Schule der islamischen Rechtsauslegung.",
-        "tr": "Mezhep, İslam hukukunu yorumlamadaki bir ekoldür."
+        "de": "Nabi: Prophet mit Offenbarung. Rasul: Gesandter mit neuer Botschaft.",
+        "tr": "Nebi: vahiy alan peygamber. Resul: yeni mesajla gönderilen elçi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "anzahl",
+      "id": "jeder",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wie viele sunnitische Rechtsschulen gibt es?",
-        "tr": "Kaç Sünnî mezhep vardır?"
+        "de": "Welche Aussage stimmt?",
+        "tr": "Hangisi doğrudur?"
       },
       "options": [
         {
-          "de": "vier",
-          "tr": "dört"
+          "de": "Jeder Rasul ist auch ein Nabi.",
+          "tr": "Her resul aynı zamanda nebidir."
         },
         {
-          "de": "zwei",
-          "tr": "iki"
+          "de": "Kein Rasul ist ein Nabi.",
+          "tr": "Hiçbir resul nebi değildir."
         },
         {
-          "de": "zehn",
-          "tr": "on"
+          "de": "Es gab nur einen Propheten.",
+          "tr": "Sadece bir peygamber vardı."
         }
       ],
       "correct": 0
     },
     {
-      "id": "verbindet",
+      "id": "gemeinschaft",
       "type": "trueFalse",
       "statement": {
-        "de": "Alle Muslime beten in Richtung der Kaaba.",
-        "tr": "Bütün Müslümanlar Kâbe'ye yönelerek namaz kılar."
+        "de": "Laut 35:24 kam zu jeder Gemeinschaft ein Warner.",
+        "tr": "35:24'e göre her topluluğa bir uyarıcı geldi."
       },
       "correct": true
     }

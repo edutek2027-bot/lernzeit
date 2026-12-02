@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs2-w16",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 16,
-  "emoji": "⏳",
+  "emoji": "🌹",
   "title": {
-    "de": "Ein neues Jahr – Zeit ist ein Geschenk",
-    "tr": "Yeni bir yıl – zaman bir hediyedir"
+    "de": "Khadidscha und Aischa – starke Vorbilder",
+    "tr": "Hz. Hatice ve Hz. Âişe – güçlü örnekler"
   },
   "summary": {
-    "de": "Wir denken darüber nach, wie wir unsere Zeit gut nutzen.",
-    "tr": "Zamanımızı nasıl iyi kullanacağımızı düşünüyoruz."
+    "de": "Wir lernen zwei wichtige Frauen aus der Familie des Propheten kennen.",
+    "tr": "Peygamberimizin ailesinden iki önemli kadını tanıyoruz."
   },
   "lehrplanArea": {
-    "de": "Werte und Zusammenleben",
-    "tr": "Değerler ve birlikte yaşam"
+    "de": "Propheten",
+    "tr": "Peygamberler"
   },
   "goals": [
     {
-      "de": "Ich weiß, dass Zeit ein wertvolles Geschenk ist.",
-      "tr": "Zamanın değerli bir hediye olduğunu bilirim."
+      "de": "Ich kann Khadidscha und Aischa vorstellen.",
+      "tr": "Hz. Hatice'yi ve Hz. Âişe'yi tanıtabilirim."
     },
     {
-      "de": "Ich kann einen guten Vorsatz für mich finden.",
-      "tr": "Kendim için güzel bir niyet belirleyebilirim."
+      "de": "Ich weiß, warum sie Vorbilder sind.",
+      "tr": "Neden örnek olduklarını bilirim."
     }
   ],
   "materials": [
@@ -31,74 +31,77 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Die Zeit",
-        "tr": "Zaman"
+        "de": "Zwei kluge Frauen",
+        "tr": "İki akıllı kadın"
       },
       "paragraphs": [
         {
-          "de": "Ein neues Kalenderjahr hat begonnen.",
-          "tr": "Yeni bir takvim yılı başladı."
+          "de": "Khadidscha war eine erfolgreiche Kauffrau. Sie glaubte als erster Mensch an den Propheten und half ihm immer.",
+          "tr": "Hatice başarılı bir tüccardı. Peygamberimize ilk inanan oydu ve ona her zaman destek oldu."
         },
         {
-          "de": "Im Koran schwört Allah bei der Zeit (Sure al-Asr). Das zeigt: Zeit ist sehr wertvoll.",
-          "tr": "Kur'an'da Allah zamana yemin eder (Asr Suresi). Bu, zamanın çok değerli olduğunu gösterir."
+          "de": "Aischa war sehr klug. Sie lernte viel vom Propheten und erklärte es später vielen Menschen.",
+          "tr": "Âişe çok akıllıydı. Peygamberimizden çok şey öğrendi ve daha sonra bunları birçok insana anlattı."
         },
         {
-          "de": "Wir können unsere Zeit für Gutes nutzen: lernen, helfen und beten.",
-          "tr": "Zamanımızı güzel işler için kullanabiliriz: öğrenmek, yardım etmek ve ibadet etmek."
-        },
-        {
-          "de": "Was ist dein guter Vorsatz? Vielleicht: jeden Tag einem Menschen helfen.",
-          "tr": "Senin güzel niyetin ne? Belki her gün bir insana yardım etmek."
+          "de": "Beide zeigen: Frauen und Männer können Gutes tun und lernen.",
+          "tr": "İkisi de gösteriyor ki kadınlar ve erkekler iyilik yapabilir ve öğrenebilir."
         }
       ]
     },
     {
-      "id": "begriff-niyya",
+      "id": "begriff-vorbild",
       "type": "concept",
-      "emoji": "💭",
+      "emoji": "🌟",
       "term": {
-        "de": "die Absicht (Niyya)",
-        "tr": "Niyet"
+        "de": "das Vorbild",
+        "tr": "Örnek insan"
       },
       "explanation": {
-        "de": "Niyya ist die Absicht im Herzen, etwas Gutes zu tun.",
-        "tr": "Niyet, kalpte iyi bir şey yapmaya karar vermektir."
+        "de": "Ein Mensch, von dem wir Gutes lernen.",
+        "tr": "Kendisinden güzel şeyler öğrendiğimiz kişi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "geschenk",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Zeit ist ein wertvolles Geschenk.",
-        "tr": "Zaman değerli bir hediyedir."
+      "id": "wer",
+      "type": "matching",
+      "prompt": {
+        "de": "Wer war wer?",
+        "tr": "Kim kimdi?"
       },
-      "correct": true
+      "pairs": [
+        {
+          "left": {
+            "de": "Khadidscha",
+            "tr": "Hatice"
+          },
+          "right": {
+            "de": "glaubte als Erste",
+            "tr": "ilk inanan"
+          }
+        },
+        {
+          "left": {
+            "de": "Aischa",
+            "tr": "Âişe"
+          },
+          "right": {
+            "de": "lehrte viele Menschen",
+            "tr": "birçok insana öğretti"
+          }
+        }
+      ]
     },
     {
-      "id": "nutzen",
-      "type": "multipleChoice",
-      "prompt": {
-        "de": "Wofür können wir unsere Zeit gut nutzen?",
-        "tr": "Zamanımızı ne için iyi kullanabiliriz?"
+      "id": "lernen",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Frauen und Männer können lernen und Gutes tun.",
+        "tr": "Kadınlar ve erkekler öğrenip iyilik yapabilir."
       },
-      "options": [
-        {
-          "de": "lernen und helfen",
-          "tr": "öğrenmek ve yardım etmek"
-        },
-        {
-          "de": "nur streiten",
-          "tr": "sadece kavga etmek"
-        },
-        {
-          "de": "gar nichts tun",
-          "tr": "hiçbir şey yapmamak"
-        }
-      ],
-      "correct": 0
+      "correct": true
     }
   ]
 }

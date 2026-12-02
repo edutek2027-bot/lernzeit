@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 35,
-  "emoji": "🌈",
+  "emoji": "🧒",
   "title": {
-    "de": "Allah liebt die Vielfalt",
-    "tr": "Allah farklılıkları sever"
+    "de": "Der Prophet liebt die Kinder",
+    "tr": "Peygamberimiz çocukları sever"
   },
   "summary": {
-    "de": "Menschen sind verschieden – das ist schön.",
-    "tr": "İnsanlar farklıdır ve bu çok güzeldir."
+    "de": "Der Prophet Muhammad war liebevoll zu allen Kindern.",
+    "tr": "Peygamberimiz bütün çocuklara sevgiyle davranırdı."
   },
   "lehrplanArea": {
-    "de": "Schöpfung",
-    "tr": "Yaratılış"
+    "de": "Propheten",
+    "tr": "Peygamberler"
   },
   "goals": [
     {
-      "de": "Ich weiß, dass Allah alle Menschen verschieden gemacht hat.",
-      "tr": "Allah'ın bütün insanları farklı yarattığını bilirim."
+      "de": "Ich kann erzählen, wie der Prophet mit Kindern umging.",
+      "tr": "Peygamberimizin çocuklara nasıl davrandığını anlatabilirim."
     },
     {
-      "de": "Ich bin freundlich zu allen Kindern.",
-      "tr": "Bütün çocuklara nazik davranırım."
+      "de": "Ich weiß, dass Mädchen und Jungen gleich lieb sind.",
+      "tr": "Kızların ve erkeklerin aynı derecede sevildiğini bilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,62 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Bunt wie ein Regenbogen",
-        "tr": "Gökkuşağı gibi rengârenk"
+        "de": "Ein Freund der Kinder",
+        "tr": "Çocukların dostu"
       },
       "paragraphs": [
         {
-          "de": "Manche Kinder haben helle Haut, manche dunkle. Manche sprechen Deutsch, Türkisch, Arabisch oder Bosnisch.",
-          "tr": "Bazı çocukların teni açık, bazılarının koyu. Bazıları Almanca, Türkçe, Arapça ya da Boşnakça konuşur."
+          "de": "Der Prophet grüßte die Kinder auf der Straße.",
+          "tr": "Peygamberimiz sokakta çocuklara selam verirdi."
         },
         {
-          "de": "Allah hat uns verschieden gemacht, damit wir einander kennenlernen.",
-          "tr": "Allah bizi birbirimizi tanıyalım diye farklı yarattı."
+          "de": "Er spielte mit seinen Enkeln. Einmal kletterten sie beim Gebet auf seinen Rücken – er wartete, bis sie fertig waren.",
+          "tr": "Torunlarıyla oynardı. Bir keresinde namazda sırtına çıktılar; o da onlar inene kadar bekledi."
         },
         {
-          "de": "Alle Kinder sind gleich viel wert.",
-          "tr": "Bütün çocuklar aynı değerdedir."
+          "de": "Er sagte: Gebt Mädchen und Jungen die beste Erziehung.",
+          "tr": "Şöyle buyurdu: Kız ve erkek çocuklarınıza en güzel eğitimi verin."
         }
       ]
     },
     {
-      "id": "begriff-vielfalt",
-      "type": "concept",
-      "emoji": "🌈",
-      "term": {
-        "de": "die Vielfalt",
-        "tr": "Farklılık"
-      },
-      "explanation": {
-        "de": "Vielfalt heißt: Wir sind verschieden, und das ist gut.",
-        "tr": "Farklılık, birbirimizden farklı olmamız demektir ve bu güzeldir."
-      }
+      "id": "memory",
+      "type": "memory",
+      "packId": "daily-life"
     }
   ],
   "exercises": [
     {
-      "id": "wert",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Alle Kinder sind gleich viel wert.",
-        "tr": "Bütün çocuklar aynı değerdedir."
-      },
-      "correct": true
-    },
-    {
-      "id": "warum",
+      "id": "strasse",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Warum hat Allah uns verschieden gemacht?",
-        "tr": "Allah bizi neden farklı yarattı?"
+        "de": "Was tat der Prophet, wenn er Kinder traf?",
+        "tr": "Peygamberimiz çocuklarla karşılaşınca ne yapardı?"
       },
       "options": [
         {
-          "de": "damit wir einander kennenlernen",
-          "tr": "birbirimizi tanıyalım diye"
+          "de": "Er grüßte sie.",
+          "tr": "Onlara selam verirdi."
         },
         {
-          "de": "damit wir streiten",
-          "tr": "kavga edelim diye"
+          "de": "Er schimpfte.",
+          "tr": "Azarlardı."
         },
         {
-          "de": "aus Versehen",
-          "tr": "yanlışlıkla"
+          "de": "Er ging weg.",
+          "tr": "Uzaklaşırdı."
         }
       ],
       "correct": 0
+    },
+    {
+      "id": "gleich",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Mädchen und Jungen sollen die gleiche gute Erziehung bekommen.",
+        "tr": "Kızlar ve erkekler aynı güzel eğitimi almalıdır."
+      },
+      "correct": true
     }
   ]
 }

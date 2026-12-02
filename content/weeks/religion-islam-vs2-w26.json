@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs2-w26",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 26,
-  "emoji": "🌙",
+  "emoji": "🗣️",
   "title": {
-    "de": "Yusuf und sein Traum",
-    "tr": "Yusuf ve rüyası"
+    "de": "Ich lasse dich ausreden",
+    "tr": "Sözünü kesmem"
   },
   "summary": {
-    "de": "Yusuf hat einen besonderen Traum.",
-    "tr": "Yusuf özel bir rüya görür."
+    "de": "Wir respektieren die Meinung der anderen.",
+    "tr": "Başkalarının fikrine saygı duyarız."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
   },
   "goals": [
     {
-      "de": "Ich kann den Anfang der Geschichte von Yusuf erzählen.",
-      "tr": "Hz. Yusuf'un hikâyesinin başını anlatabilirim."
+      "de": "Ich lasse andere ausreden.",
+      "tr": "Başkalarının sözünü kesmem."
     },
     {
-      "de": "Ich weiß, dass Neid nicht gut ist.",
-      "tr": "Kıskançlığın iyi olmadığını bilirim."
+      "de": "Ich kann meine Meinung freundlich sagen.",
+      "tr": "Fikrimi nazikçe söyleyebilirim."
     }
   ],
   "materials": [
@@ -31,73 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Elf Sterne",
-        "tr": "On bir yıldız"
+        "de": "Zuhören ist stark",
+        "tr": "Dinlemek güçtür"
       },
       "paragraphs": [
         {
-          "de": "Yusuf träumte: Elf Sterne, die Sonne und der Mond verbeugen sich vor ihm.",
-          "tr": "Yusuf rüyasında on bir yıldızın, güneşin ve ayın önünde eğildiğini gördü."
+          "de": "Lea und Can wollen verschiedene Spiele spielen. Beide reden gleichzeitig und niemand hört zu.",
+          "tr": "Lea ve Can farklı oyunlar oynamak istiyor. İkisi aynı anda konuşuyor ve kimse dinlemiyor."
         },
         {
-          "de": "Sein Vater Yaqub sagte: Erzähl das nicht deinen Brüdern. Sie könnten neidisch werden.",
-          "tr": "Babası Yakup dedi ki: Bunu kardeşlerine anlatma. Seni kıskanabilirler."
+          "de": "Dann sagt Lea: „Erzähl du zuerst, dann ich.“ Jetzt verstehen sie einander.",
+          "tr": "Sonra Lea \"Önce sen anlat, sonra ben\" diyor. Şimdi birbirlerini anlıyorlar."
         },
         {
-          "de": "Die Brüder waren wirklich neidisch. Aber Allah beschützte Yusuf.",
-          "tr": "Kardeşleri gerçekten kıskandı. Ama Allah Yusuf'u korudu."
+          "de": "Der Prophet sagte: Allah ist sanft und liebt die Sanftheit. Im Koran steht: Lacht einander nicht aus (49:11).",
+          "tr": "Peygamberimiz şöyle buyurdu: Allah yumuşaktır ve yumuşaklığı sever. Kur'an'da şöyle buyrulur: Birbirinizle alay etmeyin (49:11)."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-yusuf-ilkokul"
-    },
-    {
-      "id": "begriff-neid",
+      "id": "begriff-sanft",
       "type": "concept",
-      "emoji": "😒",
+      "emoji": "🕊️",
       "term": {
-        "de": "der Neid",
-        "tr": "Kıskançlık"
+        "de": "die Sanftheit",
+        "tr": "Yumuşaklık"
       },
       "explanation": {
-        "de": "Neid ist, wenn man jemandem etwas nicht gönnt.",
-        "tr": "Kıskançlık, birinin sahip olduğu şeyi ona çok görmektir."
+        "de": "Freundlich und ruhig miteinander umgehen.",
+        "tr": "Birbirine nazik ve sakin davranmak."
       }
     }
   ],
   "exercises": [
     {
-      "id": "traum",
+      "id": "lea",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was sah Yusuf im Traum?",
-        "tr": "Yusuf rüyasında ne gördü?"
+        "de": "Was sagt Lea?",
+        "tr": "Lea ne diyor?"
       },
       "options": [
         {
-          "de": "elf Sterne, Sonne und Mond",
-          "tr": "on bir yıldız, güneş ve ay"
+          "de": "Erzähl du zuerst, dann ich.",
+          "tr": "Önce sen anlat, sonra ben."
         },
         {
-          "de": "einen Drachen",
-          "tr": "bir ejderha"
+          "de": "Sei still!",
+          "tr": "Sus!"
         },
         {
-          "de": "ein Auto",
-          "tr": "bir araba"
+          "de": "Ich gehe.",
+          "tr": "Gidiyorum."
         }
       ],
       "correct": 0
     },
     {
-      "id": "neid",
+      "id": "auslachen",
       "type": "trueFalse",
       "statement": {
-        "de": "Neid ist etwas Gutes.",
-        "tr": "Kıskançlık iyi bir şeydir."
+        "de": "Wir lachen andere wegen ihrer Meinung aus.",
+        "tr": "Başkalarına fikirleri yüzünden güleriz."
       },
       "correct": false
     }

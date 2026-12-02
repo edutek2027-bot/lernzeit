@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs4-w05",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 5,
-  "emoji": "🐋",
+  "emoji": "🫒",
   "title": {
-    "de": "Yunus im großen Fisch",
-    "tr": "Hz. Yunus balığın karnında"
+    "de": "Sure at-Tin – in schönster Gestalt",
+    "tr": "Tîn Suresi – en güzel biçimde"
   },
   "summary": {
-    "de": "Yunus macht einen Fehler, bereut und findet zu Allah zurück.",
-    "tr": "Yunus bir hata yapar, pişman olur ve Allah'a yönelir."
+    "de": "Allah hat den Menschen auf die beste Weise erschaffen.",
+    "tr": "Allah insanı en güzel biçimde yarattı."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann die Geschichte von Yunus erzählen.",
-      "tr": "Hz. Yunus'un kıssasını anlatabilirim."
+      "de": "Ich kann die Botschaft der Sure at-Tin erklären.",
+      "tr": "Tîn Suresi'nin mesajını açıklayabilirim."
     },
     {
-      "de": "Ich weiß, dass man nie die Hoffnung verlieren muss.",
-      "tr": "Asla ümidi kaybetmemek gerektiğini bilirim."
+      "de": "Ich weiß, dass ich wertvoll bin.",
+      "tr": "Değerli olduğumu bilirim."
     }
   ],
   "materials": [
@@ -31,77 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Gebet in der Dunkelheit",
-        "tr": "Karanlıkta dua"
+        "de": "Bei der Feige und der Olive",
+        "tr": "İncire ve zeytine andolsun"
       },
       "paragraphs": [
         {
-          "de": "Yunus rief sein Volk zu Allah. Aber die Menschen hörten nicht. Yunus wurde ungeduldig und ging fort.",
-          "tr": "Yunus kavmini Allah'a çağırdı. Ama insanlar dinlemedi. Yunus sabırsızlandı ve oradan ayrıldı."
+          "de": "Die Sure at-Tin (95) beginnt mit der Feige, der Olive, dem Berg Sinai und der sicheren Stadt Mekka.",
+          "tr": "Tîn Suresi (95) incir, zeytin, Sina Dağı ve güvenli şehir Mekke ile başlar."
         },
         {
-          "de": "Er fuhr mit einem Schiff. Im Sturm kam er ins Meer, und ein großer Fisch verschluckte ihn.",
-          "tr": "Bir gemiye bindi. Fırtınada denize düştü ve büyük bir balık onu yuttu."
+          "de": "Dann sagt sie: Wir haben den Menschen in schönster Gestalt erschaffen (95:4).",
+          "tr": "Sonra şöyle der: Biz insanı en güzel biçimde yarattık (95:4)."
         },
         {
-          "de": "Im Bauch des Fisches betete er: „Es gibt keinen Gott außer dir. Gepriesen seist du. Ich habe Unrecht getan.“",
-          "tr": "Balığın karnında şöyle dua etti: \"Senden başka ilah yoktur. Seni tenzih ederim. Ben haksızlık edenlerden oldum.\""
-        },
-        {
-          "de": "Allah erhörte ihn. Yunus kam ans Ufer, kehrte zurück, und sein Volk glaubte.",
-          "tr": "Allah onun duasını kabul etti. Yunus kıyıya çıktı, geri döndü ve kavmi iman etti."
+          "de": "Jeder Mensch ist wertvoll – ich auch. Darum achte ich mich selbst und andere.",
+          "tr": "Her insan değerlidir, ben de. Bu yüzden kendime ve başkalarına saygı gösteririm."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-yunus-ilkokul"
-    },
-    {
-      "id": "begriff-hoffnung",
+      "id": "begriff-taqwim",
       "type": "concept",
-      "emoji": "🌅",
+      "emoji": "✨",
       "term": {
-        "de": "die Hoffnung",
-        "tr": "Ümit"
+        "de": "die schönste Gestalt",
+        "tr": "En güzel biçim"
       },
       "explanation": {
-        "de": "Ein Muslim gibt die Hoffnung nie auf, denn Allah ist barmherzig.",
-        "tr": "Müslüman asla ümidini kaybetmez, çünkü Allah merhametlidir."
+        "de": "Allah hat jeden Menschen wertvoll und besonders erschaffen.",
+        "tr": "Allah her insanı değerli ve özel yarattı."
       }
     }
   ],
   "exercises": [
     {
-      "id": "wo",
+      "id": "frucht",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wo betete Yunus?",
-        "tr": "Yunus nerede dua etti?"
+        "de": "Mit welcher Frucht beginnt die Sure?",
+        "tr": "Sure hangi meyveyle başlar?"
       },
       "options": [
         {
-          "de": "im Bauch des Fisches",
-          "tr": "balığın karnında"
+          "de": "mit der Feige",
+          "tr": "incirle"
         },
         {
-          "de": "auf einem Berg",
-          "tr": "bir dağda"
+          "de": "mit der Banane",
+          "tr": "muzla"
         },
         {
-          "de": "in einer Höhle",
-          "tr": "bir mağarada"
+          "de": "mit dem Apfel",
+          "tr": "elmayla"
         }
       ],
       "correct": 0
     },
     {
-      "id": "erhoert",
+      "id": "wertvoll",
       "type": "trueFalse",
       "statement": {
-        "de": "Allah erhörte das Gebet von Yunus.",
-        "tr": "Allah, Yunus'un duasını kabul etti."
+        "de": "Jeder Mensch ist wertvoll.",
+        "tr": "Her insan değerlidir."
       },
       "correct": true
     }

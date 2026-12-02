@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w06",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 6,
-  "emoji": "🌟",
+  "emoji": "🪜",
   "title": {
-    "de": "Yusuf – stark bleiben",
-    "tr": "Hz. Yusuf – güçlü kalmak"
+    "de": "Schritt für Schritt – das Alkoholverbot",
+    "tr": "Adım adım – içki yasağı"
   },
   "summary": {
-    "de": "Yusuf widersteht der Versuchung und verzeiht seinen Brüdern.",
-    "tr": "Yusuf kötülüğe direnir ve kardeşlerini affeder."
+    "de": "Warum der Koran in Abschnitten herabgesandt wurde.",
+    "tr": "Kur'an neden bölüm bölüm indirildi?"
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
   },
   "goals": [
     {
-      "de": "Ich kann erklären, wie Yusuf mit Ungerechtigkeit umging.",
-      "tr": "Hz. Yusuf'un haksızlıkla nasıl başa çıktığını açıklayabilirim."
+      "de": "Ich kann erklären, warum der Koran über 23 Jahre herabkam.",
+      "tr": "Kur'an'ın neden 23 yılda indiğini açıklayabilirim."
     },
     {
-      "de": "Ich kann den Satz „Heute gibt es keinen Vorwurf gegen euch“ deuten.",
-      "tr": "\"Bugün size ayıplama yok\" sözünü yorumlayabilirim."
+      "de": "Ich kenne die vier Schritte des Alkoholverbots.",
+      "tr": "İçki yasağının dört adımını bilirim."
     }
   ],
   "materials": [
@@ -31,79 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Die schönste Geschichte",
-        "tr": "En güzel kıssa"
+        "de": "Eine weise Reihenfolge",
+        "tr": "Hikmetli bir sıra"
       },
       "paragraphs": [
         {
-          "de": "Der Koran nennt die Geschichte von Yusuf „die schönste Geschichte“ (12:3).",
-          "tr": "Kur'an, Yusuf kıssasını \"en güzel kıssa\" olarak anar (12:3)."
+          "de": "Der Koran kam nicht auf einmal, sondern über 23 Jahre. So konnten die Menschen Schritt für Schritt lernen.",
+          "tr": "Kur'an bir kerede değil, 23 yılda indi. Böylece insanlar adım adım öğrenebildi."
         },
         {
-          "de": "Yusuf wurde von seinen Brüdern verraten, als Sklave verkauft und unschuldig ins Gefängnis geworfen.",
-          "tr": "Yusuf kardeşleri tarafından ihanete uğradı, köle olarak satıldı ve suçsuz yere hapse atıldı."
+          "de": "Beispiel Alkohol: Zuerst wurde er neben guten Gaben erwähnt (16:67). Dann hieß es: Er schadet mehr, als er nützt (2:219).",
+          "tr": "Örnek olarak içki: Önce güzel nimetlerle birlikte anıldı (16:67). Sonra zararının faydasından büyük olduğu söylendi (2:219)."
         },
         {
-          "de": "Er blieb aufrichtig, widerstand der Versuchung und half sogar im Gefängnis anderen, indem er ihre Träume deutete.",
-          "tr": "Dürüst kaldı, kötülüğe direndi ve hapiste bile rüyaları yorumlayarak başkalarına yardım etti."
-        },
-        {
-          "de": "Als er mächtig war und seine Brüder vor ihm standen, rächte er sich nicht. Er sagte: „Heute gibt es keinen Vorwurf gegen euch“ (12:92).",
-          "tr": "Güçlü olduğunda ve kardeşleri karşısına geldiğinde intikam almadı. \"Bugün size ayıplama yok\" dedi (12:92)."
+          "de": "Dann: Betet nicht berauscht (4:43). Zuletzt: Meidet ihn (5:90). Heute wissen wir: Alkohol und Drogen schaden Körper, Verstand und Familie.",
+          "tr": "Sonra: Sarhoşken namaza yaklaşmayın (4:43). En sonunda: Ondan kaçının (5:90). Bugün biliyoruz ki alkol ve uyuşturucu bedene, akla ve aileye zarar verir."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-yusuf-ortaokul"
-    },
-    {
-      "id": "begriff-afw",
+      "id": "begriff-tadridsch",
       "type": "concept",
-      "emoji": "🕊️",
+      "emoji": "🪜",
       "term": {
-        "de": "das Verzeihen (Afw)",
-        "tr": "Af"
+        "de": "die schrittweise Offenbarung",
+        "tr": "Tedricî iniş"
       },
       "explanation": {
-        "de": "Verzeihen heißt, auf Rache zu verzichten, obwohl man sie üben könnte.",
-        "tr": "Affetmek, intikam alabilecekken ondan vazgeçmektir."
+        "de": "Der Koran wurde in Abschnitten über viele Jahre offenbart.",
+        "tr": "Kur'an uzun yıllar boyunca bölüm bölüm indirildi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "schoenste",
+      "id": "jahre",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wie nennt der Koran die Geschichte von Yusuf?",
-        "tr": "Kur'an Yusuf kıssasını nasıl adlandırır?"
+        "de": "Über wie viele Jahre wurde der Koran offenbart?",
+        "tr": "Kur'an kaç yılda indirildi?"
       },
       "options": [
         {
-          "de": "die schönste Geschichte",
-          "tr": "en güzel kıssa"
+          "de": "23",
+          "tr": "23"
         },
         {
-          "de": "die kürzeste Geschichte",
-          "tr": "en kısa kıssa"
+          "de": "1",
+          "tr": "1"
         },
         {
-          "de": "eine Fabel",
-          "tr": "bir masal"
+          "de": "100",
+          "tr": "100"
         }
       ],
       "correct": 0
     },
     {
-      "id": "rache",
+      "id": "drogen",
       "type": "trueFalse",
       "statement": {
-        "de": "Yusuf rächte sich an seinen Brüdern.",
-        "tr": "Yusuf kardeşlerinden intikam aldı."
+        "de": "Alkohol und Drogen schaden dem Verstand.",
+        "tr": "Alkol ve uyuşturucu akla zarar verir."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms4-w28",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 28,
-  "emoji": "⚕️",
+  "emoji": "🕌",
   "title": {
-    "de": "Medizinethik – das Leben schützen",
-    "tr": "Tıp etiği – hayatı korumak"
+    "de": "Moscheen Europas – Kunst und Bauelemente",
+    "tr": "Avrupa'nın camileri – sanat ve yapı unsurları"
   },
   "summary": {
-    "de": "Wenn Medizin und Glaube aufeinandertreffen.",
-    "tr": "Tıp ile iman karşılaştığında."
+    "de": "Moscheen als Kunstbauwerke in Europa und weltweit.",
+    "tr": "Avrupa'da ve dünyada sanat eseri olarak camiler."
   },
   "lehrplanArea": {
-    "de": "Ethik und Verantwortung",
-    "tr": "Ahlak ve sorumluluk"
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
   },
   "goals": [
     {
-      "de": "Ich kann islamische Grundprinzipien der Medizinethik nennen.",
-      "tr": "Tıp etiğinin İslami temel ilkelerini sayabilirim."
+      "de": "Ich kann die Bauelemente einer Moschee benennen.",
+      "tr": "Bir caminin yapı unsurlarını sayabilirim."
     },
     {
-      "de": "Ich kann eine ethische Frage aus mehreren Perspektiven betrachten.",
-      "tr": "Etik bir soruya birkaç bakış açısından bakabilirim."
+      "de": "Ich kann bekannte Moscheen in Europa nennen.",
+      "tr": "Avrupa'daki bilinen camileri sayabilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,85 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Für jede Krankheit ein Heilmittel",
-        "tr": "Her hastalığın bir ilacı vardır"
+        "de": "Kuppel, Minarett, Mihrab",
+        "tr": "Kubbe, minare, mihrap"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet sagte: Allah hat keine Krankheit herabgesandt, ohne auch ein Heilmittel herabzusenden. Medizin zu nutzen ist daher erwünscht.",
-          "tr": "Peygamberimiz şöyle buyurdu: Allah şifasını yaratmadığı hiçbir hastalık indirmemiştir. Bu yüzden tedavi olmak tavsiye edilir."
+          "de": "Typische Bauelemente sind Kuppel, Minarett, Mihrab (Gebetsnische), Minbar (Kanzel) und ein Brunnen für die Waschung.",
+          "tr": "Tipik yapı unsurları kubbe, minare, mihrap, minber ve abdest çeşmesidir."
         },
         {
-          "de": "Grundprinzipien: Leben schützen, keinen Schaden zufügen, Würde achten, Einwilligung respektieren.",
-          "tr": "Temel ilkeler: hayatı korumak, zarar vermemek, onura saygı göstermek, rızaya saygı duymak."
+          "de": "Bekannte Moscheen in Europa: die ehemalige Mezquita in Córdoba, die Gazi-Husrev-Beg-Moschee in Sarajevo und das Islamische Zentrum in Wien-Floridsdorf mit seinem Minarett.",
+          "tr": "Avrupa'daki bilinen camiler: Kurtuba'daki eski Mezquita, Saraybosna'daki Gazi Hüsrev Bey Camii ve minaresiyle Viyana-Floridsdorf'taki İslam Merkezi."
         },
         {
-          "de": "Bei schwierigen Fragen – etwa am Lebensende – helfen ethische Beratung, Gelehrte und das Gespräch mit Ärzten und Familie.",
-          "tr": "Hayatın sonu gibi zor sorularda etik danışmanlık, âlimler ve doktorlarla ve aileyle konuşmak yardımcı olur."
+          "de": "Ornamente, Kalligrafie und Stuck zeigen: Allah ist schön und liebt die Schönheit.",
+          "tr": "Süslemeler, hat ve alçı işçiliği şunu gösterir: Allah güzeldir, güzelliği sever."
         }
       ]
     },
     {
-      "id": "begriff-einwilligung",
+      "id": "begriff-kuppel",
       "type": "concept",
-      "emoji": "✍️",
+      "emoji": "🕌",
       "term": {
-        "de": "die Einwilligung",
-        "tr": "Rıza"
+        "de": "die Kuppel",
+        "tr": "Kubbe"
       },
       "explanation": {
-        "de": "Die freie Zustimmung eines Menschen zu einer Behandlung.",
-        "tr": "Bir insanın bir tedaviye özgürce onay vermesi."
+        "de": "Ein rundes Dach, das viele Moscheen krönt.",
+        "tr": "Birçok camiyi taçlandıran yuvarlak çatı."
       }
     }
   ],
   "exercises": [
     {
-      "id": "heilmittel",
-      "type": "multipleChoice",
+      "id": "elemente",
+      "type": "matching",
       "prompt": {
-        "de": "Was sagt der Hadith über Krankheiten?",
-        "tr": "Hadis hastalıklar hakkında ne der?"
+        "de": "Was ist was?",
+        "tr": "Hangisi ne?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "Für jede Krankheit gibt es ein Heilmittel.",
-          "tr": "Her hastalığın bir şifası vardır."
+          "left": {
+            "de": "Mihrab",
+            "tr": "Mihrap"
+          },
+          "right": {
+            "de": "Gebetsnische",
+            "tr": "namaz nişi"
+          }
         },
         {
-          "de": "Medizin ist verboten.",
-          "tr": "Tedavi yasaktır."
+          "left": {
+            "de": "Minbar",
+            "tr": "Minber"
+          },
+          "right": {
+            "de": "Kanzel für die Predigt",
+            "tr": "hutbe kürsüsü"
+          }
         },
         {
-          "de": "Krankheiten sind Strafen.",
-          "tr": "Hastalıklar cezadır."
+          "left": {
+            "de": "Minarett",
+            "tr": "Minare"
+          },
+          "right": {
+            "de": "Turm",
+            "tr": "kule"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "einwilligung",
+      "id": "wien",
       "type": "trueFalse",
       "statement": {
-        "de": "Die Einwilligung des Patienten ist wichtig.",
-        "tr": "Hastanın rızası önemlidir."
+        "de": "In Wien gibt es eine Moschee mit Minarett.",
+        "tr": "Viyana'da minareli bir cami vardır."
       },
       "correct": true
     }

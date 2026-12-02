@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs2-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 18,
-  "emoji": "🕋",
+  "emoji": "🐘",
   "title": {
-    "de": "Die Kaaba in Mekka",
-    "tr": "Mekke'deki Kâbe"
+    "de": "Sure al-Fil – Allah beschützt die Kaaba",
+    "tr": "Fil Suresi – Allah Kâbe'yi korur"
   },
   "summary": {
-    "de": "Muslime auf der ganzen Welt beten in Richtung der Kaaba.",
-    "tr": "Bütün dünyadaki Müslümanlar Kâbe'ye yönelerek namaz kılar."
+    "de": "Eine Sure erzählt, wie Allah sein Haus beschützte.",
+    "tr": "Bir sure, Allah'ın evini nasıl koruduğunu anlatır."
   },
   "lehrplanArea": {
-    "de": "Gebet und Gottesdienst",
-    "tr": "Namaz ve ibadet"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich weiß, wo die Kaaba steht.",
-      "tr": "Kâbe'nin nerede olduğunu bilirim."
+      "de": "Ich kann die Geschichte der Sure al-Fil erzählen.",
+      "tr": "Fil Suresi'nin hikâyesini anlatabilirim."
     },
     {
-      "de": "Ich kann erklären, was die Qibla ist.",
-      "tr": "Kıblenin ne olduğunu açıklayabilirim."
+      "de": "Ich weiß, dass in diesem Jahr der Prophet geboren wurde.",
+      "tr": "Peygamberimizin o yıl doğduğunu bilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Das Haus Allahs",
-        "tr": "Allah'ın evi"
+        "de": "Das Jahr des Elefanten",
+        "tr": "Fil yılı"
       },
       "paragraphs": [
         {
-          "de": "Die Kaaba ist ein großes Haus mit einem schwarzen Tuch. Sie steht in der Stadt Mekka.",
-          "tr": "Kâbe, siyah örtülü büyük bir yapıdır. Mekke şehrindedir."
+          "de": "Ein mächtiger König kam mit großen Elefanten nach Mekka. Er wollte die Kaaba zerstören.",
+          "tr": "Güçlü bir kral büyük fillerle Mekke'ye geldi. Kâbe'yi yıkmak istiyordu."
         },
         {
-          "de": "Der Prophet Ibrahim und sein Sohn Ismail haben sie gebaut.",
-          "tr": "Onu Hz. İbrahim ve oğlu İsmail inşa etti."
+          "de": "Doch Allah schickte Scharen von Vögeln, und der König konnte der Kaaba nichts tun (Sure 105).",
+          "tr": "Ama Allah sürü sürü kuşlar gönderdi ve kral Kâbe'ye hiçbir şey yapamadı (105. sure)."
         },
         {
-          "de": "Wenn Muslime beten, schauen sie in Richtung der Kaaba – egal ob in Wien, Istanbul oder Sarajevo.",
-          "tr": "Müslümanlar namaz kılarken Viyana'da, İstanbul'da ya da Saraybosna'da olsalar da Kâbe'ye yönelir."
+          "de": "In diesem Jahr, dem Jahr des Elefanten, wurde der Prophet Muhammad geboren.",
+          "tr": "Bu yıl, yani fil yılında Peygamberimiz doğdu."
         }
       ]
     },
     {
-      "id": "begriff-kaaba",
+      "id": "begriff-fil",
       "type": "concept",
-      "emoji": "🕋",
+      "emoji": "🐘",
       "term": {
-        "de": "die Kaaba",
-        "tr": "Kâbe"
+        "de": "al-Fil",
+        "tr": "Fil"
       },
       "explanation": {
-        "de": "Die Kaaba ist das Haus Allahs in Mekka.",
-        "tr": "Kâbe, Mekke'deki Allah'ın evidir."
+        "de": "Al-Fil heißt „der Elefant“. So heißt die 105. Sure.",
+        "tr": "Fil, \"fil\" demektir. 105. surenin adıdır."
       }
     }
   ],
   "exercises": [
     {
-      "id": "stadt",
+      "id": "tiere",
       "type": "multipleChoice",
       "prompt": {
-        "de": "In welcher Stadt steht die Kaaba?",
-        "tr": "Kâbe hangi şehirdedir?"
+        "de": "Welche Tiere schickte Allah?",
+        "tr": "Allah hangi hayvanları gönderdi?"
       },
       "options": [
         {
-          "de": "Mekka",
-          "tr": "Mekke"
+          "de": "Vögel",
+          "tr": "kuşlar"
         },
         {
-          "de": "Wien",
-          "tr": "Viyana"
+          "de": "Fische",
+          "tr": "balıklar"
         },
         {
-          "de": "Rom",
-          "tr": "Roma"
+          "de": "Katzen",
+          "tr": "kediler"
         }
       ],
       "correct": 0
     },
     {
-      "id": "ibrahim",
+      "id": "geboren",
       "type": "trueFalse",
       "statement": {
-        "de": "Ibrahim und Ismail haben die Kaaba gebaut.",
-        "tr": "Kâbe'yi İbrahim ve İsmail inşa etti."
+        "de": "Im Jahr des Elefanten wurde der Prophet geboren.",
+        "tr": "Peygamberimiz fil yılında doğdu."
       },
       "correct": true
     }

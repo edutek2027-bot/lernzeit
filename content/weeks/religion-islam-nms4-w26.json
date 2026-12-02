@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms4-w26",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 26,
-  "emoji": "🔍",
+  "emoji": "🙇",
   "title": {
-    "de": "Idschtihad – Islam in neuen Zeiten",
-    "tr": "İçtihat – yeni zamanlarda İslam"
+    "de": "Bescheidenheit – auch bei der eigenen Meinung",
+    "tr": "Tevazu – kendi görüşünde de"
   },
   "summary": {
-    "de": "Wie Gelehrte neue Fragen beantworten.",
-    "tr": "Âlimlerin yeni sorulara nasıl cevap verdiği."
+    "de": "Respekt beginnt mit Zuhören und Bescheidenheit.",
+    "tr": "Saygı, dinlemek ve tevazuyla başlar."
   },
   "lehrplanArea": {
-    "de": "Koran und Sunna",
-    "tr": "Kur'an ve sünnet"
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
   },
   "goals": [
     {
-      "de": "Ich kann erklären, was Idschtihad ist.",
-      "tr": "İçtihadın ne olduğunu açıklayabilirim."
+      "de": "Ich kann den Satz von asch-Schafi'i erklären.",
+      "tr": "İmam Şâfiî'nin sözünü açıklayabilirim."
     },
     {
-      "de": "Ich kann Beispiele für neue Fragen nennen.",
-      "tr": "Yeni sorulara örnekler verebilirim."
+      "de": "Ich kann zuhören, bevor ich antworte.",
+      "tr": "Cevap vermeden önce dinleyebilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Mit Verstand urteilen",
-        "tr": "Akılla hüküm vermek"
+        "de": "Vielleicht irre ich mich",
+        "tr": "Belki yanılıyorumdur"
       },
       "paragraphs": [
         {
-          "de": "Als der Prophet Muadh in den Jemen schickte, fragte er: Wie wirst du urteilen? Muadh: Nach dem Koran, dann nach der Sunna, und dann mit meinem eigenen Urteil.",
-          "tr": "Peygamberimiz Muaz'ı Yemen'e gönderirken sordu: Nasıl hüküm vereceksin? Muaz: Kur'an'la, sonra sünnetle, sonra kendi görüşümle, dedi."
+          "de": "Imam asch-Schafi'i, Gründer einer Rechtsschule, sagte: „Meine Ansicht ist richtig, und möglicherweise falsch. Eine andere Ansicht ist falsch, und möglicherweise richtig.“",
+          "tr": "Bir mezhebin kurucusu İmam Şâfiî şöyle dedi: \"Benim görüşüm doğrudur ama yanlış olabilir. Başkasının görüşü yanlıştır ama doğru olabilir.\""
         },
         {
-          "de": "Dieses eigenständige, sorgfältige Urteilen heißt Idschtihad.",
-          "tr": "Bu bağımsız ve titiz hüküm çıkarmaya içtihat denir."
+          "de": "Luqman riet seinem Sohn: Sei bescheiden und dämpfe deine Stimme (31:18–19).",
+          "tr": "Lokman oğluna şöyle öğüt verdi: Alçakgönüllü ol ve sesini alçalt (31:18–19)."
         },
         {
-          "de": "Heute gibt es neue Fragen: Darf man online beten lernen? Gilt eine Spende per App? Wie fastet man nahe dem Nordpol? Gelehrte suchen Antworten mit Koran, Sunna und Verstand.",
-          "tr": "Bugün yeni sorular var: İnternetten namaz öğrenilebilir mi? Uygulama üzerinden bağış geçerli mi? Kutup yakınında nasıl oruç tutulur? Âlimler Kur'an, sünnet ve akılla cevap arar."
+          "de": "Bescheiden ist, wer zuhört, nachfragt und zugibt, wenn ein anderer recht hat.",
+          "tr": "Alçakgönüllü kişi dinler, soru sorar ve başkası haklıysa bunu kabul eder."
         }
       ]
     },
     {
-      "id": "begriff-idschtihad",
+      "id": "begriff-tawadu",
       "type": "concept",
-      "emoji": "🔍",
+      "emoji": "🙇",
       "term": {
-        "de": "der Idschtihad",
-        "tr": "İçtihat"
+        "de": "die Bescheidenheit (Tawadu')",
+        "tr": "Tevazu"
       },
       "explanation": {
-        "de": "Die eigenständige Bemühung von Gelehrten, eine religiöse Frage zu beantworten.",
-        "tr": "Âlimlerin dinî bir soruyu cevaplamak için gösterdiği bağımsız çaba."
+        "de": "Sich nicht über andere stellen – auch nicht mit der eigenen Meinung.",
+        "tr": "Kendini, görüşüyle bile olsa başkalarından üstün görmemek."
       }
     }
   ],
   "exercises": [
     {
-      "id": "muadh",
+      "id": "schafii",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was nannte Muadh als dritte Quelle?",
-        "tr": "Muaz üçüncü kaynak olarak neyi söyledi?"
+        "de": "Was sagte asch-Schafi'i über seine Ansicht?",
+        "tr": "Şâfiî kendi görüşü hakkında ne dedi?"
       },
       "options": [
         {
-          "de": "sein eigenes Urteil",
-          "tr": "kendi görüşünü"
+          "de": "Sie ist richtig, aber möglicherweise falsch.",
+          "tr": "Doğrudur ama yanlış olabilir."
         },
         {
-          "de": "Gerüchte",
-          "tr": "söylentileri"
+          "de": "Sie ist immer richtig.",
+          "tr": "Her zaman doğrudur."
         },
         {
-          "de": "das Los",
-          "tr": "kurayı"
+          "de": "Sie ist unwichtig.",
+          "tr": "Önemsizdir."
         }
       ],
       "correct": 0
     },
     {
-      "id": "neu",
+      "id": "zuhoeren",
       "type": "trueFalse",
       "statement": {
-        "de": "Für neue Fragen braucht es Idschtihad.",
-        "tr": "Yeni sorular için içtihat gerekir."
+        "de": "Bescheidenheit heißt auch zuhören.",
+        "tr": "Tevazu dinlemeyi de içerir."
       },
       "correct": true
     }

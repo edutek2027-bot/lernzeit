@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w38",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 38,
   "emoji": "🤝",
@@ -46,6 +46,10 @@
         {
           "de": "Wir fragen auch zurück und lernen voneinander.",
           "tr": "Biz de soru sorar ve birbirimizden öğreniriz."
+        },
+        {
+          "de": "Wenn Freundinnen und Freunde Weihnachten oder ein anderes Fest feiern, können wir ihnen gute Wünsche sagen – so wie sie uns zum Ramadanfest gratulieren.",
+          "tr": "Arkadaşlarımız Noel'i ya da başka bir bayramı kutladığında onlara iyi dileklerde bulunabiliriz; tıpkı onların bize Ramazan Bayramı'nı kutladığı gibi."
         }
       ]
     },

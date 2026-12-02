@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs3-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 18,
-  "emoji": "🌅",
+  "emoji": "🫂",
   "title": {
-    "de": "Das Leben nach dem Tod",
-    "tr": "Ahiret hayatı"
+    "de": "Wenn ich traurig bin",
+    "tr": "Üzgün olduğumda"
   },
   "summary": {
-    "de": "Muslime glauben, dass das Leben nach dem Tod weitergeht.",
-    "tr": "Müslümanlar hayatın ölümden sonra devam ettiğine inanır."
+    "de": "Traurigkeit gehört zum Leben. Wir trösten einander.",
+    "tr": "Üzüntü hayatın bir parçasıdır. Birbirimizi teselli ederiz."
   },
   "lehrplanArea": {
-    "de": "Glaube an Allah",
-    "tr": "Allah'a iman"
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
   },
   "goals": [
     {
-      "de": "Ich weiß, dass der Jüngste Tag ein Glaubensgrundsatz ist.",
-      "tr": "Ahiret gününün imanın esaslarından olduğunu bilirim."
+      "de": "Ich kann sagen, wie ich mich fühle, wenn ich traurig bin.",
+      "tr": "Üzgün olduğumda nasıl hissettiğimi söyleyebilirim."
     },
     {
-      "de": "Ich weiß, dass Allah gerecht und barmherzig ist.",
-      "tr": "Allah'ın adaletli ve merhametli olduğunu bilirim."
+      "de": "Ich kann andere trösten.",
+      "tr": "Başkalarını teselli edebilirim."
     }
   ],
   "materials": [
@@ -31,67 +31,67 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein neues Leben",
-        "tr": "Yeni bir hayat"
+        "de": "Das Herz ist traurig",
+        "tr": "Kalp hüzünlenir"
       },
       "paragraphs": [
         {
-          "de": "Muslime glauben: Nach dem Tod kommt ein neues, ewiges Leben. Man nennt es Achira.",
-          "tr": "Müslümanlar ölümden sonra yeni ve sonsuz bir hayat olduğuna inanır. Buna ahiret denir."
+          "de": "Jeder Mensch ist manchmal traurig, zum Beispiel wenn ein Haustier stirbt oder eine Freundin wegzieht.",
+          "tr": "Her insan bazen üzülür; örneğin evcil bir hayvan ölünce ya da bir arkadaş taşınınca."
         },
         {
-          "de": "Am Jüngsten Tag sieht Allah, was wir Gutes und Schlechtes getan haben. Er ist gerecht und sehr barmherzig.",
-          "tr": "Ahiret gününde Allah yaptığımız iyilikleri ve kötülükleri görür. O adaletli ve çok merhametlidir."
+          "de": "Auch der Prophet weinte, als sein kleiner Sohn starb. Er sagte: Das Auge weint und das Herz ist traurig.",
+          "tr": "Peygamberimiz de küçük oğlu vefat edince ağladı. \"Göz yaşarır, kalp hüzünlenir\" dedi."
         },
         {
-          "de": "Im Paradies gibt es keine Traurigkeit. Darum bemühen wir uns jeden Tag um gute Taten.",
-          "tr": "Cennette hüzün yoktur. Bu yüzden her gün iyilik yapmaya çalışırız."
+          "de": "Wer traurig ist, darf weinen und darüber reden. Wir trösten einander mit Zuhören und lieben Worten.",
+          "tr": "Üzgün olan ağlayabilir ve bunu anlatabilir. Birbirimizi dinleyerek ve güzel sözlerle teselli ederiz."
         }
       ]
     },
     {
-      "id": "begriff-dschanna",
+      "id": "begriff-trost",
       "type": "concept",
-      "emoji": "🌳",
+      "emoji": "🫂",
       "term": {
-        "de": "das Paradies (Dschanna)",
-        "tr": "Cennet"
+        "de": "der Trost",
+        "tr": "Teselli"
       },
       "explanation": {
-        "de": "Das Paradies ist der Ort der Freude im Jenseits.",
-        "tr": "Cennet, ahiretteki mutluluk yeridir."
+        "de": "Trost hilft, wenn jemand traurig ist.",
+        "tr": "Teselli, biri üzgün olduğunda ona iyi gelir."
       }
     }
   ],
   "exercises": [
     {
-      "id": "ewig",
+      "id": "weinen",
       "type": "trueFalse",
       "statement": {
-        "de": "Muslime glauben an ein Leben nach dem Tod.",
-        "tr": "Müslümanlar ölümden sonra hayata inanır."
+        "de": "Man darf weinen, wenn man traurig ist.",
+        "tr": "Üzgün olunca ağlanabilir."
       },
       "correct": true
     },
     {
-      "id": "allah",
+      "id": "troesten",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wie ist Allah am Jüngsten Tag?",
-        "tr": "Allah ahiret gününde nasıldır?"
+        "de": "Wie kann ich jemanden trösten?",
+        "tr": "Birini nasıl teselli edebilirim?"
       },
       "options": [
         {
-          "de": "gerecht und barmherzig",
-          "tr": "adaletli ve merhametli"
+          "de": "zuhören und liebe Worte sagen",
+          "tr": "dinlemek ve güzel sözler söylemek"
         },
         {
-          "de": "ungerecht",
-          "tr": "haksız"
+          "de": "auslachen",
+          "tr": "alay etmek"
         },
         {
-          "de": "gleichgültig",
-          "tr": "ilgisiz"
+          "de": "weggehen",
+          "tr": "çekip gitmek"
         }
       ],
       "correct": 0

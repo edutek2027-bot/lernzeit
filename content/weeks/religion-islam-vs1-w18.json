@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w18",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 18,
-  "emoji": "👀",
+  "emoji": "💛",
   "title": {
-    "de": "Meine Sinne – Geschenke von Allah",
-    "tr": "Duyularım – Allah'ın hediyeleri"
+    "de": "Allahs schöne Namen",
+    "tr": "Allah'ın güzel isimleri"
   },
   "summary": {
-    "de": "Mit Augen, Ohren, Nase, Mund und Händen entdecken wir die Welt.",
-    "tr": "Gözlerimizle, kulaklarımızla, burnumuzla, ağzımızla ve ellerimizle dünyayı keşfederiz."
+    "de": "Durch seine Namen lernen wir: Allah ist liebevoll und gut.",
+    "tr": "İsimlerinden öğreniriz: Allah sevgi doludur ve iyidir."
   },
   "lehrplanArea": {
-    "de": "Schöpfung",
-    "tr": "Yaratılış"
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
   },
   "goals": [
     {
-      "de": "Ich kann meine fünf Sinne nennen.",
-      "tr": "Beş duyumu sayabilirim."
+      "de": "Ich kenne drei schöne Namen Allahs.",
+      "tr": "Allah'ın üç güzel ismini bilirim."
     },
     {
-      "de": "Ich kann für meine Sinne danke sagen.",
-      "tr": "Duyularım için şükredebilirim."
+      "de": "Ich weiß, dass Allah mich liebt.",
+      "tr": "Allah'ın beni sevdiğini bilirim."
     }
   ],
   "materials": [
@@ -31,21 +31,21 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Fünf Sinne",
-        "tr": "Beş duyu"
+        "de": "Allah liebt mich",
+        "tr": "Allah beni seviyor"
       },
       "paragraphs": [
         {
-          "de": "Mit den Augen sehe ich Farben. Mit den Ohren höre ich Musik und Vögel.",
-          "tr": "Gözlerimle renkleri görürüm. Kulaklarımla müziği ve kuşları duyarım."
+          "de": "Allah hat 99 schöne Namen.",
+          "tr": "Allah'ın 99 güzel ismi vardır."
         },
         {
-          "de": "Mit der Nase rieche ich Blumen. Mit dem Mund schmecke ich Äpfel. Mit den Händen fühle ich weiches Fell.",
-          "tr": "Burnumla çiçekleri koklarım. Ağzımla elmanın tadına bakarım. Ellerimle yumuşak tüyleri hissederim."
+          "de": "Al-Wadud heißt: der Liebevolle. Ar-Rahman heißt: der Barmherzige. As-Salam heißt: der Frieden.",
+          "tr": "el-Vedûd: çok seven demektir. er-Rahmân: çok merhametli demektir. es-Selâm: barış demektir."
         },
         {
-          "de": "Allah hat mir diese Sinne geschenkt. Dafür sage ich: Alhamdulillah!",
-          "tr": "Allah bu duyuları bana hediye etti. Bunun için \"Elhamdülillah!\" derim."
+          "de": "Allah liebt die Kinder und alle, die Gutes tun.",
+          "tr": "Allah çocukları ve iyilik yapan herkesi sever."
         }
       ]
     },
@@ -57,7 +57,7 @@
   ],
   "exercises": [
     {
-      "id": "sinne",
+      "id": "namen",
       "type": "matching",
       "prompt": {
         "de": "Was gehört zusammen?",
@@ -66,42 +66,42 @@
       "pairs": [
         {
           "left": {
-            "de": "👁️ die Augen",
-            "tr": "👁️ gözler"
+            "de": "al-Wadud",
+            "tr": "el-Vedûd"
           },
           "right": {
-            "de": "sehen",
-            "tr": "görmek"
+            "de": "der Liebevolle",
+            "tr": "çok seven"
           }
         },
         {
           "left": {
-            "de": "👂 die Ohren",
-            "tr": "👂 kulaklar"
+            "de": "ar-Rahman",
+            "tr": "er-Rahmân"
           },
           "right": {
-            "de": "hören",
-            "tr": "duymak"
+            "de": "der Barmherzige",
+            "tr": "çok merhametli"
           }
         },
         {
           "left": {
-            "de": "👃 die Nase",
-            "tr": "👃 burun"
+            "de": "as-Salam",
+            "tr": "es-Selâm"
           },
           "right": {
-            "de": "riechen",
-            "tr": "koklamak"
+            "de": "der Frieden",
+            "tr": "barış"
           }
         }
       ]
     },
     {
-      "id": "geschenk",
+      "id": "liebt",
       "type": "trueFalse",
       "statement": {
-        "de": "Meine Sinne sind ein Geschenk von Allah.",
-        "tr": "Duyularım Allah'ın bir hediyesidir."
+        "de": "Allah liebt die Menschen, die Gutes tun.",
+        "tr": "Allah iyilik yapanları sever."
       },
       "correct": true
     }

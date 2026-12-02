@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms1-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 7,
-  "emoji": "🕋",
+  "emoji": "💚",
   "title": {
-    "de": "Der Haddsch – die Pilgerfahrt",
-    "tr": "Hac – kutsal yolculuk"
+    "de": "Salawat – Segenswünsche für den Propheten",
+    "tr": "Salavat – Peygamberimize selam"
   },
   "summary": {
-    "de": "Millionen Muslime reisen jedes Jahr nach Mekka.",
-    "tr": "Her yıl milyonlarca Müslüman Mekke'ye gider."
+    "de": "Wir zeigen unsere Liebe zum Propheten mit Segenswünschen.",
+    "tr": "Peygamberimize sevgimizi salavatla gösteririz."
   },
   "lehrplanArea": {
-    "de": "Gebet und Gottesdienst",
-    "tr": "Namaz ve ibadet"
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
   },
   "goals": [
     {
-      "de": "Ich kann wichtige Stationen des Haddsch beschreiben.",
-      "tr": "Haccın önemli aşamalarını anlatabilirim."
+      "de": "Ich weiß, was Salawat sind.",
+      "tr": "Salavatın ne olduğunu bilirim."
     },
     {
-      "de": "Ich weiß, warum alle Pilger weiße Kleidung tragen.",
-      "tr": "Hacıların neden beyaz giydiğini bilirim."
+      "de": "Ich kann eine Salawat sprechen.",
+      "tr": "Bir salavat okuyabilirim."
     }
   ],
   "materials": [
@@ -31,85 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Gemeinsam vor Allah",
-        "tr": "Allah'ın huzurunda birlikte"
+        "de": "Allah und seine Engel segnen den Propheten",
+        "tr": "Allah ve melekleri Peygambere salat eder"
       },
       "paragraphs": [
         {
-          "de": "Der Haddsch ist die fünfte Säule des Islam. Wer gesund ist und es sich leisten kann, soll einmal im Leben nach Mekka pilgern.",
-          "tr": "Hac, İslam'ın beşinci şartıdır. Sağlığı ve imkânı olan, ömründe bir kez Mekke'ye hacca gitmelidir."
+          "de": "Im Koran steht: Allah und seine Engel segnen den Propheten. Ihr Gläubigen, sprecht Segenswünsche für ihn (33:56).",
+          "tr": "Kur'an'da şöyle buyrulur: Allah ve melekleri Peygambere salat eder. Ey iman edenler, siz de ona salat ve selam getirin (33:56)."
         },
         {
-          "de": "Die Pilger tragen einfache, weiße Tücher (Ihram). Reiche und Arme sehen gleich aus.",
-          "tr": "Hacılar sade, beyaz örtüler (ihram) giyer. Zengin ve fakir aynı görünür."
+          "de": "Wenn der Name des Propheten fällt, sagen Muslime: „Sallallahu alaihi wa sallam“ – Allah segne ihn und schenke ihm Frieden.",
+          "tr": "Peygamberimizin adı anıldığında Müslümanlar \"Sallallahu aleyhi ve sellem\" der: Allah ona rahmet ve selam versin."
         },
         {
-          "de": "Sie umrunden siebenmal die Kaaba (Tawaf) und stehen gemeinsam am Berg Arafat im Gebet.",
-          "tr": "Kâbe'yi yedi kez tavaf eder ve Arafat'ta birlikte dua ederler."
-        },
-        {
-          "de": "Am Ende feiern Muslime auf der ganzen Welt das Opferfest und teilen Fleisch mit Bedürftigen.",
-          "tr": "Sonunda bütün dünyadaki Müslümanlar Kurban Bayramı'nı kutlar ve eti ihtiyaç sahipleriyle paylaşır."
+          "de": "Der Prophet sagte: Wer einmal Segen für mich spricht, für den spricht Allah zehnmal Segen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Bana bir kez salavat getirene Allah on kez rahmet eder."
         }
       ]
     },
     {
-      "id": "begriff-ihram",
+      "id": "begriff-salawat",
       "type": "concept",
-      "emoji": "⚪",
+      "emoji": "💚",
       "term": {
-        "de": "der Ihram",
-        "tr": "İhram"
+        "de": "die Salawat",
+        "tr": "Salavat"
       },
       "explanation": {
-        "de": "Ihram ist der Weihezustand der Pilger und ihre einfache weiße Kleidung.",
-        "tr": "İhram, hacıların girdiği özel hâl ve giydikleri sade beyaz kıyafettir."
-      }
-    },
-    {
-      "id": "begriff-tawaf",
-      "type": "concept",
-      "emoji": "🔄",
-      "term": {
-        "de": "der Tawaf",
-        "tr": "Tavaf"
-      },
-      "explanation": {
-        "de": "Tawaf ist das siebenmalige Umrunden der Kaaba.",
-        "tr": "Tavaf, Kâbe'nin etrafında yedi kez dönmektir."
+        "de": "Segenswünsche für den Propheten Muhammad.",
+        "tr": "Peygamberimiz için okunan dualar."
       }
     }
   ],
   "exercises": [
     {
-      "id": "weiss",
+      "id": "satz",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Warum tragen alle Pilger die gleiche weiße Kleidung?",
-        "tr": "Hacılar neden aynı beyaz kıyafeti giyer?"
+        "de": "Was sagen Muslime, wenn der Name des Propheten fällt?",
+        "tr": "Peygamberimizin adı anıldığında Müslümanlar ne der?"
       },
       "options": [
         {
-          "de": "weil vor Allah alle gleich sind",
-          "tr": "çünkü Allah katında herkes eşittir"
+          "de": "Sallallahu alaihi wa sallam",
+          "tr": "Sallallahu aleyhi ve sellem"
         },
         {
-          "de": "weil es Mode ist",
-          "tr": "çünkü moda"
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
         },
         {
-          "de": "weil es kalt ist",
-          "tr": "çünkü hava soğuk"
+          "de": "Bismillah",
+          "tr": "Bismillah"
         }
       ],
       "correct": 0
     },
     {
-      "id": "tawaf",
+      "id": "zehn",
       "type": "trueFalse",
       "statement": {
-        "de": "Beim Tawaf umrunden Pilger siebenmal die Kaaba.",
-        "tr": "Tavafta hacılar Kâbe'nin etrafında yedi kez döner."
+        "de": "Wer Segen für den Propheten spricht, bekommt zehnfachen Segen.",
+        "tr": "Peygamberimize salavat getirene on kat rahmet vardır."
       },
       "correct": true
     }

@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms4-w18",
-  "version": 2,
+  "version": 3,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 18,
-  "emoji": "❓",
+  "emoji": "⛰️",
   "title": {
-    "de": "Warum gibt es Leid?",
-    "tr": "Acı neden var?"
+    "de": "Ulul-Azm – Propheten der Standhaftigkeit",
+    "tr": "Ülü'l-azm – azim sahibi peygamberler"
   },
   "summary": {
-    "de": "Die Frage nach Gott und dem Leid.",
-    "tr": "Allah ve acı sorusu."
+    "de": "Fünf Gesandte, die besonders standhaft waren.",
+    "tr": "Özellikle sebatlı olan beş peygamber."
   },
   "lehrplanArea": {
-    "de": "Glaube an Allah",
-    "tr": "Allah'a iman"
+    "de": "Propheten",
+    "tr": "Peygamberler"
   },
   "goals": [
     {
-      "de": "Ich kann islamische Antworten auf die Frage nach dem Leid darstellen.",
-      "tr": "Acı sorusuna verilen İslami cevapları aktarabilirim."
+      "de": "Ich kann die fünf Ulul-Azm nennen.",
+      "tr": "Ülü'l-azm peygamberlerini sayabilirim."
     },
     {
-      "de": "Ich kann eigene Gedanken dazu formulieren.",
-      "tr": "Bu konuda kendi düşüncelerimi ifade edebilirim."
+      "de": "Ich kann erklären, was Standhaftigkeit heute bedeutet.",
+      "tr": "Sebatın bugün ne anlama geldiğini açıklayabilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Eine alte Frage",
-        "tr": "Eski bir soru"
+        "de": "Geduld wie die Standhaften",
+        "tr": "Azim sahipleri gibi sabır"
       },
       "paragraphs": [
         {
-          "de": "Wenn Allah gut und allmächtig ist, warum gibt es Krankheit, Armut und Naturkatastrophen? Diese Frage nennt man Theodizee.",
-          "tr": "Allah iyi ve her şeye gücü yeten ise neden hastalık, yoksulluk ve doğal afetler var? Bu soruya teodise denir."
+          "de": "Der Koran sagt zum Propheten: Sei geduldig, wie die Gesandten mit Standhaftigkeit geduldig waren (46:35).",
+          "tr": "Kur'an Peygamberimize şöyle der: Azim sahibi peygamberler nasıl sabrettiyse sen de öyle sabret (46:35)."
         },
         {
-          "de": "Muslimische Antworten: Viel Leid entsteht durch menschliche Entscheidungen (30:41). Prüfungen können wachsen lassen (2:155). Und nicht alles können wir verstehen.",
-          "tr": "Müslümanların cevapları: Acıların çoğu insanların seçimlerinden doğar (30:41). İmtihanlar insanı olgunlaştırabilir (2:155). Ve her şeyi anlayamayız."
+          "de": "Gelehrte zählen zu ihnen: Nuh, Ibrahim, Musa, Isa und Muhammad (vgl. 33:7).",
+          "tr": "Âlimler bunları şöyle sayar: Nuh, İbrahim, Musa, İsa ve Muhammed (bkz. 33:7)."
         },
         {
-          "de": "Wichtig ist auch die praktische Antwort: Leidenden beistehen. Der Glaube fordert, Leid zu lindern, nicht nur zu erklären.",
-          "tr": "Pratik cevap da önemlidir: acı çekenlerin yanında olmak. İman acıyı sadece açıklamayı değil, hafifletmeyi de ister."
+          "de": "Alle hielten trotz Ablehnung an ihrer Botschaft fest und blieben dabei freundlich und geduldig.",
+          "tr": "Hepsi reddedilmelerine rağmen mesajlarından vazgeçmedi; nazik ve sabırlı kaldılar."
         }
       ]
     },
     {
-      "id": "begriff-theodizee",
+      "id": "begriff-ulul-azm",
       "type": "concept",
-      "emoji": "❓",
+      "emoji": "⛰️",
       "term": {
-        "de": "die Theodizee",
-        "tr": "Teodise"
+        "de": "Ulul-Azm",
+        "tr": "Ülü'l-azm"
       },
       "explanation": {
-        "de": "Die Frage, wie ein guter Gott das Leid zulassen kann.",
-        "tr": "İyi bir Tanrı'nın acıya nasıl izin verebileceği sorusu."
+        "de": "Die fünf Gesandten mit besonderer Standhaftigkeit.",
+        "tr": "Özel bir sebata sahip beş peygamber."
       }
     }
   ],
   "exercises": [
     {
-      "id": "antwort",
+      "id": "wer",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was sagt 30:41 über Leid?",
-        "tr": "30:41 acı hakkında ne der?"
+        "de": "Wer gehört zu den Ulul-Azm?",
+        "tr": "Hangisi ülü'l-azm peygamberlerindendir?"
       },
       "options": [
         {
-          "de": "Vieles entsteht durch menschliches Handeln.",
-          "tr": "Çoğu insanların yaptıklarından kaynaklanır."
+          "de": "Ibrahim",
+          "tr": "İbrahim"
         },
         {
-          "de": "Leid gibt es nicht.",
-          "tr": "Acı yoktur."
+          "de": "Abu Bakr",
+          "tr": "Ebû Bekir"
         },
         {
-          "de": "Leid ist Zufall.",
-          "tr": "Acı tesadüftür."
+          "de": "Luqman",
+          "tr": "Lokman"
         }
       ],
       "correct": 0
     },
     {
-      "id": "lindern",
+      "id": "fuenf",
       "type": "trueFalse",
       "statement": {
-        "de": "Der Glaube fordert, Leid zu lindern.",
-        "tr": "İman acıyı hafifletmeyi ister."
+        "de": "Zu den Ulul-Azm zählen fünf Gesandte.",
+        "tr": "Ülü'l-azm beş peygamberdir."
       },
       "correct": true
     }

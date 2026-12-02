@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w25",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 25,
-  "emoji": "🌷",
+  "emoji": "📖",
   "title": {
-    "de": "Frühling – alles wächst",
-    "tr": "İlkbahar – her şey büyüyor"
+    "de": "Iqra – ich lerne lesen",
+    "tr": "İkra – okumayı öğreniyorum"
   },
   "summary": {
-    "de": "Im Frühling wird die Erde wieder lebendig.",
-    "tr": "İlkbaharda toprak yeniden canlanır."
+    "de": "Das erste Wort des Koran heißt: Lies!",
+    "tr": "Kur'an'ın ilk kelimesi: Oku!"
   },
   "lehrplanArea": {
-    "de": "Schöpfung",
-    "tr": "Yaratılış"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann Zeichen des Frühlings nennen.",
-      "tr": "İlkbaharın işaretlerini sayabilirim."
+      "de": "Ich weiß, dass das erste Wort des Koran „Iqra“ ist.",
+      "tr": "Kur'an'ın ilk kelimesinin \"İkra\" olduğunu bilirim."
     },
     {
-      "de": "Ich weiß, dass meine Freunde jetzt Ostern feiern.",
-      "tr": "Arkadaşlarımın şimdi Paskalya'yı kutladığını bilirim."
+      "de": "Ich freue mich am Lernen.",
+      "tr": "Öğrenmekten mutluluk duyarım."
     }
   ],
   "materials": [
@@ -31,60 +31,60 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Die Erde wacht auf",
-        "tr": "Toprak uyanıyor"
+        "de": "Lies!",
+        "tr": "Oku!"
       },
       "paragraphs": [
         {
-          "de": "Die Sonne wird wärmer. Blumen wachsen und Vögel bauen Nester.",
-          "tr": "Güneş ısınıyor. Çiçekler büyüyor ve kuşlar yuva yapıyor."
+          "de": "Der Engel Dschibril sagte zum Propheten: „Iqra – Lies!“ (96:1)",
+          "tr": "Cebrail Peygamberimize \"İkra – Oku!\" dedi (96:1)."
         },
         {
-          "de": "Im Koran steht: Allah macht die Erde lebendig, nachdem sie tot war.",
-          "tr": "Kur'an'da şöyle buyrulur: Allah ölü toprağı yeniden diriltir."
+          "de": "Lesen und Lernen sind ein Geschenk. Jetzt lerne ich in der Schule lesen.",
+          "tr": "Okumak ve öğrenmek bir hediyedir. Şimdi okulda okumayı öğreniyorum."
         },
         {
-          "de": "Viele Kinder in meiner Klasse feiern jetzt Ostern. Ich freue mich mit ihnen.",
-          "tr": "Sınıfımdaki birçok çocuk şimdi Paskalya'yı kutluyor. Onlarla birlikte seviniyorum."
+          "de": "Der Prophet sagte: Für jeden Buchstaben aus dem Koran, den man liest, gibt es eine gute Belohnung.",
+          "tr": "Peygamberimiz şöyle buyurdu: Kur'an'dan okunan her harf için güzel bir sevap vardır."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "de-das-kleine-samenkorn"
+      "id": "memory",
+      "type": "memory",
+      "packId": "school"
     }
   ],
   "exercises": [
     {
-      "id": "zeichen",
+      "id": "wort",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was ist ein Zeichen des Frühlings?",
-        "tr": "Hangisi ilkbaharın işaretidir?"
+        "de": "Was war das erste Wort des Koran?",
+        "tr": "Kur'an'ın ilk kelimesi neydi?"
       },
       "options": [
         {
-          "de": "Blumen wachsen",
-          "tr": "çiçekler büyür"
+          "de": "Iqra – Lies!",
+          "tr": "İkra – Oku!"
         },
         {
-          "de": "es schneit viel",
-          "tr": "çok kar yağar"
+          "de": "Hallo",
+          "tr": "Merhaba"
         },
         {
-          "de": "Blätter fallen",
-          "tr": "yapraklar düşer"
+          "de": "Spiel!",
+          "tr": "Oyna!"
         }
       ],
       "correct": 0
     },
     {
-      "id": "ostern",
+      "id": "geschenk",
       "type": "trueFalse",
       "statement": {
-        "de": "Ich freue mich mit Freunden, die Ostern feiern.",
-        "tr": "Paskalya'yı kutlayan arkadaşlarımla birlikte sevinirim."
+        "de": "Lernen ist ein Geschenk.",
+        "tr": "Öğrenmek bir hediyedir."
       },
       "correct": true
     }

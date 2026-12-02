@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w31",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 31,
-  "emoji": "🌿",
+  "emoji": "🔤",
   "title": {
-    "de": "Ayyub – Geduld in Krankheit",
-    "tr": "Hz. Eyyub – hastalıkta sabır"
+    "de": "Arabische Wörter lesen",
+    "tr": "Arapça kelimeler okumak"
   },
   "summary": {
-    "de": "Wie Glaube in schweren Zeiten trägt.",
-    "tr": "İman zor zamanlarda nasıl destek olur."
+    "de": "Wir lesen Wörter und finden sie im Koran.",
+    "tr": "Kelimeler okuyor ve onları Kur'an'da buluyoruz."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Islamische Geschichte",
+    "tr": "İslam tarihi"
   },
   "goals": [
     {
-      "de": "Ich kann die Geschichte von Ayyub erzählen.",
-      "tr": "Hz. Eyyub'un kıssasını anlatabilirim."
+      "de": "Ich kann einfache arabische Wörter lesen.",
+      "tr": "Basit Arapça kelimeler okuyabilirim."
     },
     {
-      "de": "Ich kann erklären, wie man kranke Menschen unterstützt.",
-      "tr": "Hasta insanlara nasıl destek olunacağını açıklayabilirim."
+      "de": "Ich kann bekannte Wörter im Koran wiederfinden.",
+      "tr": "Bildiğim kelimeleri Kur'an'da bulabilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,87 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein vorbildlicher Diener",
-        "tr": "Örnek bir kul"
+        "de": "Wörter, die wir kennen",
+        "tr": "Bildiğimiz kelimeler"
       },
       "paragraphs": [
         {
-          "de": "Ayyub verlor seinen Besitz, seine Familie und seine Gesundheit. Er blieb geduldig und dankbar.",
-          "tr": "Eyyub malını, ailesini ve sağlığını kaybetti. Sabırlı ve şükreden biri olarak kaldı."
+          "de": "Viele arabische Wörter kennen wir schon: Salam (Frieden), Kitab (Buch), Ilm (Wissen), Rahma (Barmherzigkeit).",
+          "tr": "Birçok Arapça kelimeyi zaten biliyoruz: selam (barış), kitap, ilim (bilgi), rahmet (merhamet)."
         },
         {
-          "de": "Er betete: Mich hat Leid getroffen, und du bist der Barmherzigste (21:83). Allah nannte ihn einen vortrefflichen Diener (38:44).",
-          "tr": "Şöyle dua etti: Başıma bu dert geldi, sen merhametlilerin en merhametlisisin (21:83). Allah onu ne güzel kul diye övdü (38:44)."
+          "de": "In der Bismillah stecken die Wörter Allah, ar-Rahman und ar-Rahim.",
+          "tr": "Besmelede Allah, Rahmân ve Rahîm kelimeleri vardır."
         },
         {
-          "de": "Geduld heißt nicht, Schmerz zu verstecken. Man darf klagen – bei Allah und bei vertrauten Menschen. Kranke zu besuchen und zu unterstützen, ist eine wichtige Tat.",
-          "tr": "Sabır acıyı saklamak demek değildir. Allah'a ve güvenilen insanlara derdini açabilirsin. Hastaları ziyaret etmek ve desteklemek önemli bir iştir."
+          "de": "Wer diese Wörter im Koran sucht, merkt: Sie kommen sehr oft vor. So wächst die Beziehung zum Koran.",
+          "tr": "Bu kelimeleri Kur'an'da arayan, çok sık geçtiklerini fark eder. Böylece Kur'an ile bağ güçlenir."
         }
       ]
     },
     {
-      "id": "begriff-sabr-krank",
+      "id": "begriff-wurzel",
       "type": "concept",
-      "emoji": "🌿",
+      "emoji": "🌱",
       "term": {
-        "de": "Geduld im Leid",
-        "tr": "Musibette sabır"
+        "de": "die Wortwurzel",
+        "tr": "Kelime kökü"
       },
       "explanation": {
-        "de": "Im Leid auf Allah vertrauen, ohne die Hoffnung zu verlieren.",
-        "tr": "Sıkıntıda ümidi kaybetmeden Allah'a güvenmek."
+        "de": "Arabische Wörter bauen auf meist drei Buchstaben auf, z. B. k-t-b für Schreiben.",
+        "tr": "Arapça kelimeler çoğunlukla üç harfli bir köke dayanır; örneğin yazmak için k-t-b."
       }
     }
   ],
   "exercises": [
     {
-      "id": "klagen",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Geduld bedeutet, man darf niemandem von seinem Schmerz erzählen.",
-        "tr": "Sabır, acını kimseye anlatamamak demektir."
+      "id": "woerter",
+      "type": "matching",
+      "prompt": {
+        "de": "Was bedeutet das Wort?",
+        "tr": "Kelimenin anlamı ne?"
       },
-      "correct": false
+      "pairs": [
+        {
+          "left": {
+            "de": "Salam",
+            "tr": "Selam"
+          },
+          "right": {
+            "de": "Frieden",
+            "tr": "barış"
+          }
+        },
+        {
+          "left": {
+            "de": "Kitab",
+            "tr": "Kitap"
+          },
+          "right": {
+            "de": "Buch",
+            "tr": "kitap"
+          }
+        },
+        {
+          "left": {
+            "de": "Ilm",
+            "tr": "İlim"
+          },
+          "right": {
+            "de": "Wissen",
+            "tr": "bilgi"
+          }
+        }
+      ]
     },
     {
-      "id": "diener",
-      "type": "multipleChoice",
-      "prompt": {
-        "de": "Wie nannte Allah Ayyub?",
-        "tr": "Allah Eyyub'u nasıl övdü?"
+      "id": "bismillah",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In der Bismillah steht das Wort ar-Rahman.",
+        "tr": "Besmelede Rahmân kelimesi geçer."
       },
-      "options": [
-        {
-          "de": "einen vortrefflichen Diener",
-          "tr": "ne güzel kul"
-        },
-        {
-          "de": "einen König",
-          "tr": "bir kral"
-        },
-        {
-          "de": "einen Händler",
-          "tr": "bir tüccar"
-        }
-      ],
-      "correct": 0
+      "correct": true
     }
   ]
 }

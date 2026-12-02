@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w33",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 33,
   "emoji": "🐏",
@@ -46,6 +46,10 @@
         {
           "de": "Der Sinn bleibt derselbe: Dankbarkeit, Hingabe an Allah und Teilen mit Bedürftigen.",
           "tr": "Anlam aynı kalır: şükür, Allah'a teslimiyet ve ihtiyaç sahipleriyle paylaşmak."
+        },
+        {
+          "de": "Beim Haddsch tragen alle dieselbe einfache Kleidung und stehen nebeneinander vor Allah. So zeigt der Haddsch: Herkunft, Hautfarbe und Reichtum machen niemanden besser.",
+          "tr": "Hacda herkes aynı sade kıyafeti giyer ve Allah'ın huzurunda yan yana durur. Böylece hac şunu gösterir: Köken, ten rengi ve zenginlik kimseyi üstün kılmaz."
         }
       ]
     },

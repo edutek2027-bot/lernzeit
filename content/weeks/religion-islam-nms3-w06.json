@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms3-w06",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 6,
-  "emoji": "🔭",
+  "emoji": "📜",
   "title": {
-    "de": "Wissenschaft in der islamischen Welt",
-    "tr": "İslam dünyasında bilim"
+    "de": "Wie der Koran uns erreichte",
+    "tr": "Kur'an bize nasıl ulaştı?"
   },
   "summary": {
-    "de": "Muslimische Gelehrte prägten Medizin, Mathematik und Astronomie.",
-    "tr": "Müslüman âlimler tıbba, matematiğe ve astronomiye yön verdi."
+    "de": "Mündlich und schriftlich – sorgfältig bewahrt.",
+    "tr": "Sözlü ve yazılı olarak özenle korundu."
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
   },
   "goals": [
     {
-      "de": "Ich kann drei muslimische Gelehrte und ihre Leistungen nennen.",
-      "tr": "Üç Müslüman âlimi ve katkılarını sayabilirim."
+      "de": "Ich kann beschreiben, wie der Koran überliefert wurde.",
+      "tr": "Kur'an'ın nasıl aktarıldığını anlatabilirim."
     },
     {
-      "de": "Ich kann Spuren davon im heutigen Alltag erkennen.",
-      "tr": "Bunların izlerini bugünkü hayatta görebilirim."
+      "de": "Ich kenne die Rolle von Hafiz und Schreibern.",
+      "tr": "Hafızların ve kâtiplerin rolünü bilirim."
     }
   ],
   "materials": [
@@ -31,89 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Das Haus der Weisheit",
-        "tr": "Beytü'l-Hikme"
+        "de": "Im Herzen und auf Pergament",
+        "tr": "Kalplerde ve sayfalarda"
       },
       "paragraphs": [
         {
-          "de": "Im 9. Jahrhundert gab es in Bagdad das „Haus der Weisheit“. Dort übersetzten und erforschten Gelehrte verschiedener Religionen Wissen aus aller Welt.",
-          "tr": "9. yüzyılda Bağdat'ta \"Beytü'l-Hikme\" vardı. Orada farklı dinlerden âlimler dünyanın her yerinden gelen bilgileri tercüme edip araştırdı."
+          "de": "Viele Gefährten lernten jeden neuen Vers sofort auswendig. Schreiber wie Zaid ibn Thabit schrieben ihn auf.",
+          "tr": "Birçok sahabe her yeni ayeti hemen ezberledi. Zeyd bin Sâbit gibi kâtipler onu yazdı."
         },
         {
-          "de": "Al-Chwarizmi schrieb über Algebra. Das Wort „Algorithmus“ kommt von seinem Namen.",
-          "tr": "Hârizmî cebir üzerine yazdı. \"Algoritma\" kelimesi onun adından gelir."
+          "de": "Abu Bakr ließ die Texte sammeln, Uthman ließ einheitliche Abschriften anfertigen. Seitdem wird der Koran von Lehrer zu Schüler weitergegeben.",
+          "tr": "Ebû Bekir metinleri topladı, Osman standart nüshalar yazdırdı. O zamandan beri Kur'an hocadan öğrenciye aktarılır."
         },
         {
-          "de": "Ibn Sina schrieb den „Kanon der Medizin“, der in Europa jahrhundertelang an Universitäten gelehrt wurde.",
-          "tr": "İbn Sînâ \"el-Kânûn fi't-Tıb\" adlı eserini yazdı; bu eser Avrupa'da yüzyıllarca üniversitelerde okutuldu."
-        },
-        {
-          "de": "In al-Andalus (Spanien) lebten Muslime, Juden und Christen lange zusammen, und Städte wie Córdoba waren Zentren des Wissens.",
-          "tr": "Endülüs'te (İspanya) Müslümanlar, Yahudiler ve Hristiyanlar uzun süre bir arada yaşadı; Kurtuba gibi şehirler bilim merkezleriydi."
+          "de": "Bis heute lernen Millionen Menschen den ganzen Koran auswendig. Im Koran steht: Wir werden ihn bewahren (15:9).",
+          "tr": "Bugün milyonlarca insan Kur'an'ın tamamını ezberliyor. Kur'an'da şöyle buyrulur: Onu biz koruyacağız (15:9)."
         }
       ]
     },
     {
-      "id": "begriff-algebra",
+      "id": "begriff-hafiz",
       "type": "concept",
-      "emoji": "➗",
+      "emoji": "🧠",
       "term": {
-        "de": "die Algebra",
-        "tr": "Cebir"
+        "de": "der Hafiz / die Hafiza",
+        "tr": "Hafız"
       },
       "explanation": {
-        "de": "Die Algebra ist ein Teilgebiet der Mathematik; ihr Name stammt aus einem Buch von al-Chwarizmi.",
-        "tr": "Cebir, matematiğin bir dalıdır; adı Hârizmî'nin bir kitabından gelir."
+        "de": "Jemand, der den ganzen Koran auswendig kann.",
+        "tr": "Kur'an'ın tamamını ezbere bilen kişi."
       }
     }
   ],
   "exercises": [
     {
-      "id": "gelehrte",
-      "type": "matching",
+      "id": "schreiber",
+      "type": "multipleChoice",
       "prompt": {
-        "de": "Wer gehört wozu?",
-        "tr": "Kim neyle ilgili?"
+        "de": "Wer war ein bekannter Koranschreiber?",
+        "tr": "Bilinen bir vahiy kâtibi kimdir?"
       },
-      "pairs": [
+      "options": [
         {
-          "left": {
-            "de": "al-Chwarizmi",
-            "tr": "Hârizmî"
-          },
-          "right": {
-            "de": "Algebra und Algorithmus",
-            "tr": "cebir ve algoritma"
-          }
+          "de": "Zaid ibn Thabit",
+          "tr": "Zeyd bin Sâbit"
         },
         {
-          "left": {
-            "de": "Ibn Sina",
-            "tr": "İbn Sînâ"
-          },
-          "right": {
-            "de": "Medizin",
-            "tr": "tıp"
-          }
+          "de": "Abu Lahab",
+          "tr": "Ebû Leheb"
         },
         {
-          "left": {
-            "de": "Córdoba",
-            "tr": "Kurtuba"
-          },
-          "right": {
-            "de": "Zentrum des Wissens in al-Andalus",
-            "tr": "Endülüs'te bilim merkezi"
-          }
+          "de": "Pharao",
+          "tr": "Firavun"
         }
-      ]
+      ],
+      "correct": 0
     },
     {
-      "id": "religionen",
+      "id": "muendlich",
       "type": "trueFalse",
       "statement": {
-        "de": "Im Haus der Weisheit arbeiteten Gelehrte verschiedener Religionen.",
-        "tr": "Beytü'l-Hikme'de farklı dinlerden âlimler çalıştı."
+        "de": "Der Koran wurde mündlich und schriftlich überliefert.",
+        "tr": "Kur'an hem sözlü hem yazılı olarak aktarıldı."
       },
       "correct": true
     }

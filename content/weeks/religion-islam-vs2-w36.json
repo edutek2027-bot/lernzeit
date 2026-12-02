@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs2-w36",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 36,
-  "emoji": "🌙",
+  "emoji": "❤️",
   "title": {
-    "de": "Das islamische neue Jahr",
-    "tr": "Hicri yılbaşı"
+    "de": "Sure al-Masad – ich liebe den Propheten",
+    "tr": "Tebbet Suresi – Peygamberimizi seviyorum"
   },
   "summary": {
-    "de": "Muslime zählen die Jahre seit der Hidschra.",
-    "tr": "Müslümanlar yılları hicretten itibaren sayar."
+    "de": "Eine Sure erinnert an einen Onkel, der den Propheten verspottete.",
+    "tr": "Bir sure, Peygamberimizle alay eden bir amcayı hatırlatır."
   },
   "lehrplanArea": {
-    "de": "Glaube im Alltag",
-    "tr": "Günlük hayatta inanç"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich weiß, dass es einen islamischen Kalender gibt.",
-      "tr": "Bir hicri takvim olduğunu bilirim."
+      "de": "Ich weiß, wovon die Sure al-Masad erzählt.",
+      "tr": "Tebbet Suresi'nin ne anlattığını bilirim."
     },
     {
-      "de": "Ich kann erzählen, warum er mit einer Reise beginnt.",
-      "tr": "Neden bir yolculukla başladığını anlatabilirim."
+      "de": "Ich kann zeigen, wie ich den Propheten liebe.",
+      "tr": "Peygamberimizi nasıl sevdiğimi gösterebilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein neues Jahr beginnt",
-        "tr": "Yeni bir yıl başlıyor"
+        "de": "Gute Verwandte allein reichen nicht",
+        "tr": "Sadece iyi akraba yetmez"
       },
       "paragraphs": [
         {
-          "de": "Jetzt beginnt das islamische Jahr 1449.",
-          "tr": "Şimdi hicri 1449 yılı başlıyor."
+          "de": "Abu Lahab war ein Onkel des Propheten. Trotzdem verspottete er ihn und war gemein zu ihm.",
+          "tr": "Ebû Leheb, Peygamberimizin amcasıydı. Yine de onunla alay etti ve ona kötü davrandı."
         },
         {
-          "de": "Die Zählung beginnt mit der Reise des Propheten von Mekka nach Medina. Diese Reise heißt Hidschra.",
-          "tr": "Sayım, Peygamberimizin Mekke'den Medine'ye yolculuğuyla başlar. Bu yolculuğa hicret denir."
+          "de": "Die Sure al-Masad (111) zeigt: Wichtig ist, wie ein Mensch selbst handelt – nicht, aus welcher Familie er kommt.",
+          "tr": "Tebbet Suresi (111) gösteriyor ki önemli olan, kişinin hangi aileden geldiği değil, kendisinin nasıl davrandığıdır."
         },
         {
-          "de": "Die Menschen in Medina freuten sich sehr und sangen zur Begrüßung.",
-          "tr": "Medineliler çok sevindi ve ilahilerle onu karşıladı."
+          "de": "Wir zeigen unsere Liebe zum Propheten, wenn wir freundlich sind wie er und Segenswünsche für ihn sprechen.",
+          "tr": "Peygamberimize sevgimizi, onun gibi nazik olarak ve ona salavat getirerek gösteririz."
         }
       ]
     },
     {
-      "id": "begriff-hidschra",
+      "id": "begriff-salawat",
       "type": "concept",
-      "emoji": "🐪",
+      "emoji": "💚",
       "term": {
-        "de": "die Hidschra",
-        "tr": "Hicret"
+        "de": "die Segenswünsche (Salawat)",
+        "tr": "Salavat"
       },
       "explanation": {
-        "de": "Die Reise des Propheten von Mekka nach Medina.",
-        "tr": "Peygamberimizin Mekke'den Medine'ye yolculuğu."
+        "de": "Wir bitten Allah um Segen für den Propheten.",
+        "tr": "Allah'tan Peygamberimize rahmet dileriz."
       }
     }
   ],
   "exercises": [
     {
-      "id": "reise",
+      "id": "wichtig",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wohin reiste der Prophet bei der Hidschra?",
-        "tr": "Peygamberimiz hicrette nereye gitti?"
+        "de": "Was ist laut der Sure wichtig?",
+        "tr": "Sureye göre ne önemlidir?"
       },
       "options": [
         {
-          "de": "nach Medina",
-          "tr": "Medine'ye"
+          "de": "wie ein Mensch selbst handelt",
+          "tr": "kişinin kendisinin nasıl davrandığı"
         },
         {
-          "de": "nach Wien",
-          "tr": "Viyana'ya"
+          "de": "wie reich er ist",
+          "tr": "ne kadar zengin olduğu"
         },
         {
-          "de": "nach China",
-          "tr": "Çin'e"
+          "de": "wie groß er ist",
+          "tr": "ne kadar uzun olduğu"
         }
       ],
       "correct": 0
     },
     {
-      "id": "froh",
+      "id": "liebe",
       "type": "trueFalse",
       "statement": {
-        "de": "Die Menschen in Medina freuten sich über den Propheten.",
-        "tr": "Medineliler Peygamberimizin gelişine sevindi."
+        "de": "Freundlich sein wie der Prophet zeigt unsere Liebe zu ihm.",
+        "tr": "Peygamberimiz gibi nazik olmak ona olan sevgimizi gösterir."
       },
       "correct": true
     }

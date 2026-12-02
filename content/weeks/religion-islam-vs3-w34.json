@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs3-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 34,
-  "emoji": "🍽️",
+  "emoji": "🎁",
   "title": {
-    "de": "Gute Manieren beim Essen",
-    "tr": "Yemek adabı"
+    "de": "Großzügig sein",
+    "tr": "Cömert olmak"
   },
   "summary": {
-    "de": "Der Prophet zeigte uns, wie man schön isst.",
-    "tr": "Peygamberimiz bize güzel yemek yemeyi gösterdi."
+    "de": "Wer gibt, wird reicher im Herzen.",
+    "tr": "Veren, gönlünde zenginleşir."
   },
   "lehrplanArea": {
-    "de": "Glaube im Alltag",
-    "tr": "Günlük hayatta inanç"
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
   },
   "goals": [
     {
-      "de": "Ich kenne Tischregeln aus der Sunna.",
-      "tr": "Sünnetteki sofra adabını bilirim."
+      "de": "Ich kann erklären, was Großzügigkeit ist.",
+      "tr": "Cömertliğin ne olduğunu açıklayabilirim."
     },
     {
-      "de": "Ich kann sie zu Hause anwenden.",
-      "tr": "Bunları evde uygulayabilirim."
+      "de": "Ich kann etwas mit anderen teilen.",
+      "tr": "Bir şeyi başkalarıyla paylaşabilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Adab am Tisch",
-        "tr": "Sofra adabı"
+        "de": "Ein Samenkorn, sieben Ähren",
+        "tr": "Bir tohum, yedi başak"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet sagte zu einem Jungen: Sag Bismillah, iss mit der rechten Hand und iss von dem, was vor dir ist.",
-          "tr": "Peygamberimiz bir çocuğa şöyle dedi: Bismillah de, sağ elinle ye ve önündekinden ye."
+          "de": "Im Koran steht: Wer für das Gute gibt, ist wie ein Samenkorn, aus dem sieben Ähren wachsen (2:261).",
+          "tr": "Kur'an'da şöyle buyrulur: İyilik için harcayan, yedi başak veren bir tohum gibidir (2:261)."
         },
         {
-          "de": "Er kritisierte nie das Essen. Wenn er es mochte, aß er; wenn nicht, ließ er es stehen.",
-          "tr": "Yemeği hiç eleştirmezdi. Beğenirse yer, beğenmezse bırakırdı."
+          "de": "Der Prophet sagte: Geiz und ein schlechter Charakter passen nicht zu einem gläubigen Menschen.",
+          "tr": "Peygamberimiz şöyle buyurdu: Cimrilik ve kötü ahlak mümine yakışmaz."
         },
         {
-          "de": "Wir werfen kein Essen weg und sagen am Ende: Alhamdulillah.",
-          "tr": "Yemeği israf etmeyiz ve sonunda \"Elhamdülillah\" deriz."
+          "de": "Großzügig sein heißt: teilen, schenken und Zeit für andere haben – ohne damit anzugeben.",
+          "tr": "Cömert olmak; paylaşmak, hediye vermek ve başkalarına zaman ayırmaktır, ama gösteriş yapmadan."
         }
       ]
     },
     {
-      "id": "begriff-adab",
+      "id": "begriff-karam",
       "type": "concept",
-      "emoji": "🍽️",
+      "emoji": "🎁",
       "term": {
-        "de": "das gute Benehmen (Adab)",
-        "tr": "Adap"
+        "de": "die Großzügigkeit",
+        "tr": "Cömertlik"
       },
       "explanation": {
-        "de": "Adab sind gute Manieren im Umgang mit Menschen und Dingen.",
-        "tr": "Adap, insanlarla ve eşyalarla ilişkide güzel davranışlardır."
+        "de": "Gern geben und teilen.",
+        "tr": "Seve seve vermek ve paylaşmak."
       }
     }
   ],
   "exercises": [
     {
-      "id": "regel",
+      "id": "same",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was sagte der Prophet dem Jungen?",
-        "tr": "Peygamberimiz çocuğa ne dedi?"
+        "de": "Womit vergleicht der Koran das Geben?",
+        "tr": "Kur'an vermeyi neye benzetir?"
       },
       "options": [
         {
-          "de": "Sag Bismillah und iss mit der rechten Hand.",
-          "tr": "Bismillah de ve sağ elinle ye."
+          "de": "mit einem Samenkorn mit sieben Ähren",
+          "tr": "yedi başak veren bir tohuma"
         },
         {
-          "de": "Iss so schnell du kannst.",
-          "tr": "Olabildiğince hızlı ye."
+          "de": "mit einem leeren Topf",
+          "tr": "boş bir tencereye"
         },
         {
-          "de": "Iss vom Teller der anderen.",
-          "tr": "Başkalarının tabağından ye."
+          "de": "mit einem Stein",
+          "tr": "bir taşa"
         }
       ],
       "correct": 0
     },
     {
-      "id": "kritik",
+      "id": "angeben",
       "type": "trueFalse",
       "statement": {
-        "de": "Der Prophet schimpfte oft über das Essen.",
-        "tr": "Peygamberimiz yemeği sık sık eleştirirdi."
+        "de": "Wer großzügig ist, gibt damit an.",
+        "tr": "Cömert olan bununla gösteriş yapar."
       },
       "correct": false
     }

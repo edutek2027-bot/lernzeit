@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs3-w35",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 35,
-  "emoji": "🕌",
+  "emoji": "😊",
   "title": {
-    "de": "Die Prophetenmoschee in Medina",
-    "tr": "Medine'deki Mescid-i Nebevi"
+    "de": "Zufrieden sein",
+    "tr": "Halinden memnun olmak"
   },
   "summary": {
-    "de": "Die Moschee des Propheten war Gebetsort, Schule und Treffpunkt.",
-    "tr": "Peygamberimizin mescidi namaz yeri, okul ve buluşma yeriydi."
+    "de": "Zufriedenheit macht glücklich.",
+    "tr": "Memnuniyet mutlu eder."
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
   },
   "goals": [
     {
-      "de": "Ich weiß, wie die erste Moschee in Medina gebaut wurde.",
-      "tr": "Medine'deki ilk mescidin nasıl yapıldığını bilirim."
+      "de": "Ich kann sagen, wofür ich dankbar bin.",
+      "tr": "Neye şükrettiğimi söyleyebilirim."
     },
     {
-      "de": "Ich kann sagen, wofür die Moschee genutzt wurde.",
-      "tr": "Mescidin ne için kullanıldığını söyleyebilirim."
+      "de": "Ich kenne den Tipp des Propheten für Zufriedenheit.",
+      "tr": "Peygamberimizin memnuniyet için tavsiyesini bilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Gemeinsam gebaut",
-        "tr": "Birlikte inşa edildi"
+        "de": "Schau auf die, die weniger haben",
+        "tr": "Senden azı olana bak"
       },
       "paragraphs": [
         {
-          "de": "In Medina bauten der Prophet und seine Gefährten gemeinsam eine einfache Moschee aus Lehm und Palmstämmen.",
-          "tr": "Medine'de Peygamberimiz ve arkadaşları kerpiç ve hurma kütüklerinden sade bir mescidi birlikte yaptılar."
+          "de": "Manchmal möchten wir immer mehr: neue Schuhe, ein neues Spiel …",
+          "tr": "Bazen hep daha fazlasını isteriz: yeni ayakkabı, yeni bir oyun…"
         },
         {
-          "de": "Der Prophet trug selbst Steine. Niemand war sich zu fein zum Helfen.",
-          "tr": "Peygamberimiz taşları kendisi taşıdı. Kimse kendini yardım etmekten üstün görmedi."
+          "de": "Der Prophet sagte: Schaut auf die, die weniger haben als ihr, nicht auf die, die mehr haben. So schätzt ihr Allahs Gaben.",
+          "tr": "Peygamberimiz şöyle buyurdu: Sizden aşağıda olana bakın, üstünüzde olana bakmayın. Böylece Allah'ın nimetlerini değerli bilirsiniz."
         },
         {
-          "de": "Dort wurde gebetet, gelernt, beraten, und Arme fanden einen Platz zum Schlafen.",
-          "tr": "Orada namaz kılındı, ders yapıldı, istişare edildi ve yoksullar kalacak bir yer buldu."
+          "de": "Wer zufrieden ist, ist dankbar für das, was er hat, und freut sich mit anderen.",
+          "tr": "Halinden memnun olan, sahip olduklarına şükreder ve başkalarıyla birlikte sevinir."
         }
       ]
     },
     {
-      "id": "begriff-nabawi",
+      "id": "begriff-qanaa",
       "type": "concept",
-      "emoji": "🕌",
+      "emoji": "😊",
       "term": {
-        "de": "die Prophetenmoschee",
-        "tr": "Mescid-i Nebevi"
+        "de": "die Zufriedenheit (Qana'a)",
+        "tr": "Kanaat"
       },
       "explanation": {
-        "de": "Die Moschee des Propheten in Medina.",
-        "tr": "Peygamberimizin Medine'deki mescidi."
+        "de": "Mit dem zufrieden sein, was man hat.",
+        "tr": "Sahip olduklarıyla yetinmek."
       }
     }
   ],
   "exercises": [
     {
-      "id": "steine",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Der Prophet half selbst beim Bauen.",
-        "tr": "Peygamberimiz inşaata kendisi de yardım etti."
-      },
-      "correct": true
-    },
-    {
-      "id": "wofuer",
+      "id": "tipp",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wofür wurde die Moschee genutzt?",
-        "tr": "Mescit ne için kullanılırdı?"
+        "de": "Worauf sollen wir laut Hadith schauen?",
+        "tr": "Hadise göre kime bakmalıyız?"
       },
       "options": [
         {
-          "de": "Beten, Lernen und Beraten",
-          "tr": "namaz, ders ve istişare"
+          "de": "auf die, die weniger haben",
+          "tr": "bizden azı olana"
         },
         {
-          "de": "nur zum Einkaufen",
-          "tr": "sadece alışveriş"
+          "de": "nur auf die Reichsten",
+          "tr": "sadece en zenginlere"
         },
         {
-          "de": "gar nicht",
-          "tr": "hiç kullanılmazdı"
+          "de": "auf niemanden",
+          "tr": "hiç kimseye"
         }
       ],
       "correct": 0
+    },
+    {
+      "id": "dankbar",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zufriedene Menschen sind dankbar.",
+        "tr": "Halinden memnun insanlar şükreder."
+      },
+      "correct": true
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs2-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 17,
-  "emoji": "👼",
+  "emoji": "💬",
   "title": {
-    "de": "Die Engel",
-    "tr": "Melekler"
+    "de": "Der Hadith – Worte des Propheten",
+    "tr": "Hadis – Peygamberimizin sözleri"
   },
   "summary": {
-    "de": "Engel sind Geschöpfe Allahs, die wir nicht sehen können.",
-    "tr": "Melekler, göremediğimiz Allah'ın yarattıklarıdır."
+    "de": "Die Freunde des Propheten haben seine Worte für uns aufbewahrt.",
+    "tr": "Peygamberimizin arkadaşları onun sözlerini bizim için korudu."
   },
   "lehrplanArea": {
-    "de": "Glaube an Allah",
-    "tr": "Allah'a iman"
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
   },
   "goals": [
     {
-      "de": "Ich weiß, dass Engel aus Licht erschaffen sind.",
-      "tr": "Meleklerin nurdan yaratıldığını bilirim."
+      "de": "Ich weiß, was ein Hadith ist.",
+      "tr": "Hadisin ne olduğunu bilirim."
     },
     {
-      "de": "Ich kenne den Engel Dschibril.",
-      "tr": "Cebrail meleği bilirim."
+      "de": "Ich kenne einen Hadith auswendig.",
+      "tr": "Bir hadisi ezbere bilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Unsichtbare Helfer",
-        "tr": "Görünmez yardımcılar"
+        "de": "Was der Prophet sagte",
+        "tr": "Peygamberimizin söyledikleri"
       },
       "paragraphs": [
         {
-          "de": "Allah hat die Engel aus Licht erschaffen. Wir können sie nicht sehen.",
-          "tr": "Allah melekleri nurdan yarattı. Onları göremeyiz."
+          "de": "Die Freunde des Propheten heißen Sahaba. Sie merkten sich, was er sagte und tat.",
+          "tr": "Peygamberimizin arkadaşlarına sahabe denir. Onun söylediklerini ve yaptıklarını akıllarında tuttular."
         },
         {
-          "de": "Die Engel tun immer, was Allah sagt.",
-          "tr": "Melekler her zaman Allah'ın söylediğini yapar."
+          "de": "So ein Bericht heißt Hadith. Der Koran und der Hadith sind die wichtigsten Quellen des Islam.",
+          "tr": "Böyle bir habere hadis denir. Kur'an ve hadis İslam'ın en önemli kaynaklarıdır."
         },
         {
-          "de": "Der Engel Dschibril brachte den Propheten die Botschaft von Allah.",
-          "tr": "Cebrail meleği peygamberlere Allah'ın mesajını getirdi."
+          "de": "Ein Hadith: „Der Beste von euch ist, wer den Koran lernt und ihn anderen beibringt.“",
+          "tr": "Bir hadis: \"Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir.\""
         }
       ]
     },
     {
-      "id": "begriff-engel",
+      "id": "begriff-sahaba",
       "type": "concept",
-      "emoji": "✨",
+      "emoji": "🤝",
       "term": {
-        "de": "die Engel",
-        "tr": "Melekler"
+        "de": "die Sahaba",
+        "tr": "Sahabe"
       },
       "explanation": {
-        "de": "Engel sind Diener Allahs aus Licht.",
-        "tr": "Melekler, Allah'ın nurdan yarattığı kullarıdır."
+        "de": "Die Freunde und Gefährten des Propheten.",
+        "tr": "Peygamberimizin arkadaşları."
       }
     }
   ],
   "exercises": [
     {
-      "id": "licht",
+      "id": "hadith",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Woraus sind die Engel erschaffen?",
-        "tr": "Melekler neyden yaratıldı?"
+        "de": "Was ist ein Hadith?",
+        "tr": "Hadis nedir?"
       },
       "options": [
         {
-          "de": "aus Licht",
-          "tr": "nurdan"
+          "de": "ein Bericht über Worte des Propheten",
+          "tr": "Peygamberimizin sözlerini anlatan haber"
         },
         {
-          "de": "aus Holz",
-          "tr": "tahtadan"
+          "de": "ein Spiel",
+          "tr": "bir oyun"
         },
         {
-          "de": "aus Wasser",
-          "tr": "sudan"
+          "de": "ein Lied",
+          "tr": "bir şarkı"
         }
       ],
       "correct": 0
     },
     {
-      "id": "sehen",
+      "id": "quellen",
       "type": "trueFalse",
       "statement": {
-        "de": "Wir können Engel sehen.",
-        "tr": "Melekleri görebiliriz."
+        "de": "Koran und Hadith sind wichtige Quellen des Islam.",
+        "tr": "Kur'an ve hadis İslam'ın önemli kaynaklarıdır."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs4-w17",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 17,
-  "emoji": "🌌",
+  "emoji": "🌙",
   "title": {
-    "de": "Isra und Miradsch – das Geschenk des Gebets",
-    "tr": "İsra ve Miraç – namaz hediyesi"
+    "de": "Das Nachtgebet – Gespräch in der Stille",
+    "tr": "Gece namazı – sessizlikte bir sohbet"
   },
   "summary": {
-    "de": "In der Nachtreise erhielten die Muslime das fünfmalige Gebet.",
-    "tr": "Gece yolculuğunda Müslümanlara beş vakit namaz verildi."
+    "de": "In der Nacht kann man Allah besonders nahe sein.",
+    "tr": "Gece Allah'a özellikle yakın olunabilir."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Gebet und Gottesdienst",
+    "tr": "Namaz ve ibadet"
   },
   "goals": [
     {
-      "de": "Ich kann die Stationen der Nachtreise nennen.",
-      "tr": "Gece yolculuğunun duraklarını sayabilirim."
+      "de": "Ich weiß, was das Nachtgebet (Tahadschud) ist.",
+      "tr": "Gece namazının (teheccüd) ne olduğunu bilirim."
     },
     {
-      "de": "Ich kann erklären, warum das Gebet besonders wertvoll ist.",
-      "tr": "Namazın neden çok değerli olduğunu açıklayabilirim."
+      "de": "Ich kann in der Stille mit Allah sprechen.",
+      "tr": "Sessizlikte Allah ile konuşabilirim."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Von fünfzig auf fünf",
-        "tr": "Elliden beşe"
+        "de": "Wenn alles still ist",
+        "tr": "Her şey sessizken"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet reiste in einer Nacht von Mekka nach Jerusalem und betete dort mit den früheren Propheten.",
-          "tr": "Peygamberimiz bir gece Mekke'den Kudüs'e gitti ve orada önceki peygamberlerle birlikte namaz kıldı."
+          "de": "Der Prophet stand oft in der Nacht auf und betete. Dieses Gebet heißt Tahadschud oder Qiyam.",
+          "tr": "Peygamberimiz çoğu zaman gece kalkıp namaz kılardı. Bu namaza teheccüd ya da kıyam denir."
         },
         {
-          "de": "Dann stieg er in den Himmel auf. Allah schrieb zuerst fünfzig Gebete vor. Auf Musas Rat bat der Prophet um Erleichterung, bis es fünf waren.",
-          "tr": "Sonra göklere yükseldi. Allah önce elli vakit namaz farz kıldı. Musa'nın tavsiyesiyle Peygamberimiz hafifletme istedi ve sonunda beş vakit oldu."
+          "de": "Im Koran werden Menschen gelobt, die in der Nacht beten und an Allah denken (25:64).",
+          "tr": "Kur'an'da geceyi ibadetle ve Allah'ı anarak geçirenler övülür (25:64)."
         },
         {
-          "de": "Allah sagte: Es sind fünf, aber sie zählen wie fünfzig. So zeigt Allah seine Barmherzigkeit.",
-          "tr": "Allah buyurdu: Bunlar beştir ama elli sevabındadır. Böylece Allah merhametini gösterdi."
+          "de": "In der Nacht ist es ruhig. Man kann Allah alles erzählen. Für Kinder reicht ein stilles Gebet vor dem Schlafen.",
+          "tr": "Gece her yer sessizdir. Allah'a her şey anlatılabilir. Çocuklar için yatmadan önce sessiz bir dua yeterlidir."
         }
       ]
     },
     {
-      "id": "begriff-miradsch",
+      "id": "begriff-tahadschud",
       "type": "concept",
-      "emoji": "🌌",
+      "emoji": "🌙",
       "term": {
-        "de": "der Miradsch",
-        "tr": "Miraç"
+        "de": "das Nachtgebet (Tahadschud)",
+        "tr": "Teheccüd"
       },
       "explanation": {
-        "de": "Der Aufstieg des Propheten in den Himmel.",
-        "tr": "Peygamberimizin göklere yükselişi."
+        "de": "Ein freiwilliges Gebet in der Nacht.",
+        "tr": "Gece kılınan nafile namaz."
       }
     }
   ],
   "exercises": [
     {
-      "id": "anzahl",
+      "id": "wann",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wie viele Gebete blieben am Ende?",
-        "tr": "Sonunda kaç vakit namaz kaldı?"
+        "de": "Wann wird Tahadschud gebetet?",
+        "tr": "Teheccüd ne zaman kılınır?"
       },
       "options": [
         {
-          "de": "fünf",
-          "tr": "beş"
+          "de": "in der Nacht",
+          "tr": "gece"
         },
         {
-          "de": "fünfzig",
-          "tr": "elli"
+          "de": "zu Mittag",
+          "tr": "öğlen"
         },
         {
-          "de": "eins",
-          "tr": "bir"
+          "de": "nur am Freitag",
+          "tr": "sadece cuma günü"
         }
       ],
       "correct": 0
     },
     {
-      "id": "musa",
+      "id": "pflicht",
       "type": "trueFalse",
       "statement": {
-        "de": "Musa riet dem Propheten, um Erleichterung zu bitten.",
-        "tr": "Musa, Peygamberimize hafifletme istemesini tavsiye etti."
+        "de": "Das Nachtgebet ist eine Pflicht für Kinder.",
+        "tr": "Gece namazı çocuklar için farzdır."
       },
-      "correct": true
+      "correct": false
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs4-w26",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 26,
-  "emoji": "🚣",
+  "emoji": "☀️",
   "title": {
-    "de": "Musa und al-Khidr",
-    "tr": "Hz. Musa ve Hızır"
+    "de": "Sure ad-Duha – Allah lässt mich nicht allein",
+    "tr": "Duha Suresi – Allah beni yalnız bırakmaz"
   },
   "summary": {
-    "de": "Musa lernt: Nicht alles versteht man sofort.",
-    "tr": "Musa her şeyin hemen anlaşılamayacağını öğrenir."
+    "de": "Eine Sure, die Mut macht, wenn wir traurig sind.",
+    "tr": "Üzgün olduğumuzda cesaret veren bir sure."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann die Geschichte von Musa und al-Khidr erzählen.",
-      "tr": "Hz. Musa ile Hızır'ın kıssasını anlatabilirim."
+      "de": "Ich kann die Botschaft der Sure ad-Duha erklären.",
+      "tr": "Duha Suresi'nin mesajını açıklayabilirim."
     },
     {
-      "de": "Ich weiß, warum Geduld beim Lernen wichtig ist.",
-      "tr": "Öğrenirken sabrın neden önemli olduğunu bilirim."
+      "de": "Ich weise niemanden ab, der Hilfe braucht.",
+      "tr": "Yardıma ihtiyacı olan kimseyi geri çevirmem."
     }
   ],
   "materials": [
@@ -31,70 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein besonderer Lehrer",
-        "tr": "Özel bir öğretmen"
+        "de": "Beim Morgenlicht",
+        "tr": "Kuşluk vaktine andolsun"
       },
       "paragraphs": [
         {
-          "de": "Musa wollte von einem weisen Mann lernen: al-Khidr. Dieser sagte: Du wirst nicht geduldig sein können.",
-          "tr": "Musa bilge bir kişiden, Hızır'dan öğrenmek istedi. Hızır: Bana sabredemezsin, dedi."
+          "de": "Eine Zeit lang kam keine Offenbarung, und der Prophet war traurig. Da kam die Sure ad-Duha (93).",
+          "tr": "Bir süre vahiy gelmedi ve Peygamberimiz üzüldü. Bunun üzerine Duha Suresi (93) indi."
         },
         {
-          "de": "Al-Khidr machte ein Boot kaputt und baute eine Mauer ohne Lohn wieder auf. Musa verstand es nicht und fragte immer wieder.",
-          "tr": "Hızır bir gemiyi deldi ve karşılıksız bir duvarı onardı. Musa bunları anlamadı ve sürekli soru sordu."
+          "de": "Sie sagt: Dein Herr hat dich nicht verlassen. Hat er dich nicht als Waise gefunden und dir ein Zuhause gegeben?",
+          "tr": "Şöyle der: Rabbin seni terk etmedi. Seni yetim bulup barındırmadı mı?"
         },
         {
-          "de": "Am Ende erklärte al-Khidr alles: Das Boot wurde vor einem räuberischen König geschützt, und die Mauer schützte den Schatz zweier Waisen (18:60–82).",
-          "tr": "Sonunda Hızır her şeyi açıkladı: Gemi zalim bir kraldan korunmuştu; duvar ise iki yetimin hazinesini koruyordu (18:60–82)."
+          "de": "Darum: Sei gut zu Waisen und weise niemanden ab, der um Hilfe bittet (93:9–10).",
+          "tr": "Bu yüzden: Yetime iyi davran ve yardım isteyeni geri çevirme (93:9–10)."
         }
       ]
     },
     {
-      "id": "begriff-weisheit",
+      "id": "begriff-duha",
       "type": "concept",
-      "emoji": "🦉",
+      "emoji": "☀️",
       "term": {
-        "de": "die Weisheit",
-        "tr": "Hikmet"
+        "de": "ad-Duha",
+        "tr": "Duha"
       },
       "explanation": {
-        "de": "Weisheit heißt: tiefer verstehen, was hinter den Dingen steckt.",
-        "tr": "Hikmet, olayların arkasındakini derinlemesine anlamaktır."
+        "de": "Ad-Duha ist das helle Morgenlicht.",
+        "tr": "Duha, kuşluk vaktinin aydınlığıdır."
       }
     }
   ],
   "exercises": [
     {
-      "id": "mauer",
+      "id": "botschaft",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Warum baute al-Khidr die Mauer auf?",
-        "tr": "Hızır duvarı neden onardı?"
+        "de": "Was sagt die Sure dem Propheten?",
+        "tr": "Sure Peygamberimize ne der?"
       },
       "options": [
         {
-          "de": "um den Schatz von zwei Waisen zu schützen",
-          "tr": "iki yetimin hazinesini korumak için"
+          "de": "Dein Herr hat dich nicht verlassen.",
+          "tr": "Rabbin seni terk etmedi."
         },
         {
-          "de": "für Geld",
-          "tr": "para için"
+          "de": "Du bist allein.",
+          "tr": "Yalnızsın."
         },
         {
-          "de": "aus Langeweile",
-          "tr": "canı sıkıldığı için"
+          "de": "Gib auf.",
+          "tr": "Vazgeç."
         }
       ],
       "correct": 0
     },
     {
-      "id": "sofort",
+      "id": "abweisen",
       "type": "trueFalse",
       "statement": {
-        "de": "Musa verstand alles sofort.",
-        "tr": "Musa her şeyi hemen anladı."
+        "de": "Die Sure sagt: Weise niemanden ab, der um Hilfe bittet.",
+        "tr": "Sure, yardım isteyeni geri çevirmememizi söyler."
       },
-      "correct": false
+      "correct": true
     }
   ]
 }

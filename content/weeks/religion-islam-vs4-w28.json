@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs4-w28",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 28,
-  "emoji": "📱",
+  "emoji": "💚",
   "title": {
-    "de": "Ehrlich auch online",
-    "tr": "İnternette de dürüst olmak"
+    "de": "Ich gönne anderen Gutes",
+    "tr": "Başkaları için de iyilik isterim"
   },
   "summary": {
-    "de": "Islamische Werte gelten auch im Internet.",
-    "tr": "İslami değerler internette de geçerlidir."
+    "de": "Neid schadet – Selbstlosigkeit macht froh.",
+    "tr": "Kıskançlık zarar verir, diğerkâmlık mutlu eder."
   },
   "lehrplanArea": {
-    "de": "Ethik und Verantwortung",
-    "tr": "Ahlak ve sorumluluk"
+    "de": "Werte und Zusammenleben",
+    "tr": "Değerler ve birlikte yaşam"
   },
   "goals": [
     {
-      "de": "Ich kenne Regeln für faires Verhalten im Netz.",
-      "tr": "İnternette adil davranma kurallarını bilirim."
+      "de": "Ich kann erklären, warum Neid schadet.",
+      "tr": "Kıskançlığın neden zarar verdiğini açıklayabilirim."
     },
     {
-      "de": "Ich weiß, was ich bei gemeinen Nachrichten tue.",
-      "tr": "Kötü mesajlar alınca ne yapacağımı bilirim."
+      "de": "Ich kann mich mit anderen freuen.",
+      "tr": "Başkalarıyla birlikte sevinebilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Gute Worte – auch im Chat",
-        "tr": "Güzel söz – sohbette de"
+        "de": "Was ich mir wünsche",
+        "tr": "Kendim için istediğim"
       },
       "paragraphs": [
         {
-          "de": "Im Koran steht: Sprecht zu den Menschen auf schöne Weise (2:83). Das gilt auch in Chats und Spielen.",
-          "tr": "Kur'an'da şöyle buyrulur: İnsanlara güzel söz söyleyin (2:83). Bu, sohbetlerde ve oyunlarda da geçerlidir."
+          "de": "Der Prophet sagte: Keiner von euch glaubt wirklich, bis er für seinen Bruder wünscht, was er sich selbst wünscht.",
+          "tr": "Peygamberimiz şöyle buyurdu: Sizden biri, kendisi için istediğini kardeşi için de istemedikçe gerçek anlamda iman etmiş olmaz."
         },
         {
-          "de": "Wir geben uns online nicht als jemand anderer aus und teilen keine Fotos ohne Erlaubnis.",
-          "tr": "İnternette başkası gibi davranmayız ve izin almadan fotoğraf paylaşmayız."
+          "de": "Er sagte auch: Hütet euch vor Neid, denn Neid frisst die guten Taten auf, wie Feuer Holz verbrennt.",
+          "tr": "Şöyle de buyurdu: Kıskançlıktan sakının, çünkü ateşin odunu yakıp bitirdiği gibi kıskançlık da iyilikleri yer bitirir."
         },
         {
-          "de": "Wenn jemand gemein schreibt: nicht antworten, Screenshot machen und einem Erwachsenen zeigen.",
-          "tr": "Biri kötü bir şey yazarsa: cevap vermemek, ekran görüntüsü almak ve bir büyüğe göstermek."
+          "de": "Wenn eine Freundin etwas gut kann, freue ich mich mit ihr. Das macht uns beide froh.",
+          "tr": "Bir arkadaşım bir şeyi iyi yapınca onunla birlikte sevinirim. Bu ikimizi de mutlu eder."
         }
       ]
     },
     {
-      "id": "begriff-netiquette",
+      "id": "begriff-neid",
       "type": "concept",
-      "emoji": "💻",
+      "emoji": "😒",
       "term": {
-        "de": "faires Verhalten im Netz",
-        "tr": "İnternette adil davranış"
+        "de": "der Neid",
+        "tr": "Kıskançlık"
       },
       "explanation": {
-        "de": "Im Internet gelten dieselben Werte wie im echten Leben.",
-        "tr": "İnternette de gerçek hayattaki değerler geçerlidir."
+        "de": "Neid ist, wenn man anderen etwas nicht gönnt.",
+        "tr": "Kıskançlık, başkasının sahip olduğunu ona çok görmektir."
       }
     }
   ],
   "exercises": [
     {
-      "id": "gemein",
+      "id": "wuenschen",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was tue ich bei einer gemeinen Nachricht?",
-        "tr": "Kötü bir mesaj alınca ne yaparım?"
+        "de": "Was sollen wir laut Hadith für andere wünschen?",
+        "tr": "Hadise göre başkaları için ne istemeliyiz?"
       },
       "options": [
         {
-          "de": "Screenshot machen und einem Erwachsenen zeigen",
-          "tr": "ekran görüntüsü alıp bir büyüğe göstermek"
+          "de": "was wir uns selbst wünschen",
+          "tr": "kendimiz için istediğimizi"
         },
         {
-          "de": "gemein zurückschreiben",
-          "tr": "kötü bir cevap yazmak"
+          "de": "nichts",
+          "tr": "hiçbir şey"
         },
         {
-          "de": "an alle weiterleiten",
-          "tr": "herkese iletmek"
+          "de": "nur Schlechtes",
+          "tr": "sadece kötülük"
         }
       ],
       "correct": 0
     },
     {
-      "id": "foto",
+      "id": "neid",
       "type": "trueFalse",
       "statement": {
-        "de": "Fotos von anderen teilen wir nur mit Erlaubnis.",
-        "tr": "Başkalarının fotoğraflarını sadece izinle paylaşırız."
+        "de": "Neid schadet den guten Taten.",
+        "tr": "Kıskançlık iyiliklere zarar verir."
       },
       "correct": true
     }

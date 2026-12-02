@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms2-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 7,
-  "emoji": "🌊",
+  "emoji": "⚖️",
   "title": {
-    "de": "Musa – gegen Ungerechtigkeit",
-    "tr": "Hz. Musa – haksızlığa karşı"
+    "de": "Pflicht, erwünscht, erlaubt …",
+    "tr": "Farz, müstehap, mübah…"
   },
   "summary": {
-    "de": "Musa tritt mutig vor den mächtigen Pharao.",
-    "tr": "Musa güçlü Firavun'un karşısına cesaretle çıkar."
+    "de": "Die fünf Kategorien islamischer Handlungen.",
+    "tr": "İslam'da davranışların beş hükmü."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Koran und Sunna",
+    "tr": "Kur'an ve sünnet"
   },
   "goals": [
     {
-      "de": "Ich kann erklären, wie Musa sich gegen Unrecht einsetzte.",
-      "tr": "Hz. Musa'nın haksızlığa karşı nasıl mücadele ettiğini açıklayabilirim."
+      "de": "Ich kann die fünf Kategorien nennen und erklären.",
+      "tr": "Beş hükmü sayıp açıklayabilirim."
     },
     {
-      "de": "Ich kenne Musas Bitte um Hilfe (20:25–28).",
-      "tr": "Hz. Musa'nın duasını bilirim (20:25–28)."
+      "de": "Ich kann Beispiele zuordnen.",
+      "tr": "Örnekleri doğru hükümle eşleştirebilirim."
     }
   ],
   "materials": [
@@ -31,77 +31,95 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Mut vor dem Mächtigen",
-        "tr": "Güçlünün karşısında cesaret"
+        "de": "Fünf Stufen",
+        "tr": "Beş basamak"
       },
       "paragraphs": [
         {
-          "de": "Der Pharao unterdrückte die Kinder Israels und hielt sich selbst für einen Gott.",
-          "tr": "Firavun İsrailoğullarına zulmediyor ve kendini ilah sanıyordu."
+          "de": "Gelehrte teilen Handlungen in fünf Gruppen: Fard (Pflicht), Mustahab (erwünscht), Mubah (erlaubt, neutral), Makruh (unerwünscht) und Haram (verboten).",
+          "tr": "Âlimler davranışları beş gruba ayırır: farz (zorunlu), müstehap (tavsiye edilen), mübah (serbest), mekruh (hoş görülmeyen) ve haram (yasak)."
         },
         {
-          "de": "Allah schickte Musa und seinen Bruder Harun zu ihm. Er sagte: Sprecht sanft mit ihm (20:44).",
-          "tr": "Allah, Musa'yı ve kardeşi Harun'u ona gönderdi ve \"Ona yumuşak söz söyleyin\" dedi (20:44)."
+          "de": "Die meisten Dinge im Alltag sind mubah, zum Beispiel Fußball spielen oder Nudeln essen.",
+          "tr": "Günlük hayattaki çoğu şey mübahtır; örneğin futbol oynamak ya da makarna yemek."
         },
         {
-          "de": "Musa hatte Angst und Mühe beim Sprechen. Er betete: „Mein Herr, weite mir meine Brust und erleichtere mir meine Aufgabe.“",
-          "tr": "Musa korkuyordu ve konuşmakta zorlanıyordu. Şöyle dua etti: \"Rabbim, göğsümü genişlet, işimi kolaylaştır.\""
-        },
-        {
-          "de": "Mut heißt nicht, keine Angst zu haben – sondern trotz Angst das Richtige zu tun.",
-          "tr": "Cesaret korkmamak değil, korkuya rağmen doğruyu yapmaktır."
+          "de": "Diese Einteilung hilft, gute Entscheidungen zu treffen und Wichtiges von weniger Wichtigem zu unterscheiden.",
+          "tr": "Bu sınıflandırma iyi kararlar vermeye ve önemliyi daha az önemliden ayırmaya yardım eder."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-musa-ortaokul"
-    },
-    {
-      "id": "begriff-zulm",
+      "id": "begriff-ahkam",
       "type": "concept",
-      "emoji": "⛓️",
+      "emoji": "⚖️",
       "term": {
-        "de": "die Unterdrückung (Zulm)",
-        "tr": "Zulüm"
+        "de": "die fünf Kategorien (Ahkam)",
+        "tr": "Beş hüküm"
       },
       "explanation": {
-        "de": "Zulm ist Unrecht – wenn jemand anderen ihre Rechte nimmt.",
-        "tr": "Zulüm, birinin başkalarının haklarını elinden almasıdır."
+        "de": "Fard, Mustahab, Mubah, Makruh, Haram.",
+        "tr": "Farz, müstehap, mübah, mekruh, haram."
       }
     }
   ],
   "exercises": [
     {
-      "id": "sanft",
-      "type": "multipleChoice",
+      "id": "beispiele",
+      "type": "matching",
       "prompt": {
-        "de": "Wie sollten Musa und Harun mit dem Pharao sprechen?",
-        "tr": "Musa ve Harun Firavun'la nasıl konuşmalıydı?"
+        "de": "Ordne zu!",
+        "tr": "Eşleştir!"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "sanft",
-          "tr": "yumuşak"
+          "left": {
+            "de": "das tägliche Gebet",
+            "tr": "günlük namaz"
+          },
+          "right": {
+            "de": "Fard",
+            "tr": "farz"
+          }
         },
         {
-          "de": "laut und wütend",
-          "tr": "yüksek sesle ve öfkeyle"
+          "left": {
+            "de": "jemanden anlächeln",
+            "tr": "birine gülümsemek"
+          },
+          "right": {
+            "de": "Mustahab",
+            "tr": "müstehap"
+          }
         },
         {
-          "de": "gar nicht",
-          "tr": "hiç konuşmamalı"
+          "left": {
+            "de": "Fußball spielen",
+            "tr": "futbol oynamak"
+          },
+          "right": {
+            "de": "Mubah",
+            "tr": "mübah"
+          }
+        },
+        {
+          "left": {
+            "de": "stehlen",
+            "tr": "hırsızlık"
+          },
+          "right": {
+            "de": "Haram",
+            "tr": "haram"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "mut",
+      "id": "meistes",
       "type": "trueFalse",
       "statement": {
-        "de": "Mut heißt, trotz Angst das Richtige zu tun.",
-        "tr": "Cesaret, korkuya rağmen doğruyu yapmaktır."
+        "de": "Die meisten alltäglichen Dinge sind erlaubt.",
+        "tr": "Günlük hayattaki çoğu şey serbesttir."
       },
       "correct": true
     }

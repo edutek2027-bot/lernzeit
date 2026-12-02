@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-vs2-w34",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 34,
-  "emoji": "🕊️",
+  "emoji": "✋",
   "title": {
-    "de": "Verzeihen können",
-    "tr": "Affedebilmek"
+    "de": "Ich kann Nein sagen",
+    "tr": "Hayır diyebilirim"
   },
   "summary": {
-    "de": "Verzeihen macht das Herz leicht.",
-    "tr": "Affetmek kalbi hafifletir."
+    "de": "Ich denke nach, bevor ich etwas tue – auch wenn alle anderen es tun.",
+    "tr": "Herkes yapsa bile bir şeyi yapmadan önce düşünürüm."
   },
   "lehrplanArea": {
     "de": "Werte und Zusammenleben",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann jemandem verzeihen.",
-      "tr": "Birini affedebilirim."
+      "de": "Ich denke nach, bevor ich handle.",
+      "tr": "Bir şey yapmadan önce düşünürüm."
     },
     {
-      "de": "Ich kann mich entschuldigen.",
-      "tr": "Özür dileyebilirim."
+      "de": "Ich kann Nein sagen, wenn etwas falsch ist.",
+      "tr": "Bir şey yanlışsa hayır diyebilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Der Streit im Pausenhof",
-        "tr": "Teneffüste kavga"
+        "de": "Alle machen mit?",
+        "tr": "Herkes katılıyor mu?"
       },
       "paragraphs": [
         {
-          "de": "Jonas hat Amira geschubst. Amira ist wütend und traurig.",
-          "tr": "Jonas, Amira'yı itti. Amira hem kızgın hem üzgün."
+          "de": "Ein paar Kinder wollen Jakob auslachen. Sie sagen zu Emir: „Mach mit!“",
+          "tr": "Birkaç çocuk Jakob'a gülmek istiyor. Emir'e \"Sen de katıl!\" diyorlar."
         },
         {
-          "de": "Später kommt Jonas und sagt: „Es tut mir leid.“ Amira überlegt kurz und sagt: „Okay, ich verzeihe dir.“",
-          "tr": "Sonra Jonas gelip \"Özür dilerim\" diyor. Amira biraz düşünüyor ve \"Tamam, seni affediyorum\" diyor."
+          "de": "Emir denkt nach. Er sagt: „Nein, das ist gemein.“ Dann spielt er mit Jakob.",
+          "tr": "Emir düşünüyor. \"Hayır, bu kötü bir şey\" diyor. Sonra Jakob'la oynuyor."
         },
         {
-          "de": "Im Koran steht: Sie sollen verzeihen. Wollt ihr nicht, dass Allah euch verzeiht?",
-          "tr": "Kur'an'da şöyle buyrulur: Affetsinler. Allah'ın sizi affetmesini istemez misiniz?"
+          "de": "Der Prophet sagte: Man soll nur beim Guten mitmachen. Jeder ist für sein eigenes Tun verantwortlich.",
+          "tr": "Peygamberimiz şöyle buyurdu: Yalnızca iyi olanda itaat edilir. Herkes kendi yaptığından sorumludur."
         }
       ]
     },
     {
-      "id": "begriff-verzeihen",
+      "id": "begriff-nein",
       "type": "concept",
-      "emoji": "🕊️",
+      "emoji": "✋",
       "term": {
-        "de": "verzeihen",
-        "tr": "Affetmek"
+        "de": "Nein sagen",
+        "tr": "Hayır demek"
       },
       "explanation": {
-        "de": "Verzeihen heißt: nicht mehr böse sein, wenn jemand sich entschuldigt.",
-        "tr": "Affetmek, biri özür dilediğinde artık kızgın olmamaktır."
+        "de": "Nicht mitmachen, wenn etwas falsch ist – auch wenn andere es tun.",
+        "tr": "Başkaları yapsa bile yanlış bir şeye katılmamak."
       }
     }
   ],
   "exercises": [
     {
-      "id": "jonas",
+      "id": "emir",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Was sagt Jonas?",
-        "tr": "Jonas ne diyor?"
+        "de": "Was macht Emir?",
+        "tr": "Emir ne yapıyor?"
       },
       "options": [
         {
-          "de": "Es tut mir leid.",
-          "tr": "Özür dilerim."
+          "de": "Er sagt Nein und spielt mit Jakob.",
+          "tr": "Hayır diyor ve Jakob'la oynuyor."
         },
         {
-          "de": "Selber schuld!",
-          "tr": "Kendi suçun!"
+          "de": "Er lacht mit.",
+          "tr": "O da gülüyor."
         },
         {
-          "de": "Gar nichts.",
-          "tr": "Hiçbir şey."
+          "de": "Er läuft weg.",
+          "tr": "Kaçıyor."
         }
       ],
       "correct": 0
     },
     {
-      "id": "leicht",
+      "id": "verantwortlich",
       "type": "trueFalse",
       "statement": {
-        "de": "Verzeihen kann das Herz leicht machen.",
-        "tr": "Affetmek kalbi hafifletebilir."
+        "de": "Jeder ist für sein eigenes Tun verantwortlich.",
+        "tr": "Herkes kendi yaptığından sorumludur."
       },
       "correct": true
     }

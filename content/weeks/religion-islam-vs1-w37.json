@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w37",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 37,
-  "emoji": "🐜",
+  "emoji": "🍽️",
   "title": {
-    "de": "Sulaiman und die Ameise",
-    "tr": "Hz. Süleyman ve karınca"
+    "de": "Gut essen – mit Bismillah und Maß",
+    "tr": "Güzel yemek – besmele ve ölçüyle"
   },
   "summary": {
-    "de": "Auch kleine Tiere sind wichtig.",
-    "tr": "Küçük hayvanlar da önemlidir."
+    "de": "Wir lernen die islamischen Tischsitten kennen.",
+    "tr": "İslami sofra adabını öğreniyoruz."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Glaube im Alltag",
+    "tr": "Günlük hayatta inanç"
   },
   "goals": [
     {
-      "de": "Ich kann die Geschichte von Sulaiman und der Ameise erzählen.",
-      "tr": "Hz. Süleyman ile karıncanın hikâyesini anlatabilirim."
+      "de": "Ich kenne vier Tischregeln.",
+      "tr": "Dört sofra kuralını bilirim."
     },
     {
-      "de": "Ich passe auch auf kleine Tiere auf.",
-      "tr": "Küçük hayvanlara da dikkat ederim."
+      "de": "Ich weiß, was „halal“ bedeutet.",
+      "tr": "\"Helal\"in ne demek olduğunu bilirim."
     }
   ],
   "materials": [
@@ -31,60 +31,77 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Die kluge Ameise",
-        "tr": "Akıllı karınca"
+        "de": "Am Tisch",
+        "tr": "Sofrada"
       },
       "paragraphs": [
         {
-          "de": "Sulaiman war ein König. Er konnte die Tiere verstehen.",
-          "tr": "Süleyman bir kraldı. Hayvanların dilini anlardı."
+          "de": "Vor dem Essen waschen wir die Hände und sagen „Bismillah“.",
+          "tr": "Yemekten önce ellerimizi yıkar ve \"Bismillah\" deriz."
         },
         {
-          "de": "Eine kleine Ameise rief: „Schnell in die Häuser, sonst werden wir zertreten!“",
-          "tr": "Küçük bir karınca bağırdı: \"Çabuk yuvalarınıza girin, yoksa ezileceğiz!\""
+          "de": "Wir essen mit der rechten Hand, von dem, was vor uns ist, und nicht zu viel.",
+          "tr": "Sağ elimizle, önümüzden ve fazla kaçırmadan yeriz."
         },
         {
-          "de": "Sulaiman lächelte. Er passte auf, dass den Ameisen nichts passierte.",
-          "tr": "Süleyman gülümsedi. Karıncalara bir şey olmamasına dikkat etti."
+          "de": "Halal heißt: erlaubt und gut. Dazu gehört auch, Tiere gut zu behandeln. Am Ende sagen wir „Alhamdulillah“.",
+          "tr": "Helal, izin verilen ve temiz olan demektir. Hayvanlara iyi davranmak da buna dahildir. Sonunda \"Elhamdülillah\" deriz."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-suleyman-ilkokul"
+      "id": "memory",
+      "type": "memory",
+      "packId": "food"
     }
   ],
   "exercises": [
     {
-      "id": "koenig",
-      "type": "multipleChoice",
+      "id": "regeln",
+      "type": "matching",
       "prompt": {
-        "de": "Was konnte Sulaiman?",
-        "tr": "Süleyman ne yapabiliyordu?"
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
       },
-      "options": [
+      "pairs": [
         {
-          "de": "die Tiere verstehen",
-          "tr": "hayvanların dilini anlamak"
+          "left": {
+            "de": "vor dem Essen",
+            "tr": "yemekten önce"
+          },
+          "right": {
+            "de": "Hände waschen, Bismillah",
+            "tr": "elleri yıkamak, besmele"
+          }
         },
         {
-          "de": "fliegen",
-          "tr": "uçmak"
+          "left": {
+            "de": "beim Essen",
+            "tr": "yemekte"
+          },
+          "right": {
+            "de": "rechte Hand, nicht zu viel",
+            "tr": "sağ el, ölçülü"
+          }
         },
         {
-          "de": "unsichtbar sein",
-          "tr": "görünmez olmak"
+          "left": {
+            "de": "nach dem Essen",
+            "tr": "yemekten sonra"
+          },
+          "right": {
+            "de": "Alhamdulillah",
+            "tr": "Elhamdülillah"
+          }
         }
-      ],
-      "correct": 0
+      ]
     },
     {
-      "id": "ameisen",
+      "id": "halal",
       "type": "trueFalse",
       "statement": {
-        "de": "Sulaiman passte auf die Ameisen auf.",
-        "tr": "Süleyman karıncalara dikkat etti."
+        "de": "Halal heißt: erlaubt und gut.",
+        "tr": "Helal, izin verilen ve temiz olan demektir."
       },
       "correct": true
     }

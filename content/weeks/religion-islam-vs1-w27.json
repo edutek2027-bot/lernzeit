@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs1-w27",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 27,
-  "emoji": "💧",
+  "emoji": "☝️",
   "title": {
-    "de": "Wasser ist kostbar",
-    "tr": "Su çok değerlidir"
+    "de": "Sure al-Ikhlas – Allah ist einer",
+    "tr": "İhlâs Suresi – Allah birdir"
   },
   "summary": {
-    "de": "Ohne Wasser gibt es kein Leben.",
-    "tr": "Su olmadan hayat olmaz."
+    "de": "Eine kurze Sure sagt: Es gibt nur einen Gott.",
+    "tr": "Kısa bir sure der ki: Tek bir Allah vardır."
   },
   "lehrplanArea": {
-    "de": "Schöpfung",
-    "tr": "Yaratılış"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich weiß, wofür wir Wasser brauchen.",
-      "tr": "Suya ne için ihtiyaç duyduğumuzu bilirim."
+      "de": "Ich kann sagen, worum es in der Sure al-Ikhlas geht.",
+      "tr": "İhlâs Suresi'nin ne anlattığını söyleyebilirim."
     },
     {
-      "de": "Ich kann Wasser sparen.",
-      "tr": "Suyu idareli kullanabilirim."
+      "de": "Ich kenne Goethes Reim dazu.",
+      "tr": "Goethe'nin bu sure hakkındaki dizelerini bilirim."
     }
   ],
   "materials": [
@@ -31,68 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein Geschenk aus dem Himmel",
-        "tr": "Gökten gelen hediye"
+        "de": "Gott ist nur Einer",
+        "tr": "Allah birdir"
       },
       "paragraphs": [
         {
-          "de": "Im Koran steht: Aus Wasser hat Allah alles Lebendige gemacht.",
-          "tr": "Kur'an'da şöyle buyrulur: Allah her canlıyı sudan yarattı."
+          "de": "Die Sure al-Ikhlas sagt: Allah ist einer. Niemand ist wie er.",
+          "tr": "İhlâs Suresi der ki: Allah birdir. Hiçbir şey ona benzemez."
         },
         {
-          "de": "Wir trinken Wasser, waschen uns und gießen Blumen.",
-          "tr": "Su içer, yıkanır ve çiçekleri sularız."
+          "de": "Der Dichter Goethe hat sie so übersetzt: „Gott ist nur Einer, ein einziger Reiner, hat nicht gezeugt und ihn gezeugt hat keiner.“",
+          "tr": "Şair Goethe bu sureyi şöyle çevirdi: \"Allah birdir, tek ve temizdir; doğurmamış ve doğurulmamıştır.\""
         },
         {
-          "de": "Darum drehen wir den Wasserhahn zu, wenn wir ihn nicht brauchen.",
-          "tr": "Bu yüzden ihtiyacımız yokken musluğu kapatırız."
+          "de": "Muslime sprechen diese Sure oft im Gebet.",
+          "tr": "Müslümanlar bu sureyi namazda sık sık okur."
         }
       ]
     },
     {
-      "id": "begriff-wasser",
+      "id": "begriff-ikhlas",
       "type": "concept",
-      "emoji": "🚰",
+      "emoji": "☝️",
       "term": {
-        "de": "Wasser sparen",
-        "tr": "Suyu idareli kullanmak"
+        "de": "al-Ikhlas",
+        "tr": "İhlâs"
       },
       "explanation": {
-        "de": "Wasser sparen heißt: nur so viel nehmen, wie man braucht.",
-        "tr": "Suyu idareli kullanmak, ihtiyaç kadar almaktır."
+        "de": "Die 112. Sure. Sie sagt, dass Allah einer ist.",
+        "tr": "112. suredir. Allah'ın bir olduğunu anlatır."
       }
     }
   ],
   "exercises": [
     {
-      "id": "sparen",
+      "id": "aussage",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wie spare ich Wasser?",
-        "tr": "Suyu nasıl idareli kullanırım?"
+        "de": "Was sagt die Sure al-Ikhlas?",
+        "tr": "İhlâs Suresi ne der?"
       },
       "options": [
         {
-          "de": "Wasserhahn beim Zähneputzen zudrehen",
-          "tr": "diş fırçalarken musluğu kapatmak"
+          "de": "Allah ist einer.",
+          "tr": "Allah birdir."
         },
         {
-          "de": "Wasser lange laufen lassen",
-          "tr": "suyu uzun süre akıtmak"
+          "de": "Es gibt viele Götter.",
+          "tr": "Birçok ilah vardır."
         },
         {
-          "de": "Wasser verschütten",
-          "tr": "suyu dökmek"
+          "de": "Allah schläft.",
+          "tr": "Allah uyur."
         }
       ],
       "correct": 0
     },
     {
-      "id": "leben",
+      "id": "gebet",
       "type": "trueFalse",
       "statement": {
-        "de": "Alle Lebewesen brauchen Wasser.",
-        "tr": "Bütün canlıların suya ihtiyacı vardır."
+        "de": "Muslime sprechen al-Ikhlas oft im Gebet.",
+        "tr": "Müslümanlar İhlâs'ı namazda sık sık okur."
       },
       "correct": true
     }

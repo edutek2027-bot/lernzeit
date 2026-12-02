@@ -1,16 +1,16 @@
 {
   "id": "religion-islam-vs2-w31",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 31,
-  "emoji": "👑",
+  "emoji": "🌿",
   "title": {
-    "de": "Sulaiman – ein weiser König",
-    "tr": "Hz. Süleyman – bilge bir hükümdar"
+    "de": "Der Prophet Ayyub – geduldig bleiben",
+    "tr": "Hz. Eyyub – sabırlı olmak"
   },
   "summary": {
-    "de": "Sulaiman nutzte seine Gaben für das Gute.",
-    "tr": "Süleyman yeteneklerini iyilik için kullandı."
+    "de": "Ayyub war krank und blieb trotzdem geduldig.",
+    "tr": "Eyyub hastaydı ama yine de sabırlı kaldı."
   },
   "lehrplanArea": {
     "de": "Propheten",
@@ -18,12 +18,12 @@
   },
   "goals": [
     {
-      "de": "Ich kann erzählen, welche Gaben Sulaiman hatte.",
-      "tr": "Hz. Süleyman'ın hangi yeteneklere sahip olduğunu anlatabilirim."
+      "de": "Ich kann die Geschichte von Ayyub erzählen.",
+      "tr": "Hz. Eyyub'un hikâyesini anlatabilirim."
     },
     {
-      "de": "Ich weiß, dass er Allah für alles dankte.",
-      "tr": "Onun her şey için Allah'a şükrettiğini bilirim."
+      "de": "Ich weiß, wie ich kranke Menschen trösten kann.",
+      "tr": "Hasta insanları nasıl teselli edebileceğimi bilirim."
     }
   ],
   "materials": [
@@ -31,62 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Ein dankbarer König",
-        "tr": "Şükreden bir hükümdar"
+        "de": "Ein geduldiger Prophet",
+        "tr": "Sabırlı bir peygamber"
       },
       "paragraphs": [
         {
-          "de": "Sulaiman war ein Prophet und ein König. Er verstand die Sprache der Vögel und Ameisen.",
-          "tr": "Süleyman hem peygamber hem hükümdardı. Kuşların ve karıncaların dilini anlardı."
+          "de": "Ayyub hatte viel und war gesund. Dann wurde er sehr krank und verlor fast alles.",
+          "tr": "Eyyub'un çok malı vardı ve sağlıklıydı. Sonra çok hastalandı ve neredeyse her şeyini kaybetti."
         },
         {
-          "de": "Er war reich und mächtig, aber nicht hochnäsig.",
-          "tr": "Zengin ve güçlüydü ama kibirli değildi."
+          "de": "Er blieb geduldig und betete: „Allah, du bist der Barmherzigste.“",
+          "tr": "Sabretti ve şöyle dua etti: \"Allah'ım, sen merhametlilerin en merhametlisisin.\""
         },
         {
-          "de": "Er sagte immer: Das ist ein Geschenk von Allah. Ich will dankbar sein.",
-          "tr": "Hep şöyle derdi: Bu Allah'ın bir lütfudur. Şükretmek istiyorum."
+          "de": "Allah machte ihn wieder gesund. Wenn jemand krank ist, besuchen wir ihn und beten für ihn.",
+          "tr": "Allah onu yeniden iyileştirdi. Biri hasta olduğunda onu ziyaret eder ve onun için dua ederiz."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-suleyman-ilkokul"
+      "id": "begriff-sabr",
+      "type": "concept",
+      "emoji": "🌿",
+      "term": {
+        "de": "die Geduld (Sabr)",
+        "tr": "Sabır"
+      },
+      "explanation": {
+        "de": "Ruhig bleiben und auf Allah vertrauen, auch wenn es schwer ist.",
+        "tr": "Zor olsa da sakin kalmak ve Allah'a güvenmek."
+      }
     }
   ],
   "exercises": [
     {
-      "id": "hochnaesig",
-      "type": "trueFalse",
-      "statement": {
-        "de": "Sulaiman war hochnäsig.",
-        "tr": "Süleyman kibirliydi."
-      },
-      "correct": false
-    },
-    {
-      "id": "sprache",
+      "id": "ayyub",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Welche Sprache verstand Sulaiman?",
-        "tr": "Süleyman hangi dili anlardı?"
+        "de": "Was tat Ayyub, als er krank war?",
+        "tr": "Eyyub hastayken ne yaptı?"
       },
       "options": [
         {
-          "de": "die Sprache der Vögel und Ameisen",
-          "tr": "kuşların ve karıncaların dilini"
+          "de": "Er blieb geduldig und betete.",
+          "tr": "Sabretti ve dua etti."
         },
         {
-          "de": "nur Englisch",
-          "tr": "sadece İngilizce"
+          "de": "Er schimpfte.",
+          "tr": "Söylendi."
         },
         {
-          "de": "gar keine",
-          "tr": "hiçbirini"
+          "de": "Er gab auf.",
+          "tr": "Vazgeçti."
         }
       ],
       "correct": 0
+    },
+    {
+      "id": "besuch",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kranke Menschen können wir besuchen und trösten.",
+        "tr": "Hasta insanları ziyaret edip teselli edebiliriz."
+      },
+      "correct": true
     }
   ]
 }

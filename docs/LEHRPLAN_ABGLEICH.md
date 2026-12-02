@@ -202,13 +202,25 @@ Haftalarımız bu iki ilkeye göre düzenlendi.
 
 ---
 
-## Öneri
+## Eksiklerin tamamlanması (Aralık 2026)
 
-1. **Eksikleri tamamlamak:** Eksik konular, yerini bir eksik konuya bırakabilecek haftaların yerine konabilir. Öncelikli olarak bunlar:
-   - VS 1: Engel
-   - VS 3: al-Kafirun
-   - Kısa sureler
-   - NMS'de arabi yazı
-   - NMS 4: peygamberlik (Rasul ve Nabi)
-2. **Sınıfı kaymış konuları taşımak:** ↔ işaretli konular doğru sınıfa taşınabilir.
-3. **Uzman onayı:** Bir din dersi öğretmeni bu listeyi onayladıktan sonra değişiklikler `content/` üzerinden yayınlanır. Uygulama güncellemesi gerekmez.
+Yukarıdaki eksik konular, müfredatla bağlantısı zayıf olan ya da başka sınıfta tekrar eden haftaların yerine yazıldı. Bayram, Ramazan, Noel ve Aşure gibi takvime bağlı haftalar değiştirilmedi.
+
+Toplam 66 hafta değişti: 63 yeni hafta ve 3 haftaya ek paragraf. Bunlardan biri (VS 4, 12. hafta) uygulamanın içinde geliyor. Diğerleri `content/` üzerinden iniyor; içerik listesi (manifest) sürüm 9 oldu.
+
+| Sınıf | Yeni haftalar (hafta: konu) |
+|---|---|
+| VS 1 | 16 Schutzengel · 18 Allahs schöne Namen · 25 Iqra · 27 al-Ikhlas · 29 Schutzsuren · 31 al-Fatiha · 35 Der Prophet liebt die Kinder · 37 Tischsitten und halal |
+| VS 2 | 16 Khadidscha und Aischa · 17 Hadith und Sahaba · 18 al-Fil · 26 Ich lasse dich ausreden · 27 al-Ma'un · 29 Quraisch · 31 Ayyub · 34 Ich kann Nein sagen · 36 al-Masad |
+| VS 3 | 5 al-Asr · 6 Österreich ist meine Heimat · 7 Amana r-Rasul (2:285) · 10 Yunus · 18 Trauer · 27 al-Kafirun · 28 Kalima tayyiba (14:24) · 30 Sauberkeit, Ordnung, Körperpflege · 34 Großzügigkeit · 35 Zufriedenheit |
+| VS 4 | 4 Ayat al-Kursi · 5 at-Tin · 12 Sunna-Gebete, Du'a nach dem Gebet · 17 Nachtgebet · 26 ad-Duha · 27 Was mich nichts angeht · 28 Neid und Selbstlosigkeit · 30 al-Humaza · 36 at-Takathur. Ek paragraflar: 33 Umra und Ziyara · 38 Feste der Freunde gratulieren |
+| NMS 1 | 6 Kranke besuchen, Rat geben · 7 Salawat · 9 Sira I · 10 Sira II (Mekka) · 13 Muslime in Österreich, viele Kulturen · 16 Maryam und Isa · 28 Tierliebe · 31 Arabisches Alphabet · 38 Name in arabischer Schrift |
+| NMS 2 | 6 Schrittweise Offenbarung, Alkoholverbot · 7 Fard, Mustahab, Mubah, Makruh, Haram · 9 Imam Malik und al-Bukhari · 16 Gentechnik · 18 Engel: Namen und Aufgaben · 31 Arabische Wörter lesen · 32 Umar und sein Sohn · 36 Die vier Kalifen |
+| NMS 3 | 5 Warum Offenbarung? · 6 Überlieferung des Koran · 26 Islam in Österreich in Zahlen · 30 Tadschwid · 38 Hadith-Überlieferer. Ek paragraf: 33 Haddsch gegen Diskriminierung |
+| NMS 4 | 6 Rasul und Nabi · 18 Ulul-Azm · 26 Bescheidenheit (asch-Schafi'i) · 28 Moscheen Europas · 30 Wasser: Regen bringt Segen |
+
+**Sonuç:** Yukarıda ⚠️ ile işaretlenen konuların hepsi artık en az bir haftada işleniyor. Önceden başka sınıfta işlenen (↔) konuların çoğu da artık müfredattaki sınıfında yer alıyor; örneğin melekler VS 1'de, dört halife NMS 2'de.
+
+**Uzman kontrolü için not:** Yeni haftalar da yasaklı kelime testinden geçti. Bir din dersi öğretmeninin özellikle şu metinleri okuması önerilir:
+- NMS 2: Gentechnik (16. hafta), Fard/Haram kategorileri (7. hafta)
+- NMS 3: İstatistik rakamları (26. hafta)

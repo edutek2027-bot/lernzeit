@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-nms3-w05",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 5,
-  "emoji": "🏛️",
+  "emoji": "📨",
   "title": {
-    "de": "Die vier ersten Kalifen",
-    "tr": "Dört halife"
+    "de": "Warum Offenbarung?",
+    "tr": "Vahiy neden var?"
   },
   "summary": {
-    "de": "Nach dem Tod des Propheten führten vier Gefährten die Gemeinschaft.",
-    "tr": "Peygamberimizin vefatından sonra dört sahabe toplumu yönetti."
+    "de": "Warum spricht Gott zu Menschen – und warum ist der Koran das letzte Buch?",
+    "tr": "Allah insanlara neden hitap eder ve Kur'an neden son kitaptır?"
   },
   "lehrplanArea": {
-    "de": "Islamische Geschichte",
-    "tr": "İslam tarihi"
+    "de": "Glaube an Allah",
+    "tr": "Allah'a iman"
   },
   "goals": [
     {
-      "de": "Ich kann die vier ersten Kalifen in der richtigen Reihenfolge nennen.",
-      "tr": "Dört halifeyi doğru sırayla sayabilirim."
+      "de": "Ich kann eigene Antworten auf die Frage „Warum Offenbarung?“ formulieren.",
+      "tr": "\"Vahiy neden var?\" sorusuna kendi cevaplarımı verebilirim."
     },
     {
-      "de": "Ich weiß, wie der Koran als Buch gesammelt wurde.",
-      "tr": "Kur'an'ın nasıl kitap hâline getirildiğini bilirim."
+      "de": "Ich kann die offenbarten Bücher und ihre Propheten nennen.",
+      "tr": "İndirilen kitapları ve peygamberlerini sayabilirim."
     }
   ],
   "materials": [
@@ -31,115 +31,97 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Die Rechtgeleiteten",
-        "tr": "Hulefâ-yi Râşidîn"
+        "de": "Orientierung für die Menschen",
+        "tr": "İnsanlara yol gösterici"
       },
       "paragraphs": [
         {
-          "de": "Nach dem Tod des Propheten im Jahr 632 wählten die Muslime Abu Bakr zum ersten Kalifen. Er ließ den Koran zum ersten Mal vollständig sammeln.",
-          "tr": "632'de Peygamberimizin vefatından sonra Müslümanlar Ebû Bekir'i ilk halife seçti. O, Kur'an'ı ilk kez eksiksiz bir araya getirtti."
+          "de": "Menschen fragen: Woher komme ich, wie soll ich leben? Offenbarung gibt darauf Antworten und Orientierung.",
+          "tr": "İnsanlar sorar: Nereden geldim, nasıl yaşamalıyım? Vahiy bu sorulara cevap ve yön verir."
         },
         {
-          "de": "Umar war für seine Gerechtigkeit bekannt. Er führte den islamischen Kalender ein.",
-          "tr": "Ömer adaletiyle tanınırdı. Hicri takvimi o başlattı."
+          "de": "Muslime glauben an alle Bücher: Tora (Musa), Psalmen (Dawud), Evangelium (Isa) und Koran (Muhammad).",
+          "tr": "Müslümanlar bütün kitaplara inanır: Tevrat (Musa), Zebur (Davud), İncil (İsa) ve Kur'an (Muhammed)."
         },
         {
-          "de": "Uthman ließ einheitliche Abschriften des Koran in die großen Städte schicken.",
-          "tr": "Osman, Kur'an'ın standart nüshalarını büyük şehirlere gönderdi."
-        },
-        {
-          "de": "Ali, der Cousin und Schwiegersohn des Propheten, war für sein Wissen berühmt. Sunniten nennen die vier „die rechtgeleiteten Kalifen“.",
-          "tr": "Peygamberimizin amcasının oğlu ve damadı Ali, ilmiyle meşhurdu. Sünnîler bu dördüne \"Hulefâ-yi Râşidîn\" der."
+          "de": "Muhammad ist das „Siegel der Propheten“ (33:40). Der Koran fasst die Botschaft zusammen und gilt als letzte Offenbarung.",
+          "tr": "Muhammed \"peygamberlerin sonuncusu\"dur (33:40). Kur'an mesajı tamamlar ve son vahiy olarak kabul edilir."
         }
       ]
     },
     {
-      "id": "begriff-kalif",
+      "id": "begriff-khatam",
       "type": "concept",
-      "emoji": "🏛️",
+      "emoji": "🔏",
       "term": {
-        "de": "der Kalif",
-        "tr": "Halife"
+        "de": "das Siegel der Propheten",
+        "tr": "Hâtemü'l-enbiyâ"
       },
       "explanation": {
-        "de": "Kalif heißt Nachfolger – gemeint ist die Leitung der Gemeinschaft nach dem Propheten.",
-        "tr": "Halife, ardıl demektir; Peygamberimizden sonra toplumu yöneten kişidir."
+        "de": "Muhammad als letzter Prophet (33:40).",
+        "tr": "Son peygamber olarak Hz. Muhammed (33:40)."
       }
     }
   ],
   "exercises": [
     {
-      "id": "kalifen",
+      "id": "buecher",
       "type": "matching",
       "prompt": {
-        "de": "Wer tat was?",
-        "tr": "Kim ne yaptı?"
+        "de": "Welches Buch gehört zu welchem Propheten?",
+        "tr": "Hangi kitap hangi peygambere ait?"
       },
       "pairs": [
         {
           "left": {
-            "de": "Abu Bakr",
-            "tr": "Ebû Bekir"
+            "de": "Tora",
+            "tr": "Tevrat"
           },
           "right": {
-            "de": "ließ den Koran sammeln",
-            "tr": "Kur'an'ı bir araya getirtti"
+            "de": "Musa",
+            "tr": "Musa"
           }
         },
         {
           "left": {
-            "de": "Umar",
-            "tr": "Ömer"
+            "de": "Psalmen",
+            "tr": "Zebur"
           },
           "right": {
-            "de": "führte den Kalender ein",
-            "tr": "takvimi başlattı"
+            "de": "Dawud",
+            "tr": "Davud"
           }
         },
         {
           "left": {
-            "de": "Uthman",
-            "tr": "Osman"
+            "de": "Evangelium",
+            "tr": "İncil"
           },
           "right": {
-            "de": "verschickte einheitliche Abschriften",
-            "tr": "standart nüshaları gönderdi"
+            "de": "Isa",
+            "tr": "İsa"
           }
         },
         {
           "left": {
-            "de": "Ali",
-            "tr": "Ali"
+            "de": "Koran",
+            "tr": "Kur'an"
           },
           "right": {
-            "de": "berühmt für sein Wissen",
-            "tr": "ilmiyle meşhur"
+            "de": "Muhammad",
+            "tr": "Muhammed"
           }
         }
       ]
     },
     {
-      "id": "erster",
-      "type": "multipleChoice",
-      "prompt": {
-        "de": "Wer war der erste Kalif?",
-        "tr": "İlk halife kimdi?"
+      "id": "letzter",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muhammad gilt als letzter Prophet.",
+        "tr": "Hz. Muhammed son peygamber olarak kabul edilir."
       },
-      "options": [
-        {
-          "de": "Abu Bakr",
-          "tr": "Ebû Bekir"
-        },
-        {
-          "de": "Ali",
-          "tr": "Ali"
-        },
-        {
-          "de": "Umar",
-          "tr": "Ömer"
-        }
-      ],
-      "correct": 0
+      "correct": true
     }
   ]
 }

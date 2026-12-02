@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs3-w06",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 6,
-  "emoji": "👼",
+  "emoji": "🇦🇹",
   "title": {
-    "de": "Die Engel",
-    "tr": "Melekler"
+    "de": "Österreich ist meine Heimat",
+    "tr": "Avusturya benim yurdum"
   },
   "summary": {
-    "de": "Engel sind Geschöpfe Allahs, die wir nicht sehen.",
-    "tr": "Melekler Allah'ın göremediğimiz varlıklarıdır."
+    "de": "Religion und Herkunft sind zwei verschiedene Dinge.",
+    "tr": "Din ve köken iki farklı şeydir."
   },
   "lehrplanArea": {
-    "de": "Glaube an Allah",
-    "tr": "Allah'a iman"
+    "de": "Ich und die Gemeinschaft",
+    "tr": "Ben ve toplum"
   },
   "goals": [
     {
-      "de": "Ich weiß, woraus Engel erschaffen sind.",
-      "tr": "Meleklerin neyden yaratıldığını bilirim."
+      "de": "Ich kann den Unterschied zwischen Religion und Nationalität erklären.",
+      "tr": "Din ile milliyet arasındaki farkı açıklayabilirim."
     },
     {
-      "de": "Ich kann zwei Engel und ihre Aufgaben nennen.",
-      "tr": "İki meleği ve görevlerini sayabilirim."
+      "de": "Ich weiß, dass ich Muslim und Österreicher bzw. Österreicherin sein kann.",
+      "tr": "Hem Müslüman hem Avusturyalı olabileceğimi bilirim."
     }
   ],
   "materials": [
@@ -31,95 +31,77 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Geschöpfe aus Licht",
-        "tr": "Nurdan yaratılmış varlıklar"
+        "de": "Wer bin ich?",
+        "tr": "Ben kimim?"
       },
       "paragraphs": [
         {
-          "de": "Allah hat die Engel aus Licht erschaffen. Wir können sie nicht sehen.",
-          "tr": "Allah melekleri nurdan yarattı. Onları göremeyiz."
+          "de": "In unserer Klasse haben Kinder Familien aus vielen Ländern. Aber wir leben alle hier in Österreich.",
+          "tr": "Sınıfımızdaki çocukların aileleri birçok farklı ülkeden geliyor. Ama hepimiz burada, Avusturya'da yaşıyoruz."
         },
         {
-          "de": "Engel gehorchen Allah immer. Sie essen nicht und schlafen nicht.",
-          "tr": "Melekler Allah'a her zaman itaat eder. Yemez ve uyumazlar."
+          "de": "Religion ist, woran ich glaube. Nationalität ist, zu welchem Land ich gehöre. Man kann Muslim sein und Österreich als Heimat lieben.",
+          "tr": "Din, neye inandığımdır. Milliyet, hangi ülkeye ait olduğumdur. İnsan hem Müslüman olup hem de Avusturya'yı yurdu olarak sevebilir."
         },
         {
-          "de": "Dschibril brachte die Offenbarung zu den Propheten.",
-          "tr": "Cebrail vahyi peygamberlere getirdi."
-        },
-        {
-          "de": "Zwei Engel schreiben unsere guten und schlechten Taten auf. Sie heißen Kiraman Katibin.",
-          "tr": "İki melek iyi ve kötü işlerimizi yazar. Onlara Kirâmen Kâtibîn denir."
+          "de": "Im Koran steht: Allah hat Völker erschaffen, damit sie einander kennenlernen (49:13). Kein Volk ist besser als ein anderes.",
+          "tr": "Kur'an'da şöyle buyrulur: Allah milletleri birbirini tanısın diye yarattı (49:13). Hiçbir millet diğerinden üstün değildir."
         }
       ]
     },
     {
-      "id": "begriff-malaika",
+      "id": "begriff-heimat",
       "type": "concept",
-      "emoji": "✨",
+      "emoji": "🏡",
       "term": {
-        "de": "die Engel (Malaika)",
-        "tr": "Melekler (Melâike)"
+        "de": "die Heimat",
+        "tr": "Yurt"
       },
       "explanation": {
-        "de": "Engel sind Diener Allahs aus Licht.",
-        "tr": "Melekler, Allah'ın nurdan yarattığı kullarıdır."
+        "de": "Der Ort, an dem ich lebe und mich zu Hause fühle.",
+        "tr": "Yaşadığım ve kendimi evimde hissettiğim yer."
       }
     }
   ],
   "exercises": [
     {
-      "id": "licht",
-      "type": "multipleChoice",
-      "prompt": {
-        "de": "Woraus hat Allah die Engel erschaffen?",
-        "tr": "Allah melekleri neyden yarattı?"
-      },
-      "options": [
-        {
-          "de": "aus Licht",
-          "tr": "nurdan"
-        },
-        {
-          "de": "aus Erde",
-          "tr": "topraktan"
-        },
-        {
-          "de": "aus Wasser",
-          "tr": "sudan"
-        }
-      ],
-      "correct": 0
-    },
-    {
-      "id": "aufgaben",
+      "id": "begriffe",
       "type": "matching",
       "prompt": {
-        "de": "Welcher Engel hat welche Aufgabe?",
-        "tr": "Hangi meleğin görevi ne?"
+        "de": "Was gehört zusammen?",
+        "tr": "Hangileri eşleşir?"
       },
       "pairs": [
         {
           "left": {
-            "de": "Dschibril",
-            "tr": "Cebrail"
+            "de": "Religion",
+            "tr": "Din"
           },
           "right": {
-            "de": "bringt die Offenbarung",
-            "tr": "vahiy getirir"
+            "de": "woran ich glaube",
+            "tr": "neye inandığım"
           }
         },
         {
           "left": {
-            "de": "Kiraman Katibin",
-            "tr": "Kirâmen Kâtibîn"
+            "de": "Nationalität",
+            "tr": "Milliyet"
           },
           "right": {
-            "de": "schreiben unsere Taten auf",
-            "tr": "işlerimizi yazar"
+            "de": "zu welchem Land ich gehöre",
+            "tr": "hangi ülkeye ait olduğum"
           }
         }
       ]
+    },
+    {
+      "id": "besser",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein Volk ist besser als ein anderes.",
+        "tr": "Bir millet diğerinden üstündür."
+      },
+      "correct": false
     }
   ]
 }

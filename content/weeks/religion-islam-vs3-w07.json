@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs3-w07",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 7,
-  "emoji": "🕋",
+  "emoji": "📜",
   "title": {
-    "de": "Ibrahim und Ismail bauen die Kaaba",
-    "tr": "Hz. İbrahim ve İsmail Kâbe'yi inşa ediyor"
+    "de": "Ich glaube an alle Propheten (2:285)",
+    "tr": "Bütün peygamberlere inanırım (2:285)"
   },
   "summary": {
-    "de": "Vater und Sohn bauen gemeinsam das Haus Allahs.",
-    "tr": "Baba ve oğul birlikte Allah'ın evini inşa ediyor."
+    "de": "Muslime machen keinen Unterschied zwischen den Gesandten Allahs.",
+    "tr": "Müslümanlar Allah'ın elçileri arasında ayrım yapmaz."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich kann erzählen, wer die Kaaba gebaut hat.",
-      "tr": "Kâbe'yi kimin inşa ettiğini anlatabilirim."
+      "de": "Ich kann den Inhalt von Vers 2:285 wiedergeben.",
+      "tr": "2:285. ayetin anlamını aktarabilirim."
     },
     {
-      "de": "Ich weiß, warum die Kaaba für Muslime wichtig ist.",
-      "tr": "Kâbe'nin Müslümanlar için neden önemli olduğunu bilirim."
+      "de": "Ich weiß, dass alle Propheten dieselbe Botschaft hatten.",
+      "tr": "Bütün peygamberlerin aynı mesajı getirdiğini bilirim."
     }
   ],
   "materials": [
@@ -31,77 +31,68 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Das Haus Allahs",
-        "tr": "Allah'ın evi"
+        "de": "Amana r-Rasul",
+        "tr": "Âmenerrasûlü"
       },
       "paragraphs": [
         {
-          "de": "Der Prophet Ibrahim vertraute Allah in allem.",
-          "tr": "Hz. İbrahim her konuda Allah'a güvendi."
+          "de": "Vers 2:285 sagt: Der Gesandte glaubt an das, was ihm herabgesandt wurde, und die Gläubigen auch.",
+          "tr": "2:285. ayet şöyle der: Peygamber kendisine indirilene inandı, müminler de inandı."
         },
         {
-          "de": "Allah befahl ihm, in Mekka ein Haus zu bauen, in dem man nur Allah anbetet.",
-          "tr": "Allah ona, Mekke'de yalnızca Allah'a ibadet edilecek bir ev yapmasını emretti."
+          "de": "Alle glauben an Allah, seine Engel, seine Bücher und seine Gesandten. „Wir machen keinen Unterschied zwischen seinen Gesandten.“",
+          "tr": "Hepsi Allah'a, meleklerine, kitaplarına ve peygamberlerine inandı. \"Onun peygamberleri arasında ayrım yapmayız.\""
         },
         {
-          "de": "Ibrahim und sein Sohn Ismail trugen die Steine und bauten die Kaaba. Dabei beteten sie: „Herr, nimm es von uns an!“",
-          "tr": "İbrahim ve oğlu İsmail taşları taşıyıp Kâbe'yi inşa ettiler. Bu sırada \"Rabbimiz, bizden kabul et!\" diye dua ettiler."
-        },
-        {
-          "de": "Heute beten Muslime auf der ganzen Welt in Richtung der Kaaba.",
-          "tr": "Bugün bütün dünyadaki Müslümanlar Kâbe'ye yönelerek namaz kılar."
+          "de": "Adam, Ibrahim, Musa, Isa und Muhammad hatten dieselbe Botschaft: Glaubt an den einen Gott und tut Gutes.",
+          "tr": "Âdem, İbrahim, Musa, İsa ve Muhammed aynı mesajı getirdi: Tek Allah'a inanın ve iyilik yapın."
         }
       ]
     },
     {
-      "id": "geschichte",
-      "type": "story",
-      "storyId": "tr-kissa-ibrahim-ilkokul"
-    },
-    {
-      "id": "begriff-kaaba",
+      "id": "begriff-gesandte",
       "type": "concept",
-      "emoji": "🕋",
+      "emoji": "📨",
       "term": {
-        "de": "die Kaaba",
-        "tr": "Kâbe"
+        "de": "die Gesandten",
+        "tr": "Peygamberler"
       },
       "explanation": {
-        "de": "Die Kaaba ist das erste Haus, das für die Anbetung Allahs gebaut wurde. Sie steht in Mekka.",
-        "tr": "Kâbe, Allah'a ibadet için yapılan ilk evdir. Mekke'dedir."
+        "de": "Menschen, die Allah mit seiner Botschaft geschickt hat.",
+        "tr": "Allah'ın mesajıyla gönderdiği insanlar."
       }
     }
   ],
   "exercises": [
     {
-      "id": "wer",
+      "id": "unterschied",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wer baute die Kaaba?",
-        "tr": "Kâbe'yi kim inşa etti?"
+        "de": "Was sagen die Gläubigen in 2:285?",
+        "tr": "Müminler 2:285'te ne der?"
       },
       "options": [
         {
-          "de": "Ibrahim und Ismail",
-          "tr": "İbrahim ve İsmail"
+          "de": "Wir machen keinen Unterschied zwischen den Gesandten.",
+          "tr": "Peygamberler arasında ayrım yapmayız."
         },
         {
-          "de": "Nuh und seine Söhne",
-          "tr": "Nuh ve oğulları"
+          "de": "Nur ein Prophet zählt.",
+          "tr": "Sadece bir peygamber önemlidir."
         },
         {
-          "de": "Musa und Harun",
-          "tr": "Musa ve Harun"
+          "de": "Es gibt keine Propheten.",
+          "tr": "Peygamber yoktur."
         }
       ],
       "correct": 0
     },
     {
-      "id": "richtung",
+      "id": "botschaft",
       "type": "trueFalse",
       "statement": {
-        "de": "Muslime beten in Richtung der Kaaba.",
-        "tr": "Müslümanlar Kâbe'ye yönelerek namaz kılar."
+        "de": "Alle Propheten hatten dieselbe Botschaft.",
+        "tr": "Bütün peygamberler aynı mesajı getirdi."
       },
       "correct": true
     }

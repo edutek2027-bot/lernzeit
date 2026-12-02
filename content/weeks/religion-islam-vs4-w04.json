@@ -1,29 +1,29 @@
 {
   "id": "religion-islam-vs4-w04",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 4,
-  "emoji": "🧭",
+  "emoji": "🌌",
   "title": {
-    "de": "Die Propheten – Gesandte Allahs",
-    "tr": "Peygamberler – Allah'ın elçileri"
+    "de": "Ayat al-Kursi – Allah beschützt mich",
+    "tr": "Âyetü'l-Kürsî – Allah beni korur"
   },
   "summary": {
-    "de": "Allah hat zu allen Völkern Propheten geschickt.",
-    "tr": "Allah her topluma peygamber gönderdi."
+    "de": "Der Thronvers beschreibt Allahs Größe und Schutz.",
+    "tr": "Âyetü'l-Kürsî Allah'ın büyüklüğünü ve korumasını anlatır."
   },
   "lehrplanArea": {
-    "de": "Propheten",
-    "tr": "Peygamberler"
+    "de": "Der Koran",
+    "tr": "Kur'an"
   },
   "goals": [
     {
-      "de": "Ich weiß, warum Allah Propheten geschickt hat.",
-      "tr": "Allah'ın neden peygamber gönderdiğini bilirim."
+      "de": "Ich kann sagen, wovon Ayat al-Kursi erzählt.",
+      "tr": "Âyetü'l-Kürsî'nin ne anlattığını söyleyebilirim."
     },
     {
-      "de": "Ich kann fünf Propheten nennen.",
-      "tr": "Beş peygamberin adını sayabilirim."
+      "de": "Ich weiß, wann Muslime diesen Vers sprechen.",
+      "tr": "Müslümanların bu ayeti ne zaman okuduğunu bilirim."
     }
   ],
   "materials": [
@@ -31,88 +31,70 @@
       "id": "lesetext",
       "type": "text",
       "title": {
-        "de": "Eine lange Kette",
-        "tr": "Uzun bir zincir"
+        "de": "Der Thronvers (2:255)",
+        "tr": "Kürsî ayeti (2:255)"
       },
       "paragraphs": [
         {
-          "de": "Propheten sind Menschen, die Allah ausgewählt hat. Sie bringen seine Botschaft und sind Vorbilder.",
-          "tr": "Peygamberler, Allah'ın seçtiği insanlardır. Onun mesajını getirir ve örnek olurlar."
+          "de": "Ayat al-Kursi sagt: Allah – es gibt keinen Gott außer ihm, dem Lebendigen. Ihn überkommt weder Schlummer noch Schlaf.",
+          "tr": "Âyetü'l-Kürsî şöyle der: Allah, ondan başka ilah yoktur; diridir. Onu ne uyuklama ne de uyku tutar."
         },
         {
-          "de": "Im Koran werden 25 Propheten mit Namen genannt. Es gab aber viel mehr.",
-          "tr": "Kur'an'da 25 peygamberin adı geçer. Ama çok daha fazlası vardır."
+          "de": "Sein Kursi umfasst die Himmel und die Erde, und es fällt ihm nicht schwer, sie zu bewahren.",
+          "tr": "Kürsîsi gökleri ve yeri kaplar; onları korumak ona ağır gelmez."
         },
         {
-          "de": "Der erste Prophet war Adam. Der letzte Prophet ist Muhammad.",
-          "tr": "İlk peygamber Hz. Âdem'dir. Son peygamber Hz. Muhammed'dir."
-        },
-        {
-          "de": "Alle Propheten riefen dazu auf, an den einen Gott zu glauben und Gutes zu tun.",
-          "tr": "Bütün peygamberler tek Allah'a inanmaya ve iyilik yapmaya çağırdı."
+          "de": "Viele Muslime sprechen ihn nach dem Gebet und vor dem Schlafen. Er gibt Ruhe und Vertrauen.",
+          "tr": "Birçok Müslüman onu namazdan sonra ve uyumadan önce okur. Huzur ve güven verir."
         }
       ]
     },
     {
-      "id": "begriff-rasul",
+      "id": "begriff-kursi",
       "type": "concept",
-      "emoji": "📨",
+      "emoji": "🌌",
       "term": {
-        "de": "der Gesandte (Rasul)",
-        "tr": "Resul"
+        "de": "Ayat al-Kursi",
+        "tr": "Âyetü'l-Kürsî"
       },
       "explanation": {
-        "de": "Ein Rasul ist ein Prophet, dem Allah eine Botschaft für die Menschen gegeben hat.",
-        "tr": "Resul, Allah'ın insanlara iletmesi için mesaj verdiği peygamberdir."
+        "de": "Vers 2:255, einer der bekanntesten Verse des Koran.",
+        "tr": "2:255. ayet; Kur'an'ın en bilinen ayetlerinden biri."
       }
     }
   ],
   "exercises": [
     {
-      "id": "letzter",
+      "id": "schlaf",
       "type": "multipleChoice",
       "prompt": {
-        "de": "Wer ist der letzte Prophet?",
-        "tr": "Son peygamber kimdir?"
+        "de": "Was sagt der Vers über Allah?",
+        "tr": "Ayet Allah hakkında ne der?"
       },
       "options": [
         {
-          "de": "Muhammad",
-          "tr": "Muhammed"
+          "de": "Ihn überkommt weder Schlummer noch Schlaf.",
+          "tr": "Onu ne uyuklama ne uyku tutar."
         },
         {
-          "de": "Adam",
-          "tr": "Âdem"
+          "de": "Er wird müde.",
+          "tr": "Yorulur."
         },
         {
-          "de": "Nuh",
-          "tr": "Nuh"
+          "de": "Er ist weit weg.",
+          "tr": "Çok uzaktadır."
         }
       ],
       "correct": 0
     },
     {
-      "id": "anzahl",
-      "type": "multipleChoice",
-      "prompt": {
-        "de": "Wie viele Propheten werden im Koran mit Namen genannt?",
-        "tr": "Kur'an'da kaç peygamberin adı geçer?"
+      "id": "wann",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Viele sprechen Ayat al-Kursi vor dem Schlafen.",
+        "tr": "Birçok kişi Âyetü'l-Kürsî'yi uyumadan önce okur."
       },
-      "options": [
-        {
-          "de": "25",
-          "tr": "25"
-        },
-        {
-          "de": "5",
-          "tr": "5"
-        },
-        {
-          "de": "1000",
-          "tr": "1000"
-        }
-      ],
-      "correct": 0
+      "correct": true
     }
   ]
 }
