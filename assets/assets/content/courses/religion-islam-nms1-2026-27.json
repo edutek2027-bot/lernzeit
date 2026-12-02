@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-2026-27",
-  "version": 1,
+  "version": 2,
   "subject": "religion",
   "subjectTitle": {
     "de": "Religion",
@@ -19,9 +19,9 @@
   "curriculum": {
     "country": "AT",
     "title": {
-      "de": "Lehrplan für den Islamischen Religionsunterricht an Mittelschulen",
-      "tr": "Avusturya ortaokulları (Mittelschule) İslam din dersi müfredatı",
-      "en": "Curriculum for Islamic religious education at lower secondary schools (Austria)"
+      "de": "Lehrplan für den islamischen Religionsunterricht, Sekundarstufe I (BGBl. II Nr. 234/2011, Anlage 3) · Jahresmotto: „In Freundschaft leben“",
+      "tr": "Avusturya ortaokul (5.–8. sınıf) İslam din dersi müfredatı (BGBl. II Nr. 234/2011, Ek 3) · Yılın teması: \"Dostluk içinde yaşamak\"",
+      "en": "Curriculum for Islamic religious education, lower secondary (BGBl. II No. 234/2011, annex 3) · Motto: “Living in friendship”"
     }
   },
   "calendar": {

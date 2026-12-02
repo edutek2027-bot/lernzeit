@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-2026-27",
-  "version": 1,
+  "version": 2,
   "subject": "religion",
   "subjectTitle": {
     "de": "Religion",
@@ -19,9 +19,9 @@
   "curriculum": {
     "country": "AT",
     "title": {
-      "de": "Lehrplan für den Islamischen Religionsunterricht an Volksschulen",
-      "tr": "Avusturya ilkokulları İslam din dersi müfredatı",
-      "en": "Curriculum for Islamic religious education at primary schools (Austria)"
+      "de": "Lehrplan für den islamischen Religionsunterricht an Volksschulen (BGBl. II Nr. 234/2011, Anlage 2) · Jahresmotto: „Ich bin nicht allein“",
+      "tr": "Avusturya ilkokulları İslam din dersi müfredatı (BGBl. II Nr. 234/2011, Ek 2) · Yılın teması: \"Yalnız değilim\"",
+      "en": "Curriculum for Islamic religious education at primary schools (BGBl. II No. 234/2011, annex 2) · Motto: “I am not alone”"
     }
   },
   "calendar": {
