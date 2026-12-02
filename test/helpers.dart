@@ -44,7 +44,12 @@ class TestApp {
     String? contentBaseUrl,
     DateTime Function()? clock,
   }) async {
-    SharedPreferences.setMockInitialValues(prefs);
+    // Existing tests use the full overview; the new start (subject choice,
+    // Religion home) is tested on its own with an explicit 'subject'.
+    SharedPreferences.setMockInitialValues({
+      if (prefs.containsKey('profile') && !prefs.containsKey('subject')) 'subject': 'all',
+      ...prefs,
+    });
     final state = await AppState.load(await SharedPreferences.getInstance(), clock: clock);
     final (db, dir) = await openTestDatabase();
     final silentSpeech = speech ?? SilentSpeechService();

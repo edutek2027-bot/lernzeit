@@ -63,7 +63,8 @@ import 'app_localizations_tr.dart';
 /// be consistent with the languages listed in the AppLocalizations.supportedLocales
 /// property.
 abstract class AppLocalizations {
-  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  AppLocalizations(String locale)
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -71,7 +72,8 @@ abstract class AppLocalizations {
     return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
   }
 
-  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+      _AppLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -92,7 +94,11 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('de'), Locale('en'), Locale('tr')];
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('de'),
+    Locale('en'),
+    Locale('tr'),
+  ];
 
   /// No description provided for @appTitle.
   ///
@@ -1437,9 +1443,220 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Watch again'**
   String get shortReplay;
+
+  /// No description provided for @chooseSubjectTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'What would you like to learn?'**
+  String get chooseSubjectTitle;
+
+  /// No description provided for @recommended.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended'**
+  String get recommended;
+
+  /// No description provided for @chooseLaterHint.
+  ///
+  /// In en, this message translates to:
+  /// **'You can change this any time later.'**
+  String get chooseLaterHint;
+
+  /// No description provided for @changeSubject.
+  ///
+  /// In en, this message translates to:
+  /// **'Change subject'**
+  String get changeSubject;
+
+  /// No description provided for @allSubjects.
+  ///
+  /// In en, this message translates to:
+  /// **'Show everything'**
+  String get allSubjects;
+
+  /// No description provided for @allWeeks.
+  ///
+  /// In en, this message translates to:
+  /// **'All weeks'**
+  String get allWeeks;
+
+  /// No description provided for @weekPlanGoals.
+  ///
+  /// In en, this message translates to:
+  /// **'This week you will learn'**
+  String get weekPlanGoals;
+
+  /// No description provided for @phaseLearn.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn'**
+  String get phaseLearn;
+
+  /// No description provided for @phaseLearnHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Read and listen'**
+  String get phaseLearnHint;
+
+  /// No description provided for @phasePractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise'**
+  String get phasePractice;
+
+  /// No description provided for @phasePracticeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Check yourself'**
+  String get phasePracticeHint;
+
+  /// No description provided for @phaseQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiz game'**
+  String get phaseQuiz;
+
+  /// No description provided for @phaseQuizHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Fast and fun'**
+  String get phaseQuizHint;
+
+  /// No description provided for @phaseCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal check'**
+  String get phaseCheck;
+
+  /// No description provided for @phaseCheckHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Can you do it now?'**
+  String get phaseCheckHint;
+
+  /// No description provided for @continuePlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get continuePlan;
+
+  /// No description provided for @learnFinished.
+  ///
+  /// In en, this message translates to:
+  /// **'Great reading! 📖'**
+  String get learnFinished;
+
+  /// No description provided for @moreAboutTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything about this topic'**
+  String get moreAboutTopic;
+
+  /// No description provided for @quizGetReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready?'**
+  String get quizGetReady;
+
+  /// No description provided for @quizQuestionOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Question {current} of {total}'**
+  String quizQuestionOf(int current, int total);
+
+  /// No description provided for @quizPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'{points} points'**
+  String quizPoints(int points);
+
+  /// No description provided for @quizStreak.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} in a row!'**
+  String quizStreak(int count);
+
+  /// No description provided for @quizTimeUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Time\'s up!'**
+  String get quizTimeUp;
+
+  /// No description provided for @quizCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct!'**
+  String get quizCorrect;
+
+  /// No description provided for @quizWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Not quite'**
+  String get quizWrong;
+
+  /// No description provided for @quizScore.
+  ///
+  /// In en, this message translates to:
+  /// **'{correct} of {total} correct'**
+  String quizScore(int correct, int total);
+
+  /// No description provided for @quizAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Play again'**
+  String get quizAgain;
+
+  /// No description provided for @goalReached.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal reached!'**
+  String get goalReached;
+
+  /// No description provided for @goalAlmost.
+  ///
+  /// In en, this message translates to:
+  /// **'Almost there – have another look at the topic.'**
+  String get goalAlmost;
+
+  /// No description provided for @selfCheckTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Can you do this?'**
+  String get selfCheckTitle;
+
+  /// No description provided for @selfCheckYes.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes, sure'**
+  String get selfCheckYes;
+
+  /// No description provided for @selfCheckSome.
+  ///
+  /// In en, this message translates to:
+  /// **'A little'**
+  String get selfCheckSome;
+
+  /// No description provided for @selfCheckNo.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet'**
+  String get selfCheckNo;
+
+  /// No description provided for @selfCheckSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get selfCheckSave;
+
+  /// No description provided for @noTopicYet.
+  ///
+  /// In en, this message translates to:
+  /// **'There are no weekly topics for your class yet.'**
+  String get noTopicYet;
 }
 
-class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
   const _AppLocalizationsDelegate();
 
   @override
@@ -1448,7 +1665,8 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['de', 'en', 'tr'].contains(locale.languageCode);
+  bool isSupported(Locale locale) =>
+      <String>['de', 'en', 'tr'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;

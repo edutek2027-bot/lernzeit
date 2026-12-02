@@ -64,7 +64,8 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get lockedHint => 'Earn at least 1 star in the level before to unlock this one.';
+  String get lockedHint =>
+      'Earn at least 1 star in the level before to unlock this one.';
 
   @override
   String get levelMath1 => 'Counting & adding up to 10';
@@ -398,7 +399,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get storyDownloading => 'Downloading…';
 
   @override
-  String get storyDownloadFailed => 'Download failed. Please check the internet connection.';
+  String get storyDownloadFailed =>
+      'Download failed. Please check the internet connection.';
 
   @override
   String get storyRemoveDownload => 'Remove download';
@@ -407,7 +409,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get storyCompleted => 'Finished';
 
   @override
-  String get storyNoneForLanguage => 'There are no stories in this language yet.';
+  String get storyNoneForLanguage =>
+      'There are no stories in this language yet.';
 
   @override
   String get playerPlay => 'Play';
@@ -547,14 +550,16 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get contentOffline => 'No internet connection. The existing content keeps working.';
+  String get contentOffline =>
+      'No internet connection. The existing content keeps working.';
 
   @override
   String get contentFailed =>
       'The update did not work right now. The existing content keeps working.';
 
   @override
-  String get contentNeedsAppUpdate => 'New content needs a newer version of the app.';
+  String get contentNeedsAppUpdate =>
+      'New content needs a newer version of the app.';
 
   @override
   String contentLastChecked(String date) {
@@ -722,7 +727,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get falseLabel => 'False';
 
   @override
-  String get matchingHint => 'Tap an item on the left, then its partner on the right.';
+  String get matchingHint =>
+      'Tap an item on the left, then its partner on the right.';
 
   @override
   String get matchingWrongPair => 'These do not match. Try again!';
@@ -750,4 +756,117 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get shortReplay => 'Watch again';
+
+  @override
+  String get chooseSubjectTitle => 'What would you like to learn?';
+
+  @override
+  String get recommended => 'Recommended';
+
+  @override
+  String get chooseLaterHint => 'You can change this any time later.';
+
+  @override
+  String get changeSubject => 'Change subject';
+
+  @override
+  String get allSubjects => 'Show everything';
+
+  @override
+  String get allWeeks => 'All weeks';
+
+  @override
+  String get weekPlanGoals => 'This week you will learn';
+
+  @override
+  String get phaseLearn => 'Learn';
+
+  @override
+  String get phaseLearnHint => 'Read and listen';
+
+  @override
+  String get phasePractice => 'Practise';
+
+  @override
+  String get phasePracticeHint => 'Check yourself';
+
+  @override
+  String get phaseQuiz => 'Quiz game';
+
+  @override
+  String get phaseQuizHint => 'Fast and fun';
+
+  @override
+  String get phaseCheck => 'Goal check';
+
+  @override
+  String get phaseCheckHint => 'Can you do it now?';
+
+  @override
+  String get continuePlan => 'Continue';
+
+  @override
+  String get learnFinished => 'Great reading! 📖';
+
+  @override
+  String get moreAboutTopic => 'Everything about this topic';
+
+  @override
+  String get quizGetReady => 'Ready?';
+
+  @override
+  String quizQuestionOf(int current, int total) {
+    return 'Question $current of $total';
+  }
+
+  @override
+  String quizPoints(int points) {
+    return '$points points';
+  }
+
+  @override
+  String quizStreak(int count) {
+    return '$count in a row!';
+  }
+
+  @override
+  String get quizTimeUp => 'Time\'s up!';
+
+  @override
+  String get quizCorrect => 'Correct!';
+
+  @override
+  String get quizWrong => 'Not quite';
+
+  @override
+  String quizScore(int correct, int total) {
+    return '$correct of $total correct';
+  }
+
+  @override
+  String get quizAgain => 'Play again';
+
+  @override
+  String get goalReached => 'Goal reached!';
+
+  @override
+  String get goalAlmost => 'Almost there – have another look at the topic.';
+
+  @override
+  String get selfCheckTitle => 'Can you do this?';
+
+  @override
+  String get selfCheckYes => 'Yes, sure';
+
+  @override
+  String get selfCheckSome => 'A little';
+
+  @override
+  String get selfCheckNo => 'Not yet';
+
+  @override
+  String get selfCheckSave => 'Done';
+
+  @override
+  String get noTopicYet => 'There are no weekly topics for your class yet.';
 }

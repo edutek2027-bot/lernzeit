@@ -10,9 +10,12 @@ import 'curriculum/course_list_screen.dart';
 import 'stories/story_library_screen.dart';
 
 class LevelScreen extends StatelessWidget {
-  const LevelScreen({super.key, required this.subject});
+  const LevelScreen({super.key, required this.subject, this.homeActions});
 
   final Subject subject;
+
+  /// Shown in the app bar when this screen is the child's home page.
+  final List<Widget>? homeActions;
 
   @override
   Widget build(BuildContext context) {
@@ -56,6 +59,7 @@ class LevelScreen extends StatelessWidget {
           '${subject.emoji}  ${subject.title(l)}',
           style: const TextStyle(fontWeight: FontWeight.w800),
         ),
+        actions: homeActions,
       ),
       body: SafeArea(
         child: Center(

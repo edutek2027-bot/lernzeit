@@ -61,8 +61,11 @@ Bir hafta dosyasının ana alanları:
 | `materials` | Lernmaterial: `text` (okuma metni), `concept` (kavram), `story` (bir hikâyeye bağlantı), `memory` (bir kelime paketine bağlantı) |
 | `exercises` | Übungen: `multipleChoice`, `trueFalse`, `matching` (her birine isteğe bağlı `explanation`) |
 | `shorts` | İsteğe bağlı kısa videolar: yalnızca `https://…mp4` dosyaları, en fazla 3 dakika |
+| `quiz` | İsteğe bağlı: haftanın sonundaki bilgi yarışması (Kahoot tarzı) için `multipleChoice` ve `trueFalse` soruları (öneri: 8 soru, en fazla 40). Boş bırakılırsa uygulama soruları `exercises` ve `concept` kayıtlarından kendisi oluşturur. |
 
 Tüm metinler `{"de": "…", "tr": "…"}` biçimindedir. **Almanca zorunludur**, Türkçe ve İngilizce isteğe bağlıdır; çeviri yoksa Almanca gösterilir.
+
+**Haftalık plan:** Uygulama her haftayı dört adımda gösterir: 1) Öğren (`materials` içindeki metinler ve kavramlar, kart kart ve sesli), 2) Alıştırma (`exercises`), 3) Bilgi yarışması (`quiz`), 4) Hedef kontrolü (`goals`: çocuk her hedefi kendisi değerlendirir). Yarışmada en az %70 doğru ve hedef kontrolünde "henüz değil" cevabı olmazsa "Lernziel erreicht" (hedefe ulaşıldı) gösterilir.
 
 Yeni bir hafta eklemek için:
 1. Dosyayı `weeks/` klasörüne koyun.

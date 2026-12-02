@@ -64,7 +64,8 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get lockedHint => 'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
+  String get lockedHint =>
+      'Bu seviyeyi açmak için önceki seviyeden en az 1 yıldız kazan.';
 
   @override
   String get levelMath1 => '10\'a kadar sayma ve toplama';
@@ -260,7 +261,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get resetProgress => 'İlerlemeyi sıfırla';
 
   @override
-  String get resetProgressConfirm => 'Tüm yıldızlar silinecek. Devam edilsin mi?';
+  String get resetProgressConfirm =>
+      'Tüm yıldızlar silinecek. Devam edilsin mi?';
 
   @override
   String get deleteAllData => 'Tüm verileri sil';
@@ -398,7 +400,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get storyDownloading => 'İndiriliyor…';
 
   @override
-  String get storyDownloadFailed => 'İndirme başarısız. Lütfen internet bağlantısını kontrol edin.';
+  String get storyDownloadFailed =>
+      'İndirme başarısız. Lütfen internet bağlantısını kontrol edin.';
 
   @override
   String get storyRemoveDownload => 'İndirmeyi sil';
@@ -440,7 +443,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get storyListenAgain => 'Tekrar dinle';
 
   @override
-  String get storyVoiceFallback => 'Ses kaydı yüklenemedi, hikâyeyi cihazın sesi okuyor.';
+  String get storyVoiceFallback =>
+      'Ses kaydı yüklenemedi, hikâyeyi cihazın sesi okuyor.';
 
   @override
   String get soundTitle => 'Sesler';
@@ -546,10 +550,12 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get contentOffline => 'İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.';
+  String get contentOffline =>
+      'İnternet bağlantısı yok. Mevcut içerik çalışmaya devam ediyor.';
 
   @override
-  String get contentFailed => 'Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.';
+  String get contentFailed =>
+      'Güncelleme şu an yapılamadı. Mevcut içerik çalışmaya devam ediyor.';
 
   @override
   String get contentNeedsAppUpdate =>
@@ -749,4 +755,118 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get shortReplay => 'Tekrar izle';
+
+  @override
+  String get chooseSubjectTitle => 'Ne öğrenmek istiyorsun?';
+
+  @override
+  String get recommended => 'Önerilen';
+
+  @override
+  String get chooseLaterHint =>
+      'Bunu daha sonra istediğin zaman değiştirebilirsin.';
+
+  @override
+  String get changeSubject => 'Dersi değiştir';
+
+  @override
+  String get allSubjects => 'Hepsini göster';
+
+  @override
+  String get allWeeks => 'Bütün haftalar';
+
+  @override
+  String get weekPlanGoals => 'Bu hafta öğreneceklerin';
+
+  @override
+  String get phaseLearn => 'Öğren';
+
+  @override
+  String get phaseLearnHint => 'Oku ve dinle';
+
+  @override
+  String get phasePractice => 'Alıştırma';
+
+  @override
+  String get phasePracticeHint => 'Kendini dene';
+
+  @override
+  String get phaseQuiz => 'Bilgi yarışması';
+
+  @override
+  String get phaseQuizHint => 'Hızlı ve eğlenceli';
+
+  @override
+  String get phaseCheck => 'Hedef';
+
+  @override
+  String get phaseCheckHint => 'Bunu artık yapabiliyor musun?';
+
+  @override
+  String get continuePlan => 'Devam et';
+
+  @override
+  String get learnFinished => 'Harika okudun! 📖';
+
+  @override
+  String get moreAboutTopic => 'Konuyla ilgili her şey';
+
+  @override
+  String get quizGetReady => 'Hazır mısın?';
+
+  @override
+  String quizQuestionOf(int current, int total) {
+    return 'Soru $current / $total';
+  }
+
+  @override
+  String quizPoints(int points) {
+    return '$points puan';
+  }
+
+  @override
+  String quizStreak(int count) {
+    return '$count doğru üst üste!';
+  }
+
+  @override
+  String get quizTimeUp => 'Süre doldu!';
+
+  @override
+  String get quizCorrect => 'Doğru!';
+
+  @override
+  String get quizWrong => 'Maalesef yanlış';
+
+  @override
+  String quizScore(int correct, int total) {
+    return '$total sorudan $correct doğru';
+  }
+
+  @override
+  String get quizAgain => 'Tekrar oyna';
+
+  @override
+  String get goalReached => 'Hedefe ulaştın!';
+
+  @override
+  String get goalAlmost => 'Neredeyse oldu – konuya bir daha bak.';
+
+  @override
+  String get selfCheckTitle => 'Bunu yapabiliyor musun?';
+
+  @override
+  String get selfCheckYes => 'Evet, eminim';
+
+  @override
+  String get selfCheckSome => 'Biraz';
+
+  @override
+  String get selfCheckNo => 'Henüz değil';
+
+  @override
+  String get selfCheckSave => 'Tamam';
+
+  @override
+  String get noTopicYet => 'Sınıfın için henüz haftalık konu yok.';
 }

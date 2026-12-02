@@ -326,6 +326,7 @@ class WeekTopic {
     this.goals = const [],
     this.materials = const [],
     this.exercises = const [],
+    this.quiz = const [],
     this.shorts = const [],
     this.source = StorySource.bundled,
   });
@@ -352,6 +353,10 @@ class WeekTopic {
   final List<LearningMaterial> materials;
   final List<Exercise> exercises;
 
+  /// Questions for the quiz game at the end of the week (optional; the app
+  /// builds a quiz from the Übungen and concepts when this is empty).
+  final List<Exercise> quiz;
+
   /// Optional short videos; everything else works without them.
   final List<ShortVideo> shorts;
   final StorySource source;
@@ -368,6 +373,7 @@ class WeekTopic {
     'goals': [for (final g in goals) g.toJson()],
     'materials': [for (final m in materials) m.toJson()],
     'exercises': [for (final e in exercises) e.toJson()],
+    if (quiz.isNotEmpty) 'quiz': [for (final e in quiz) e.toJson()],
     'shorts': [for (final s in shorts) s.toJson()],
   };
 
@@ -392,6 +398,7 @@ class WeekTopic {
       goals: [for (final g in goals) LangText.fromJson(g, field: 'goals', maxLength: 200)],
       materials: _typedList(json['materials'], 'materials', LearningMaterial.fromJson),
       exercises: _typedList(json['exercises'], 'exercises', Exercise.fromJson, max: 80),
+      quiz: _typedList(json['quiz'], 'quiz', Exercise.fromJson, max: 40),
       shorts: _typedList(json['shorts'], 'shorts', ShortVideo.fromJson, max: 10),
       source: source,
     );

@@ -17,6 +17,10 @@ enum ProgressType {
 
   /// A single exercise answered right at least once; item id `weekId:exerciseId`.
   exercise,
+
+  /// A phase of the Wochenplan (learn, practice, quiz, check) was finished;
+  /// item id `weekId:phase`.
+  weekPhase,
 }
 
 /// A stored result for one activity.

@@ -486,5 +486,74 @@
         "type": "int"
       }
     }
-  }
+  },
+  "chooseSubjectTitle": "What would you like to learn?",
+  "recommended": "Recommended",
+  "chooseLaterHint": "You can change this any time later.",
+  "changeSubject": "Change subject",
+  "allSubjects": "Show everything",
+  "allWeeks": "All weeks",
+  "weekPlanGoals": "This week you will learn",
+  "phaseLearn": "Learn",
+  "phaseLearnHint": "Read and listen",
+  "phasePractice": "Practise",
+  "phasePracticeHint": "Check yourself",
+  "phaseQuiz": "Quiz game",
+  "phaseQuizHint": "Fast and fun",
+  "phaseCheck": "Goal check",
+  "phaseCheckHint": "Can you do it now?",
+  "continuePlan": "Continue",
+  "learnFinished": "Great reading! 📖",
+  "moreAboutTopic": "Everything about this topic",
+  "quizGetReady": "Ready?",
+  "quizQuestionOf": "Question {current} of {total}",
+  "@quizQuestionOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quizPoints": "{points} points",
+  "@quizPoints": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "quizStreak": "{count} in a row!",
+  "@quizStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quizTimeUp": "Time's up!",
+  "quizCorrect": "Correct!",
+  "quizWrong": "Not quite",
+  "quizScore": "{correct} of {total} correct",
+  "@quizScore": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "quizAgain": "Play again",
+  "goalReached": "Goal reached!",
+  "goalAlmost": "Almost there – have another look at the topic.",
+  "selfCheckTitle": "Can you do this?",
+  "selfCheckYes": "Yes, sure",
+  "selfCheckSome": "A little",
+  "selfCheckNo": "Not yet",
+  "selfCheckSave": "Done",
+  "noTopicYet": "There are no weekly topics for your class yet."
 }

@@ -19,7 +19,9 @@ void main() {
     return state;
   }
 
-  testWidgets('onboarding creates a profile and shows the home screen', (tester) async {
+  testWidgets('onboarding: profile, then "what would you like to learn?", then a calm home', (
+    tester,
+  ) async {
     final state = await pump(tester, prefs: {'language': 'en'});
     expect(find.text('Welcome!'), findsOneWidget);
 
@@ -29,10 +31,28 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(state.profile?.name, 'Mia');
-    expect(find.text('Hello, Mia!'), findsOneWidget);
+    expect(find.text('What would you like to learn?'), findsOneWidget);
     for (final s in Subject.values) {
-      expect(find.byKey(Key('subject_${s.name}')), findsOneWidget);
+      expect(find.byKey(Key('chooseSubject_${s.name}')), findsOneWidget);
     }
+    expect(find.text('Recommended', findRichText: true), findsNothing); // shown with a star
+    expect(find.textContaining('Recommended'), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('chooseSubject_religion')));
+    await tester.pumpAndSettle();
+    expect(state.subject, 'religion');
+    expect(find.text('Hello, Mia!'), findsOneWidget);
+    // Stories and Memory are not on the start page any more.
+    expect(find.byKey(const Key('storiesButton')), findsNothing);
+    expect(find.byKey(const Key('memoryButton')), findsNothing);
+
+    // The subject can be changed later.
+    await tester.tap(find.byKey(const Key('changeSubjectButton')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('chooseSubject_math')));
+    await tester.pumpAndSettle();
+    expect(state.subject, 'math');
+    expect(find.byKey(const Key('level_1')), findsOneWidget);
   });
 
   testWidgets('UI is translated to Turkish and German', (tester) async {

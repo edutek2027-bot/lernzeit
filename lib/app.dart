@@ -9,7 +9,11 @@ import 'core/theme.dart';
 import 'l10n/app_localizations.dart';
 import 'models/profile.dart';
 import 'screens/break_screen.dart';
+import 'models/subject.dart';
 import 'screens/home_screen.dart';
+import 'screens/learn/religion_home.dart';
+import 'screens/learn/subject_choice_screen.dart';
+import 'screens/level_screen.dart';
 import 'screens/intro_screen.dart';
 import 'screens/parent_area_screen.dart';
 import 'screens/welcome_screen.dart';
@@ -170,10 +174,54 @@ class _RootState extends State<_Root> {
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
-    final Widget next = state.hasProfile ? const HomeScreen() : const WelcomeScreen();
+    final Widget next = !state.hasProfile
+        ? const WelcomeScreen()
+        : switch (state.subject) {
+            null => const SubjectChoiceScreen(),
+            'religion' => const ReligionHome(),
+            'all' => const HomeScreen(),
+            final name => _SubjectHome(
+              subject: Subject.values.firstWhere((s) => s.name == name, orElse: () => Subject.math),
+            ),
+          };
     return AnimatedSwitcher(
       duration: const Duration(milliseconds: 400),
       child: _introDone ? next : IntroScreen(onDone: () => setState(() => _introDone = true)),
+    );
+  }
+}
+
+/// Home page for a subject other than Religion: its levels, with the same
+/// quiet header actions (change subject, parent area).
+class _SubjectHome extends StatelessWidget {
+  const _SubjectHome({required this.subject});
+
+  final Subject subject;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final state = AppScope.of(context);
+    return HomeMusic(
+      child: LevelScreen(
+        subject: subject,
+        homeActions: [
+          IconButton(
+            key: const Key('changeSubjectButton'),
+            tooltip: l.changeSubject,
+            icon: const Icon(Icons.swap_horiz_rounded),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const SubjectChoiceScreen(canClose: true)),
+            ),
+          ),
+          IconButton(
+            key: const Key('parentButton'),
+            tooltip: l.parentArea,
+            icon: const Icon(Icons.lock_outline_rounded),
+            onPressed: () => openParentArea(state),
+          ),
+        ],
+      ),
     );
   }
 }

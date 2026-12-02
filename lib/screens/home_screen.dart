@@ -22,7 +22,7 @@ class HomeScreen extends StatelessWidget {
     final profile = state.profile!;
     final text = Theme.of(context).textTheme;
 
-    return _HomeMusic(
+    return HomeMusic(
       child: Scaffold(
         body: SafeArea(
           child: LayoutBuilder(
@@ -323,16 +323,16 @@ class _FeatureCard extends StatelessWidget {
 
 /// Plays background music while the home screen is visible and pauses it
 /// when another screen is pushed on top.
-class _HomeMusic extends StatefulWidget {
-  const _HomeMusic({required this.child});
+class HomeMusic extends StatefulWidget {
+  const HomeMusic({super.key, required this.child});
 
   final Widget child;
 
   @override
-  State<_HomeMusic> createState() => _HomeMusicState();
+  State<HomeMusic> createState() => HomeMusicState();
 }
 
-class _HomeMusicState extends State<_HomeMusic> with RouteAware {
+class HomeMusicState extends State<HomeMusic> with RouteAware {
   ModalRoute<void>? _route;
   late final _audio = AppScope.servicesOf(context).audio;
 

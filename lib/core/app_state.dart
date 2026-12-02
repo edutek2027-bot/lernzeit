@@ -28,6 +28,7 @@ class AppState extends ChangeNotifier {
   static const _kStoryLanguage = 'story_language';
   static const _kWordLanguage = 'word_language';
   static const _kCurriculumLanguage = 'curriculum_language';
+  static const _kSubject = 'subject';
   static const _kDailyLimit = 'daily_limit_minutes';
   static const _kUsageDate = 'usage_date';
   static const _kUsageSeconds = 'usage_seconds';
@@ -45,6 +46,7 @@ class AppState extends ChangeNotifier {
   String _storyLanguage = 'de';
   String _wordLanguage = 'de';
   String _curriculumLanguage = 'de';
+  String? _subject;
   int _dailyLimitMinutes = 0;
   String _usageDate = '';
   int _usageSeconds = 0;
@@ -66,6 +68,7 @@ class AppState extends ChangeNotifier {
     } catch (_) {
       _profile = null;
     }
+    _subject = _prefs.getString(_kSubject);
     final lang = _prefs.getString(_kLanguage);
     _language = supportedLanguages.contains(lang) ? lang : null;
     _sound = SoundSettings.fromJson(_decode(_kSoundSettings));
@@ -164,6 +167,22 @@ class AppState extends ChangeNotifier {
     if (!storyLanguages.contains(code) || code == _curriculumLanguage) return;
     _curriculumLanguage = code;
     await _prefs.setString(_kCurriculumLanguage, code);
+    notifyListeners();
+  }
+
+  /// What the child chose to learn on "Was möchtest du lernen?": a
+  /// [Subject] name ("religion" first), "all" for the full overview, or
+  /// null when not chosen yet.
+  String? get subject => _subject;
+
+  Future<void> setSubject(String? value) async {
+    if (value == _subject) return;
+    _subject = value;
+    if (value == null) {
+      await _prefs.remove(_kSubject);
+    } else {
+      await _prefs.setString(_kSubject, value);
+    }
     notifyListeners();
   }
 
