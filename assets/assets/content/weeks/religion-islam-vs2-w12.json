@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 12,
   "emoji": "⛵",
@@ -113,6 +113,95 @@
         "de": "Nuh war viele Jahre lang geduldig.",
         "tr": "Nuh uzun yıllar sabretti."
       }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was befahl Allah dem Propheten Nuh?",
+        "tr": "Allah Nuh'a ne emretti?"
+      },
+      "options": [
+        {
+          "de": "ein großes Schiff zu bauen",
+          "tr": "büyük bir gemi yapmasını"
+        },
+        {
+          "de": "eine Stadt zu bauen",
+          "tr": "bir şehir kurmasını"
+        },
+        {
+          "de": "wegzugehen",
+          "tr": "gitmesini"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die meisten Menschen hörten auf Nuh.",
+        "tr": "İnsanların çoğu Nuh'u dinledi."
+      },
+      "correct": false
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo kam das Schiff nach der Flut an?",
+        "tr": "Gemi tufandan sonra nereye vardı?"
+      },
+      "options": [
+        {
+          "de": "auf dem Berg Dschudi",
+          "tr": "Cudi Dağı'na"
+        },
+        {
+          "de": "in Wien",
+          "tr": "Viyana'ya"
+        },
+        {
+          "de": "im Wald",
+          "tr": "ormana"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nuh blieb geduldig.",
+        "tr": "Nuh sabırlı kaldı."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Geduld?",
+        "tr": "Sabır ne demektir?"
+      },
+      "options": [
+        {
+          "de": "nicht aufgeben und ruhig bleiben",
+          "tr": "pes etmemek ve sakin kalmak"
+        },
+        {
+          "de": "schnell wütend werden",
+          "tr": "çabuk kızmak"
+        },
+        {
+          "de": "weglaufen",
+          "tr": "kaçmak"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 3,
   "emoji": "✨",
@@ -114,6 +114,109 @@
       "statement": {
         "de": "Die Überlieferung nennt 99 Namen Allahs.",
         "tr": "Rivayetlerde Allah'ın 99 ismi sayılır."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt al-Alim?",
+        "tr": "el-Alîm ne demektir?"
+      },
+      "options": [
+        {
+          "de": "der Allwissende",
+          "tr": "her şeyi bilen"
+        },
+        {
+          "de": "der Starke",
+          "tr": "güçlü"
+        },
+        {
+          "de": "der Schöpfer",
+          "tr": "yaratan"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt al-Adl?",
+        "tr": "el-Adl ne demektir?"
+      },
+      "options": [
+        {
+          "de": "der Gerechte",
+          "tr": "adaletli"
+        },
+        {
+          "de": "der Vergebende",
+          "tr": "bağışlayan"
+        },
+        {
+          "de": "der Hörende",
+          "tr": "işiten"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt al-Ghafur?",
+        "tr": "el-Gafûr ne demektir?"
+      },
+      "options": [
+        {
+          "de": "der Vergebende",
+          "tr": "çok bağışlayan"
+        },
+        {
+          "de": "der Reiche",
+          "tr": "zengin"
+        },
+        {
+          "de": "der Lebendige",
+          "tr": "diri"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Namen nennt die Überlieferung?",
+        "tr": "Rivayetlerde kaç isim sayılır?"
+      },
+      "options": [
+        {
+          "de": "99",
+          "tr": "99"
+        },
+        {
+          "de": "12",
+          "tr": "12"
+        },
+        {
+          "de": "1000",
+          "tr": "1000"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir können Eigenschaften wie Gerechtigkeit im Kleinen leben.",
+        "tr": "Adalet gibi özellikleri küçük ölçüde yaşayabiliriz."
       },
       "correct": true
     }

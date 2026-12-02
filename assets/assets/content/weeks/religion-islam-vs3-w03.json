@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 3,
   "emoji": "🕋",
@@ -140,6 +140,95 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie viele Säulen hat der Islam?",
+        "tr": "İslam'ın kaç şartı vardır?"
+      },
+      "options": [
+        {
+          "de": "fünf",
+          "tr": "beş"
+        },
+        {
+          "de": "drei",
+          "tr": "üç"
+        },
+        {
+          "de": "sieben",
+          "tr": "yedi"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist die erste Säule?",
+        "tr": "Birinci şart hangisidir?"
+      },
+      "options": [
+        {
+          "de": "die Schahada",
+          "tr": "kelime-i şehadet"
+        },
+        {
+          "de": "die Pilgerfahrt",
+          "tr": "hac"
+        },
+        {
+          "de": "das Fasten",
+          "tr": "oruç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie heißt das Fasten im Ramadan?",
+        "tr": "Ramazan orucuna ne denir?"
+      },
+      "options": [
+        {
+          "de": "Saum",
+          "tr": "Savm"
+        },
+        {
+          "de": "Zakat",
+          "tr": "Zekât"
+        },
+        {
+          "de": "Salah",
+          "tr": "Salât"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Pilgerfahrt ist für alle, die gesund sind und es sich leisten können.",
+        "tr": "Hac, sağlığı ve imkânı olanlar içindir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Zakat ist das Gebet.",
+        "tr": "Zekât namaz demektir."
+      },
+      "correct": false
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs4-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs4-2026-27",
   "week": 1,
   "emoji": "🎒",
@@ -99,6 +99,95 @@
         "tr": "Sorumluluk alan kişi sözünü tutar."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Amana?",
+        "tr": "Emanet ne demektir?"
+      },
+      "options": [
+        {
+          "de": "etwas Anvertrautes",
+          "tr": "güvenilerek bırakılan şey"
+        },
+        {
+          "de": "ein Spiel",
+          "tr": "bir oyun"
+        },
+        {
+          "de": "ein Fest",
+          "tr": "bir bayram"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nannte man den Propheten?",
+        "tr": "Peygamberimize ne denirdi?"
+      },
+      "options": [
+        {
+          "de": "al-Amin – der Vertrauenswürdige",
+          "tr": "el-Emin – güvenilir"
+        },
+        {
+          "de": "der Lauteste",
+          "tr": "en gürültücü"
+        },
+        {
+          "de": "der Reichste",
+          "tr": "en zengin"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Unsere Zeit ist auch eine Amana.",
+        "tr": "Zamanımız da bir emanettir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer Verantwortung übernimmt, bricht Versprechen.",
+        "tr": "Sorumluluk alan sözünü bozar."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer schaut in der Volksschule auf die Großen?",
+        "tr": "İlkokulda büyüklere kim bakar?"
+      },
+      "options": [
+        {
+          "de": "die Jüngeren",
+          "tr": "küçükler"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        },
+        {
+          "de": "nur die Lehrer",
+          "tr": "sadece öğretmenler"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

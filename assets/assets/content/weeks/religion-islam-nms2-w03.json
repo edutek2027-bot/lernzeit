@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 3,
   "emoji": "⚖️",
@@ -96,6 +96,95 @@
         {
           "de": "nur eine Seite anhören",
           "tr": "sadece bir tarafı dinlemek"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Adl?",
+        "tr": "Adl ne demektir?"
+      },
+      "options": [
+        {
+          "de": "jedem geben, was ihm zusteht",
+          "tr": "herkese hakkını vermek"
+        },
+        {
+          "de": "allen genau dasselbe geben",
+          "tr": "herkese aynısını vermek"
+        },
+        {
+          "de": "nur Freunden helfen",
+          "tr": "sadece arkadaşlara yardım etmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Gerechtigkeit gilt auch gegen einen selbst (4:135).",
+        "tr": "Adalet kişinin kendi aleyhine de geçerlidir (4:135)."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist gerecht beim Schiedsrichten?",
+        "tr": "Hakemlikte adil olan nedir?"
+      },
+      "options": [
+        {
+          "de": "beide Seiten anhören",
+          "tr": "iki tarafı da dinlemek"
+        },
+        {
+          "de": "Freunde bevorzugen",
+          "tr": "arkadaşları kayırmak"
+        },
+        {
+          "de": "nicht hinschauen",
+          "tr": "bakmamak"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Hass auf eine Gruppe darf zu Ungerechtigkeit führen.",
+        "tr": "Bir topluluğa duyulan kin adaletsizliğe yol açabilir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum bekommt nur ein Kind eine Brille?",
+        "tr": "Neden sadece bir çocuk gözlük alır?"
+      },
+      "options": [
+        {
+          "de": "Weil es sie braucht – das ist gerecht.",
+          "tr": "Çünkü ona ihtiyacı var; bu adildir."
+        },
+        {
+          "de": "Weil es reich ist.",
+          "tr": "Çünkü zengin."
+        },
+        {
+          "de": "Zufall.",
+          "tr": "Tesadüf."
         }
       ],
       "correct": 0

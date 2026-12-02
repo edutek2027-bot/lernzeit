@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 2,
   "emoji": "💚",
@@ -130,6 +130,95 @@
         }
       ],
       "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was nannte der Prophet bei der Frage „Was ist Islam?“",
+        "tr": "\"İslam nedir?\" sorusuna Peygamberimiz ne cevap verdi?"
+      },
+      "options": [
+        {
+          "de": "die fünf Säulen",
+          "tr": "beş şart"
+        },
+        {
+          "de": "die Engel",
+          "tr": "melekler"
+        },
+        {
+          "de": "die Bücher",
+          "tr": "kitaplar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Ihsan?",
+        "tr": "İhsan nedir?"
+      },
+      "options": [
+        {
+          "de": "Allah dienen, als ob man ihn sieht",
+          "tr": "Allah'ı görüyormuş gibi ibadet etmek"
+        },
+        {
+          "de": "viel essen",
+          "tr": "çok yemek"
+        },
+        {
+          "de": "reisen",
+          "tr": "yolculuk etmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer war der fremde Mann?",
+        "tr": "Yabancı adam kimdi?"
+      },
+      "options": [
+        {
+          "de": "Dschibril",
+          "tr": "Cebrail"
+        },
+        {
+          "de": "Abu Bakr",
+          "tr": "Ebû Bekir"
+        },
+        {
+          "de": "ein Händler",
+          "tr": "bir tüccar"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Iman sind die sechs Glaubensgrundsätze.",
+        "tr": "İman, imanın altı esasıdır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Den Fremden kannte jeder.",
+        "tr": "Yabancıyı herkes tanıyordu."
+      },
+      "correct": false
     }
   ]
 }

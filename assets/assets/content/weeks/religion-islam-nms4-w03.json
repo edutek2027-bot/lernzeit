@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms4-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms4-2026-27",
   "week": 3,
   "emoji": "❓",
@@ -99,6 +99,109 @@
         "tr": "İnançla ilgili sorular için din öğretmenlerine başvurulabilir."
       },
       "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum stellte Ibrahim seine Frage (2:260)?",
+        "tr": "İbrahim sorusunu neden sordu (2:260)?"
+      },
+      "options": [
+        {
+          "de": "damit sein Herz Ruhe findet",
+          "tr": "kalbi mutmain olsun diye"
+        },
+        {
+          "de": "weil er nicht glaubte",
+          "tr": "inanmadığı için"
+        },
+        {
+          "de": "aus Spaß",
+          "tr": "eğlence için"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fragen zu haben ist menschlich.",
+        "tr": "Soru sormak insanidir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wo findet man gute Antworten?",
+        "tr": "İyi cevaplar nerede bulunur?"
+      },
+      "options": [
+        {
+          "de": "bei kundigen Menschen",
+          "tr": "bilgili insanlarda"
+        },
+        {
+          "de": "bei zweifelhaften Internetquellen",
+          "tr": "şüpheli internet kaynaklarında"
+        },
+        {
+          "de": "nirgends",
+          "tr": "hiçbir yerde"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Gelehrte schrieb über seine Zweifel?",
+        "tr": "Hangi âlim şüphelerini yazdı?"
+      },
+      "options": [
+        {
+          "de": "al-Ghazali",
+          "tr": "Gazâlî"
+        },
+        {
+          "de": "Abu Lahab",
+          "tr": "Ebû Leheb"
+        },
+        {
+          "de": "Pharao",
+          "tr": "Firavun"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Yaqin?",
+        "tr": "Yakîn nedir?"
+      },
+      "options": [
+        {
+          "de": "tiefe Gewissheit",
+          "tr": "derin kesinlik"
+        },
+        {
+          "de": "Angst",
+          "tr": "korku"
+        },
+        {
+          "de": "Langeweile",
+          "tr": "can sıkıntısı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

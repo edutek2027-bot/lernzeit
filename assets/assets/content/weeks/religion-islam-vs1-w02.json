@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs1-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs1-2026-27",
   "week": 2,
   "emoji": "🧒",
@@ -100,6 +100,95 @@
         {
           "de": "ein Roboter",
           "tr": "bir robot"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer hat mich erschaffen?",
+        "tr": "Beni kim yarattı?"
+      },
+      "options": [
+        {
+          "de": "Allah",
+          "tr": "Allah"
+        },
+        {
+          "de": "mein Lehrer",
+          "tr": "öğretmenim"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Kein Mensch ist genau wie ich.",
+        "tr": "Hiç kimse tam olarak benim gibi değildir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah liebt nur manche Menschen.",
+        "tr": "Allah sadece bazı insanları sever."
+      },
+      "correct": false
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie sind wir zu anderen Kindern?",
+        "tr": "Diğer çocuklara nasıl davranırız?"
+      },
+      "options": [
+        {
+          "de": "freundlich",
+          "tr": "nazik"
+        },
+        {
+          "de": "gemein",
+          "tr": "kaba"
+        },
+        {
+          "de": "laut",
+          "tr": "gürültülü"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nennen wir Allah, weil er alles erschaffen hat?",
+        "tr": "Her şeyi yarattığı için Allah'a ne deriz?"
+      },
+      "options": [
+        {
+          "de": "den Schöpfer",
+          "tr": "Yaratıcı"
+        },
+        {
+          "de": "den Koch",
+          "tr": "aşçı"
+        },
+        {
+          "de": "den König",
+          "tr": "kral"
         }
       ],
       "correct": 0

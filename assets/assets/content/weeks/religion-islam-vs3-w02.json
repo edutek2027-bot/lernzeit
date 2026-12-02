@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs3-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs3-2026-27",
   "week": 2,
   "emoji": "📜",
@@ -130,6 +130,95 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "An wie viele Dinge glauben Muslime?",
+        "tr": "Müslümanlar kaç şeye inanır?"
+      },
+      "options": [
+        {
+          "de": "sechs",
+          "tr": "altı"
+        },
+        {
+          "de": "zwei",
+          "tr": "iki"
+        },
+        {
+          "de": "zehn",
+          "tr": "on"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Iman?",
+        "tr": "İman ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Glaube",
+          "tr": "inanç"
+        },
+        {
+          "de": "Gebet",
+          "tr": "namaz"
+        },
+        {
+          "de": "Fasten",
+          "tr": "oruç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Muslime glauben an die Engel.",
+        "tr": "Müslümanlar meleklere inanır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Glauben zeigt man durch gute Taten.",
+        "tr": "İman güzel davranışlarla gösterilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zu den Glaubensgrundsätzen?",
+        "tr": "Hangisi imanın esaslarındandır?"
+      },
+      "options": [
+        {
+          "de": "der Jüngste Tag",
+          "tr": "ahiret günü"
+        },
+        {
+          "de": "der Geburtstag",
+          "tr": "doğum günü"
+        },
+        {
+          "de": "das Wochenende",
+          "tr": "hafta sonu"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

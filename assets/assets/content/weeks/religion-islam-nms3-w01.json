@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 1,
   "emoji": "🧩",
@@ -96,6 +96,95 @@
         {
           "de": "ein Verbot aller Religionen",
           "tr": "bütün dinlerin yasaklanması"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Man kann zugleich österreichisch und muslimisch sein.",
+        "tr": "İnsan aynı anda hem Avusturyalı hem Müslüman olabilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was garantiert die österreichische Verfassung?",
+        "tr": "Avusturya anayasası neyi güvence altına alır?"
+      },
+      "options": [
+        {
+          "de": "Religionsfreiheit",
+          "tr": "din özgürlüğü"
+        },
+        {
+          "de": "eine Staatsreligion",
+          "tr": "bir devlet dini"
+        },
+        {
+          "de": "ein Religionsverbot",
+          "tr": "din yasağı"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche Stadt liebte der Prophet als Heimat?",
+        "tr": "Peygamberimiz hangi şehri yurdu olarak severdi?"
+      },
+      "options": [
+        {
+          "de": "Mekka",
+          "tr": "Mekke"
+        },
+        {
+          "de": "Rom",
+          "tr": "Roma"
+        },
+        {
+          "de": "Paris",
+          "tr": "Paris"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Heimatliebe und Glaube schließen sich aus.",
+        "tr": "Yurt sevgisi ve iman birbirini dışlar."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zur Zugehörigkeit?",
+        "tr": "Aidiyetin bir parçası nedir?"
+      },
+      "options": [
+        {
+          "de": "Mitverantwortung für die Gesellschaft",
+          "tr": "topluma karşı sorumluluk"
+        },
+        {
+          "de": "nur Rechte, keine Pflichten",
+          "tr": "sadece haklar, görev yok"
+        },
+        {
+          "de": "Rückzug",
+          "tr": "içine kapanmak"
         }
       ],
       "correct": 0

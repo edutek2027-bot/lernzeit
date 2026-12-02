@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms2-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms2-2026-27",
   "week": 1,
   "emoji": "✅",
@@ -96,6 +96,95 @@
         {
           "de": "zu nichts",
           "tr": "hiçbir yere"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wohin führt laut Hadith die Wahrhaftigkeit?",
+        "tr": "Hadise göre doğruluk nereye götürür?"
+      },
+      "options": [
+        {
+          "de": "zum Guten",
+          "tr": "iyiliğe"
+        },
+        {
+          "de": "zu Streit",
+          "tr": "kavgaya"
+        },
+        {
+          "de": "ins Nichts",
+          "tr": "hiçbir yere"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Schummeln ist eine Form von Unehrlichkeit.",
+        "tr": "Kopya çekmek bir tür dürüstsüzlüktür."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zur Ehrlichkeit?",
+        "tr": "Dürüstlüğe hangisi dahildir?"
+      },
+      "options": [
+        {
+          "de": "Fehler zugeben",
+          "tr": "hatayı kabul etmek"
+        },
+        {
+          "de": "falsche Versprechen",
+          "tr": "boş sözler"
+        },
+        {
+          "de": "schummeln",
+          "tr": "kopya çekmek"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Wahrheit kann man freundlich sagen.",
+        "tr": "Doğru söz nazikçe söylenebilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was heißt Sidq?",
+        "tr": "Sıdk ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Wahrhaftigkeit",
+          "tr": "doğruluk"
+        },
+        {
+          "de": "Geduld",
+          "tr": "sabır"
+        },
+        {
+          "de": "Fasten",
+          "tr": "oruç"
         }
       ],
       "correct": 0

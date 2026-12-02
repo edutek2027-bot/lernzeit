@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms3-w12",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms3-2026-27",
   "week": 12,
   "emoji": "💰",
@@ -97,6 +97,95 @@
       "statement": {
         "de": "Betrug beim Handel ist im Islam verboten.",
         "tr": "İslam'da ticarette hile yasaktır."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagte der Prophet über Betrug?",
+        "tr": "Peygamberimiz hile hakkında ne dedi?"
+      },
+      "options": [
+        {
+          "de": "Wer betrügt, gehört nicht zu uns.",
+          "tr": "Bizi aldatan bizden değildir."
+        },
+        {
+          "de": "Betrug ist klug.",
+          "tr": "Hile akıllıcadır."
+        },
+        {
+          "de": "Nichts.",
+          "tr": "Hiçbir şey."
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann soll Lohn gezahlt werden?",
+        "tr": "Ücret ne zaman ödenmeli?"
+      },
+      "options": [
+        {
+          "de": "bevor der Schweiß trocknet",
+          "tr": "alın teri kurumadan"
+        },
+        {
+          "de": "nach einem Jahr",
+          "tr": "bir yıl sonra"
+        },
+        {
+          "de": "nie",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist Riba?",
+        "tr": "Riba nedir?"
+      },
+      "options": [
+        {
+          "de": "Zins",
+          "tr": "faiz"
+        },
+        {
+          "de": "Spende",
+          "tr": "bağış"
+        },
+        {
+          "de": "Gebet",
+          "tr": "namaz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch Kaufende tragen Verantwortung.",
+        "tr": "Alıcıların da sorumluluğu vardır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Ein ehrlicher Händler wird mit den Propheten sein.",
+        "tr": "Dürüst tüccar peygamberlerle beraber olacaktır."
       },
       "correct": true
     }

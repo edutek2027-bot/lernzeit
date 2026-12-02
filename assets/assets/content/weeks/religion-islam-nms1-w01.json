@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 1,
   "emoji": "🏫",
@@ -96,6 +96,95 @@
         {
           "de": "nur die Noten",
           "tr": "sadece notlarım"
+        }
+      ],
+      "correct": 0
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was gehört zu meiner Identität?",
+        "tr": "Kimliğime ne dahildir?"
+      },
+      "options": [
+        {
+          "de": "Familie, Sprachen, Religion, Heimat",
+          "tr": "aile, diller, din, yurt"
+        },
+        {
+          "de": "nur meine Schuhgröße",
+          "tr": "sadece ayakkabı numaram"
+        },
+        {
+          "de": "nur meine Noten",
+          "tr": "sadece notlarım"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Laut Koran ist die Vielfalt der Sprachen ein Zeichen Allahs.",
+        "tr": "Kur'an'a göre dillerin çeşitliliği Allah'ın ayetlerindendir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie sieht der Koran Vielfalt?",
+        "tr": "Kur'an çeşitliliği nasıl görür?"
+      },
+      "options": [
+        {
+          "de": "als Reichtum",
+          "tr": "bir zenginlik olarak"
+        },
+        {
+          "de": "als Problem",
+          "tr": "bir sorun olarak"
+        },
+        {
+          "de": "gar nicht",
+          "tr": "hiç"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "In der Mittelschule bleibt alles wie in der Volksschule.",
+        "tr": "Ortaokulda her şey ilkokuldaki gibi kalır."
+      },
+      "correct": false
+    },
+    {
+      "id": "q5",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welcher Vers spricht von verschiedenen Sprachen und Farben?",
+        "tr": "Hangi ayet farklı diller ve renklerden söz eder?"
+      },
+      "options": [
+        {
+          "de": "30:22",
+          "tr": "30:22"
+        },
+        {
+          "de": "2:255",
+          "tr": "2:255"
+        },
+        {
+          "de": "112:1",
+          "tr": "112:1"
         }
       ],
       "correct": 0

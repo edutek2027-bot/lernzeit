@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-nms1-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-nms1-2026-27",
   "week": 2,
   "emoji": "🌍",
@@ -97,6 +97,95 @@
       "statement": {
         "de": "„Islam“ und „Salam“ haben dieselbe Wortwurzel.",
         "tr": "\"İslam\" ve \"selam\" aynı kökten gelir."
+      },
+      "correct": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Von welcher Wurzel kommt das Wort Islam?",
+        "tr": "İslam kelimesi hangi kökten gelir?"
+      },
+      "options": [
+        {
+          "de": "s-l-m",
+          "tr": "s-l-m"
+        },
+        {
+          "de": "k-t-b",
+          "tr": "k-t-b"
+        },
+        {
+          "de": "q-r-a",
+          "tr": "k-r-e"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet Islam?",
+        "tr": "İslam ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Hingabe an Allah",
+          "tr": "Allah'a teslimiyet"
+        },
+        {
+          "de": "Krankheit",
+          "tr": "hastalık"
+        },
+        {
+          "de": "Reichtum",
+          "tr": "zenginlik"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Seit wann ist der Islam in Österreich anerkannt?",
+        "tr": "İslam Avusturya'da ne zamandan beri tanınıyor?"
+      },
+      "options": [
+        {
+          "de": "seit 1912",
+          "tr": "1912'den beri"
+        },
+        {
+          "de": "seit 2015",
+          "tr": "2015'ten beri"
+        },
+        {
+          "de": "seit 1990",
+          "tr": "1990'dan beri"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q4",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fast zwei Milliarden Muslime leben auf der Welt.",
+        "tr": "Dünyada yaklaşık iki milyar Müslüman yaşıyor."
+      },
+      "correct": true
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "„Salam“ und „Muslim“ haben dieselbe Wortwurzel.",
+        "tr": "\"Selam\" ve \"Müslim\" aynı köktendir."
       },
       "correct": true
     }
