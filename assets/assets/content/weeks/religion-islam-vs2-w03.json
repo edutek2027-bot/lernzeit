@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w03",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 3,
   "emoji": "📖",
@@ -64,6 +64,45 @@
       "explanation": {
         "de": "„Bismillah“ heißt „Im Namen Allahs“. Damit beginnen wir gute Dinge.",
         "tr": "\"Bismillah\", \"Allah'ın adıyla\" demektir. Güzel işlere onunla başlarız."
+      }
+    },
+    {
+      "id": "lesetext-2",
+      "type": "text",
+      "title": {
+        "de": "Die Bismillah im Alltag",
+        "tr": "Günlük hayatta besmele"
+      },
+      "paragraphs": [
+        {
+          "de": "Ein Junge aß einmal beim Propheten. Der Prophet sagte freundlich: „Sag Bismillah, iss mit der rechten Hand und von dem, was vor dir ist.“",
+          "tr": "Bir çocuk bir gün Peygamberimizin yanında yemek yiyordu. Peygamberimiz nazikçe şöyle dedi: \"Bismillah de, sağ elinle ye ve önünden ye.\""
+        },
+        {
+          "de": "Wer die Bismillah vergisst, kann später sagen: „Bismillahi awwalahu wa achirahu“ – im Namen Allahs am Anfang und am Ende.",
+          "tr": "Besmeleyi unutan, sonradan şöyle diyebilir: \"Bismillâhi evvelehû ve âhirahû\" – başında ve sonunda Allah'ın adıyla."
+        },
+        {
+          "de": "Die Bismillah erinnert uns daran, Gutes zu tun und gut zu beginnen – beim Lernen, Spielen und Helfen.",
+          "tr": "Besmele bize iyilik yapmayı ve güzel başlamayı hatırlatır: öğrenirken, oynarken ve yardım ederken."
+        },
+        {
+          "de": "Nur eine Sure im Koran beginnt nicht mit der Bismillah: die Sure at-Tauba. Dafür steht sie zweimal in der Sure an-Naml.",
+          "tr": "Kur'an'da besmeleyle başlamayan tek sure Tevbe Suresi'dir. Buna karşılık Neml Suresi'nde besmele iki kez geçer."
+        }
+      ]
+    },
+    {
+      "id": "begriff-rahman",
+      "type": "concept",
+      "emoji": "💛",
+      "term": {
+        "de": "ar-Rahman, ar-Rahim",
+        "tr": "er-Rahmân, er-Rahîm"
+      },
+      "explanation": {
+        "de": "Zwei schöne Namen Allahs aus der Bismillah: der Allerbarmer und der Barmherzige.",
+        "tr": "Besmeledeki iki güzel isim: çok merhametli ve çok esirgeyen."
       }
     }
   ],
@@ -142,6 +181,150 @@
       "url": "https://edutek2027-bot.github.io/lernzeit/media/shorts/bismillah.mp4",
       "durationSeconds": 12,
       "posterEmoji": "🌱"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „Bismillah“?",
+        "tr": "\"Bismillah\" ne demektir?"
+      },
+      "options": [
+        {
+          "de": "im Namen Allahs",
+          "tr": "Allah'ın adıyla"
+        },
+        {
+          "de": "Guten Morgen",
+          "tr": "Günaydın"
+        },
+        {
+          "de": "Danke",
+          "tr": "Teşekkürler"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wann sagen wir die Bismillah?",
+        "tr": "Besmeleyi ne zaman söyleriz?"
+      },
+      "options": [
+        {
+          "de": "vor dem Essen und Lernen",
+          "tr": "yemekten ve ders çalışmadan önce"
+        },
+        {
+          "de": "nur am Geburtstag",
+          "tr": "sadece doğum gününde"
+        },
+        {
+          "de": "nie",
+          "tr": "hiçbir zaman"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Fast jede Sure beginnt mit der Bismillah.",
+        "tr": "Surelerin neredeyse hepsi besmeleyle başlar."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Mit welcher Hand sollen wir essen?",
+        "tr": "Hangi elimizle yemeliyiz?"
+      },
+      "options": [
+        {
+          "de": "mit der rechten Hand",
+          "tr": "sağ elle"
+        },
+        {
+          "de": "mit dem Fuß",
+          "tr": "ayakla"
+        },
+        {
+          "de": "egal, mit beiden gleichzeitig",
+          "tr": "fark etmez, iki elle aynı anda"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer die Bismillah vergisst, kann sie später noch sagen.",
+        "tr": "Besmeleyi unutan sonradan da söyleyebilir."
+      },
+      "correct": true
+    },
+    {
+      "id": "q6",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Welche zwei Namen Allahs stehen in der Bismillah?",
+        "tr": "Besmelede Allah'ın hangi iki ismi geçer?"
+      },
+      "options": [
+        {
+          "de": "ar-Rahman und ar-Rahim",
+          "tr": "er-Rahmân ve er-Rahîm"
+        },
+        {
+          "de": "al-Malik und al-Quddus",
+          "tr": "el-Melik ve el-Kuddûs"
+        },
+        {
+          "de": "as-Salam und al-Mu'min",
+          "tr": "es-Selâm ve el-Mü'min"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q7",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Die Sure at-Tauba beginnt mit der Bismillah.",
+        "tr": "Tevbe Suresi besmeleyle başlar."
+      },
+      "correct": false
+    },
+    {
+      "id": "q8",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Woran erinnert uns die Bismillah?",
+        "tr": "Besmele bize neyi hatırlatır?"
+      },
+      "options": [
+        {
+          "de": "gut zu beginnen und Gutes zu tun",
+          "tr": "güzel başlamayı ve iyilik yapmayı"
+        },
+        {
+          "de": "schnell zu essen",
+          "tr": "hızlı yemeyi"
+        },
+        {
+          "de": "laut zu sein",
+          "tr": "gürültü yapmayı"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

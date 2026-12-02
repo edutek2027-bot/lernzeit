@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w02",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 2,
   "emoji": "🌍",
@@ -77,6 +77,45 @@
       "explanation": {
         "de": "„Alhamdulillah“ heißt „Gott sei Dank“. Wir sagen es, wenn wir dankbar sind.",
         "tr": "\"Elhamdülillah\", \"Hamd Allah'a mahsustur\" demektir. Şükrettiğimizde söyleriz."
+      }
+    },
+    {
+      "id": "lesetext-2",
+      "type": "text",
+      "title": {
+        "de": "Zeichen der Schöpfung",
+        "tr": "Yaratılışın işaretleri"
+      },
+      "paragraphs": [
+        {
+          "de": "Im Koran heißt es: In der Erschaffung der Himmel und der Erde und im Wechsel von Tag und Nacht sind Zeichen (3:190).",
+          "tr": "Kur'an'da şöyle buyrulur: Göklerin ve yerin yaratılışında, gece ile gündüzün birbirini izlemesinde işaretler vardır (3:190)."
+        },
+        {
+          "de": "Jeder Tag zeigt uns Wunder: ein Samen wird zu einem Baum, Regen lässt Blumen wachsen, Bienen machen Honig.",
+          "tr": "Her gün bize mucizeler gösterir: Bir tohum ağaca dönüşür, yağmur çiçekleri büyütür, arılar bal yapar."
+        },
+        {
+          "de": "Allah hat uns alles anvertraut. Darum passen wir auf Tiere, Pflanzen und Wasser auf.",
+          "tr": "Allah her şeyi bize emanet etti. Bu yüzden hayvanlara, bitkilere ve suya iyi bakarız."
+        },
+        {
+          "de": "Wir sagen danke mit Worten – „Alhamdulillah“ – und mit Taten, wenn wir die Natur schützen.",
+          "tr": "Teşekkürümüzü sözle – \"Elhamdülillah\" diyerek – ve doğayı koruyarak davranışlarımızla gösteririz."
+        }
+      ]
+    },
+    {
+      "id": "begriff-schoepfung",
+      "type": "concept",
+      "emoji": "🌍",
+      "term": {
+        "de": "die Schöpfung",
+        "tr": "Yaratılış"
+      },
+      "explanation": {
+        "de": "Alles, was Allah erschaffen hat: Himmel, Erde, Tiere, Pflanzen und Menschen.",
+        "tr": "Allah'ın yarattığı her şey: gök, yer, hayvanlar, bitkiler ve insanlar."
       }
     },
     {
@@ -176,6 +215,150 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wer hat die Sonne und den Mond erschaffen?",
+        "tr": "Güneşi ve ayı kim yarattı?"
+      },
+      "options": [
+        {
+          "de": "Allah",
+          "tr": "Allah"
+        },
+        {
+          "de": "die Menschen",
+          "tr": "insanlar"
+        },
+        {
+          "de": "niemand",
+          "tr": "hiç kimse"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was sagen wir, wenn wir dankbar sind?",
+        "tr": "Şükrettiğimizde ne deriz?"
+      },
+      "options": [
+        {
+          "de": "Alhamdulillah",
+          "tr": "Elhamdülillah"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        },
+        {
+          "de": "Hallo",
+          "tr": "Merhaba"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Auch mich hat Allah erschaffen.",
+        "tr": "Beni de Allah yarattı."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie nennen wir Allah, weil er alles erschaffen hat?",
+        "tr": "Her şeyi yarattığı için Allah'a ne deriz?"
+      },
+      "options": [
+        {
+          "de": "den Schöpfer",
+          "tr": "Yaratıcı"
+        },
+        {
+          "de": "den Bäcker",
+          "tr": "fırıncı"
+        },
+        {
+          "de": "den Lehrer",
+          "tr": "öğretmen"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wir dürfen Müll in den Fluss werfen.",
+        "tr": "Çöpleri nehre atabiliriz."
+      },
+      "correct": false
+    },
+    {
+      "id": "q6",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was wird aus einem kleinen Samen?",
+        "tr": "Küçük bir tohumdan ne olur?"
+      },
+      "options": [
+        {
+          "de": "ein Baum oder eine Pflanze",
+          "tr": "bir ağaç ya da bitki"
+        },
+        {
+          "de": "ein Stein",
+          "tr": "bir taş"
+        },
+        {
+          "de": "ein Auto",
+          "tr": "bir araba"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q7",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Im Wechsel von Tag und Nacht sind Zeichen für uns.",
+        "tr": "Gece ile gündüzün birbirini izlemesinde bizim için işaretler vardır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q8",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie können wir mit Taten danke sagen?",
+        "tr": "Teşekkürümüzü davranışla nasıl gösterebiliriz?"
+      },
+      "options": [
+        {
+          "de": "die Natur schützen",
+          "tr": "doğayı korumak"
+        },
+        {
+          "de": "Blumen abreißen",
+          "tr": "çiçekleri koparmak"
+        },
+        {
+          "de": "Wasser verschwenden",
+          "tr": "suyu israf etmek"
+        }
+      ],
+      "correct": 0
     }
   ]
 }

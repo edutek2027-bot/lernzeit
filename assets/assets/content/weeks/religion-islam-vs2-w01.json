@@ -1,6 +1,6 @@
 {
   "id": "religion-islam-vs2-w01",
-  "version": 1,
+  "version": 2,
   "courseId": "religion-islam-vs2-2026-27",
   "week": 1,
   "emoji": "🤝",
@@ -64,6 +64,45 @@
       "explanation": {
         "de": "Mit „As-salamu alaikum“ wünschen wir einem anderen Menschen Frieden. Die Antwort lautet „Wa alaikum as-salam“.",
         "tr": "\"Esselâmu aleyküm\" diyerek karşımızdakine esenlik dileriz. Cevabı \"Ve aleyküm selam\"dır."
+      }
+    },
+    {
+      "id": "lesetext-2",
+      "type": "text",
+      "title": {
+        "de": "So begrüßen wir einander",
+        "tr": "Böyle selamlaşırız"
+      },
+      "paragraphs": [
+        {
+          "de": "Wer den Salam sagt, wünscht dem anderen Frieden. Der Prophet sagte: Wer zuerst grüßt, ist Allah am nächsten.",
+          "tr": "Selam veren, karşısındakine barış diler. Peygamberimiz şöyle buyurdu: Önce selam veren, Allah'a en yakın olandır."
+        },
+        {
+          "de": "Die Antwort lautet: „Wa alaikum as-salam“ – und mit dir sei Friede. Man kann auch ein bisschen mehr zurückwünschen.",
+          "tr": "Cevabı şudur: \"Ve aleyküm selam\" – barış seninle de olsun. Daha güzeliyle de karşılık verilebilir."
+        },
+        {
+          "de": "In unserer Klasse sprechen Kinder viele Sprachen: Deutsch, Türkisch, Bosnisch, Arabisch … Jede Sprache ist ein Geschenk.",
+          "tr": "Sınıfımızdaki çocuklar birçok dil konuşur: Almanca, Türkçe, Boşnakça, Arapça… Her dil bir hediyedir."
+        },
+        {
+          "de": "Wir lernen die Namen der anderen und helfen einander. So wird aus vielen Kindern eine Gemeinschaft.",
+          "tr": "Birbirimizin adını öğrenir ve birbirimize yardım ederiz. Böylece birçok çocuktan bir topluluk olur."
+        }
+      ]
+    },
+    {
+      "id": "begriff-gemeinschaft",
+      "type": "concept",
+      "emoji": "🤝",
+      "term": {
+        "de": "die Gemeinschaft",
+        "tr": "Topluluk"
+      },
+      "explanation": {
+        "de": "Eine Gemeinschaft sind Menschen, die zusammengehören und einander helfen.",
+        "tr": "Topluluk, birbirine ait olan ve birbirine yardım eden insanlardır."
       }
     }
   ],
@@ -137,6 +176,136 @@
           }
         }
       ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was bedeutet „As-salamu alaikum“?",
+        "tr": "\"Esselâmu aleyküm\" ne demektir?"
+      },
+      "options": [
+        {
+          "de": "Friede sei mit dir",
+          "tr": "Barış seninle olsun"
+        },
+        {
+          "de": "Guten Appetit",
+          "tr": "Afiyet olsun"
+        },
+        {
+          "de": "Gute Nacht",
+          "tr": "İyi geceler"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Wie antwortet man auf den Salam?",
+        "tr": "Selama nasıl karşılık verilir?"
+      },
+      "options": [
+        {
+          "de": "Wa alaikum as-salam",
+          "tr": "Ve aleyküm selam"
+        },
+        {
+          "de": "Bismillah",
+          "tr": "Bismillah"
+        },
+        {
+          "de": "Tschüss",
+          "tr": "Hoşça kal"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q3",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Allah hat jeden Menschen einzigartig erschaffen.",
+        "tr": "Allah her insanı eşsiz yarattı."
+      },
+      "correct": true
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Warum hat Allah die Menschen in Völker erschaffen?",
+        "tr": "Allah insanları neden milletler hâlinde yarattı?"
+      },
+      "options": [
+        {
+          "de": "damit sie einander kennenlernen",
+          "tr": "birbirlerini tanısınlar diye"
+        },
+        {
+          "de": "damit sie streiten",
+          "tr": "kavga etsinler diye"
+        },
+        {
+          "de": "ohne Grund",
+          "tr": "sebepsiz"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q5",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Wer zuerst grüßt, ist Allah am nächsten.",
+        "tr": "Önce selam veren Allah'a en yakın olandır."
+      },
+      "correct": true
+    },
+    {
+      "id": "q6",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Nur Kinder mit derselben Sprache gehören zur Klasse.",
+        "tr": "Sadece aynı dili konuşan çocuklar sınıfa aittir."
+      },
+      "correct": false
+    },
+    {
+      "id": "q7",
+      "type": "multipleChoice",
+      "prompt": {
+        "de": "Was ist eine Gemeinschaft?",
+        "tr": "Topluluk nedir?"
+      },
+      "options": [
+        {
+          "de": "Menschen, die zusammengehören und einander helfen",
+          "tr": "birbirine ait olan ve yardımlaşan insanlar"
+        },
+        {
+          "de": "ein Spielzeug",
+          "tr": "bir oyuncak"
+        },
+        {
+          "de": "ein Land",
+          "tr": "bir ülke"
+        }
+      ],
+      "correct": 0
+    },
+    {
+      "id": "q8",
+      "type": "trueFalse",
+      "statement": {
+        "de": "Jedes Kind hat eigene Talente.",
+        "tr": "Her çocuğun kendine özgü yetenekleri vardır."
+      },
+      "correct": true
     }
   ]
 }
