@@ -5,68 +5,6 @@
   "title": "Buchstabenreise",
   "letters": [
     {
-      "id": "m",
-      "upper": "M",
-      "lower": "m",
-      "anchor": {
-        "word": "Maus",
-        "emoji": "🐭"
-      },
-      "facts": [
-        "Die Maus ist klein und flink.",
-        "Sie hat große Ohren und einen langen Schwanz.",
-        "Sie knabbert gern an Körnern."
-      ],
-      "moreWords": [
-        {
-          "word": "Mond",
-          "emoji": "🌙"
-        },
-        {
-          "word": "Milch",
-          "emoji": "🥛"
-        },
-        {
-          "word": "Melone",
-          "emoji": "🍉"
-        }
-      ],
-      "detective": [
-        {
-          "word": "Maus",
-          "emoji": "🐭",
-          "pos": "start"
-        },
-        {
-          "word": "Mond",
-          "emoji": "🌙",
-          "pos": "start"
-        },
-        {
-          "word": "Lama",
-          "emoji": "🦙",
-          "pos": "middle"
-        },
-        {
-          "word": "Blume",
-          "emoji": "🌸",
-          "pos": "middle"
-        },
-        {
-          "word": "Baum",
-          "emoji": "🌳",
-          "pos": "end"
-        },
-        {
-          "word": "Lamm",
-          "emoji": "🐑",
-          "pos": "end"
-        }
-      ],
-      "syllables": [],
-      "words": []
-    },
-    {
       "id": "a",
       "upper": "A",
       "lower": "a",
@@ -125,16 +63,70 @@
           "pos": "end"
         }
       ],
-      "syllables": [
-        "Ma",
-        "am"
+      "syllables": [],
+      "words": []
+    },
+    {
+      "id": "e",
+      "upper": "E",
+      "lower": "e",
+      "anchor": {
+        "word": "Elefant",
+        "emoji": "🐘"
+      },
+      "facts": [
+        "Der Elefant ist das größte Tier an Land.",
+        "Mit seinem langen Rüssel kann er greifen, trinken und sich duschen.",
+        "Elefanten leben in Familien. Die älteste Elefantenkuh führt die Gruppe."
       ],
-      "words": [
+      "moreWords": [
         {
-          "word": "Ma-ma",
-          "emoji": "👩"
+          "word": "Ente",
+          "emoji": "🦆"
+        },
+        {
+          "word": "Erdbeere",
+          "emoji": "🍓"
+        },
+        {
+          "word": "Engel",
+          "emoji": "👼"
         }
-      ]
+      ],
+      "detective": [
+        {
+          "word": "Erdnuss",
+          "emoji": "🥜",
+          "pos": "start"
+        },
+        {
+          "word": "Stern",
+          "emoji": "⭐",
+          "pos": "middle"
+        },
+        {
+          "word": "Bett",
+          "emoji": "🛏️",
+          "pos": "middle"
+        },
+        {
+          "word": "Herz",
+          "emoji": "❤️",
+          "pos": "middle"
+        },
+        {
+          "word": "Hase",
+          "emoji": "🐰",
+          "pos": "end"
+        },
+        {
+          "word": "Rose",
+          "emoji": "🌹",
+          "pos": "end"
+        }
+      ],
+      "syllables": [],
+      "words": []
     },
     {
       "id": "i",
@@ -195,23 +187,8 @@
           "pos": "end"
         }
       ],
-      "syllables": [
-        "Mi",
-        "im",
-        "Ma"
-      ],
-      "words": [
-        {
-          "word": "Mi-mi"
-        },
-        {
-          "word": "Mi-a"
-        },
-        {
-          "word": "Ma-ma",
-          "emoji": "👩"
-        }
-      ]
+      "syllables": [],
+      "words": []
     },
     {
       "id": "o",
@@ -272,26 +249,164 @@
           "pos": "end"
         }
       ],
+      "syllables": [],
+      "words": []
+    },
+    {
+      "id": "u",
+      "upper": "U",
+      "lower": "u",
+      "anchor": {
+        "word": "Uhu",
+        "emoji": "🦉"
+      },
+      "facts": [
+        "Der Uhu ist eine große Eule. Er lebt auch in Österreich.",
+        "Am Tag schläft er, in der Nacht ist er wach.",
+        "Er ruft: „Uhu, uhu!“ Daher hat er seinen Namen.",
+        "Mit seinen großen Augen sieht er auch im Dunkeln gut."
+      ],
+      "moreWords": [
+        {
+          "word": "Uhr",
+          "emoji": "⌚"
+        },
+        {
+          "word": "Ufo",
+          "emoji": "🛸"
+        },
+        {
+          "word": "U-Bahn",
+          "emoji": "🚇"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Ufo",
+          "emoji": "🛸",
+          "pos": "start"
+        },
+        {
+          "word": "Uhr",
+          "emoji": "⌚",
+          "pos": "start"
+        },
+        {
+          "word": "Mund",
+          "emoji": "👄",
+          "pos": "middle"
+        },
+        {
+          "word": "Hund",
+          "emoji": "🐶",
+          "pos": "middle"
+        },
+        {
+          "word": "Kakadu",
+          "emoji": "🦜",
+          "pos": "end"
+        },
+        {
+          "word": "Kanu",
+          "emoji": "🛶",
+          "pos": "end"
+        }
+      ],
+      "syllables": [],
+      "words": []
+    },
+    {
+      "id": "m",
+      "upper": "M",
+      "lower": "m",
+      "anchor": {
+        "word": "Maus",
+        "emoji": "🐭"
+      },
+      "facts": [
+        "Die Maus ist klein und flink.",
+        "Sie hat große Ohren und einen langen Schwanz.",
+        "Sie knabbert gern an Körnern."
+      ],
+      "moreWords": [
+        {
+          "word": "Mond",
+          "emoji": "🌙"
+        },
+        {
+          "word": "Milch",
+          "emoji": "🥛"
+        },
+        {
+          "word": "Melone",
+          "emoji": "🍉"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Maus",
+          "emoji": "🐭",
+          "pos": "start"
+        },
+        {
+          "word": "Mond",
+          "emoji": "🌙",
+          "pos": "start"
+        },
+        {
+          "word": "Lama",
+          "emoji": "🦙",
+          "pos": "middle"
+        },
+        {
+          "word": "Blume",
+          "emoji": "🌸",
+          "pos": "middle"
+        },
+        {
+          "word": "Baum",
+          "emoji": "🌳",
+          "pos": "end"
+        },
+        {
+          "word": "Lamm",
+          "emoji": "🐑",
+          "pos": "end"
+        }
+      ],
       "syllables": [
+        "Ma",
         "Mo",
         "Mi",
-        "Ma",
-        "Om"
+        "Mu",
+        "Me",
+        "am",
+        "om",
+        "im"
       ],
       "words": [
+        {
+          "word": "Ma-ma",
+          "emoji": "👩"
+        },
         {
           "word": "O-ma",
           "emoji": "👵"
         },
         {
-          "word": "Mo-mo"
+          "word": "O-mi"
+        },
+        {
+          "word": "Mi-mi"
         },
         {
           "word": "Mi-a"
         },
         {
-          "word": "Ma-ma",
-          "emoji": "👩"
+          "word": "Em-ma"
+        },
+        {
+          "word": "Mo-mo"
         }
       ]
     },
@@ -356,9 +471,13 @@
       ],
       "syllables": [
         "La",
-        "Li",
         "Lo",
-        "Al"
+        "Li",
+        "Lu",
+        "Le",
+        "al",
+        "ol",
+        "el"
       ],
       "words": [
         {
@@ -378,104 +497,16 @@
           "emoji": "⛰️"
         },
         {
+          "word": "U-li"
+        },
+        {
           "word": "Mi-la"
         },
         {
           "word": "Lo-la"
         },
         {
-          "word": "O-ma",
-          "emoji": "👵"
-        }
-      ]
-    },
-    {
-      "id": "u",
-      "upper": "U",
-      "lower": "u",
-      "anchor": {
-        "word": "Uhu",
-        "emoji": "🦉"
-      },
-      "facts": [
-        "Der Uhu ist eine große Eule. Er lebt auch in Österreich.",
-        "Am Tag schläft er, in der Nacht ist er wach.",
-        "Er ruft: „Uhu, uhu!“ Daher hat er seinen Namen.",
-        "Mit seinen großen Augen sieht er auch im Dunkeln gut."
-      ],
-      "moreWords": [
-        {
-          "word": "Uhr",
-          "emoji": "⌚"
-        },
-        {
-          "word": "Ufo",
-          "emoji": "🛸"
-        },
-        {
-          "word": "U-Bahn",
-          "emoji": "🚇"
-        }
-      ],
-      "detective": [
-        {
-          "word": "Ufo",
-          "emoji": "🛸",
-          "pos": "start"
-        },
-        {
-          "word": "Uhr",
-          "emoji": "⌚",
-          "pos": "start"
-        },
-        {
-          "word": "Mund",
-          "emoji": "👄",
-          "pos": "middle"
-        },
-        {
-          "word": "Hund",
-          "emoji": "🐶",
-          "pos": "middle"
-        },
-        {
-          "word": "Kakadu",
-          "emoji": "🦜",
-          "pos": "end"
-        },
-        {
-          "word": "Kanu",
-          "emoji": "🛶",
-          "pos": "end"
-        }
-      ],
-      "syllables": [
-        "Mu",
-        "Lu",
-        "Ul",
-        "Li"
-      ],
-      "words": [
-        {
-          "word": "U-li"
-        },
-        {
-          "word": "Lu-la"
-        },
-        {
-          "word": "Mu-li"
-        },
-        {
-          "word": "La-ma",
-          "emoji": "🦙"
-        },
-        {
-          "word": "Lol-li",
-          "emoji": "🍭"
-        },
-        {
-          "word": "O-ma",
-          "emoji": "👵"
+          "word": "El-la"
         }
       ]
     },
@@ -561,91 +592,6 @@
         {
           "word": "O-ma",
           "emoji": "👵"
-        }
-      ]
-    },
-    {
-      "id": "e",
-      "upper": "E",
-      "lower": "e",
-      "anchor": {
-        "word": "Elefant",
-        "emoji": "🐘"
-      },
-      "facts": [
-        "Der Elefant ist das größte Tier an Land.",
-        "Mit seinem langen Rüssel kann er greifen, trinken und sich duschen.",
-        "Elefanten leben in Familien. Die älteste Elefantenkuh führt die Gruppe."
-      ],
-      "moreWords": [
-        {
-          "word": "Ente",
-          "emoji": "🦆"
-        },
-        {
-          "word": "Erdbeere",
-          "emoji": "🍓"
-        },
-        {
-          "word": "Engel",
-          "emoji": "👼"
-        }
-      ],
-      "detective": [
-        {
-          "word": "Erdnuss",
-          "emoji": "🥜",
-          "pos": "start"
-        },
-        {
-          "word": "Stern",
-          "emoji": "⭐",
-          "pos": "middle"
-        },
-        {
-          "word": "Bett",
-          "emoji": "🛏️",
-          "pos": "middle"
-        },
-        {
-          "word": "Herz",
-          "emoji": "❤️",
-          "pos": "middle"
-        },
-        {
-          "word": "Hase",
-          "emoji": "🐰",
-          "pos": "end"
-        },
-        {
-          "word": "Rose",
-          "emoji": "🌹",
-          "pos": "end"
-        }
-      ],
-      "syllables": [
-        "Le",
-        "Me",
-        "Se",
-        "el"
-      ],
-      "words": [
-        {
-          "word": "Am-sel",
-          "emoji": "🐦"
-        },
-        {
-          "word": "Mu-se-um",
-          "emoji": "🏛️"
-        },
-        {
-          "word": "Sem-mel"
-        },
-        {
-          "word": "E-mil"
-        },
-        {
-          "word": "E-la"
         }
       ]
     },
@@ -1569,6 +1515,644 @@
           "word": "Wir- fah-ren- Au-to."
         }
       ]
+    }
+  ],
+  "wordBank": [
+    {
+      "word": "Ma-ma",
+      "emoji": "👩"
+    },
+    {
+      "word": "O-ma",
+      "emoji": "👵"
+    },
+    {
+      "word": "O-mi"
+    },
+    {
+      "word": "Mi-mi"
+    },
+    {
+      "word": "Mi-a"
+    },
+    {
+      "word": "Em-ma"
+    },
+    {
+      "word": "Mo-mo"
+    },
+    {
+      "word": "Ma-mi"
+    },
+    {
+      "word": "La-ma",
+      "emoji": "🦙"
+    },
+    {
+      "word": "Lol-li",
+      "emoji": "🍭"
+    },
+    {
+      "word": "li-la",
+      "emoji": "💜"
+    },
+    {
+      "word": "Alm",
+      "emoji": "⛰️"
+    },
+    {
+      "word": "Mi-la"
+    },
+    {
+      "word": "Lo-la"
+    },
+    {
+      "word": "U-li"
+    },
+    {
+      "word": "El-la"
+    },
+    {
+      "word": "Ol-li"
+    },
+    {
+      "word": "Lu-la"
+    },
+    {
+      "word": "Al-le"
+    },
+    {
+      "word": "Lil-li"
+    },
+    {
+      "word": "Li-sa"
+    },
+    {
+      "word": "Su-si"
+    },
+    {
+      "word": "Sa-la-mi"
+    },
+    {
+      "word": "Am-sel",
+      "emoji": "🐦"
+    },
+    {
+      "word": "Mu-se-um",
+      "emoji": "🏛️"
+    },
+    {
+      "word": "Sem-mel"
+    },
+    {
+      "word": "Mus"
+    },
+    {
+      "word": "Os-lo"
+    },
+    {
+      "word": "Lo-se"
+    },
+    {
+      "word": "Sa-mi"
+    },
+    {
+      "word": "Ol-sa"
+    },
+    {
+      "word": "Na-se",
+      "emoji": "👃"
+    },
+    {
+      "word": "Son-ne",
+      "emoji": "☀️"
+    },
+    {
+      "word": "Me-lo-ne",
+      "emoji": "🍉"
+    },
+    {
+      "word": "A-na-nas",
+      "emoji": "🍍"
+    },
+    {
+      "word": "Li-ne-al",
+      "emoji": "📏"
+    },
+    {
+      "word": "Ni-na"
+    },
+    {
+      "word": "Mo-na"
+    },
+    {
+      "word": "An-na"
+    },
+    {
+      "word": "Lu-na"
+    },
+    {
+      "word": "Nest"
+    },
+    {
+      "word": "Ne-le"
+    },
+    {
+      "word": "Ma-non"
+    },
+    {
+      "word": "Ro-se",
+      "emoji": "🌹"
+    },
+    {
+      "word": "Rol-ler",
+      "emoji": "🛴"
+    },
+    {
+      "word": "Ra-sen"
+    },
+    {
+      "word": "Sa-ra"
+    },
+    {
+      "word": "La-ra"
+    },
+    {
+      "word": "Ma-ri-o"
+    },
+    {
+      "word": "Ro-man"
+    },
+    {
+      "word": "Ri-na"
+    },
+    {
+      "word": "Rum"
+    },
+    {
+      "word": "Mar-mor"
+    },
+    {
+      "word": "Re-sl"
+    },
+    {
+      "word": "Ar-ne"
+    },
+    {
+      "word": "To-ma-te",
+      "emoji": "🍅"
+    },
+    {
+      "word": "Ten-nis",
+      "emoji": "🎾"
+    },
+    {
+      "word": "Ot-ter",
+      "emoji": "🦦"
+    },
+    {
+      "word": "Tor",
+      "emoji": "🥅"
+    },
+    {
+      "word": "Ti-mo"
+    },
+    {
+      "word": "Tan-te"
+    },
+    {
+      "word": "Tor-te",
+      "emoji": "🎂"
+    },
+    {
+      "word": "Tas-se",
+      "emoji": "☕"
+    },
+    {
+      "word": "Rat-te",
+      "emoji": "🐀"
+    },
+    {
+      "word": "Mo-tor"
+    },
+    {
+      "word": "Na-tur"
+    },
+    {
+      "word": "Ot-to"
+    },
+    {
+      "word": "Lot-te"
+    },
+    {
+      "word": "Tal"
+    },
+    {
+      "word": "Ti-na"
+    },
+    {
+      "word": "Mut-ter"
+    },
+    {
+      "word": "Lam-pe",
+      "emoji": "💡"
+    },
+    {
+      "word": "U-li- malt.",
+      "emoji": "🎨"
+    },
+    {
+      "word": "Ti-mo- turnt.",
+      "emoji": "🤸"
+    },
+    {
+      "word": "Ot-to- rennt."
+    },
+    {
+      "word": "Ma-ma- ist- nett."
+    },
+    {
+      "word": "Ti-na- isst- To-ma-ten."
+    },
+    {
+      "word": "So-fa",
+      "emoji": "🛋️"
+    },
+    {
+      "word": "Fo-to",
+      "emoji": "📷"
+    },
+    {
+      "word": "Af-fe",
+      "emoji": "🐒"
+    },
+    {
+      "word": "E-le-fant",
+      "emoji": "🐘"
+    },
+    {
+      "word": "Ta-fel"
+    },
+    {
+      "word": "O-fen"
+    },
+    {
+      "word": "Film",
+      "emoji": "🎞️"
+    },
+    {
+      "word": "Mo-fa",
+      "emoji": "🛵"
+    },
+    {
+      "word": "Fell"
+    },
+    {
+      "word": "Fa-mi-li-e"
+    },
+    {
+      "word": "Fass"
+    },
+    {
+      "word": "Elf"
+    },
+    {
+      "word": "Ma-ma- ruft."
+    },
+    {
+      "word": "Was-ser",
+      "emoji": "💧"
+    },
+    {
+      "word": "Wol-le",
+      "emoji": "🧶"
+    },
+    {
+      "word": "Waf-fel",
+      "emoji": "🧇"
+    },
+    {
+      "word": "Wurm",
+      "emoji": "🪱"
+    },
+    {
+      "word": "Wan-ne",
+      "emoji": "🛁"
+    },
+    {
+      "word": "Wal",
+      "emoji": "🐳"
+    },
+    {
+      "word": "Wolf",
+      "emoji": "🐺"
+    },
+    {
+      "word": "Wel-le",
+      "emoji": "🌊"
+    },
+    {
+      "word": "We-sen"
+    },
+    {
+      "word": "Wa-ren"
+    },
+    {
+      "word": "Es- ist- warm."
+    },
+    {
+      "word": "Wo- ist- O-ma?"
+    },
+    {
+      "word": "Ho-se",
+      "emoji": "👖"
+    },
+    {
+      "word": "Hut",
+      "emoji": "👒"
+    },
+    {
+      "word": "Helm",
+      "emoji": "⛑️"
+    },
+    {
+      "word": "Ham-mer",
+      "emoji": "🔨"
+    },
+    {
+      "word": "Ha-se",
+      "emoji": "🐰"
+    },
+    {
+      "word": "U-hu",
+      "emoji": "🦉"
+    },
+    {
+      "word": "Hahn",
+      "emoji": "🐓"
+    },
+    {
+      "word": "Ho-tel",
+      "emoji": "🏨"
+    },
+    {
+      "word": "Hum-mer",
+      "emoji": "🦞"
+    },
+    {
+      "word": "Hal-lo"
+    },
+    {
+      "word": "Ha-fen"
+    },
+    {
+      "word": "Herr"
+    },
+    {
+      "word": "Hal-le"
+    },
+    {
+      "word": "Ma-ma- hat- Tee.",
+      "emoji": "☕"
+    },
+    {
+      "word": "U-li- hat- ei-nen- Hut."
+    },
+    {
+      "word": "Eis",
+      "emoji": "🍦"
+    },
+    {
+      "word": "Ei",
+      "emoji": "🥚"
+    },
+    {
+      "word": "Ei-mer",
+      "emoji": "🪣"
+    },
+    {
+      "word": "Sei-fe",
+      "emoji": "🧼"
+    },
+    {
+      "word": "Lei-ter",
+      "emoji": "🪜"
+    },
+    {
+      "word": "Seil",
+      "emoji": "🪢"
+    },
+    {
+      "word": "Mei-se"
+    },
+    {
+      "word": "Rei-se"
+    },
+    {
+      "word": "Hei-mat"
+    },
+    {
+      "word": "Lei-la"
+    },
+    {
+      "word": "Fei-le"
+    },
+    {
+      "word": "Wei-zen"
+    },
+    {
+      "word": "Lei-la- isst- ein- Eis."
+    },
+    {
+      "word": "Do-se",
+      "emoji": "🥫"
+    },
+    {
+      "word": "Di-no",
+      "emoji": "🦕"
+    },
+    {
+      "word": "Del-fin",
+      "emoji": "🐬"
+    },
+    {
+      "word": "Ra-di-o",
+      "emoji": "📻"
+    },
+    {
+      "word": "Nu-deln",
+      "emoji": "🍝"
+    },
+    {
+      "word": "Hund",
+      "emoji": "🐶"
+    },
+    {
+      "word": "Dorf",
+      "emoji": "🏘️"
+    },
+    {
+      "word": "Fe-der",
+      "emoji": "🪶"
+    },
+    {
+      "word": "Hand",
+      "emoji": "✋"
+    },
+    {
+      "word": "Mund",
+      "emoji": "👄"
+    },
+    {
+      "word": "Wind",
+      "emoji": "🌬️"
+    },
+    {
+      "word": "Ei-dot-ter"
+    },
+    {
+      "word": "Lei-der"
+    },
+    {
+      "word": "Der- Hund- ist- da."
+    },
+    {
+      "word": "Dort- ist- ein- Dorf."
+    },
+    {
+      "word": "Ki-wi",
+      "emoji": "🥝"
+    },
+    {
+      "word": "Ra-ke-te",
+      "emoji": "🚀"
+    },
+    {
+      "word": "Kof-fer",
+      "emoji": "🧳"
+    },
+    {
+      "word": "Ka-mel",
+      "emoji": "🐫"
+    },
+    {
+      "word": "Kis-sen"
+    },
+    {
+      "word": "Kuh",
+      "emoji": "🐮"
+    },
+    {
+      "word": "Wol-ke",
+      "emoji": "☁️"
+    },
+    {
+      "word": "Kran",
+      "emoji": "🏗️"
+    },
+    {
+      "word": "Kar-te",
+      "emoji": "🃏"
+    },
+    {
+      "word": "Ko-kos-nuss",
+      "emoji": "🥥"
+    },
+    {
+      "word": "Kro-ne",
+      "emoji": "👑"
+    },
+    {
+      "word": "Kas-ten"
+    },
+    {
+      "word": "Kak-tus",
+      "emoji": "🌵"
+    },
+    {
+      "word": "Ti-mo- ist- krank.",
+      "emoji": "🤒"
+    },
+    {
+      "word": "Haus",
+      "emoji": "🏠"
+    },
+    {
+      "word": "Maus",
+      "emoji": "🐭"
+    },
+    {
+      "word": "Au-to",
+      "emoji": "🚗"
+    },
+    {
+      "word": "Lau-ra"
+    },
+    {
+      "word": "Laus"
+    },
+    {
+      "word": "Faust",
+      "emoji": "✊"
+    },
+    {
+      "word": "Sau-na",
+      "emoji": "🧖"
+    },
+    {
+      "word": "Kau-en"
+    },
+    {
+      "word": "Au-ra"
+    },
+    {
+      "word": "Ei-ne- Maus- im- Haus."
+    },
+    {
+      "word": "Wir- fah-ren- Au-to."
+    },
+    {
+      "word": "O-pa",
+      "emoji": "👴"
+    },
+    {
+      "word": "I-gel",
+      "emoji": "🦔"
+    },
+    {
+      "word": "Ba-na-ne",
+      "emoji": "🍌"
+    },
+    {
+      "word": "Bie-ne",
+      "emoji": "🐝"
+    },
+    {
+      "word": "Schu-le",
+      "emoji": "🏫"
+    },
+    {
+      "word": "Buch",
+      "emoji": "📖"
+    },
+    {
+      "word": "Ze-bra",
+      "emoji": "🦓"
+    },
+    {
+      "word": "Ga-bel",
+      "emoji": "🍴"
+    },
+    {
+      "word": "Ap-fel",
+      "emoji": "🍎"
+    },
+    {
+      "word": "Pup-pe"
+    },
+    {
+      "word": "Ba-by",
+      "emoji": "👶"
     }
   ]
 }
