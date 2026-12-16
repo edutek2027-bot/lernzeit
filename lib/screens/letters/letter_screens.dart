@@ -14,9 +14,13 @@ import '../curriculum/worksheet_screen.dart' show shareOrCopy;
 /// The bundled letter course for Volksschule 1 (German).
 const letterCourseAsset = 'assets/content/letters/de-vs1.json';
 
-Future<LetterCourse> loadLetterCourse(AssetBundle bundle) async => LetterCourse.fromJson(
-  (jsonDecode(await bundle.loadString(letterCourseAsset)) as Map).cast<String, Object?>(),
-);
+/// Decodes the bytes here: [AssetBundle.loadString] moves files over 50 KB
+/// to an isolate, which is slower for this size (and hangs widget tests).
+Future<LetterCourse> loadLetterCourse(AssetBundle bundle) async {
+  final bytes = await bundle.load(letterCourseAsset);
+  final text = utf8.decode(bytes.buffer.asUint8List(bytes.offsetInBytes, bytes.lengthInBytes));
+  return LetterCourse.fromJson((jsonDecode(text) as Map).cast<String, Object?>());
+}
 
 const _tts = 'de-DE';
 const _syllableColors = [Color(0xFF1E63D6), Color(0xFFD62E2E)];
@@ -63,15 +67,19 @@ class _AnlautWord extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final n = unit.upper.length.clamp(1, word.length);
+    // Highlight where the sound is: at the start (Uhu) or inside (Biene).
+    final at = word.toLowerCase().indexOf(unit.lower);
+    final start = at < 0 ? 0 : at;
+    final end = at < 0 ? 1 : at + unit.lower.length;
     return Text.rich(
       TextSpan(
         children: [
+          TextSpan(text: word.substring(0, start)),
           TextSpan(
-            text: word.substring(0, n),
+            text: word.substring(start, end),
             style: const TextStyle(color: Color(0xFFD62E2E)),
           ),
-          TextSpan(text: word.substring(n)),
+          TextSpan(text: word.substring(end)),
         ],
       ),
       style: TextStyle(fontSize: size, fontWeight: FontWeight.w800),
@@ -460,9 +468,9 @@ class _MeetLetterScreenState extends State<MeetLetterScreen> {
 
   String _speech(AppLocalizations l, int page) {
     final u = widget.unit;
-    if (page == 0) return l.letterSoundAs(u.upper, u.anchor.text);
+    if (page == 0) return l.letterSoundAs(u.spoken, u.anchor.text);
     if (page <= u.facts.length) return u.facts[page - 1];
-    return [u.upper, for (final w in u.moreWords) w.text].join(', ');
+    return [u.spoken, for (final w in u.moreWords) w.text].join(', ');
   }
 
   @override
@@ -497,7 +505,7 @@ class _MeetLetterScreenState extends State<MeetLetterScreen> {
           Bobbing(child: Text(u.anchor.emoji!, style: const TextStyle(fontSize: 120))),
           _AnlautWord(u.anchor.text, u, size: 56),
           const SizedBox(height: 8),
-          Text(l.letterSoundAs(u.upper, u.anchor.text), style: text.titleLarge),
+          Text(l.letterSoundAs(u.spoken, u.anchor.text), style: text.titleLarge),
         ],
       );
     } else if (_page <= u.facts.length) {

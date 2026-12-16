@@ -76,6 +76,7 @@ class LetterUnit {
     required this.detective,
     required this.syllables,
     required this.words,
+    this.say,
   });
 
   factory LetterUnit.fromJson(Map<String, Object?> json) {
@@ -109,6 +110,7 @@ class LetterUnit {
       detective: list('detective', DetectiveWord.fromJson),
       syllables: list('syllables', str),
       words: list('words', LetterWord.fromJson),
+      say: json['say'] is String ? json['say'] as String : null,
     );
     if (unit.anchor.emoji == null) {
       throw ContentFormatException('letter $id: the anchor word needs an emoji (picture)');
@@ -131,6 +133,12 @@ class LetterUnit {
 
   /// Words to read – only with letters learned up to here.
   final List<LetterWord> words;
+
+  /// How the speech output should say the sound, where the letters alone
+  /// would be spelled out (e.g. "langes I" for ie). Defaults to [upper].
+  final String? say;
+
+  String get spoken => say ?? upper;
 
   /// Stations that have content (the first letters have no words yet).
   /// Stations from this island's own content; [LetterCourse.stationsOf]
@@ -185,7 +193,15 @@ class LetterCourse {
 
   static const vowels = ['a', 'e', 'i', 'o', 'u', 'ei', 'au', 'eu', 'ie', 'ä', 'ö', 'ü', 'äu'];
 
-  bool _has(LetterWord w, LetterUnit unit) => w.text.toLowerCase().contains(unit.lower);
+  /// Whether [w] contains the sound of [unit] – not as part of a longer
+  /// group ("ch" in "Schule" is "sch", "e" in "Eis" is "ei").
+  bool _has(LetterWord w, LetterUnit unit) {
+    var t = w.text.toLowerCase();
+    for (final g in groups) {
+      if (g != unit.lower && g.contains(unit.lower)) t = t.replaceAll(g, '#');
+    }
+    return t.contains(unit.lower);
+  }
 
   /// Reading practice: words with the new letter first, then all other
   /// readable words to repeat. Duplicates are removed.
@@ -223,8 +239,11 @@ class LetterCourse {
       for (final v in known)
         if (vowels.contains(v)) v,
     ];
+    // Sounds that never start a German syllable (ach, ich – not "Cha").
+    const noOnset = {'ch', 'ck', 'ng', 'ß', 'x'};
     return [
-      for (final v in basic) cap(g + v),
+      if (!noOnset.contains(g))
+        for (final v in basic) cap(g + v),
       // "ah" or "eh" would be a silent h: no closed syllables for H.
       if (g != 'h')
         for (final v in basic)
@@ -313,17 +332,26 @@ class LetterBoard {
         for (final s in [p, p.toLowerCase()])
           if (!_alike(s, up) && !_alike(s, low)) s,
     ]..shuffle(random);
-    // Letter groups (Ei, Au): the classic mix-ups come first (ei/ie, au/eu).
-    final groups = low.length < 2
-        ? const <String>[]
-        : ([
-            for (final g in _groups)
-              if (g.toLowerCase() != low) ...[g, g.toLowerCase()],
-          ]..shuffle(random)).take(4).toList();
-    return [...hits, ...groups, ...others.take(size - targets - groups.length)]..shuffle(random);
+    // The classic mix-ups come first: ei/ie, b/d/p, sch/ch, m/n …
+    final mixups = ([...?_mixups[low]]..shuffle(random)).take(4).toList();
+    final rest = others.where((s) => !mixups.contains(s)).take(size - targets - mixups.length);
+    return [...hits, ...mixups, ...rest]..shuffle(random);
   }
 
-  static const _groups = ['Ie', 'Eu', 'Au', 'Ei'];
+  static const _mixups = {
+    'ei': ['ie', 'Ie', 'eu', 'Eu', 'au', 'Au'],
+    'ie': ['ei', 'Ei', 'eu', 'Eu'],
+    'au': ['eu', 'Eu', 'ei', 'Ei', 'ie', 'Ie'],
+    'b': ['d', 'p', 'q', 'D', 'P'],
+    'd': ['b', 'p', 'q'],
+    'p': ['q', 'b', 'd'],
+    'm': ['n', 'w'],
+    'n': ['m', 'u'],
+    'u': ['n', 'v'],
+    'sch': ['ch', 'Ch', 's', 'S'],
+    'ch': ['sch', 'Sch', 'ck', 'c'],
+    'g': ['q', 'p', 'j'],
+  };
 
   static bool isTarget(LetterUnit unit, String s) => s == unit.upper || s == unit.lower;
 }

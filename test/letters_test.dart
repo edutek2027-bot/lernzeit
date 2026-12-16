@@ -21,6 +21,7 @@ void main() {
         'A', 'E', 'I', 'O', 'U', 'M', 'L', // Phase 1
         'S', 'N', 'R', 'T', 'F', // Phase 2
         'W', 'H', 'Ei', 'D', 'K', 'Au', // Phase 3
+        'Sch', 'G', 'Z', 'Ie', 'B', 'Ch', // Phase 4
       ]);
     });
 
@@ -90,7 +91,13 @@ void main() {
       for (final u in course().letters) {
         expect(u.anchor.emoji, isNotNull);
         expect(u.facts.length, greaterThanOrEqualTo(3), reason: u.upper);
-        expect(u.anchor.text.toLowerCase(), startsWith(u.lower));
+        // Ie and Ch never start a word: Biene, Drache.
+        final anchor = u.anchor.text.toLowerCase();
+        expect(
+          u.id == 'ie' || u.id == 'ch' ? anchor.contains(u.lower) : anchor.startsWith(u.lower),
+          isTrue,
+          reason: u.anchor.text,
+        );
       }
       final uhu = course().letters.firstWhere((u) => u.id == 'u');
       expect(uhu.anchor.text, 'Uhu');
@@ -119,6 +126,28 @@ void main() {
         board.where((s) => const ['Ie', 'ie', 'Eu', 'eu', 'Au', 'au'].contains(s)),
         hasLength(4),
       );
+    });
+
+    test('phase 4: groups are read as one sound', () {
+      final c = course();
+      LetterUnit at(String id) => c.letters.firstWhere((u) => u.id == id);
+      expect(c.readable('Schu-le', at('sch')), isTrue);
+      expect(c.readable('Buch', at('sch')), isFalse, reason: 'B and Ch come later');
+      expect(c.readable('Bie-ne', at('ie')), isFalse, reason: 'B comes after Ie');
+      expect(c.readable('Ku-chen', at('b')), isFalse, reason: 'Ch is the last island');
+      expect(c.readable('Ku-chen', at('ch')), isTrue);
+      // "Schule" has no ch sound; ch never starts a syllable (ach, ich …).
+      final ch = at('ch');
+      final p = c.practiceWords(ch);
+      expect(p.fresh.map((w) => w.text), isNot(contains('Schule')));
+      expect(c.syllableCarpet(ch), ['ach', 'ech', 'ich', 'och', 'uch']);
+      expect(c.readWords(ch).map((w) => w.text), isNot(contains('Fisch')));
+      expect(at('ie').spoken, 'langes I');
+      expect(at('b').spoken, 'B');
+      // b/d/p are the classic mix-up: they are on the B board.
+      final board = LetterBoard.build(at('b'), Random(1));
+      expect(board.where((s) => const ['d', 'p', 'q', 'D', 'P'].contains(s)), hasLength(4));
+      expect(board.where((s) => LetterBoard.isTarget(at('b'), s)), hasLength(LetterBoard.targets));
     });
 
     test('vowels: get to know, listen, find; from M on all six stations', () {

@@ -32,7 +32,7 @@ Fast alle Fibeln folgen denselben didaktischen Regeln. Nach diesen Regeln richte
 | 1 | Sept – Okt | **A, E, I, O, U, M, L** ✅ in der App | Ma Me Mi Mo Mu · Mama, Oma, Omi, Mimi, Mia, Emma, Lama, Lolli, Uli |
 | 2 | Okt – Nov | **S, N, R, T, F** ✅ in der App | Sofa, Nase, Ananas, Roller, Tomate, Elefant, *Uli malt. Timo turnt.* |
 | 3 | Nov – Dez | **W, H, Ei, D, K, Au** ✅ in der App | Wasser, Hose, Uhu, Eis, Seife, Delfin, Rakete, Auto, *Eine Maus im Haus.* |
-| 4 | Jän – Feb | Sch, G, Z, ie, B, Ch | Schule, Gans, Zebra, Biene, Buch |
+| 4 | Jän – Feb | **Sch, G, Z, ie, B, Ch** ✅ in der App | Schule, Fisch, Igel, Zebra, Ziege, Banane, Biene, Buch, Kuchen, *Wir gehen in die Schule.* |
 | 5 | Feb – Apr | P (Opa), Eu, J, Ä, Ö, Ü, St, Sp, Pf, V, ß, Qu, X, Y, C | Pinsel, Eule, Jause, Käse, Öl, Übung, Stern … |
 
 Ab Mai: Lesen von kurzen Sätzen und Texten, Wiederholung unsicherer Buchstaben.
@@ -81,6 +81,11 @@ Die Inseln stehen in `assets/content/letters/de-vs1.json`. Eine neue Insel wird 
 - **Zwielaute und Buchstabengruppen** (ei, au, eu, ie, sch, ch, pf, qu, st/sp am Silbenanfang) gelten erst nach ihrer eigenen Insel als lesbar, auch wenn die Einzelbuchstaben schon bekannt sind. „Eis“ ist also erst nach der Ei-Insel lesbar. Über Silbengrenzen hinweg gilt das nicht (Mu-se-um).
 - **D am Wortende** klingt wie T (Hund), **H nach einem Vokal** ist stumm (Kuh). Der Hör-Detektiv fragt dort nur nach Anfang und Mitte.
 - Beim R nur Wörter mit hörbarem R wählen: Am Wortende klingt R meist wie „a“ (Tiger, Uhr). Deshalb fragt die R-Insel nur nach Anfang und Mitte.
+- **ie und Ch** stehen nie am Wortanfang. Das Ankerwort hat den Laut deshalb in der Mitte (B**ie**ne, Dra**ch**e), und dort wird er rot markiert. Der Hör-Detektiv fragt hier nur nach Mitte und Ende.
+- `say` (optional) legt fest, wie die Sprachausgabe den Laut ansagt, wo sie sonst buchstabieren würde (ie → „langes I“, Ch → „ch“).
+- **Ch beginnt keine Silbe**: Der Silbenteppich der Ch-Insel zeigt nur ach, ech, ich, och, uch.
+- Ein Wort zählt nur dann für einen Laut, wenn er nicht Teil einer längeren Gruppe ist. „Schule“ ist kein Ch-Wort, „Eis“ ist kein E-Wort.
+- **Verwechslungen** kommen beim Buchstaben-Fangen gezielt als falsche Antworten vor: b/d/p/q, m/n, sch/ch, ei/ie/eu/au. So lernt das Kind, genau hinzusehen.
 - Wörter ohne `emoji` (z. B. Namen) werden mit Vorlesen und Selbstkontrolle geübt.
 - `flutter test test/letters_test.dart` prüft, dass nur bekannte Buchstaben gelesen werden und die Hör-Detektiv-Angaben stimmen.
 

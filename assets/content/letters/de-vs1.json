@@ -1515,6 +1515,754 @@
           "word": "Wir- fah-ren- Au-to."
         }
       ]
+    },
+    {
+      "id": "sch",
+      "upper": "Sch",
+      "lower": "sch",
+      "anchor": {
+        "word": "Schildkröte",
+        "emoji": "🐢"
+      },
+      "facts": [
+        "Die Schildkröte trägt ihr Haus immer mit: ihren Panzer.",
+        "Bei Gefahr zieht sie Kopf und Beine in den Panzer.",
+        "Schildkröten können über 100 Jahre alt werden."
+      ],
+      "moreWords": [
+        {
+          "word": "Schule",
+          "emoji": "🏫"
+        },
+        {
+          "word": "Schuh",
+          "emoji": "👟"
+        },
+        {
+          "word": "Schiff",
+          "emoji": "🚢"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Schuh",
+          "emoji": "👟",
+          "pos": "start"
+        },
+        {
+          "word": "Schiff",
+          "emoji": "🚢",
+          "pos": "start"
+        },
+        {
+          "word": "Schnee",
+          "emoji": "❄️",
+          "pos": "start"
+        },
+        {
+          "word": "Tasche",
+          "emoji": "👜",
+          "pos": "middle"
+        },
+        {
+          "word": "Flasche",
+          "emoji": "🍾",
+          "pos": "middle"
+        },
+        {
+          "word": "Muschel",
+          "emoji": "🐚",
+          "pos": "middle"
+        },
+        {
+          "word": "Fisch",
+          "emoji": "🐟",
+          "pos": "end"
+        },
+        {
+          "word": "Frosch",
+          "emoji": "🐸",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Scha",
+        "Scho",
+        "Schi",
+        "Schu",
+        "Sche"
+      ],
+      "words": [
+        {
+          "word": "Schu-le",
+          "emoji": "🏫"
+        },
+        {
+          "word": "Schaf",
+          "emoji": "🐑"
+        },
+        {
+          "word": "Schal",
+          "emoji": "🧣"
+        },
+        {
+          "word": "Ta-sche",
+          "emoji": "👜"
+        },
+        {
+          "word": "Fla-sche",
+          "emoji": "🍾"
+        },
+        {
+          "word": "Mu-schel",
+          "emoji": "🐚"
+        },
+        {
+          "word": "Fisch",
+          "emoji": "🐟"
+        },
+        {
+          "word": "Frosch",
+          "emoji": "🐸"
+        },
+        {
+          "word": "Schuh",
+          "emoji": "👟"
+        },
+        {
+          "word": "Schiff",
+          "emoji": "🚢"
+        },
+        {
+          "word": "Kir-sche",
+          "emoji": "🍒"
+        },
+        {
+          "word": "Du-sche",
+          "emoji": "🚿"
+        },
+        {
+          "word": "Schnee",
+          "emoji": "❄️"
+        },
+        {
+          "word": "Schwein",
+          "emoji": "🐷"
+        },
+        {
+          "word": "Schau,- ein- Schiff!",
+          "emoji": "🚢"
+        },
+        {
+          "word": "Mi-a- hat- ei-ne- Ta-sche.",
+          "emoji": "👜"
+        }
+      ]
+    },
+    {
+      "id": "g",
+      "upper": "G",
+      "lower": "g",
+      "anchor": {
+        "word": "Giraffe",
+        "emoji": "🦒"
+      },
+      "facts": [
+        "Die Giraffe ist das größte Tier der Welt.",
+        "Mit ihrem langen Hals kommt sie an die höchsten Blätter.",
+        "Ihre Zunge ist lang und dunkel."
+      ],
+      "moreWords": [
+        {
+          "word": "Gabel",
+          "emoji": "🍴"
+        },
+        {
+          "word": "Geschenk",
+          "emoji": "🎁"
+        },
+        {
+          "word": "Gurke",
+          "emoji": "🥒"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Gabel",
+          "emoji": "🍴",
+          "pos": "start"
+        },
+        {
+          "word": "Gurke",
+          "emoji": "🥒",
+          "pos": "start"
+        },
+        {
+          "word": "Geschenk",
+          "emoji": "🎁",
+          "pos": "start"
+        },
+        {
+          "word": "Igel",
+          "emoji": "🦔",
+          "pos": "middle"
+        },
+        {
+          "word": "Regen",
+          "emoji": "🌧️",
+          "pos": "middle"
+        },
+        {
+          "word": "Auge",
+          "emoji": "👁️",
+          "pos": "middle"
+        }
+      ],
+      "syllables": [
+        "Ga",
+        "Go",
+        "Gi",
+        "Gu",
+        "Ge"
+      ],
+      "words": [
+        {
+          "word": "I-gel",
+          "emoji": "🦔"
+        },
+        {
+          "word": "Gur-ke",
+          "emoji": "🥒"
+        },
+        {
+          "word": "Re-gen",
+          "emoji": "🌧️"
+        },
+        {
+          "word": "Au-ge",
+          "emoji": "👁️"
+        },
+        {
+          "word": "Gans",
+          "emoji": "🪿"
+        },
+        {
+          "word": "Gras",
+          "emoji": "🌱"
+        },
+        {
+          "word": "Ge-schenk",
+          "emoji": "🎁"
+        },
+        {
+          "word": "Gi-tar-re",
+          "emoji": "🎸"
+        },
+        {
+          "word": "Gi-raf-fe",
+          "emoji": "🦒"
+        },
+        {
+          "word": "Wa-gen"
+        },
+        {
+          "word": "Gold"
+        },
+        {
+          "word": "Gar-ten"
+        },
+        {
+          "word": "Der- I-gel- ist- klein.",
+          "emoji": "🦔"
+        },
+        {
+          "word": "Gi-na- singt.",
+          "emoji": "🎵"
+        }
+      ]
+    },
+    {
+      "id": "z",
+      "upper": "Z",
+      "lower": "z",
+      "anchor": {
+        "word": "Zebra",
+        "emoji": "🦓"
+      },
+      "facts": [
+        "Das Zebra hat schwarze und weiße Streifen.",
+        "Kein Zebra hat die gleichen Streifen wie ein anderes.",
+        "Zebras leben in Herden in Afrika."
+      ],
+      "moreWords": [
+        {
+          "word": "Zahn",
+          "emoji": "🦷"
+        },
+        {
+          "word": "Zitrone",
+          "emoji": "🍋"
+        },
+        {
+          "word": "Zelt",
+          "emoji": "⛺"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Zahn",
+          "emoji": "🦷",
+          "pos": "start"
+        },
+        {
+          "word": "Zug",
+          "emoji": "🚂",
+          "pos": "start"
+        },
+        {
+          "word": "Zelt",
+          "emoji": "⛺",
+          "pos": "start"
+        },
+        {
+          "word": "Katze",
+          "emoji": "🐱",
+          "pos": "middle"
+        },
+        {
+          "word": "Kerze",
+          "emoji": "🕯️",
+          "pos": "middle"
+        },
+        {
+          "word": "Herz",
+          "emoji": "❤️",
+          "pos": "end"
+        },
+        {
+          "word": "Pilz",
+          "emoji": "🍄",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Za",
+        "Zo",
+        "Zi",
+        "Zu",
+        "Ze"
+      ],
+      "words": [
+        {
+          "word": "Zahn",
+          "emoji": "🦷"
+        },
+        {
+          "word": "Zelt",
+          "emoji": "⛺"
+        },
+        {
+          "word": "Zi-tro-ne",
+          "emoji": "🍋"
+        },
+        {
+          "word": "Kat-ze",
+          "emoji": "🐱"
+        },
+        {
+          "word": "Ker-ze",
+          "emoji": "🕯️"
+        },
+        {
+          "word": "Herz",
+          "emoji": "❤️"
+        },
+        {
+          "word": "Salz",
+          "emoji": "🧂"
+        },
+        {
+          "word": "Zug",
+          "emoji": "🚂"
+        },
+        {
+          "word": "Zim-mer"
+        },
+        {
+          "word": "Ze-he"
+        },
+        {
+          "word": "Zoo"
+        },
+        {
+          "word": "Ein- Zelt- im- Wald.",
+          "emoji": "⛺"
+        },
+        {
+          "word": "Zo-e- hat- ei-ne- Kat-ze.",
+          "emoji": "🐱"
+        }
+      ]
+    },
+    {
+      "id": "ie",
+      "upper": "Ie",
+      "lower": "ie",
+      "say": "langes I",
+      "anchor": {
+        "word": "Biene",
+        "emoji": "🐝"
+      },
+      "facts": [
+        "Die Biene sammelt Nektar aus den Blüten.",
+        "Im Bienenstock machen die Bienen Honig.",
+        "Bienen helfen, dass Obst wachsen kann."
+      ],
+      "moreWords": [
+        {
+          "word": "Ziege",
+          "emoji": "🐐"
+        },
+        {
+          "word": "Brief",
+          "emoji": "✉️"
+        },
+        {
+          "word": "Fliege",
+          "emoji": "🪰"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Ziege",
+          "emoji": "🐐",
+          "pos": "middle"
+        },
+        {
+          "word": "Brief",
+          "emoji": "✉️",
+          "pos": "middle"
+        },
+        {
+          "word": "Fliege",
+          "emoji": "🪰",
+          "pos": "middle"
+        },
+        {
+          "word": "Spiegel",
+          "emoji": "🪞",
+          "pos": "middle"
+        },
+        {
+          "word": "Knie",
+          "emoji": "🦵",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Lie",
+        "Sie",
+        "Wie",
+        "Die",
+        "Nie",
+        "Rie"
+      ],
+      "words": [
+        {
+          "word": "Zie-ge",
+          "emoji": "🐐"
+        },
+        {
+          "word": "Flie-ge",
+          "emoji": "🪰"
+        },
+        {
+          "word": "Lied",
+          "emoji": "🎵"
+        },
+        {
+          "word": "Knie",
+          "emoji": "🦵"
+        },
+        {
+          "word": "Tier"
+        },
+        {
+          "word": "Wie-se"
+        },
+        {
+          "word": "Rie-se"
+        },
+        {
+          "word": "Kie-fer"
+        },
+        {
+          "word": "Sie- singt- ein- Lied.",
+          "emoji": "🎵"
+        },
+        {
+          "word": "Die- Flie-ge- fliegt.",
+          "emoji": "🪰"
+        },
+        {
+          "word": "Wir- ge-hen- in- die- Schu-le.",
+          "emoji": "🏫"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "upper": "B",
+      "lower": "b",
+      "anchor": {
+        "word": "Bär",
+        "emoji": "🐻"
+      },
+      "facts": [
+        "Der Bär ist groß und stark und hat ein dickes Fell.",
+        "Bären fressen Beeren, Fische und Honig.",
+        "Im Winter hält der Bär in seiner Höhle Winterruhe."
+      ],
+      "moreWords": [
+        {
+          "word": "Ball",
+          "emoji": "⚽"
+        },
+        {
+          "word": "Banane",
+          "emoji": "🍌"
+        },
+        {
+          "word": "Baum",
+          "emoji": "🌳"
+        },
+        {
+          "word": "Buch",
+          "emoji": "📖"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Ball",
+          "emoji": "⚽",
+          "pos": "start"
+        },
+        {
+          "word": "Banane",
+          "emoji": "🍌",
+          "pos": "start"
+        },
+        {
+          "word": "Baum",
+          "emoji": "🌳",
+          "pos": "start"
+        },
+        {
+          "word": "Zebra",
+          "emoji": "🦓",
+          "pos": "middle"
+        },
+        {
+          "word": "Gabel",
+          "emoji": "🍴",
+          "pos": "middle"
+        },
+        {
+          "word": "Erdbeere",
+          "emoji": "🍓",
+          "pos": "middle"
+        }
+      ],
+      "syllables": [
+        "Ba",
+        "Bo",
+        "Bi",
+        "Bu",
+        "Be"
+      ],
+      "words": [
+        {
+          "word": "Ba-na-ne",
+          "emoji": "🍌"
+        },
+        {
+          "word": "Ball",
+          "emoji": "⚽"
+        },
+        {
+          "word": "Baum",
+          "emoji": "🌳"
+        },
+        {
+          "word": "Bie-ne",
+          "emoji": "🐝"
+        },
+        {
+          "word": "Ga-bel",
+          "emoji": "🍴"
+        },
+        {
+          "word": "Ze-bra",
+          "emoji": "🦓"
+        },
+        {
+          "word": "Bus",
+          "emoji": "🚌"
+        },
+        {
+          "word": "Bal-lon",
+          "emoji": "🎈"
+        },
+        {
+          "word": "Brot",
+          "emoji": "🍞"
+        },
+        {
+          "word": "Brief",
+          "emoji": "✉️"
+        },
+        {
+          "word": "Ro-bo-ter",
+          "emoji": "🤖"
+        },
+        {
+          "word": "Bir-ne",
+          "emoji": "🍐"
+        },
+        {
+          "word": "Bett",
+          "emoji": "🛏️"
+        },
+        {
+          "word": "Bein"
+        },
+        {
+          "word": "Ben- baut- ein- Haus.",
+          "emoji": "🏠"
+        },
+        {
+          "word": "Die- Bie-ne- summt.",
+          "emoji": "🐝"
+        }
+      ]
+    },
+    {
+      "id": "ch",
+      "upper": "Ch",
+      "lower": "ch",
+      "say": "ch",
+      "anchor": {
+        "word": "Drache",
+        "emoji": "🐉"
+      },
+      "facts": [
+        "Den Drachen gibt es nur in Geschichten.",
+        "Im Märchen kann er fliegen und Feuer speien.",
+        "Im Herbst lassen Kinder Drachen aus Papier steigen."
+      ],
+      "moreWords": [
+        {
+          "word": "Buch",
+          "emoji": "📖"
+        },
+        {
+          "word": "Milch",
+          "emoji": "🥛"
+        },
+        {
+          "word": "Kuchen",
+          "emoji": "🍰"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Kuchen",
+          "emoji": "🍰",
+          "pos": "middle"
+        },
+        {
+          "word": "Becher",
+          "emoji": "🥤",
+          "pos": "middle"
+        },
+        {
+          "word": "Buch",
+          "emoji": "📖",
+          "pos": "end"
+        },
+        {
+          "word": "Milch",
+          "emoji": "🥛",
+          "pos": "end"
+        },
+        {
+          "word": "Loch",
+          "emoji": "🕳️",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "ach",
+        "och",
+        "uch",
+        "ich",
+        "ech"
+      ],
+      "words": [
+        {
+          "word": "Buch",
+          "emoji": "📖"
+        },
+        {
+          "word": "Milch",
+          "emoji": "🥛"
+        },
+        {
+          "word": "Ku-chen",
+          "emoji": "🍰"
+        },
+        {
+          "word": "Loch",
+          "emoji": "🕳️"
+        },
+        {
+          "word": "Dach",
+          "emoji": "🏠"
+        },
+        {
+          "word": "la-chen",
+          "emoji": "😂"
+        },
+        {
+          "word": "ko-chen"
+        },
+        {
+          "word": "Tuch"
+        },
+        {
+          "word": "Dra-chen",
+          "emoji": "🪁"
+        },
+        {
+          "word": "Bauch"
+        },
+        {
+          "word": "Nacht",
+          "emoji": "🌙"
+        },
+        {
+          "word": "Licht",
+          "emoji": "💡"
+        },
+        {
+          "word": "Ich- le-se- ein- Buch.",
+          "emoji": "📖"
+        },
+        {
+          "word": "Ich- ma-che- Ku-chen.",
+          "emoji": "🍰"
+        }
+      ]
     }
   ],
   "wordBank": [
@@ -2153,6 +2901,325 @@
     {
       "word": "Ba-by",
       "emoji": "👶"
+    },
+    {
+      "word": "Schaf",
+      "emoji": "🐑"
+    },
+    {
+      "word": "Schal",
+      "emoji": "🧣"
+    },
+    {
+      "word": "Ta-sche",
+      "emoji": "👜"
+    },
+    {
+      "word": "Fla-sche",
+      "emoji": "🍾"
+    },
+    {
+      "word": "Mu-schel",
+      "emoji": "🐚"
+    },
+    {
+      "word": "Fisch",
+      "emoji": "🐟"
+    },
+    {
+      "word": "Frosch",
+      "emoji": "🐸"
+    },
+    {
+      "word": "Schuh",
+      "emoji": "👟"
+    },
+    {
+      "word": "Schiff",
+      "emoji": "🚢"
+    },
+    {
+      "word": "Kir-sche",
+      "emoji": "🍒"
+    },
+    {
+      "word": "Du-sche",
+      "emoji": "🚿"
+    },
+    {
+      "word": "Schnee",
+      "emoji": "❄️"
+    },
+    {
+      "word": "Schwein",
+      "emoji": "🐷"
+    },
+    {
+      "word": "Gur-ke",
+      "emoji": "🥒"
+    },
+    {
+      "word": "Re-gen",
+      "emoji": "🌧️"
+    },
+    {
+      "word": "Au-ge",
+      "emoji": "👁️"
+    },
+    {
+      "word": "Gans",
+      "emoji": "🪿"
+    },
+    {
+      "word": "Gras",
+      "emoji": "🌱"
+    },
+    {
+      "word": "Ge-schenk",
+      "emoji": "🎁"
+    },
+    {
+      "word": "Gi-tar-re",
+      "emoji": "🎸"
+    },
+    {
+      "word": "Gi-raf-fe",
+      "emoji": "🦒"
+    },
+    {
+      "word": "Wa-gen"
+    },
+    {
+      "word": "Gold"
+    },
+    {
+      "word": "Gar-ten"
+    },
+    {
+      "word": "Zahn",
+      "emoji": "🦷"
+    },
+    {
+      "word": "Zelt",
+      "emoji": "⛺"
+    },
+    {
+      "word": "Zi-tro-ne",
+      "emoji": "🍋"
+    },
+    {
+      "word": "Kat-ze",
+      "emoji": "🐱"
+    },
+    {
+      "word": "Ker-ze",
+      "emoji": "🕯️"
+    },
+    {
+      "word": "Herz",
+      "emoji": "❤️"
+    },
+    {
+      "word": "Salz",
+      "emoji": "🧂"
+    },
+    {
+      "word": "Zug",
+      "emoji": "🚂"
+    },
+    {
+      "word": "Zim-mer"
+    },
+    {
+      "word": "Ze-he"
+    },
+    {
+      "word": "Zoo"
+    },
+    {
+      "word": "Zie-ge",
+      "emoji": "🐐"
+    },
+    {
+      "word": "Flie-ge",
+      "emoji": "🪰"
+    },
+    {
+      "word": "Lied",
+      "emoji": "🎵"
+    },
+    {
+      "word": "Knie",
+      "emoji": "🦵"
+    },
+    {
+      "word": "Tier"
+    },
+    {
+      "word": "Wie-se"
+    },
+    {
+      "word": "Rie-se"
+    },
+    {
+      "word": "Kie-fer"
+    },
+    {
+      "word": "Ball",
+      "emoji": "⚽"
+    },
+    {
+      "word": "Baum",
+      "emoji": "🌳"
+    },
+    {
+      "word": "Bus",
+      "emoji": "🚌"
+    },
+    {
+      "word": "Bal-lon",
+      "emoji": "🎈"
+    },
+    {
+      "word": "Brot",
+      "emoji": "🍞"
+    },
+    {
+      "word": "Brief",
+      "emoji": "✉️"
+    },
+    {
+      "word": "Ro-bo-ter",
+      "emoji": "🤖"
+    },
+    {
+      "word": "Bir-ne",
+      "emoji": "🍐"
+    },
+    {
+      "word": "Bett",
+      "emoji": "🛏️"
+    },
+    {
+      "word": "Bein"
+    },
+    {
+      "word": "Milch",
+      "emoji": "🥛"
+    },
+    {
+      "word": "Ku-chen",
+      "emoji": "🍰"
+    },
+    {
+      "word": "Loch",
+      "emoji": "🕳️"
+    },
+    {
+      "word": "Dach",
+      "emoji": "🏠"
+    },
+    {
+      "word": "la-chen",
+      "emoji": "😂"
+    },
+    {
+      "word": "ko-chen"
+    },
+    {
+      "word": "Tuch"
+    },
+    {
+      "word": "Dra-chen",
+      "emoji": "🪁"
+    },
+    {
+      "word": "Bauch"
+    },
+    {
+      "word": "Nacht",
+      "emoji": "🌙"
+    },
+    {
+      "word": "Licht",
+      "emoji": "💡"
+    },
+    {
+      "word": "Schne-cke",
+      "emoji": "🐌"
+    },
+    {
+      "word": "Schlan-ge",
+      "emoji": "🐍"
+    },
+    {
+      "word": "Ge-mü-se",
+      "emoji": "🥦"
+    },
+    {
+      "word": "Hum-mel"
+    },
+    {
+      "word": "Lie-be",
+      "emoji": "❤️"
+    },
+    {
+      "word": "Ru-der"
+    },
+    {
+      "word": "Ber-ge",
+      "emoji": "⛰️"
+    },
+    {
+      "word": "Bo-den"
+    },
+    {
+      "word": "Zu-cker"
+    },
+    {
+      "word": "Bril-le",
+      "emoji": "👓"
+    },
+    {
+      "word": "Ki-no",
+      "emoji": "🎬"
+    },
+    {
+      "word": "Kü-che"
+    },
+    {
+      "word": "Na-del"
+    },
+    {
+      "word": "Ga-bi"
+    },
+    {
+      "word": "Ben"
+    },
+    {
+      "word": "Bel-la"
+    },
+    {
+      "word": "Zo-e"
+    },
+    {
+      "word": "Lie-se"
+    },
+    {
+      "word": "Gi-na"
+    },
+    {
+      "word": "Lu-kas"
+    },
+    {
+      "word": "Sie-ben"
+    },
+    {
+      "word": "Tisch"
+    },
+    {
+      "word": "Kir-che",
+      "emoji": "⛪"
     }
   ]
 }
