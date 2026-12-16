@@ -297,5 +297,12 @@
   "readRight": "Doğru okudum",
   "readAgain": "Tekrar",
   "letterDone": "Harf tamam!",
-  "letterNext": "Böyle devam – sıradaki harf: {letter}"
+  "letterNext": "Böyle devam – sıradaki harf: {letter}",
+  "letterStationPractice": "Okuma alıştırması",
+  "practiceCarpet": "Hece halısı",
+  "practiceNew": "{letter} ile yeni",
+  "practiceRepeat": "Tekrar",
+  "practiceHint": "Her kelimeyi sesli oku. Doğru mu diye dinlemek için üstüne dokun. Her gün birkaç kelime oku – evde de!",
+  "practiceShare": "Ev için okuma listesini paylaş",
+  "practiceDone": "Okumayı bitirdim"
 }

@@ -649,5 +649,19 @@
         "type": "String"
       }
     }
-  }
+  },
+  "letterStationPractice": "Reading practice",
+  "practiceCarpet": "Syllable carpet",
+  "practiceNew": "New with {letter}",
+  "@practiceNew": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceRepeat": "Repeat",
+  "practiceHint": "Read each word aloud. Tap it to hear if you were right. Read a few words every day – at home too!",
+  "practiceShare": "Share the reading list for home",
+  "practiceDone": "Done reading"
 }

@@ -1881,6 +1881,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Keep going – next letter: {letter}'**
   String letterNext(String letter);
+
+  /// No description provided for @letterStationPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading practice'**
+  String get letterStationPractice;
+
+  /// No description provided for @practiceCarpet.
+  ///
+  /// In en, this message translates to:
+  /// **'Syllable carpet'**
+  String get practiceCarpet;
+
+  /// No description provided for @practiceNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New with {letter}'**
+  String practiceNew(String letter);
+
+  /// No description provided for @practiceRepeat.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat'**
+  String get practiceRepeat;
+
+  /// No description provided for @practiceHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Read each word aloud. Tap it to hear if you were right. Read a few words every day – at home too!'**
+  String get practiceHint;
+
+  /// No description provided for @practiceShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share the reading list for home'**
+  String get practiceShare;
+
+  /// No description provided for @practiceDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done reading'**
+  String get practiceDone;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

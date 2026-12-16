@@ -16,10 +16,10 @@ LetterCourse course() => LetterCourse.fromJson(
 
 void main() {
   group('letter course', () {
-    test('order as in a typical Fibel: Dauerlaute and vowels first, then S–F', () {
+    test('order: vowels first, then Dauerlaute, then Stopplaute', () {
       expect(course().letters.map((u) => u.upper), [
-        'M', 'A', 'I', 'O', 'L', 'U', // Phase 1
-        'S', 'E', 'N', 'R', 'T', 'F', // Phase 2
+        'A', 'E', 'I', 'O', 'U', 'M', 'L', // Phase 1
+        'S', 'N', 'R', 'T', 'F', // Phase 2
         'W', 'H', 'Ei', 'D', 'K', 'Au', // Phase 3
       ]);
     });
@@ -51,14 +51,22 @@ void main() {
           expect(c.readable(s, u), isTrue, reason: '${u.upper}: $s');
         }
       }
-      expect(c.readable('Uli', c.letters[4]), isFalse, reason: 'U comes after L');
-      expect(c.readable('Uli', c.letters[5]), isTrue);
+      LetterUnit at(String id) => c.letters.firstWhere((u) => u.id == id);
+      expect(c.readable('Uli', at('m')), isFalse, reason: 'L comes after M');
+      expect(c.readable('Uli', at('l')), isTrue);
+      // The word bank is filtered the same way.
+      for (final u in c.letters) {
+        final p = c.practiceWords(u);
+        for (final w in [...p.fresh, ...p.repeat]) {
+          expect(c.readable(w.syllableText, u), isTrue, reason: '${u.upper}: ${w.text}');
+        }
+      }
       // Diphthongs only after their island, not as single letters.
       final w = c.letters.firstWhere((u) => u.id == 'w');
       final ei = c.letters.firstWhere((u) => u.id == 'ei');
       expect(c.readable('Eis', w), isFalse);
       expect(c.readable('Eis', ei), isTrue);
-      expect(c.readable('Mu-se-um', c.letters.firstWhere((u) => u.id == 'e')), isTrue);
+      expect(c.readable('Mu-se-um', at('s')), isTrue);
       expect(c.readable('Stern', c.letters.last), isFalse, reason: 'St comes in phase 5');
     });
 
@@ -86,7 +94,6 @@ void main() {
       }
       final uhu = course().letters.firstWhere((u) => u.id == 'u');
       expect(uhu.anchor.text, 'Uhu');
-      expect(uhu.words.map((w) => w.text), contains('Uli'));
     });
 
     test('the catch board has 5 targets and no look-alikes (I and l)', () {
@@ -114,18 +121,47 @@ void main() {
       );
     });
 
-    test('the first letter has no syllables or words yet, later ones all stations', () {
+    test('vowels: get to know, listen, find; from M on all six stations', () {
       final c = course();
-      expect(c.letters.first.stations, [
-        LetterStation.meet,
-        LetterStation.listen,
-        LetterStation.find,
-      ]);
-      expect(c.letters.last.stations, LetterStation.values);
+      for (final v in c.letters.take(5)) {
+        expect(c.stationsOf(v), [LetterStation.meet, LetterStation.listen, LetterStation.find]);
+      }
+      for (final u in c.letters.skip(5)) {
+        expect(c.stationsOf(u), LetterStation.values, reason: u.upper);
+      }
+    });
+
+    test('M: a Silbenteppich and many words to read (also at home)', () {
+      final c = course();
+      final m = c.letters.firstWhere((u) => u.id == 'm');
+      expect(c.syllableCarpet(m), ['Ma', 'Me', 'Mi', 'Mo', 'Mu', 'am', 'em', 'im', 'om', 'um']);
+      final words = c.practiceWords(m).fresh.map((w) => w.text);
+      expect(words, containsAll(['Mama', 'Oma', 'Omi', 'Mimi', 'Mia', 'Emma']));
+      // Opa and Uhu come with P and H.
+      expect(words, isNot(contains('Opa')));
+      final h = c.letters.firstWhere((u) => u.id == 'h');
+      expect(c.practiceWords(h).fresh.map((w) => w.text), contains('Uhu'));
+      expect(c.syllableCarpet(h), isNot(contains('ah')), reason: 'silent h');
+    });
+
+    test('every consonant island has many words; the list grows', () {
+      final c = course();
+      var before = 0;
+      for (final u in c.letters.skip(5)) {
+        final p = c.practiceWords(u);
+        expect(p.fresh.length, greaterThanOrEqualTo(6), reason: u.upper);
+        final all = p.fresh.length + p.repeat.length;
+        expect(all, greaterThan(before), reason: u.upper);
+        before = all;
+        expect(c.readWords(u).length, greaterThanOrEqualTo(4), reason: u.upper);
+      }
+      expect(before, greaterThan(120), reason: 'after Au most of the word bank is readable');
     });
   });
 
-  testWidgets('letter U: Uhu, all five stations, letter done', (tester) async {
+  testWidgets('letter M: Maus, all six stations, reading list for home, letter done', (
+    tester,
+  ) async {
     final app = await TestApp.start(
       tester,
       prefs: {
@@ -137,7 +173,7 @@ void main() {
     await app.pump(tester);
     await tester.tap(find.byKey(const Key('letterJourneyButton')));
     await tester.pumpAndSettle();
-    final u = find.byKey(const Key('letter_u'));
+    final u = find.byKey(const Key('letter_m'));
     await tester.scrollUntilVisible(u, 300, scrollable: find.byType(Scrollable).first);
     await tester.pumpAndSettle();
     await tester.tap(u);
@@ -164,14 +200,14 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    // 1. Kennenlernen: "U wie Uhu", the facts, the letter.
+    // 1. Kennenlernen: "M wie Maus", the facts, the letter.
     await openStation(LetterStation.meet);
-    expect(app.speech.spoken.last, 'U wie Uhu');
-    expect(find.text('🦉'), findsWidgets);
+    expect(app.speech.spoken.last, 'M wie Maus');
+    expect(find.text('🐭'), findsWidgets);
     await tester.tap(find.byKey(const Key('meetNext')));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('fact_0')), findsOneWidget);
-    expect(app.speech.spoken.last, startsWith('Der Uhu ist eine große Eule'));
+    expect(app.speech.spoken.last, startsWith('Die Maus ist klein'));
     while (find.byKey(const Key('bigLetter')).evaluate().isEmpty) {
       await tester.tap(find.byKey(const Key('meetNext')));
       await tester.pumpAndSettle();
@@ -181,7 +217,8 @@ void main() {
 
     // 2. Hör-Detektiv: the word is spoken, the child picks the position.
     await openStation(LetterStation.listen);
-    final unit = course().letters.firstWhere((u) => u.id == 'u');
+    final c = course();
+    final unit = c.letters.firstWhere((u) => u.id == 'm');
     for (var i = 0; i < unit.detective.length; i++) {
       final word = app.speech.spoken.last;
       final d = unit.detective.firstWhere((d) => d.word == word);
@@ -191,15 +228,15 @@ void main() {
     }
     await settle();
 
-    // 3. Buchstaben fangen: one wrong tap, then all U and u.
+    // 3. Buchstaben fangen: one wrong tap, then all M and m.
     await openStation(LetterStation.find);
     final bubbles = List.generate(12, (i) => find.byKey(Key('bubble_$i')));
     String label(Finder b) =>
         tester.widget<Text>(find.descendant(of: b, matching: find.byType(Text))).data!;
-    final wrong = bubbles.firstWhere((b) => !['U', 'u'].contains(label(b)));
+    final wrong = bubbles.firstWhere((b) => !['M', 'm'].contains(label(b)));
     await tester.tap(wrong);
     await tester.pumpAndSettle();
-    for (final b in bubbles.where((b) => ['U', 'u'].contains(label(b))).toList()) {
+    for (final b in bubbles.where((b) => ['M', 'm'].contains(label(b))).toList()) {
       await tester.tap(b);
       await tester.pump(const Duration(milliseconds: 300));
     }
@@ -222,7 +259,7 @@ void main() {
 
     // 5. Lesen & Hören: picture words and names (Uli) with self-check.
     await openStation(LetterStation.read);
-    for (var i = 0; i < unit.words.length; i++) {
+    for (var i = 0; i < c.readWords(unit).length; i++) {
       final w = tester.widget<SyllableWord>(find.byKey(const Key('readWord'))).word;
       if (w.emoji != null) {
         await tester.tap(find.byKey(Key('pic_${w.emoji}')));
@@ -237,13 +274,31 @@ void main() {
     }
     await settle();
 
+    // 6. Lesen üben: syllable carpet, many words, list for home.
+    await openStation(LetterStation.practice);
+    await tester.tap(find.byKey(const Key('carpet_Mo')));
+    await tester.pump();
+    expect(app.speech.spoken.last, 'Mo');
+    await tester.tap(find.byKey(const Key('practice_Oma')));
+    await tester.pump();
+    expect(app.speech.spoken.last, 'Oma');
+    final share = find.byKey(const Key('practiceShare'));
+    await tester.ensureVisible(share);
+    await tester.pumpAndSettle();
+    await tester.tap(share);
+    await tester.pumpAndSettle();
+    expect(app.sharing.shared.single, contains('Ma-ma'));
+    expect(app.sharing.shared.single, contains('Ma   Me   Mi'));
+    await tester.tap(find.byKey(const Key('practiceDone')));
+    await settle();
+
     final stars = await tester.runAsync(
       () => app.services.progress.all(ProgressType.letterStation),
     );
-    expect(stars!['u:meet']?.stars, 3);
-    expect(stars['u:find']?.stars, 2, reason: 'one wrong tap');
-    expect(stars['u:read']?.stars, 3);
-    expect(stars.keys.where((k) => k.startsWith('u:')), hasLength(5));
+    expect(stars!['m:meet']?.stars, 3);
+    expect(stars['m:find']?.stars, 2, reason: 'one wrong tap');
+    expect(stars['m:read']?.stars, 3);
+    expect(stars.keys.where((k) => k.startsWith('m:')), hasLength(6));
     await tester.scrollUntilVisible(
       find.byKey(const Key('letterDone')),
       200,

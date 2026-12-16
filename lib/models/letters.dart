@@ -54,7 +54,8 @@ enum LetterStation {
   listen('👂'),
   find('🫧'),
   syllables('🎠'),
-  read('📖');
+  read('📖'),
+  practice('📚');
 
   const LetterStation(this.emoji);
   final String emoji;
@@ -132,6 +133,8 @@ class LetterUnit {
   final List<LetterWord> words;
 
   /// Stations that have content (the first letters have no words yet).
+  /// Stations from this island's own content; [LetterCourse.stationsOf]
+  /// adds the practice list from the word bank.
   List<LetterStation> get stations => [
     LetterStation.meet,
     if (detective.length >= 3) LetterStation.listen,
@@ -143,7 +146,12 @@ class LetterUnit {
 
 /// The letters of a school year in the order they are introduced.
 class LetterCourse {
-  const LetterCourse({required this.id, required this.title, required this.letters});
+  const LetterCourse({
+    required this.id,
+    required this.title,
+    required this.letters,
+    this.wordBank = const [],
+  });
 
   factory LetterCourse.fromJson(Map<String, Object?> json) {
     final letters = json['letters'];
@@ -155,16 +163,97 @@ class LetterCourse {
     for (final u in units) {
       if (!ids.add(u.id)) throw ContentFormatException('duplicate letter id "${u.id}"');
     }
+    final bank = json['wordBank'];
+    if (bank != null && (bank is! List || bank.length > 2000)) {
+      throw ContentFormatException('"wordBank" must be a list (max. 2000)');
+    }
     return LetterCourse(
       id: json['id'] as String? ?? 'letters',
       title: json['title'] as String? ?? 'Buchstabenreise',
       letters: units,
+      wordBank: [for (final w in (bank as List?) ?? const []) LetterWord.fromJson(w)],
     );
   }
 
   final String id;
   final String title;
   final List<LetterUnit> letters;
+
+  /// Many words for reading practice (also at home). Each island shows the
+  /// ones that can be read with the letters learned so far.
+  final List<LetterWord> wordBank;
+
+  static const vowels = ['a', 'e', 'i', 'o', 'u', 'ei', 'au', 'eu', 'ie', 'ä', 'ö', 'ü', 'äu'];
+
+  bool _has(LetterWord w, LetterUnit unit) => w.text.toLowerCase().contains(unit.lower);
+
+  /// Reading practice: words with the new letter first, then all other
+  /// readable words to repeat. Duplicates are removed.
+  ({List<LetterWord> fresh, List<LetterWord> repeat}) practiceWords(LetterUnit unit) {
+    final seen = <String>{};
+    final all = [
+      for (final w in [...unit.words, ...wordBank])
+        if (readable(w.syllableText, unit) && seen.add(w.text)) w,
+    ];
+    return (
+      fresh: [
+        for (final w in all)
+          if (_has(w, unit)) w,
+      ],
+      repeat: [
+        for (final w in all)
+          if (!_has(w, unit)) w,
+      ],
+    );
+  }
+
+  /// The Silbenteppich: the new letter with every known vowel (Ma, Me, Mi,
+  /// Mo, Mu, am, em, …), or a new vowel with every known consonant.
+  List<String> syllableCarpet(LetterUnit unit) {
+    final known = knownUpTo(unit);
+    String cap(String s) => s[0].toUpperCase() + s.substring(1);
+    final g = unit.lower;
+    if (vowels.contains(g)) {
+      return [
+        for (final c in known)
+          if (!vowels.contains(c)) cap(c + g),
+      ];
+    }
+    final basic = [
+      for (final v in known)
+        if (vowels.contains(v)) v,
+    ];
+    return [
+      for (final v in basic) cap(g + v),
+      // "ah" or "eh" would be a silent h: no closed syllables for H.
+      if (g != 'h')
+        for (final v in basic)
+          if (v.length == 1) v + g,
+    ];
+  }
+
+  /// Words for the "Lesen & Hören" station: the island's own words, then
+  /// picture words with the new letter from the word bank (max. 10).
+  List<LetterWord> readWords(LetterUnit unit) {
+    final seen = <String>{};
+    return [
+      for (final w in [
+        ...unit.words,
+        for (final w in wordBank)
+          if (w.emoji != null && _has(w, unit)) w,
+      ])
+        if (readable(w.syllableText, unit) && seen.add(w.text)) w,
+    ].take(10).toList();
+  }
+
+  List<LetterStation> stationsOf(LetterUnit unit) => [
+    for (final s in unit.stations)
+      if (s != LetterStation.read || readWords(unit).isNotEmpty) s,
+    if (!unit.stations.contains(LetterStation.read) && readWords(unit).isNotEmpty)
+      LetterStation.read,
+    if (syllableCarpet(unit).isNotEmpty || practiceWords(unit).fresh.isNotEmpty)
+      LetterStation.practice,
+  ];
 
   /// Lower-case graphemes known after [unit] (including it).
   Set<String> knownUpTo(LetterUnit unit) {

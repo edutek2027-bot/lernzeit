@@ -17,11 +17,11 @@ Fast alle Fibeln folgen denselben didaktischen Regeln. Nach diesen Regeln richte
 
 ## Regeln aus der Sicht einer Lehrkraft
 
-1. **Zuerst Dauerlaute** (M, L, S, N, R, F, W): Man kann sie lang ziehen („mmmm“). Dadurch gelingt das Zusammenschleifen zu Silben („mmmaaa → Ma“) leicht.
-2. **Vokale früh**, damit schon in den ersten Wochen Silben und Wörter gelesen werden können (Mama, Oma, Lama).
+1. **Zuerst die Selbstlaute A, E, I, O, U** (wie z. B. in Karibu). Sobald der erste Mitlaut dazukommt, kann das Kind damit schon **viele** Silben und Wörter lesen: Mit dem M sind das Ma, Me, Mi, Mo, Mu und Mama, Oma, Omi, Mimi, Mia, Emma.
+2. **Dann Dauerlaute** (M, L, S, N, R, F, W): Man kann sie lang ziehen („mmmm“). Dadurch gelingt das Zusammenschleifen zu Silben („mmmaaa → Ma“) leicht.
 3. **Stopplaute später** (T, D, K, B, P, G): Sie lassen sich nicht dehnen, das Schleifen ist schwerer.
 4. **Verwechselbare Buchstaben nie nah beieinander**: b/d, p/q, b/p, m/n, ei/ie und I/l haben jeweils mehrere Wochen Abstand.
-5. **E nicht ganz am Anfang**: Das unbetonte e (wie in Mal*e*r) klingt anders. Die erste Lese-Erfahrung soll lauttreu sein.
+5. **Viel lesen, auch zu Hause**: Jede Insel hat eine lange Leseliste (Silbenteppich und alle schon lesbaren Wörter). Die Liste wächst mit jedem Buchstaben und lässt sich für die Eltern teilen oder ausdrucken.
 6. **Zwielaute und Buchstabengruppen als eigene Inseln** (Ei, Au, Eu, Sch, Ch, ie, St, Sp, Pf, Qu): Kinder lernen sie als *einen* Laut.
 7. **Nur lesen, was man schon kennt**: Auf jeder Insel kommen nur Wörter aus bereits gelernten Buchstaben vor. Ein Test prüft das automatisch.
 
@@ -29,23 +29,36 @@ Fast alle Fibeln folgen denselben didaktischen Regeln. Nach diesen Regeln richte
 
 | Phase | Zeitraum | Buchstaben | Damit lesbar (Beispiele) |
 |---|---|---|---|
-| 1 | Sept – Okt | **M, A, I, O, L, U** ✅ in der App | Mama, Oma, Lama, Lolli, lila, Alm, Uli |
-| 2 | Okt – Nov | **S, E, N, R, T, F** ✅ in der App | Sofa, Nase, Ananas, Roller, Tomate, Elefant, *Uli malt. Timo turnt.* |
-| 3 | Nov – Dez | **W, H, Ei, D, K, Au** ✅ in der App | Wasser, Hose, Eis, Seife, Delfin, Rakete, Auto, *Eine Maus im Haus.* |
+| 1 | Sept – Okt | **A, E, I, O, U, M, L** ✅ in der App | Ma Me Mi Mo Mu · Mama, Oma, Omi, Mimi, Mia, Emma, Lama, Lolli, Uli |
+| 2 | Okt – Nov | **S, N, R, T, F** ✅ in der App | Sofa, Nase, Ananas, Roller, Tomate, Elefant, *Uli malt. Timo turnt.* |
+| 3 | Nov – Dez | **W, H, Ei, D, K, Au** ✅ in der App | Wasser, Hose, Uhu, Eis, Seife, Delfin, Rakete, Auto, *Eine Maus im Haus.* |
 | 4 | Jän – Feb | Sch, G, Z, ie, B, Ch | Schule, Gans, Zebra, Biene, Buch |
-| 5 | Feb – Apr | P, Eu, J, Ä, Ö, Ü, St, Sp, Pf, V, ß, Qu, X, Y, C | Pinsel, Eule, Jause, Käse, Öl, Übung, Stern … |
+| 5 | Feb – Apr | P (Opa), Eu, J, Ä, Ö, Ü, St, Sp, Pf, V, ß, Qu, X, Y, C | Pinsel, Eule, Jause, Käse, Öl, Übung, Stern … |
 
 Ab Mai: Lesen von kurzen Sätzen und Texten, Wiederholung unsicherer Buchstaben.
 
-## Aufbau einer Insel (Beispiel U)
+## Aufbau einer Insel (Beispiel M)
 
-1. **Kennenlernen 👋**: Anlautbild 🦉 „**U**hu“, „U wie Uhu“. Danach 3–4 Sätze, um das Tier kennenzulernen (Der Uhu ist eine große Eule … Er ruft „Uhu, uhu!“). Zum Schluss der Buchstabe **U u** und weitere Wörter (Uhr, Ufo, U-Bahn).
-2. **Hör-Detektiv 👂**: Ein Wort wird vorgesprochen (nur Bild, kein Text). Das Kind sagt, wo es das U hört: Anfang, Mitte oder Ende.
-3. **Buchstaben fangen 🫧**: In 12 Blasen alle **U** und **u** finden. Großes I und kleines l kommen nie als Ablenker vor, weil sie gleich aussehen.
+Die Selbstlaut-Inseln (A–U) haben die Stationen 1–3. Ab dem M gibt es alle sechs Stationen.
+
+1. **Kennenlernen 👋**: Anlautbild 🐭 „**M**aus“, „M wie Maus“. Danach 3–4 Sätze, um das Tier kennenzulernen. Beim U ist es zum Beispiel der Uhu: „Der Uhu ist eine große Eule … Er ruft ‚Uhu, uhu!‘“. Zum Schluss der Buchstabe **M m** und weitere Wörter (Mond, Milch, Melone).
+2. **Hör-Detektiv 👂**: Ein Wort wird vorgesprochen (nur Bild, kein Text). Das Kind sagt, wo es das M hört: Anfang, Mitte oder Ende.
+3. **Buchstaben fangen 🫧**: In 12 Blasen alle **M** und **m** finden. Großes I und kleines l kommen nie als Ablenker vor, weil sie gleich aussehen.
 4. **Silben-Schaukel 🎠**: **M** + **u** rutschen zusammen zu „Mu“. Danach hört das Kind eine Silbe und wählt sie aus.
-5. **Lesen & Hören 📖**: Wörter in Silbenfarben (blau/rot), z. B. **U**-**li**. Bei Wörtern mit Bild wählt das Kind das passende Bild. Bei Namen liest es laut, hört zur Kontrolle und sagt selbst: „Richtig gelesen 👍“ oder „Nochmal 🤔“.
+5. **Lesen & Hören 📖**: Bis zu 10 Wörter in Silbenfarben (blau/rot), z. B. **Ma**-**ma**, **O**-**ma**. Bei Wörtern mit Bild wählt das Kind das passende Bild. Bei Namen liest es laut, hört zur Kontrolle und sagt selbst: „Richtig gelesen 👍“ oder „Nochmal 🤔“.
+6. **Lesen üben 📚**: Der **Silbenteppich** (Ma Me Mi Mo Mu · am em im om um) und **alle** Wörter, die das Kind schon lesen kann: zuerst die neuen mit M, dann die älteren zum Wiederholen. Jedes Wort lässt sich antippen und anhören. Über „Leseliste für zu Hause teilen“ bekommen die Eltern die Liste mit Silbenstrichen (Ma-ma, O-mi) zum Ausdrucken.
 
 Jede Station gibt 1–3 Sterne, je nach Fehleranzahl. Sind alle Stationen fertig, erscheint „🏆 Buchstabe geschafft!“.
+
+## Wortschatz (`wordBank`)
+
+In `wordBank` stehen ca. 180 lauttreue Wörter und kurze Sätze, gerne mit Bild:
+
+```json
+"wordBank": [{"word": "O-ma", "emoji": "👵"}, {"word": "O-mi"}, {"word": "U-hu", "emoji": "🦉"}, {"word": "O-pa", "emoji": "👴"}]
+```
+
+Die App ordnet jedes Wort automatisch der ersten Insel zu, ab der es lesbar ist. Auf der M-Insel steht deshalb „Oma“, „Uhu“ erscheint erst beim H und „Opa“ erst beim P. Neue Wörter einfach dazuschreiben; die Reihenfolge in der Liste spielt keine Rolle.
 
 ## Neue Buchstaben ergänzen
 

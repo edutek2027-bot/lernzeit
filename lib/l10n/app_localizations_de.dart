@@ -1003,4 +1003,28 @@ class AppLocalizationsDe extends AppLocalizations {
   String letterNext(String letter) {
     return 'Weiter so – nächster Buchstabe: $letter';
   }
+
+  @override
+  String get letterStationPractice => 'Lesen üben';
+
+  @override
+  String get practiceCarpet => 'Silbenteppich';
+
+  @override
+  String practiceNew(String letter) {
+    return 'Neu mit $letter';
+  }
+
+  @override
+  String get practiceRepeat => 'Wiederholen';
+
+  @override
+  String get practiceHint =>
+      'Lies jedes Wort laut. Tippe darauf, um zu hören, ob es stimmt. Lies jeden Tag ein paar Wörter – auch zu Hause!';
+
+  @override
+  String get practiceShare => 'Leseliste für zu Hause teilen';
+
+  @override
+  String get practiceDone => 'Fertig gelesen';
 }

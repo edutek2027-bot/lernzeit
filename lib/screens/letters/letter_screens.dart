@@ -9,6 +9,7 @@ import '../../l10n/app_localizations.dart';
 import '../../models/letters.dart';
 import '../../services/audio_service.dart';
 import '../../widgets/playful.dart';
+import '../curriculum/worksheet_screen.dart' show shareOrCopy;
 
 /// The bundled letter course for Volksschule 1 (German).
 const letterCourseAsset = 'assets/content/letters/de-vs1.json';
@@ -118,9 +119,13 @@ class _LetterMapScreenState extends State<LetterMapScreen> {
             final data = snapshot.data;
             if (data == null) return const Center(child: CircularProgressIndicator());
             final (course, progress) = data;
-            int done(LetterUnit u) =>
-                u.stations.where((s) => progress[s.progressId(u)]?.completed ?? false).length;
-            final next = course.letters.where((u) => done(u) < u.stations.length).firstOrNull;
+            int done(LetterUnit u) => course
+                .stationsOf(u)
+                .where((s) => progress[s.progressId(u)]?.completed ?? false)
+                .length;
+            final next = course.letters
+                .where((u) => done(u) < course.stationsOf(u).length)
+                .firstOrNull;
             return Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 520),
@@ -142,7 +147,7 @@ class _LetterMapScreenState extends State<LetterMapScreen> {
                           child: _Island(
                             unit: course.letters[i],
                             done: done(course.letters[i]),
-                            total: course.letters[i].stations.length,
+                            total: course.stationsOf(course.letters[i]).length,
                             isNext: course.letters[i] == next,
                             color: scheme.primary,
                             onTap: () async {
@@ -267,6 +272,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
       LetterStation.find => FindLetterScreen(unit: unit, random: random),
       LetterStation.syllables => SyllableScreen(course: widget.course, unit: unit, random: random),
       LetterStation.read => ReadWordsScreen(course: widget.course, unit: unit, random: random),
+      LetterStation.practice => PracticeScreen(course: widget.course, unit: unit),
     };
     final services = AppScope.servicesOf(context);
     final stars = await Navigator.of(context).push<int>(MaterialPageRoute(builder: (_) => screen));
@@ -293,6 +299,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
       LetterStation.find: l.letterStationFind,
       LetterStation.syllables: l.letterStationSyllables,
       LetterStation.read: l.letterStationRead,
+      LetterStation.practice: l.letterStationPractice,
     };
     final i = widget.course.letters.indexOf(unit);
     final next = i + 1 < widget.course.letters.length ? widget.course.letters[i + 1] : null;
@@ -304,7 +311,9 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
           builder: (context, snapshot) {
             final progress = snapshot.data ?? const {};
             ProgressEntry? entry(LetterStation s) => progress[s.progressId(unit)];
-            final allDone = unit.stations.every((s) => entry(s)?.completed ?? false);
+            final allDone = widget.course
+                .stationsOf(unit)
+                .every((s) => entry(s)?.completed ?? false);
             return Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 560),
@@ -318,7 +327,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
                     ),
                     Center(child: _AnlautWord(unit.anchor.text, unit)),
                     const SizedBox(height: 16),
-                    for (final s in unit.stations)
+                    for (final s in widget.course.stationsOf(unit))
                       Card(
                         margin: const EdgeInsets.only(bottom: 10),
                         child: ListTile(
@@ -1053,7 +1062,7 @@ class ReadWordsScreen extends StatefulWidget {
 }
 
 class _ReadWordsScreenState extends State<ReadWordsScreen> with _Rounds<ReadWordsScreen> {
-  late final List<LetterWord> _words = [...widget.unit.words]..shuffle(widget.random);
+  late final List<LetterWord> _words = widget.course.readWords(widget.unit)..shuffle(widget.random);
 
   /// Pictures for wrong choices: every picture of the course.
   late final List<String> _pictures = {
@@ -1061,6 +1070,8 @@ class _ReadWordsScreenState extends State<ReadWordsScreen> with _Rounds<ReadWord
       for (final w in [u.anchor, ...u.moreWords, ...u.words])
         if (w.emoji != null) w.emoji!,
     ],
+    for (final w in widget.course.wordBank)
+      if (w.emoji != null) w.emoji!,
   }.toList();
 
   late List<String> _options = _optionsFor(0);
@@ -1182,6 +1193,167 @@ class _ReadWordsScreenState extends State<ReadWordsScreen> with _Rounds<ReadWord
             nextButton(_show),
           ],
         ),
+      ),
+    );
+  }
+}
+
+// ===========================================================================
+// 6. Lesen üben: Silbenteppich and every readable word – also for home
+// ===========================================================================
+
+class PracticeScreen extends StatefulWidget {
+  const PracticeScreen({super.key, required this.course, required this.unit});
+
+  final LetterCourse course;
+  final LetterUnit unit;
+
+  /// The reading list as text for parents (with syllable dashes).
+  static String shareText(LetterCourse course, LetterUnit unit, AppLocalizations l) {
+    final words = course.practiceWords(unit);
+    String line(List<LetterWord> list) => list.map((w) => w.syllableText).join('   ');
+    return [
+      '📚 ${l.letterStationPractice}: ${unit.upper} ${unit.lower}',
+      if (course.syllableCarpet(unit).isNotEmpty) ...[
+        '',
+        '${l.practiceCarpet}:',
+        course.syllableCarpet(unit).join('   '),
+      ],
+      if (words.fresh.isNotEmpty) ...['', '${l.practiceNew(unit.upper)}:', line(words.fresh)],
+      if (words.repeat.isNotEmpty) ...['', '${l.practiceRepeat}:', line(words.repeat)],
+    ].join('\n');
+  }
+
+  @override
+  State<PracticeScreen> createState() => _PracticeScreenState();
+}
+
+class _PracticeScreenState extends State<PracticeScreen> {
+  final _read = <String>{};
+
+  void _tap(String text) {
+    _say(context, text);
+    setState(() => _read.add(text));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final u = widget.unit;
+    final course = widget.course;
+    final carpet = course.syllableCarpet(u);
+    final words = course.practiceWords(u);
+    final total = carpet.length + words.fresh.length + words.repeat.length;
+    final text = Theme.of(context).textTheme;
+    final scheme = Theme.of(context).colorScheme;
+
+    Widget heading(String t) => Padding(
+      padding: const EdgeInsets.only(top: 18, bottom: 8),
+      child: Text(t, style: text.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
+    );
+
+    Widget wordCard(LetterWord w) {
+      final done = _read.contains(w.text);
+      return Squishy(
+        key: Key('practice_${w.text}'),
+        onTap: () => _tap(w.text),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+          decoration: BoxDecoration(
+            color: done ? const Color(0xFFE6F9EC) : scheme.surface,
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(color: done ? const Color(0xFF34C759) : scheme.outlineVariant),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (w.emoji != null) ...[
+                Text(w.emoji!, style: const TextStyle(fontSize: 26)),
+                const SizedBox(width: 8),
+              ],
+              Flexible(child: SyllableWord(w, size: 28)),
+            ],
+          ),
+        ),
+      );
+    }
+
+    return _StationScaffold(
+      title: l.letterStationPractice,
+      progress: total == 0 ? 1 : _read.length / total,
+      child: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
+        children: [
+          Text(l.practiceHint, style: text.bodyLarge),
+          if (carpet.isNotEmpty) ...[
+            heading('🟦🟥 ${l.practiceCarpet}'),
+            Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              children: [
+                for (final c in carpet)
+                  Squishy(
+                    key: Key('carpet_$c'),
+                    onTap: () => _tap(c),
+                    child: Container(
+                      width: 76,
+                      padding: const EdgeInsets.symmetric(vertical: 12),
+                      decoration: BoxDecoration(
+                        color: _read.contains(c)
+                            ? const Color(0xFFE6F9EC)
+                            : _syllableColors[0].withValues(alpha: 0.10),
+                        borderRadius: BorderRadius.circular(16),
+                      ),
+                      alignment: Alignment.center,
+                      child: Text(
+                        c,
+                        style: TextStyle(
+                          fontSize: 28,
+                          fontWeight: FontWeight.w800,
+                          color: _syllableColors[0],
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+          ],
+          if (words.fresh.isNotEmpty) ...[
+            heading('⭐ ${l.practiceNew(u.upper)} (${words.fresh.length})'),
+            Wrap(spacing: 10, runSpacing: 10, children: [for (final w in words.fresh) wordCard(w)]),
+          ],
+          if (words.repeat.isNotEmpty) ...[
+            heading('🔁 ${l.practiceRepeat} (${words.repeat.length})'),
+            Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              children: [for (final w in words.repeat) wordCard(w)],
+            ),
+          ],
+          const SizedBox(height: 24),
+          Builder(
+            builder: (context) => OutlinedButton.icon(
+              key: const Key('practiceShare'),
+              icon: const Icon(Icons.share_rounded),
+              label: Text(l.practiceShare),
+              onPressed: () => shareOrCopy(
+                context,
+                PracticeScreen.shareText(course, u, l),
+                subject: '${l.letterStationPractice}: ${u.upper} ${u.lower}',
+              ),
+            ),
+          ),
+          const SizedBox(height: 10),
+          FilledButton.icon(
+            key: const Key('practiceDone'),
+            icon: const Icon(Icons.check_rounded),
+            label: Text(l.practiceDone),
+            onPressed: () {
+              AppScope.servicesOf(context).audio.playEffect(SoundEffect.reward);
+              Navigator.pop(context, 3);
+            },
+          ),
+        ],
       ),
     );
   }

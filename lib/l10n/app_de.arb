@@ -297,5 +297,12 @@
   "readRight": "Richtig gelesen",
   "readAgain": "Nochmal",
   "letterDone": "Buchstabe geschafft!",
-  "letterNext": "Weiter so – nächster Buchstabe: {letter}"
+  "letterNext": "Weiter so – nächster Buchstabe: {letter}",
+  "letterStationPractice": "Lesen üben",
+  "practiceCarpet": "Silbenteppich",
+  "practiceNew": "Neu mit {letter}",
+  "practiceRepeat": "Wiederholen",
+  "practiceHint": "Lies jedes Wort laut. Tippe darauf, um zu hören, ob es stimmt. Lies jeden Tag ein paar Wörter – auch zu Hause!",
+  "practiceShare": "Leseliste für zu Hause teilen",
+  "practiceDone": "Fertig gelesen"
 }

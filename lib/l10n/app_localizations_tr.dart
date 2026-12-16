@@ -993,4 +993,28 @@ class AppLocalizationsTr extends AppLocalizations {
   String letterNext(String letter) {
     return 'Böyle devam – sıradaki harf: $letter';
   }
+
+  @override
+  String get letterStationPractice => 'Okuma alıştırması';
+
+  @override
+  String get practiceCarpet => 'Hece halısı';
+
+  @override
+  String practiceNew(String letter) {
+    return '$letter ile yeni';
+  }
+
+  @override
+  String get practiceRepeat => 'Tekrar';
+
+  @override
+  String get practiceHint =>
+      'Her kelimeyi sesli oku. Doğru mu diye dinlemek için üstüne dokun. Her gün birkaç kelime oku – evde de!';
+
+  @override
+  String get practiceShare => 'Ev için okuma listesini paylaş';
+
+  @override
+  String get practiceDone => 'Okumayı bitirdim';
 }
