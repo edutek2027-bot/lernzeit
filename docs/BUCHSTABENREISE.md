@@ -30,7 +30,7 @@ Fast alle Fibeln folgen denselben didaktischen Regeln. Nach diesen Regeln richte
 | Phase | Zeitraum | Buchstaben | Damit lesbar (Beispiele) |
 |---|---|---|---|
 | 1 | Sept – Okt | **M, A, I, O, L, U** ✅ in der App | Mama, Oma, Lama, Lolli, lila, Alm, Uli |
-| 2 | Okt – Nov | S, E, N, R, T, F | Sofa, Nase, Rose, Tomate, Ofen, *Uli malt.* |
+| 2 | Okt – Nov | **S, E, N, R, T, F** ✅ in der App | Sofa, Nase, Ananas, Roller, Tomate, Elefant, *Uli malt. Timo turnt.* |
 | 3 | Nov – Dez | W, H, Ei, D, K, Au | Wolke, Haus, Eis, Dose, Kakao, Auto |
 | 4 | Jän – Feb | Sch, G, Z, ie, B, Ch | Schule, Gans, Zebra, Biene, Buch |
 | 5 | Feb – Apr | P, Eu, J, Ä, Ö, Ü, St, Sp, Pf, V, ß, Qu, X, Y, C | Pinsel, Eule, Jause, Käse, Öl, Übung, Stern … |
@@ -63,7 +63,9 @@ Die Inseln stehen in `assets/content/letters/de-vs1.json`. Eine neue Insel wird 
 }
 ```
 
-- `word` mit `-` zwischen den Silben ergibt die Silbenfarben.
+- `word` mit `-` zwischen den Silben ergibt die Silbenfarben. Bei Sätzen steht `-` auch vor jedem weiteren Wort: `"U-li- malt."`.
+- Hör-Detektiv-Wörter dürfen den Laut nur **einmal** enthalten (nicht „Ente“ für E), sonst ist unklar, wo man ihn hört. Doppelbuchstaben (Lamm, Bett) zählen als ein Laut.
+- Beim R nur Wörter mit hörbarem R wählen: Am Wortende klingt R meist wie „a“ (Tiger, Uhr). Deshalb fragt die R-Insel nur nach Anfang und Mitte.
 - Wörter ohne `emoji` (z. B. Namen) werden mit Vorlesen und Selbstkontrolle geübt.
 - `flutter test test/letters_test.dart` prüft, dass nur bekannte Buchstaben gelesen werden und die Hör-Detektiv-Angaben stimmen.
 

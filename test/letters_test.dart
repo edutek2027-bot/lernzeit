@@ -16,8 +16,28 @@ LetterCourse course() => LetterCourse.fromJson(
 
 void main() {
   group('letter course', () {
-    test('order as in a typical Fibel: M, A, I, O, L, U first', () {
-      expect(course().letters.map((u) => u.upper), ['M', 'A', 'I', 'O', 'L', 'U']);
+    test('order as in a typical Fibel: Dauerlaute and vowels first, then S–F', () {
+      expect(course().letters.map((u) => u.upper), [
+        'M', 'A', 'I', 'O', 'L', 'U', // Phase 1
+        'S', 'E', 'N', 'R', 'T', 'F', // Phase 2
+      ]);
+    });
+
+    test('a detective word has the sound only once (no doubt where it is)', () {
+      for (final u in course().letters) {
+        for (final d in u.detective) {
+          // Double letters (Lamm, Bett) count as one sound.
+          final w = d.word.toLowerCase().replaceAllMapped(RegExp(r'(.)\1'), (m) => m[1]!);
+          final g = u.lower;
+          expect(g.allMatches(w).length, 1, reason: '${u.upper}: ${d.word}');
+        }
+      }
+    });
+
+    test('first sentences from letter T on', () {
+      final t = course().letters.firstWhere((u) => u.id == 't');
+      expect(t.words.map((w) => w.text), contains('Uli malt.'));
+      expect(t.words.firstWhere((w) => w.text == 'Uli malt.').syllables, ['U', 'li', ' malt.']);
     });
 
     test('words and syllables use only letters learned so far', () {
@@ -56,7 +76,7 @@ void main() {
         expect(u.facts.length, greaterThanOrEqualTo(3), reason: u.upper);
         expect(u.anchor.text.toUpperCase(), startsWith(u.upper));
       }
-      final uhu = course().letters.last;
+      final uhu = course().letters.firstWhere((u) => u.id == 'u');
       expect(uhu.anchor.text, 'Uhu');
       expect(uhu.words.map((w) => w.text), contains('Uli'));
     });
@@ -142,7 +162,7 @@ void main() {
 
     // 2. Hör-Detektiv: the word is spoken, the child picks the position.
     await openStation(LetterStation.listen);
-    final unit = course().letters.last;
+    final unit = course().letters.firstWhere((u) => u.id == 'u');
     for (var i = 0; i < unit.detective.length; i++) {
       final word = app.speech.spoken.last;
       final d = unit.detective.firstWhere((d) => d.word == word);

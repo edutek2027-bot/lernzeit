@@ -1105,7 +1105,7 @@ class _ReadWordsScreenState extends State<ReadWordsScreen> with _Rounds<ReadWord
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    SyllableWord(w, key: const Key('readWord'), size: 64),
+                    SyllableWord(w, key: const Key('readWord'), size: w.text.length > 8 ? 44 : 64),
                     const SizedBox(height: 24),
                     if (hasPicture)
                       Row(
