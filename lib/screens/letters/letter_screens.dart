@@ -1,0 +1,1188 @@
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:material_ui/material_ui.dart';
+
+import '../../core/app_scope.dart';
+import '../../data/progress_repository.dart';
+import '../../l10n/app_localizations.dart';
+import '../../models/letters.dart';
+import '../../services/audio_service.dart';
+import '../../widgets/playful.dart';
+
+/// The bundled letter course for Volksschule 1 (German).
+const letterCourseAsset = 'assets/content/letters/de-vs1.json';
+
+Future<LetterCourse> loadLetterCourse(AssetBundle bundle) async => LetterCourse.fromJson(
+  (jsonDecode(await bundle.loadString(letterCourseAsset)) as Map).cast<String, Object?>(),
+);
+
+const _tts = 'de-DE';
+const _syllableColors = [Color(0xFF1E63D6), Color(0xFFD62E2E)];
+
+void _say(BuildContext context, String text) =>
+    AppScope.speechOf(context).speak(text, language: _tts);
+
+/// Stars for a station from the number of mistakes.
+int _stars(int mistakes) => mistakes == 0 ? 3 : (mistakes <= 2 ? 2 : 1);
+
+/// A word in syllable colours (blue/red), as in the Silbenmethode.
+class SyllableWord extends StatelessWidget {
+  const SyllableWord(this.word, {super.key, this.size = 56});
+
+  final LetterWord word;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final parts = word.syllables;
+    return Text.rich(
+      TextSpan(
+        children: [
+          for (var i = 0; i < parts.length; i++)
+            TextSpan(
+              text: parts[i],
+              style: TextStyle(color: _syllableColors[i % 2]),
+            ),
+        ],
+      ),
+      textAlign: TextAlign.center,
+      style: TextStyle(fontSize: size, fontWeight: FontWeight.w800, letterSpacing: 2),
+    );
+  }
+}
+
+/// A word with its first letter(s) highlighted ("U" in Uhu).
+class _AnlautWord extends StatelessWidget {
+  const _AnlautWord(this.word, this.unit, {this.size = 40});
+
+  final String word;
+  final LetterUnit unit;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final n = unit.upper.length.clamp(1, word.length);
+    return Text.rich(
+      TextSpan(
+        children: [
+          TextSpan(
+            text: word.substring(0, n),
+            style: const TextStyle(color: Color(0xFFD62E2E)),
+          ),
+          TextSpan(text: word.substring(n)),
+        ],
+      ),
+      style: TextStyle(fontSize: size, fontWeight: FontWeight.w800),
+    );
+  }
+}
+
+// ===========================================================================
+// Map of all letters
+// ===========================================================================
+
+class LetterMapScreen extends StatefulWidget {
+  const LetterMapScreen({super.key});
+
+  @override
+  State<LetterMapScreen> createState() => _LetterMapScreenState();
+}
+
+class _LetterMapScreenState extends State<LetterMapScreen> {
+  Future<(LetterCourse, Map<String, ProgressEntry>)>? _data;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _data ??= _load();
+  }
+
+  Future<(LetterCourse, Map<String, ProgressEntry>)> _load() async {
+    final course = await loadLetterCourse(DefaultAssetBundle.of(context));
+    if (!mounted) return (course, <String, ProgressEntry>{});
+    final progress = await AppScope.servicesOf(context).progress.all(ProgressType.letterStation);
+    return (course, progress);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    return Scaffold(
+      appBar: AppBar(title: Text('🔤  ${l.letterJourney}')),
+      body: SafeArea(
+        child: FutureBuilder(
+          future: _data,
+          builder: (context, snapshot) {
+            final data = snapshot.data;
+            if (data == null) return const Center(child: CircularProgressIndicator());
+            final (course, progress) = data;
+            int done(LetterUnit u) =>
+                u.stations.where((s) => progress[s.progressId(u)]?.completed ?? false).length;
+            final next = course.letters.where((u) => done(u) < u.stations.length).firstOrNull;
+            return Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 520),
+                child: ListView(
+                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+                  children: [
+                    Text(
+                      l.letterJourneySubtitle,
+                      textAlign: TextAlign.center,
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                    const SizedBox(height: 16),
+                    for (var i = 0; i < course.letters.length; i++)
+                      Align(
+                        // A winding path: left, middle, right, middle, …
+                        alignment: Alignment([-0.7, 0.0, 0.7, 0.0][i % 4], 0),
+                        child: Padding(
+                          padding: const EdgeInsets.only(bottom: 14),
+                          child: _Island(
+                            unit: course.letters[i],
+                            done: done(course.letters[i]),
+                            total: course.letters[i].stations.length,
+                            isNext: course.letters[i] == next,
+                            color: scheme.primary,
+                            onTap: () async {
+                              await Navigator.of(context).push(
+                                MaterialPageRoute<void>(
+                                  builder: (_) =>
+                                      LetterUnitScreen(course: course, unit: course.letters[i]),
+                                ),
+                              );
+                              if (mounted) {
+                                setState(() {
+                                  _data = _load();
+                                });
+                              }
+                            },
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+class _Island extends StatelessWidget {
+  const _Island({
+    required this.unit,
+    required this.done,
+    required this.total,
+    required this.isNext,
+    required this.color,
+    required this.onTap,
+  });
+
+  final LetterUnit unit;
+  final int done;
+  final int total;
+  final bool isNext;
+  final Color color;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final finished = done == total;
+    final circle = Squishy(
+      key: Key('letter_${unit.id}'),
+      onTap: onTap,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Container(
+            width: 112,
+            height: 112,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: finished ? const Color(0xFFFFD54F) : Theme.of(context).colorScheme.surface,
+              border: Border.all(color: isNext ? color : color.withValues(alpha: 0.25), width: 5),
+              boxShadow: [
+                BoxShadow(
+                  color: color.withValues(alpha: 0.18),
+                  blurRadius: 12,
+                  offset: const Offset(0, 6),
+                ),
+              ],
+            ),
+            alignment: Alignment.center,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(unit.anchor.emoji!, style: const TextStyle(fontSize: 34)),
+                Text(
+                  '${unit.upper} ${unit.lower}',
+                  style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 4),
+          Text(finished ? '⭐ $done/$total' : '$done/$total'),
+        ],
+      ),
+    );
+    return isNext ? Bobbing(child: circle) : circle;
+  }
+}
+
+// ===========================================================================
+// One letter island with its stations
+// ===========================================================================
+
+class LetterUnitScreen extends StatefulWidget {
+  const LetterUnitScreen({super.key, required this.course, required this.unit, this.random});
+
+  final LetterCourse course;
+  final LetterUnit unit;
+  final Random? random;
+
+  @override
+  State<LetterUnitScreen> createState() => _LetterUnitScreenState();
+}
+
+class _LetterUnitScreenState extends State<LetterUnitScreen> {
+  Future<Map<String, ProgressEntry>>? _progress;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _progress ??= AppScope.servicesOf(context).progress.all(ProgressType.letterStation);
+  }
+
+  Future<void> _open(LetterStation s) async {
+    final unit = widget.unit;
+    final random = widget.random ?? Random();
+    final screen = switch (s) {
+      LetterStation.meet => MeetLetterScreen(unit: unit),
+      LetterStation.listen => ListenDetectiveScreen(unit: unit, random: random),
+      LetterStation.find => FindLetterScreen(unit: unit, random: random),
+      LetterStation.syllables => SyllableScreen(course: widget.course, unit: unit, random: random),
+      LetterStation.read => ReadWordsScreen(course: widget.course, unit: unit, random: random),
+    };
+    final services = AppScope.servicesOf(context);
+    final stars = await Navigator.of(context).push<int>(MaterialPageRoute(builder: (_) => screen));
+    if (stars == null) return;
+    await services.progress.recordCompletion(
+      ProgressType.letterStation,
+      s.progressId(unit),
+      stars: stars,
+    );
+    if (!mounted) return;
+    setState(() {
+      _progress = services.progress.all(ProgressType.letterStation);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final unit = widget.unit;
+    final scheme = Theme.of(context).colorScheme;
+    final titles = {
+      LetterStation.meet: l.letterStationMeet,
+      LetterStation.listen: l.letterStationListen,
+      LetterStation.find: l.letterStationFind,
+      LetterStation.syllables: l.letterStationSyllables,
+      LetterStation.read: l.letterStationRead,
+    };
+    final i = widget.course.letters.indexOf(unit);
+    final next = i + 1 < widget.course.letters.length ? widget.course.letters[i + 1] : null;
+    return Scaffold(
+      appBar: AppBar(title: Text('${unit.upper} ${unit.lower}')),
+      body: SafeArea(
+        child: FutureBuilder(
+          future: _progress,
+          builder: (context, snapshot) {
+            final progress = snapshot.data ?? const {};
+            ProgressEntry? entry(LetterStation s) => progress[s.progressId(unit)];
+            final allDone = unit.stations.every((s) => entry(s)?.completed ?? false);
+            return Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 560),
+                child: ListView(
+                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+                  children: [
+                    Center(
+                      child: Bobbing(
+                        child: Text(unit.anchor.emoji!, style: const TextStyle(fontSize: 84)),
+                      ),
+                    ),
+                    Center(child: _AnlautWord(unit.anchor.text, unit)),
+                    const SizedBox(height: 16),
+                    for (final s in unit.stations)
+                      Card(
+                        margin: const EdgeInsets.only(bottom: 10),
+                        child: ListTile(
+                          key: Key('station_${s.name}'),
+                          contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                          leading: Text(s.emoji, style: const TextStyle(fontSize: 32)),
+                          title: Text(
+                            titles[s]!,
+                            style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 18),
+                          ),
+                          trailing: entry(s)?.completed ?? false
+                              ? Text('⭐' * entry(s)!.stars)
+                              : Icon(
+                                  Icons.play_circle_fill_rounded,
+                                  color: scheme.primary,
+                                  size: 34,
+                                ),
+                          onTap: () => _open(s),
+                        ),
+                      ),
+                    if (allDone)
+                      Confetti(
+                        child: Card(
+                          key: const Key('letterDone'),
+                          color: const Color(0xFFFFF3C4),
+                          child: Padding(
+                            padding: const EdgeInsets.all(18),
+                            child: Column(
+                              children: [
+                                Text(
+                                  '🏆 ${l.letterDone}',
+                                  style: const TextStyle(
+                                    fontSize: 22,
+                                    fontWeight: FontWeight.w900,
+                                    color: Color(0xFF5D4300),
+                                  ),
+                                ),
+                                if (next != null)
+                                  Text(
+                                    l.letterNext('${next.upper} ${next.lower}'),
+                                    style: const TextStyle(color: Color(0xFF5D4300)),
+                                  ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+
+/// Common frame of a station: progress bar on top, content, sound feedback.
+class _StationScaffold extends StatelessWidget {
+  const _StationScaffold({required this.title, required this.progress, required this.child});
+
+  final String title;
+  final double progress;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: Text(title)),
+    body: SafeArea(
+      child: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 560),
+          child: Column(
+            children: [
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(8),
+                  child: TweenAnimationBuilder<double>(
+                    duration: const Duration(milliseconds: 400),
+                    tween: Tween(end: progress),
+                    builder: (_, v, _) => LinearProgressIndicator(value: v, minHeight: 10),
+                  ),
+                ),
+              ),
+              Expanded(child: child),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+class _SpeakButton extends StatelessWidget {
+  const _SpeakButton({required this.onPressed, this.size = 40});
+
+  final VoidCallback onPressed;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) => IconButton.filledTonal(
+    key: const Key('speak'),
+    iconSize: size,
+    tooltip: AppLocalizations.of(context).listen,
+    icon: const Icon(Icons.volume_up_rounded),
+    onPressed: onPressed,
+  );
+}
+
+// ===========================================================================
+// 1. Kennenlernen: anchor picture, facts about it, the letter, more words
+// ===========================================================================
+
+class MeetLetterScreen extends StatefulWidget {
+  const MeetLetterScreen({super.key, required this.unit});
+
+  final LetterUnit unit;
+
+  @override
+  State<MeetLetterScreen> createState() => _MeetLetterScreenState();
+}
+
+class _MeetLetterScreenState extends State<MeetLetterScreen> {
+  int _page = 0;
+
+  /// Anchor card, one card per fact, then the letter with more words.
+  int get _count => 2 + widget.unit.facts.length;
+
+  String _speech(AppLocalizations l, int page) {
+    final u = widget.unit;
+    if (page == 0) return l.letterSoundAs(u.upper, u.anchor.text);
+    if (page <= u.facts.length) return u.facts[page - 1];
+    return [u.upper, for (final w in u.moreWords) w.text].join(', ');
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _say(context, _speech(AppLocalizations.of(context), 0));
+    });
+  }
+
+  void _next() {
+    final l = AppLocalizations.of(context);
+    if (_page == _count - 1) {
+      AppScope.servicesOf(context).audio.playEffect(SoundEffect.reward);
+      Navigator.pop(context, 3);
+      return;
+    }
+    setState(() => _page++);
+    _say(context, _speech(l, _page));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final u = widget.unit;
+    final text = Theme.of(context).textTheme;
+    final Widget card;
+    if (_page == 0) {
+      card = Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Bobbing(child: Text(u.anchor.emoji!, style: const TextStyle(fontSize: 120))),
+          _AnlautWord(u.anchor.text, u, size: 56),
+          const SizedBox(height: 8),
+          Text(l.letterSoundAs(u.upper, u.anchor.text), style: text.titleLarge),
+        ],
+      );
+    } else if (_page <= u.facts.length) {
+      card = Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text(u.anchor.emoji!, style: const TextStyle(fontSize: 72)),
+          const SizedBox(height: 16),
+          Text(
+            u.facts[_page - 1],
+            key: Key('fact_${_page - 1}'),
+            textAlign: TextAlign.center,
+            style: text.headlineSmall?.copyWith(fontWeight: FontWeight.w600, height: 1.4),
+          ),
+        ],
+      );
+    } else {
+      card = Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text(
+            '${u.upper} ${u.lower}',
+            key: const Key('bigLetter'),
+            style: const TextStyle(fontSize: 110, fontWeight: FontWeight.w900),
+          ),
+          const SizedBox(height: 12),
+          Text(l.letterWordsWith(u.upper), style: text.titleMedium),
+          const SizedBox(height: 8),
+          Wrap(
+            spacing: 10,
+            runSpacing: 10,
+            alignment: WrapAlignment.center,
+            children: [
+              for (final w in [u.anchor, ...u.moreWords])
+                ActionChip(
+                  avatar: Text(w.emoji ?? '🔤'),
+                  label: _AnlautWord(w.text, u, size: 20),
+                  onPressed: () => _say(context, w.text),
+                ),
+            ],
+          ),
+        ],
+      );
+    }
+    return _StationScaffold(
+      title: l.letterStationMeet,
+      progress: (_page + 1) / _count,
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Expanded(
+              child: PopIn(
+                key: ValueKey(_page),
+                child: Center(child: card),
+              ),
+            ),
+            Row(
+              children: [
+                _SpeakButton(onPressed: () => _say(context, _speech(l, _page))),
+                const Spacer(),
+                FilledButton.icon(
+                  key: const Key('meetNext'),
+                  icon: Icon(
+                    _page == _count - 1 ? Icons.check_rounded : Icons.arrow_forward_rounded,
+                  ),
+                  label: Text(_page == _count - 1 ? l.done : l.next),
+                  onPressed: _next,
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Shared logic of the question stations: index, mistakes, feedback.
+mixin _Rounds<T extends StatefulWidget> on State<T> {
+  int index = 0;
+  int mistakes = 0;
+  bool solved = false;
+  bool wrongNow = false;
+
+  int get total;
+
+  void answer(bool right) {
+    final audio = AppScope.servicesOf(context).audio;
+    if (right) {
+      audio.playEffect(SoundEffect.correct);
+      setState(() {
+        solved = true;
+        wrongNow = false;
+      });
+    } else {
+      audio.playEffect(SoundEffect.tryAgain);
+      setState(() {
+        mistakes++;
+        wrongNow = true;
+      });
+    }
+  }
+
+  /// Next round, or back with the stars after the last one.
+  void nextRound(VoidCallback onShow) {
+    if (index == total - 1) {
+      AppScope.servicesOf(context).audio.playEffect(SoundEffect.reward);
+      Navigator.pop(context, _stars(mistakes));
+      return;
+    }
+    setState(() {
+      index++;
+      solved = false;
+      wrongNow = false;
+    });
+    onShow();
+  }
+
+  Widget nextButton(VoidCallback onShow) => AnimatedOpacity(
+    duration: const Duration(milliseconds: 200),
+    opacity: solved ? 1 : 0,
+    child: FilledButton.icon(
+      key: const Key('roundNext'),
+      icon: const Icon(Icons.arrow_forward_rounded),
+      label: Text(AppLocalizations.of(context).next),
+      onPressed: solved ? () => nextRound(onShow) : null,
+    ),
+  );
+}
+
+// ===========================================================================
+// 2. Hör-Detektiv: start, middle or end?
+// ===========================================================================
+
+class ListenDetectiveScreen extends StatefulWidget {
+  const ListenDetectiveScreen({super.key, required this.unit, required this.random});
+
+  final LetterUnit unit;
+  final Random random;
+
+  @override
+  State<ListenDetectiveScreen> createState() => _ListenDetectiveScreenState();
+}
+
+class _ListenDetectiveScreenState extends State<ListenDetectiveScreen>
+    with _Rounds<ListenDetectiveScreen> {
+  late final List<DetectiveWord> _words = [...widget.unit.detective]..shuffle(widget.random);
+
+  @override
+  int get total => _words.length;
+
+  void _show() => _say(context, _words[index].word);
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _show();
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final w = _words[index];
+    final labels = {
+      SoundPosition.start: (l.letterPosStart, '■ □ □'),
+      SoundPosition.middle: (l.letterPosMiddle, '□ ■ □'),
+      SoundPosition.end: (l.letterPosEnd, '□ □ ■'),
+    };
+    return _StationScaffold(
+      title: l.letterStationListen,
+      progress: (index + (solved ? 1 : 0)) / total,
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Text(
+              l.letterListenTask(widget.unit.upper),
+              textAlign: TextAlign.center,
+              style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800),
+            ),
+            Expanded(
+              child: PopIn(
+                key: ValueKey(index),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(w.emoji, style: const TextStyle(fontSize: 110)),
+                    // The word is shown only after the answer: this is about
+                    // listening, not reading.
+                    AnimatedOpacity(
+                      duration: const Duration(milliseconds: 300),
+                      opacity: solved ? 1 : 0,
+                      child: Text(
+                        w.word,
+                        style: const TextStyle(fontSize: 36, fontWeight: FontWeight.w800),
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    _SpeakButton(onPressed: _show, size: 48),
+                  ],
+                ),
+              ),
+            ),
+            Row(
+              children: [
+                for (final p in SoundPosition.values)
+                  Expanded(
+                    child: Padding(
+                      padding: const EdgeInsets.all(4),
+                      child: FilledButton.tonal(
+                        key: Key('pos_${p.name}'),
+                        style: FilledButton.styleFrom(
+                          padding: const EdgeInsets.symmetric(vertical: 14),
+                          backgroundColor: solved && p == w.position
+                              ? const Color(0xFFB9F6CA)
+                              : null,
+                        ),
+                        onPressed: solved ? null : () => answer(p == w.position),
+                        child: Column(
+                          children: [
+                            Text(labels[p]!.$2, style: const TextStyle(fontSize: 18)),
+                            Text(labels[p]!.$1, maxLines: 1, overflow: TextOverflow.ellipsis),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 12),
+            nextButton(_show),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+// ===========================================================================
+// 3. Buchstaben fangen: tap every U and u
+// ===========================================================================
+
+class FindLetterScreen extends StatefulWidget {
+  const FindLetterScreen({super.key, required this.unit, required this.random});
+
+  final LetterUnit unit;
+  final Random random;
+
+  @override
+  State<FindLetterScreen> createState() => _FindLetterScreenState();
+}
+
+class _FindLetterScreenState extends State<FindLetterScreen> {
+  late final List<String> _board = LetterBoard.build(widget.unit, widget.random);
+  final _found = <int>{};
+  int? _wrong;
+  int _mistakes = 0;
+
+  int get _targets => _board.where((s) => LetterBoard.isTarget(widget.unit, s)).length;
+
+  void _tap(int i) {
+    if (_found.contains(i)) return;
+    final audio = AppScope.servicesOf(context).audio;
+    if (LetterBoard.isTarget(widget.unit, _board[i])) {
+      audio.playEffect(SoundEffect.correct);
+      setState(() {
+        _found.add(i);
+        _wrong = null;
+      });
+      if (_found.length == _targets) {
+        Future<void>.delayed(const Duration(milliseconds: 700), () {
+          if (!mounted) return;
+          audio.playEffect(SoundEffect.reward);
+          Navigator.pop(context, _stars(_mistakes));
+        });
+      }
+    } else {
+      audio.playEffect(SoundEffect.tryAgain);
+      setState(() {
+        _mistakes++;
+        _wrong = i;
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final u = widget.unit;
+    final task = l.letterFindTask(u.upper, u.lower);
+    const colors = [
+      Color(0xFFFFCDD2),
+      Color(0xFFBBDEFB),
+      Color(0xFFC8E6C9),
+      Color(0xFFFFF9C4),
+      Color(0xFFE1BEE7),
+      Color(0xFFFFE0B2),
+    ];
+    return _StationScaffold(
+      title: l.letterStationFind,
+      progress: _found.length / _targets,
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          children: [
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    task,
+                    style: Theme.of(context).textTheme.titleLarge
+                        ?.copyWith(fontWeight: FontWeight.w800),
+                  ),
+                ),
+                _SpeakButton(onPressed: () => _say(context, task)),
+              ],
+            ),
+            const SizedBox(height: 16),
+            Expanded(
+              child: GridView.count(
+                crossAxisCount: 4,
+                mainAxisSpacing: 12,
+                crossAxisSpacing: 12,
+                children: [
+                  for (var i = 0; i < _board.length; i++)
+                    Bobbing(
+                      height: 3.0 + i % 4,
+                      child: Squishy(
+                        key: Key('bubble_$i'),
+                        onTap: () => _tap(i),
+                        child: AnimatedContainer(
+                          duration: const Duration(milliseconds: 250),
+                          decoration: BoxDecoration(
+                            shape: BoxShape.circle,
+                            color: _found.contains(i)
+                                ? const Color(0xFF69F0AE)
+                                : _wrong == i
+                                ? const Color(0xFFFF8A80)
+                                : colors[i % colors.length],
+                            border: Border.all(color: Colors.white, width: 3),
+                          ),
+                          alignment: Alignment.center,
+                          child: Text(
+                            _found.contains(i) ? '✓' : _board[i],
+                            style: const TextStyle(
+                              fontSize: 34,
+                              fontWeight: FontWeight.w800,
+                              color: Color(0xFF222222),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+// ===========================================================================
+// 4. Silben-Schaukel: join sounds to syllables, then pick the heard one
+// ===========================================================================
+
+class SyllableScreen extends StatefulWidget {
+  const SyllableScreen({super.key, required this.course, required this.unit, required this.random});
+
+  final LetterCourse course;
+  final LetterUnit unit;
+  final Random random;
+
+  @override
+  State<SyllableScreen> createState() => _SyllableScreenState();
+}
+
+class _SyllableScreenState extends State<SyllableScreen> with _Rounds<SyllableScreen> {
+  late final List<String> _join = widget.unit.syllables;
+
+  /// Listening questions: each syllable of this unit once, with choices
+  /// from all syllables learned so far.
+  late final List<(String, List<String>)> _questions = () {
+    final i = widget.course.letters.indexOf(widget.unit);
+    final pool = {for (final u in widget.course.letters.take(i + 1)) ...u.syllables}.toList();
+    return [
+      for (final s in [..._join]..shuffle(widget.random))
+        (
+          s,
+          ([s, ...(pool.where((p) => p != s).toList()..shuffle(widget.random)).take(2)]
+            ..shuffle(widget.random)),
+        ),
+    ];
+  }();
+
+  bool _joined = false;
+
+  @override
+  int get total => _join.length + _questions.length;
+
+  bool get _inJoin => index < _join.length;
+
+  void _show() {
+    _joined = false;
+    if (!_inJoin) _say(context, _questions[index - _join.length].$1);
+  }
+
+  /// "M" + "a" for "Ma"; "a" + "m" for "am".
+  (String, String) _split(String s) {
+    final first = widget.course.letters
+        .map((u) => u.lower)
+        .where((g) => s.toLowerCase().startsWith(g) && g.length < s.length)
+        .fold<String>(s.substring(0, 1), (a, b) => b.length > a.length ? b : a);
+    final n = first.length;
+    return (s.substring(0, n), s.substring(n));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final Widget body;
+    if (_inJoin) {
+      final s = _join[index];
+      final (a, b) = _split(s);
+      Widget tile(String t, Color c) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
+        decoration: BoxDecoration(
+          color: c.withValues(alpha: 0.15),
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: c, width: 3),
+        ),
+        child: Text(
+          t,
+          style: TextStyle(fontSize: 64, fontWeight: FontWeight.w900, color: c),
+        ),
+      );
+      body = Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              tile(a, _syllableColors[0]),
+              AnimatedContainer(
+                duration: const Duration(milliseconds: 700),
+                curve: Curves.easeInOut,
+                width: _joined ? 0 : 90,
+              ),
+              tile(b, _syllableColors[0]),
+            ],
+          ),
+          const SizedBox(height: 24),
+          AnimatedOpacity(
+            duration: const Duration(milliseconds: 300),
+            opacity: _joined ? 1 : 0,
+            child: Text(
+              s,
+              key: const Key('syllableResult'),
+              style: const TextStyle(fontSize: 48, fontWeight: FontWeight.w900),
+            ),
+          ),
+          const SizedBox(height: 24),
+          if (!_joined)
+            FilledButton.icon(
+              key: const Key('syllableJoin'),
+              icon: const Icon(Icons.join_inner_rounded),
+              label: Text(l.syllableJoin),
+              onPressed: () {
+                setState(() => _joined = true);
+                // Stretch the sounds first, then say the syllable.
+                _say(context, s);
+                answer(true);
+              },
+            )
+          else
+            _SpeakButton(onPressed: () => _say(context, s)),
+        ],
+      );
+    } else {
+      final (right, options) = _questions[index - _join.length];
+      body = Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text(
+            l.syllableWhich,
+            style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800),
+          ),
+          const SizedBox(height: 12),
+          _SpeakButton(onPressed: () => _say(context, right), size: 56),
+          const SizedBox(height: 24),
+          Wrap(
+            spacing: 14,
+            runSpacing: 14,
+            alignment: WrapAlignment.center,
+            children: [
+              for (final o in options)
+                Squishy(
+                  key: Key('syllableOption_$o'),
+                  onTap: solved ? null : () => answer(o == right),
+                  child: Container(
+                    width: 120,
+                    padding: const EdgeInsets.symmetric(vertical: 16),
+                    decoration: BoxDecoration(
+                      color: solved && o == right
+                          ? const Color(0xFFB9F6CA)
+                          : Theme.of(context).colorScheme.surface,
+                      borderRadius: BorderRadius.circular(20),
+                      border: Border.all(color: _syllableColors[0], width: 3),
+                    ),
+                    alignment: Alignment.center,
+                    child: Text(
+                      o,
+                      style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w900),
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        ],
+      );
+    }
+    return _StationScaffold(
+      title: l.letterStationSyllables,
+      progress: (index + (solved ? 1 : 0)) / total,
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Expanded(
+              child: PopIn(key: ValueKey(index), child: body),
+            ),
+            nextButton(_show),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+// ===========================================================================
+// 5. Lesen & Hören: read a word, pick the picture or check by listening
+// ===========================================================================
+
+class ReadWordsScreen extends StatefulWidget {
+  const ReadWordsScreen({
+    super.key,
+    required this.course,
+    required this.unit,
+    required this.random,
+  });
+
+  final LetterCourse course;
+  final LetterUnit unit;
+  final Random random;
+
+  @override
+  State<ReadWordsScreen> createState() => _ReadWordsScreenState();
+}
+
+class _ReadWordsScreenState extends State<ReadWordsScreen> with _Rounds<ReadWordsScreen> {
+  late final List<LetterWord> _words = [...widget.unit.words]..shuffle(widget.random);
+
+  /// Pictures for wrong choices: every picture of the course.
+  late final List<String> _pictures = {
+    for (final u in widget.course.letters) ...[
+      for (final w in [u.anchor, ...u.moreWords, ...u.words])
+        if (w.emoji != null) w.emoji!,
+    ],
+  }.toList();
+
+  late List<String> _options = _optionsFor(0);
+  bool _listened = false;
+
+  List<String> _optionsFor(int i) {
+    final right = _words[i].emoji;
+    if (right == null) return const [];
+    final wrong = _pictures.where((p) => p != right).toList()..shuffle(widget.random);
+    return [right, ...wrong.take(2)]..shuffle(widget.random);
+  }
+
+  @override
+  int get total => _words.length;
+
+  void _show() {
+    _options = _optionsFor(index);
+    _listened = false;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final w = _words[index];
+    final text = Theme.of(context).textTheme;
+    final hasPicture = w.emoji != null;
+    return _StationScaffold(
+      title: l.letterStationRead,
+      progress: (index + (solved ? 1 : 0)) / total,
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Text(
+              hasPicture ? l.readPickPicture : l.readAloudTask,
+              textAlign: TextAlign.center,
+              style: text.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+            ),
+            Expanded(
+              child: PopIn(
+                key: ValueKey(index),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    SyllableWord(w, key: const Key('readWord'), size: 64),
+                    const SizedBox(height: 24),
+                    if (hasPicture)
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          for (final p in _options)
+                            Padding(
+                              padding: const EdgeInsets.symmetric(horizontal: 8),
+                              child: Squishy(
+                                key: Key('pic_$p'),
+                                onTap: solved
+                                    ? null
+                                    : () {
+                                        answer(p == w.emoji);
+                                        if (p == w.emoji) _say(context, w.text);
+                                      },
+                                child: Container(
+                                  width: 92,
+                                  height: 92,
+                                  decoration: BoxDecoration(
+                                    color: solved && p == w.emoji
+                                        ? const Color(0xFFB9F6CA)
+                                        : Theme.of(context).colorScheme.surface,
+                                    borderRadius: BorderRadius.circular(22),
+                                  ),
+                                  alignment: Alignment.center,
+                                  child: Text(p, style: const TextStyle(fontSize: 56)),
+                                ),
+                              ),
+                            ),
+                        ],
+                      )
+                    else ...[
+                      // Names and words without a picture: read aloud first,
+                      // then listen and check yourself.
+                      FilledButton.tonalIcon(
+                        key: const Key('readListen'),
+                        icon: const Icon(Icons.volume_up_rounded),
+                        label: Text(l.listen),
+                        onPressed: () {
+                          _say(context, w.text);
+                          setState(() => _listened = true);
+                        },
+                      ),
+                      const SizedBox(height: 16),
+                      if (_listened && !solved)
+                        Wrap(
+                          spacing: 12,
+                          runSpacing: 12,
+                          alignment: WrapAlignment.center,
+                          children: [
+                            FilledButton.icon(
+                              key: const Key('readRight'),
+                              icon: const Text('👍'),
+                              label: Text(l.readRight),
+                              onPressed: () => answer(true),
+                            ),
+                            OutlinedButton.icon(
+                              key: const Key('readAgain'),
+                              icon: const Text('🤔'),
+                              label: Text(l.readAgain),
+                              onPressed: () {
+                                answer(false);
+                                setState(() => _listened = false);
+                              },
+                            ),
+                          ],
+                        ),
+                    ],
+                  ],
+                ),
+              ),
+            ),
+            nextButton(_show),
+          ],
+        ),
+      ),
+    );
+  }
+}

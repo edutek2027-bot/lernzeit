@@ -1749,6 +1749,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Share answers'**
   String get worksheetShare;
+
+  /// No description provided for @letterJourney.
+  ///
+  /// In en, this message translates to:
+  /// **'Letter journey'**
+  String get letterJourney;
+
+  /// No description provided for @letterJourneySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Get to know letters, hear them and read'**
+  String get letterJourneySubtitle;
+
+  /// No description provided for @letterStationMeet.
+  ///
+  /// In en, this message translates to:
+  /// **'Get to know'**
+  String get letterStationMeet;
+
+  /// No description provided for @letterStationListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound detective'**
+  String get letterStationListen;
+
+  /// No description provided for @letterStationFind.
+  ///
+  /// In en, this message translates to:
+  /// **'Catch the letter'**
+  String get letterStationFind;
+
+  /// No description provided for @letterStationSyllables.
+  ///
+  /// In en, this message translates to:
+  /// **'Syllable swing'**
+  String get letterStationSyllables;
+
+  /// No description provided for @letterStationRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read & listen'**
+  String get letterStationRead;
+
+  /// No description provided for @letterSoundAs.
+  ///
+  /// In en, this message translates to:
+  /// **'{letter} as in {word}'**
+  String letterSoundAs(String letter, String word);
+
+  /// No description provided for @letterWordsWith.
+  ///
+  /// In en, this message translates to:
+  /// **'Words with {letter}'**
+  String letterWordsWith(String letter);
+
+  /// No description provided for @letterListenTask.
+  ///
+  /// In en, this message translates to:
+  /// **'Where do you hear the {letter}?'**
+  String letterListenTask(String letter);
+
+  /// No description provided for @letterPosStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get letterPosStart;
+
+  /// No description provided for @letterPosMiddle.
+  ///
+  /// In en, this message translates to:
+  /// **'Middle'**
+  String get letterPosMiddle;
+
+  /// No description provided for @letterPosEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'End'**
+  String get letterPosEnd;
+
+  /// No description provided for @letterFindTask.
+  ///
+  /// In en, this message translates to:
+  /// **'Find every {upper} and {lower}!'**
+  String letterFindTask(String upper, String lower);
+
+  /// No description provided for @syllableJoin.
+  ///
+  /// In en, this message translates to:
+  /// **'Join!'**
+  String get syllableJoin;
+
+  /// No description provided for @syllableWhich.
+  ///
+  /// In en, this message translates to:
+  /// **'Which syllable do you hear?'**
+  String get syllableWhich;
+
+  /// No description provided for @readPickPicture.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the word. Which picture fits?'**
+  String get readPickPicture;
+
+  /// No description provided for @readAloudTask.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the word aloud. Then listen to check.'**
+  String get readAloudTask;
+
+  /// No description provided for @readRight.
+  ///
+  /// In en, this message translates to:
+  /// **'I read it right'**
+  String get readRight;
+
+  /// No description provided for @readAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Again'**
+  String get readAgain;
+
+  /// No description provided for @letterDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Letter done!'**
+  String get letterDone;
+
+  /// No description provided for @letterNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep going – next letter: {letter}'**
+  String letterNext(String letter);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

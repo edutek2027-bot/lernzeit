@@ -1,0 +1,215 @@
+import 'dart:math';
+
+import 'story.dart' show ContentFormatException;
+
+/// A word on a letter island. Syllables are separated by "-" ("U-li"),
+/// shown in alternating colours (Silbenmethode).
+class LetterWord {
+  const LetterWord(this.syllableText, {this.emoji});
+
+  factory LetterWord.fromJson(Object? json) {
+    if (json is! Map || json['word'] is! String) {
+      throw ContentFormatException('letter words need a "word"');
+    }
+    final word = (json['word'] as String).trim();
+    if (word.isEmpty || word.length > 30) {
+      throw ContentFormatException('letter word "$word" is empty or too long');
+    }
+    return LetterWord(word, emoji: json['emoji'] is String ? json['emoji'] as String : null);
+  }
+
+  /// The word with "-" between syllables.
+  final String syllableText;
+  final String? emoji;
+
+  String get text => syllableText.replaceAll('-', '');
+  List<String> get syllables => syllableText.split('-');
+
+  Map<String, Object?> toJson() => {'word': syllableText, if (emoji != null) 'emoji': emoji};
+}
+
+/// Where a sound is heard in a word (Hör-Detektiv).
+enum SoundPosition { start, middle, end }
+
+class DetectiveWord {
+  const DetectiveWord(this.word, this.emoji, this.position);
+
+  factory DetectiveWord.fromJson(Object? json) {
+    if (json is! Map || json['word'] is! String || json['emoji'] is! String) {
+      throw ContentFormatException('detective words need "word" and "emoji"');
+    }
+    final pos = SoundPosition.values.where((p) => p.name == json['pos']).firstOrNull;
+    if (pos == null) throw ContentFormatException('"pos" must be start, middle or end');
+    return DetectiveWord(json['word'] as String, json['emoji'] as String, pos);
+  }
+
+  final String word;
+  final String emoji;
+  final SoundPosition position;
+}
+
+/// The steps of a letter island.
+enum LetterStation {
+  meet('👋'),
+  listen('👂'),
+  find('🫧'),
+  syllables('🎠'),
+  read('📖');
+
+  const LetterStation(this.emoji);
+  final String emoji;
+
+  String progressId(LetterUnit unit) => '${unit.id}:$name';
+}
+
+/// One letter (or sound like "Ei", "Sch") with its anchor picture
+/// (Anlautbild), a few facts to get to know it, and practice words.
+class LetterUnit {
+  const LetterUnit({
+    required this.id,
+    required this.upper,
+    required this.lower,
+    required this.anchor,
+    required this.facts,
+    required this.moreWords,
+    required this.detective,
+    required this.syllables,
+    required this.words,
+  });
+
+  factory LetterUnit.fromJson(Map<String, Object?> json) {
+    final id = json['id'];
+    if (id is! String || !RegExp(r'^[a-z0-9-]{1,20}$').hasMatch(id)) {
+      throw ContentFormatException('letter id "$id" may only use a-z, 0-9 and -');
+    }
+    List<T> list<T>(String field, T Function(Object?) parse) {
+      final v = json[field];
+      if (v == null) return const [];
+      if (v is! List || v.length > 20) {
+        throw ContentFormatException('"$field" of $id must be a list (max. 20)');
+      }
+      return [for (final e in v) parse(e)];
+    }
+
+    String str(Object? v) {
+      if (v is! String || v.trim().isEmpty || v.length > 300) {
+        throw ContentFormatException('letter $id: texts must be short strings');
+      }
+      return v.trim();
+    }
+
+    final unit = LetterUnit(
+      id: id,
+      upper: str(json['upper']),
+      lower: str(json['lower']),
+      anchor: LetterWord.fromJson(json['anchor']),
+      facts: list('facts', str),
+      moreWords: list('moreWords', LetterWord.fromJson),
+      detective: list('detective', DetectiveWord.fromJson),
+      syllables: list('syllables', str),
+      words: list('words', LetterWord.fromJson),
+    );
+    if (unit.anchor.emoji == null) {
+      throw ContentFormatException('letter $id: the anchor word needs an emoji (picture)');
+    }
+    return unit;
+  }
+
+  final String id;
+  final String upper;
+  final String lower;
+
+  /// The Anlautbild, e.g. "Uhu" 🦉 for U.
+  final LetterWord anchor;
+
+  /// Short sentences to get to know the anchor (the animal or thing).
+  final List<String> facts;
+  final List<LetterWord> moreWords;
+  final List<DetectiveWord> detective;
+  final List<String> syllables;
+
+  /// Words to read – only with letters learned up to here.
+  final List<LetterWord> words;
+
+  /// Stations that have content (the first letters have no words yet).
+  List<LetterStation> get stations => [
+    LetterStation.meet,
+    if (detective.length >= 3) LetterStation.listen,
+    LetterStation.find,
+    if (syllables.isNotEmpty) LetterStation.syllables,
+    if (words.isNotEmpty) LetterStation.read,
+  ];
+}
+
+/// The letters of a school year in the order they are introduced.
+class LetterCourse {
+  const LetterCourse({required this.id, required this.title, required this.letters});
+
+  factory LetterCourse.fromJson(Map<String, Object?> json) {
+    final letters = json['letters'];
+    if (letters is! List || letters.isEmpty) {
+      throw ContentFormatException('"letters" must be a non-empty list');
+    }
+    final units = [for (final l in letters) LetterUnit.fromJson((l as Map).cast())];
+    final ids = <String>{};
+    for (final u in units) {
+      if (!ids.add(u.id)) throw ContentFormatException('duplicate letter id "${u.id}"');
+    }
+    return LetterCourse(
+      id: json['id'] as String? ?? 'letters',
+      title: json['title'] as String? ?? 'Buchstabenreise',
+      letters: units,
+    );
+  }
+
+  final String id;
+  final String title;
+  final List<LetterUnit> letters;
+
+  /// Lower-case graphemes known after [unit] (including it).
+  Set<String> knownUpTo(LetterUnit unit) {
+    final i = letters.indexOf(unit);
+    return {for (final u in letters.take(i + 1)) u.lower.toLowerCase()};
+  }
+
+  /// Whether [word] can be read with the letters known after [unit].
+  bool readable(String word, LetterUnit unit) {
+    final known = knownUpTo(unit).toList()..sort((a, b) => b.length.compareTo(a.length));
+    var rest = word.toLowerCase().replaceAll(RegExp(r'[^a-zäöüß]'), '');
+    while (rest.isNotEmpty) {
+      final g = known.where(rest.startsWith).firstOrNull;
+      if (g == null) return false;
+      rest = rest.substring(g.length);
+    }
+    return true;
+  }
+}
+
+/// Builds the "catch the letter" board: targets (upper and lower case)
+/// among distractors that do not look like the target.
+class LetterBoard {
+  LetterBoard._();
+
+  static const size = 12;
+  static const targets = 5;
+  static const _pool = ['M', 'A', 'I', 'O', 'L', 'U', 'S', 'E', 'N', 'R', 'T', 'F', 'H', 'K'];
+
+  /// Capital I and small l look the same in a plain font: never use them
+  /// as wrong answers. Other case forms of the target are not wrong either.
+  static bool _alike(String a, String b) =>
+      a == 'I' || a == 'l' || a.toLowerCase() == b.toLowerCase();
+
+  static List<String> build(LetterUnit unit, Random random) {
+    final up = unit.upper;
+    final low = unit.lower;
+    final hits = [for (var i = 0; i < targets; i++) i.isEven ? up : low];
+    final others = <String>[
+      for (final p in _pool)
+        for (final s in [p, p.toLowerCase()])
+          if (!_alike(s, up) && !_alike(s, low)) s,
+    ]..shuffle(random);
+    return [...hits, ...others.take(size - targets)]..shuffle(random);
+  }
+
+  static bool isTarget(LetterUnit unit, String s) => s == unit.upper || s == unit.lower;
+}

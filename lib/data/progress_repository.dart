@@ -21,6 +21,9 @@ enum ProgressType {
   /// A phase of the Wochenplan (learn, practice, quiz, check) was finished;
   /// item id `weekId:phase`.
   weekPhase,
+
+  /// A station of a letter island (Buchstabenreise); item id `letterId:station`.
+  letterStation,
 }
 
 /// A stored result for one activity.

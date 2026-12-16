@@ -586,5 +586,68 @@
   "linkFailed": "The link could not be opened.",
   "worksheetAnswer": "Your answer",
   "worksheetPdf": "PDF to print",
-  "worksheetShare": "Share answers"
+  "worksheetShare": "Share answers",
+  "letterJourney": "Letter journey",
+  "letterJourneySubtitle": "Get to know letters, hear them and read",
+  "letterStationMeet": "Get to know",
+  "letterStationListen": "Sound detective",
+  "letterStationFind": "Catch the letter",
+  "letterStationSyllables": "Syllable swing",
+  "letterStationRead": "Read & listen",
+  "letterSoundAs": "{letter} as in {word}",
+  "@letterSoundAs": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      },
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "letterWordsWith": "Words with {letter}",
+  "@letterWordsWith": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "letterListenTask": "Where do you hear the {letter}?",
+  "@letterListenTask": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "letterPosStart": "Start",
+  "letterPosMiddle": "Middle",
+  "letterPosEnd": "End",
+  "letterFindTask": "Find every {upper} and {lower}!",
+  "@letterFindTask": {
+    "placeholders": {
+      "upper": {
+        "type": "String"
+      },
+      "lower": {
+        "type": "String"
+      }
+    }
+  },
+  "syllableJoin": "Join!",
+  "syllableWhich": "Which syllable do you hear?",
+  "readPickPicture": "Read the word. Which picture fits?",
+  "readAloudTask": "Read the word aloud. Then listen to check.",
+  "readRight": "I read it right",
+  "readAgain": "Again",
+  "letterDone": "Letter done!",
+  "letterNext": "Keep going – next letter: {letter}",
+  "@letterNext": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  }
 }

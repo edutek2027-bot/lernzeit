@@ -8,6 +8,7 @@ import '../widgets/star_row.dart';
 import 'quiz_screen.dart';
 import 'curriculum/course_list_screen.dart';
 import 'stories/story_library_screen.dart';
+import 'letters/letter_screens.dart';
 
 class LevelScreen extends StatelessWidget {
   const LevelScreen({super.key, required this.subject, this.homeActions});
@@ -23,6 +24,18 @@ class LevelScreen extends StatelessWidget {
     final state = AppScope.of(context);
     // Religious Education also holds the prophet stories (Peygamber kıssaları).
     final extras = <Widget>[
+      // Learning to read: letter by letter (Volksschule 1).
+      if (subject == Subject.german)
+        _ShelfCard(
+          key: const Key('letterJourneyButton'),
+          emoji: '🔤',
+          title: l.letterJourney,
+          subtitle: l.letterJourneySubtitle,
+          color: subject.color,
+          onTap: () =>
+              Navigator.of(context)
+                  .push(MaterialPageRoute<void>(builder: (_) => const LetterMapScreen())),
+        ),
       if (subject == Subject.religion)
         _ShelfCard(
           key: const Key('prophetStoriesButton'),

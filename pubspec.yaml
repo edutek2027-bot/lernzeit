@@ -96,6 +96,7 @@ flutter:
     - assets/content/word_packs/
     - assets/content/courses/
     - assets/content/weeks/
+    - assets/content/letters/
     - assets/audio/
 
   # To add assets to your application, add an assets section, like this:

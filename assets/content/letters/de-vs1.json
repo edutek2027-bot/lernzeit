@@ -1,0 +1,483 @@
+{
+  "id": "de-vs1-buchstaben",
+  "version": 1,
+  "language": "de",
+  "title": "Buchstabenreise",
+  "letters": [
+    {
+      "id": "m",
+      "upper": "M",
+      "lower": "m",
+      "anchor": {
+        "word": "Maus",
+        "emoji": "🐭"
+      },
+      "facts": [
+        "Die Maus ist klein und flink.",
+        "Sie hat große Ohren und einen langen Schwanz.",
+        "Sie knabbert gern an Körnern."
+      ],
+      "moreWords": [
+        {
+          "word": "Mond",
+          "emoji": "🌙"
+        },
+        {
+          "word": "Milch",
+          "emoji": "🥛"
+        },
+        {
+          "word": "Melone",
+          "emoji": "🍉"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Maus",
+          "emoji": "🐭",
+          "pos": "start"
+        },
+        {
+          "word": "Mond",
+          "emoji": "🌙",
+          "pos": "start"
+        },
+        {
+          "word": "Lama",
+          "emoji": "🦙",
+          "pos": "middle"
+        },
+        {
+          "word": "Blume",
+          "emoji": "🌸",
+          "pos": "middle"
+        },
+        {
+          "word": "Baum",
+          "emoji": "🌳",
+          "pos": "end"
+        },
+        {
+          "word": "Lamm",
+          "emoji": "🐑",
+          "pos": "end"
+        }
+      ],
+      "syllables": [],
+      "words": []
+    },
+    {
+      "id": "a",
+      "upper": "A",
+      "lower": "a",
+      "anchor": {
+        "word": "Affe",
+        "emoji": "🐒"
+      },
+      "facts": [
+        "Der Affe klettert geschickt auf Bäume.",
+        "Er kann sich mit Händen und Füßen festhalten.",
+        "Affen essen gern Früchte, zum Beispiel Bananen."
+      ],
+      "moreWords": [
+        {
+          "word": "Apfel",
+          "emoji": "🍎"
+        },
+        {
+          "word": "Ameise",
+          "emoji": "🐜"
+        },
+        {
+          "word": "Anker",
+          "emoji": "⚓"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Affe",
+          "emoji": "🐒",
+          "pos": "start"
+        },
+        {
+          "word": "Apfel",
+          "emoji": "🍎",
+          "pos": "start"
+        },
+        {
+          "word": "Hase",
+          "emoji": "🐰",
+          "pos": "middle"
+        },
+        {
+          "word": "Katze",
+          "emoji": "🐱",
+          "pos": "middle"
+        },
+        {
+          "word": "Pizza",
+          "emoji": "🍕",
+          "pos": "end"
+        },
+        {
+          "word": "Oma",
+          "emoji": "👵",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Ma",
+        "am"
+      ],
+      "words": [
+        {
+          "word": "Ma-ma",
+          "emoji": "👩"
+        }
+      ]
+    },
+    {
+      "id": "i",
+      "upper": "I",
+      "lower": "i",
+      "anchor": {
+        "word": "Igel",
+        "emoji": "🦔"
+      },
+      "facts": [
+        "Der Igel hat viele Stacheln auf dem Rücken.",
+        "Wenn er Angst hat, rollt er sich zu einer Kugel ein.",
+        "Im Winter hält er einen langen Winterschlaf."
+      ],
+      "moreWords": [
+        {
+          "word": "Insel",
+          "emoji": "🏝️"
+        },
+        {
+          "word": "Insekt",
+          "emoji": "🐞"
+        },
+        {
+          "word": "Iglu",
+          "emoji": "🧊"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Igel",
+          "emoji": "🦔",
+          "pos": "start"
+        },
+        {
+          "word": "Insel",
+          "emoji": "🏝️",
+          "pos": "start"
+        },
+        {
+          "word": "Fisch",
+          "emoji": "🐟",
+          "pos": "middle"
+        },
+        {
+          "word": "Tiger",
+          "emoji": "🐯",
+          "pos": "middle"
+        },
+        {
+          "word": "Kiwi",
+          "emoji": "🥝",
+          "pos": "end"
+        },
+        {
+          "word": "Taxi",
+          "emoji": "🚕",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Mi",
+        "im",
+        "Ma"
+      ],
+      "words": [
+        {
+          "word": "Mi-mi"
+        },
+        {
+          "word": "Mi-a"
+        },
+        {
+          "word": "Ma-ma",
+          "emoji": "👩"
+        }
+      ]
+    },
+    {
+      "id": "o",
+      "upper": "O",
+      "lower": "o",
+      "anchor": {
+        "word": "Otter",
+        "emoji": "🦦"
+      },
+      "facts": [
+        "Der Otter lebt am Wasser und schwimmt sehr gut.",
+        "Er hat ein dichtes, weiches Fell.",
+        "Am liebsten frisst er Fische."
+      ],
+      "moreWords": [
+        {
+          "word": "Orange",
+          "emoji": "🍊"
+        },
+        {
+          "word": "Ohr",
+          "emoji": "👂"
+        },
+        {
+          "word": "Obst",
+          "emoji": "🍇"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Otter",
+          "emoji": "🦦",
+          "pos": "start"
+        },
+        {
+          "word": "Ohr",
+          "emoji": "👂",
+          "pos": "start"
+        },
+        {
+          "word": "Rose",
+          "emoji": "🌹",
+          "pos": "middle"
+        },
+        {
+          "word": "Hose",
+          "emoji": "👖",
+          "pos": "middle"
+        },
+        {
+          "word": "Auto",
+          "emoji": "🚗",
+          "pos": "end"
+        },
+        {
+          "word": "Radio",
+          "emoji": "📻",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Mo",
+        "Mi",
+        "Ma",
+        "Om"
+      ],
+      "words": [
+        {
+          "word": "O-ma",
+          "emoji": "👵"
+        },
+        {
+          "word": "Mo-mo"
+        },
+        {
+          "word": "Mi-a"
+        },
+        {
+          "word": "Ma-ma",
+          "emoji": "👩"
+        }
+      ]
+    },
+    {
+      "id": "l",
+      "upper": "L",
+      "lower": "l",
+      "anchor": {
+        "word": "Löwe",
+        "emoji": "🦁"
+      },
+      "facts": [
+        "Der Löwe lebt in Afrika in der Savanne.",
+        "Er hat eine große Mähne und kann laut brüllen.",
+        "Löwen leben in Gruppen zusammen. Man nennt sie Rudel."
+      ],
+      "moreWords": [
+        {
+          "word": "Lampe",
+          "emoji": "💡"
+        },
+        {
+          "word": "Leiter",
+          "emoji": "🪜"
+        },
+        {
+          "word": "Löffel",
+          "emoji": "🥄"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Löwe",
+          "emoji": "🦁",
+          "pos": "start"
+        },
+        {
+          "word": "Löffel",
+          "emoji": "🥄",
+          "pos": "start"
+        },
+        {
+          "word": "Wolke",
+          "emoji": "☁️",
+          "pos": "middle"
+        },
+        {
+          "word": "Schule",
+          "emoji": "🏫",
+          "pos": "middle"
+        },
+        {
+          "word": "Ball",
+          "emoji": "⚽",
+          "pos": "end"
+        },
+        {
+          "word": "Igel",
+          "emoji": "🦔",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "La",
+        "Li",
+        "Lo",
+        "Al"
+      ],
+      "words": [
+        {
+          "word": "La-ma",
+          "emoji": "🦙"
+        },
+        {
+          "word": "Lol-li",
+          "emoji": "🍭"
+        },
+        {
+          "word": "li-la",
+          "emoji": "💜"
+        },
+        {
+          "word": "Alm",
+          "emoji": "⛰️"
+        },
+        {
+          "word": "Mi-la"
+        },
+        {
+          "word": "Lo-la"
+        },
+        {
+          "word": "O-ma",
+          "emoji": "👵"
+        }
+      ]
+    },
+    {
+      "id": "u",
+      "upper": "U",
+      "lower": "u",
+      "anchor": {
+        "word": "Uhu",
+        "emoji": "🦉"
+      },
+      "facts": [
+        "Der Uhu ist eine große Eule. Er lebt auch in Österreich.",
+        "Am Tag schläft er, in der Nacht ist er wach.",
+        "Er ruft: „Uhu, uhu!“ Daher hat er seinen Namen.",
+        "Mit seinen großen Augen sieht er auch im Dunkeln gut."
+      ],
+      "moreWords": [
+        {
+          "word": "Uhr",
+          "emoji": "⌚"
+        },
+        {
+          "word": "Ufo",
+          "emoji": "🛸"
+        },
+        {
+          "word": "U-Bahn",
+          "emoji": "🚇"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Uhu",
+          "emoji": "🦉",
+          "pos": "start"
+        },
+        {
+          "word": "Uhr",
+          "emoji": "⌚",
+          "pos": "start"
+        },
+        {
+          "word": "Mund",
+          "emoji": "👄",
+          "pos": "middle"
+        },
+        {
+          "word": "Hund",
+          "emoji": "🐶",
+          "pos": "middle"
+        },
+        {
+          "word": "Kakadu",
+          "emoji": "🦜",
+          "pos": "end"
+        },
+        {
+          "word": "Kanu",
+          "emoji": "🛶",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Mu",
+        "Lu",
+        "Ul",
+        "Li"
+      ],
+      "words": [
+        {
+          "word": "U-li"
+        },
+        {
+          "word": "Lu-la"
+        },
+        {
+          "word": "Mu-li"
+        },
+        {
+          "word": "La-ma",
+          "emoji": "🦙"
+        },
+        {
+          "word": "Lol-li",
+          "emoji": "🍭"
+        },
+        {
+          "word": "O-ma",
+          "emoji": "👵"
+        }
+      ]
+    }
+  ]
+}

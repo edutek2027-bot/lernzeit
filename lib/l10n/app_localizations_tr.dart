@@ -917,4 +917,80 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get worksheetShare => 'Cevapları paylaş';
+
+  @override
+  String get letterJourney => 'Harf yolculuğu';
+
+  @override
+  String get letterJourneySubtitle => 'Harfleri tanı, duy ve oku';
+
+  @override
+  String get letterStationMeet => 'Tanış';
+
+  @override
+  String get letterStationListen => 'Kulak dedektifi';
+
+  @override
+  String get letterStationFind => 'Harf yakala';
+
+  @override
+  String get letterStationSyllables => 'Hece salıncağı';
+
+  @override
+  String get letterStationRead => 'Oku ve dinle';
+
+  @override
+  String letterSoundAs(String letter, String word) {
+    return '$word kelimesindeki $letter';
+  }
+
+  @override
+  String letterWordsWith(String letter) {
+    return '$letter ile başlayan kelimeler';
+  }
+
+  @override
+  String letterListenTask(String letter) {
+    return '$letter sesini nerede duyuyorsun?';
+  }
+
+  @override
+  String get letterPosStart => 'Başta';
+
+  @override
+  String get letterPosMiddle => 'Ortada';
+
+  @override
+  String get letterPosEnd => 'Sonda';
+
+  @override
+  String letterFindTask(String upper, String lower) {
+    return 'Bütün $upper ve $lower harflerini bul!';
+  }
+
+  @override
+  String get syllableJoin => 'Birleştir!';
+
+  @override
+  String get syllableWhich => 'Hangi heceyi duyuyorsun?';
+
+  @override
+  String get readPickPicture => 'Kelimeyi oku. Hangi resim uyuyor?';
+
+  @override
+  String get readAloudTask => 'Kelimeyi sesli oku. Sonra dinleyip kontrol et.';
+
+  @override
+  String get readRight => 'Doğru okudum';
+
+  @override
+  String get readAgain => 'Tekrar';
+
+  @override
+  String get letterDone => 'Harf tamam!';
+
+  @override
+  String letterNext(String letter) {
+    return 'Böyle devam – sıradaki harf: $letter';
+  }
 }

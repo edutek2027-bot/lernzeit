@@ -927,4 +927,80 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get worksheetShare => 'Antworten teilen';
+
+  @override
+  String get letterJourney => 'Buchstabenreise';
+
+  @override
+  String get letterJourneySubtitle => 'Buchstaben kennenlernen, hören und lesen';
+
+  @override
+  String get letterStationMeet => 'Kennenlernen';
+
+  @override
+  String get letterStationListen => 'Hör-Detektiv';
+
+  @override
+  String get letterStationFind => 'Buchstaben fangen';
+
+  @override
+  String get letterStationSyllables => 'Silben-Schaukel';
+
+  @override
+  String get letterStationRead => 'Lesen & Hören';
+
+  @override
+  String letterSoundAs(String letter, String word) {
+    return '$letter wie $word';
+  }
+
+  @override
+  String letterWordsWith(String letter) {
+    return 'Wörter mit $letter';
+  }
+
+  @override
+  String letterListenTask(String letter) {
+    return 'Wo hörst du das $letter?';
+  }
+
+  @override
+  String get letterPosStart => 'Anfang';
+
+  @override
+  String get letterPosMiddle => 'Mitte';
+
+  @override
+  String get letterPosEnd => 'Ende';
+
+  @override
+  String letterFindTask(String upper, String lower) {
+    return 'Finde alle $upper und $lower!';
+  }
+
+  @override
+  String get syllableJoin => 'Zusammen!';
+
+  @override
+  String get syllableWhich => 'Welche Silbe hörst du?';
+
+  @override
+  String get readPickPicture => 'Lies das Wort. Welches Bild passt?';
+
+  @override
+  String get readAloudTask => 'Lies das Wort laut vor. Dann hör zu, ob es stimmt.';
+
+  @override
+  String get readRight => 'Richtig gelesen';
+
+  @override
+  String get readAgain => 'Nochmal';
+
+  @override
+  String get letterDone => 'Buchstabe geschafft!';
+
+  @override
+  String letterNext(String letter) {
+    return 'Weiter so – nächster Buchstabe: $letter';
+  }
 }

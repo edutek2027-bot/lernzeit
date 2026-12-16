@@ -924,4 +924,80 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get worksheetShare => 'Share answers';
+
+  @override
+  String get letterJourney => 'Letter journey';
+
+  @override
+  String get letterJourneySubtitle => 'Get to know letters, hear them and read';
+
+  @override
+  String get letterStationMeet => 'Get to know';
+
+  @override
+  String get letterStationListen => 'Sound detective';
+
+  @override
+  String get letterStationFind => 'Catch the letter';
+
+  @override
+  String get letterStationSyllables => 'Syllable swing';
+
+  @override
+  String get letterStationRead => 'Read & listen';
+
+  @override
+  String letterSoundAs(String letter, String word) {
+    return '$letter as in $word';
+  }
+
+  @override
+  String letterWordsWith(String letter) {
+    return 'Words with $letter';
+  }
+
+  @override
+  String letterListenTask(String letter) {
+    return 'Where do you hear the $letter?';
+  }
+
+  @override
+  String get letterPosStart => 'Start';
+
+  @override
+  String get letterPosMiddle => 'Middle';
+
+  @override
+  String get letterPosEnd => 'End';
+
+  @override
+  String letterFindTask(String upper, String lower) {
+    return 'Find every $upper and $lower!';
+  }
+
+  @override
+  String get syllableJoin => 'Join!';
+
+  @override
+  String get syllableWhich => 'Which syllable do you hear?';
+
+  @override
+  String get readPickPicture => 'Read the word. Which picture fits?';
+
+  @override
+  String get readAloudTask => 'Read the word aloud. Then listen to check.';
+
+  @override
+  String get readRight => 'I read it right';
+
+  @override
+  String get readAgain => 'Again';
+
+  @override
+  String get letterDone => 'Letter done!';
+
+  @override
+  String letterNext(String letter) {
+    return 'Keep going – next letter: $letter';
+  }
 }
