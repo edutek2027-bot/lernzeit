@@ -185,8 +185,8 @@
           "pos": "middle"
         },
         {
-          "word": "Kiwi",
-          "emoji": "🥝",
+          "word": "Ski",
+          "emoji": "⛷️",
           "pos": "end"
         },
         {
@@ -329,8 +329,8 @@
           "pos": "start"
         },
         {
-          "word": "Löffel",
-          "emoji": "🥄",
+          "word": "Leiter",
+          "emoji": "🪜",
           "pos": "start"
         },
         {
@@ -419,8 +419,8 @@
       ],
       "detective": [
         {
-          "word": "Uhu",
-          "emoji": "🦉",
+          "word": "Ufo",
+          "emoji": "🛸",
           "pos": "start"
         },
         {
@@ -476,6 +476,544 @@
         {
           "word": "O-ma",
           "emoji": "👵"
+        }
+      ]
+    },
+    {
+      "id": "s",
+      "upper": "S",
+      "lower": "s",
+      "anchor": {
+        "word": "Seehund",
+        "emoji": "🦭"
+      },
+      "facts": [
+        "Der Seehund lebt im Meer und liegt gern auf Sandbänken.",
+        "Er kann sehr gut schwimmen und lange tauchen.",
+        "Mit seinen Barthaaren spürt er Fische im Wasser."
+      ],
+      "moreWords": [
+        {
+          "word": "Sonne",
+          "emoji": "☀️"
+        },
+        {
+          "word": "Sofa",
+          "emoji": "🛋️"
+        },
+        {
+          "word": "Salat",
+          "emoji": "🥗"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Sonne",
+          "emoji": "☀️",
+          "pos": "start"
+        },
+        {
+          "word": "Sofa",
+          "emoji": "🛋️",
+          "pos": "start"
+        },
+        {
+          "word": "Hose",
+          "emoji": "👖",
+          "pos": "middle"
+        },
+        {
+          "word": "Nase",
+          "emoji": "👃",
+          "pos": "middle"
+        },
+        {
+          "word": "Maus",
+          "emoji": "🐭",
+          "pos": "end"
+        },
+        {
+          "word": "Haus",
+          "emoji": "🏠",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Sa",
+        "So",
+        "Si",
+        "Su"
+      ],
+      "words": [
+        {
+          "word": "Li-sa"
+        },
+        {
+          "word": "Su-si"
+        },
+        {
+          "word": "Sa-la-mi"
+        },
+        {
+          "word": "La-ma",
+          "emoji": "🦙"
+        },
+        {
+          "word": "O-ma",
+          "emoji": "👵"
+        }
+      ]
+    },
+    {
+      "id": "e",
+      "upper": "E",
+      "lower": "e",
+      "anchor": {
+        "word": "Elefant",
+        "emoji": "🐘"
+      },
+      "facts": [
+        "Der Elefant ist das größte Tier an Land.",
+        "Mit seinem langen Rüssel kann er greifen, trinken und sich duschen.",
+        "Elefanten leben in Familien. Die älteste Elefantenkuh führt die Gruppe."
+      ],
+      "moreWords": [
+        {
+          "word": "Ente",
+          "emoji": "🦆"
+        },
+        {
+          "word": "Erdbeere",
+          "emoji": "🍓"
+        },
+        {
+          "word": "Engel",
+          "emoji": "👼"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Erdnuss",
+          "emoji": "🥜",
+          "pos": "start"
+        },
+        {
+          "word": "Stern",
+          "emoji": "⭐",
+          "pos": "middle"
+        },
+        {
+          "word": "Bett",
+          "emoji": "🛏️",
+          "pos": "middle"
+        },
+        {
+          "word": "Herz",
+          "emoji": "❤️",
+          "pos": "middle"
+        },
+        {
+          "word": "Hase",
+          "emoji": "🐰",
+          "pos": "end"
+        },
+        {
+          "word": "Rose",
+          "emoji": "🌹",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Le",
+        "Me",
+        "Se",
+        "el"
+      ],
+      "words": [
+        {
+          "word": "Am-sel",
+          "emoji": "🐦"
+        },
+        {
+          "word": "Mu-se-um",
+          "emoji": "🏛️"
+        },
+        {
+          "word": "Sem-mel"
+        },
+        {
+          "word": "E-mil"
+        },
+        {
+          "word": "E-la"
+        }
+      ]
+    },
+    {
+      "id": "n",
+      "upper": "N",
+      "lower": "n",
+      "anchor": {
+        "word": "Nashorn",
+        "emoji": "🦏"
+      },
+      "facts": [
+        "Das Nashorn hat ein oder zwei Hörner auf der Nase.",
+        "Seine Haut ist sehr dick und grau.",
+        "Es frisst nur Pflanzen, zum Beispiel Gras und Blätter."
+      ],
+      "moreWords": [
+        {
+          "word": "Nase",
+          "emoji": "👃"
+        },
+        {
+          "word": "Nudeln",
+          "emoji": "🍝"
+        },
+        {
+          "word": "Nuss",
+          "emoji": "🥜"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Nuss",
+          "emoji": "🥜",
+          "pos": "start"
+        },
+        {
+          "word": "Nase",
+          "emoji": "👃",
+          "pos": "start"
+        },
+        {
+          "word": "Ente",
+          "emoji": "🦆",
+          "pos": "middle"
+        },
+        {
+          "word": "Mond",
+          "emoji": "🌙",
+          "pos": "middle"
+        },
+        {
+          "word": "Zahn",
+          "emoji": "🦷",
+          "pos": "end"
+        },
+        {
+          "word": "Kran",
+          "emoji": "🏗️",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Na",
+        "No",
+        "Ni",
+        "Nu",
+        "an",
+        "en"
+      ],
+      "words": [
+        {
+          "word": "Na-se",
+          "emoji": "👃"
+        },
+        {
+          "word": "Me-lo-ne",
+          "emoji": "🍉"
+        },
+        {
+          "word": "Son-ne",
+          "emoji": "☀️"
+        },
+        {
+          "word": "A-na-nas",
+          "emoji": "🍍"
+        },
+        {
+          "word": "Li-ne-al",
+          "emoji": "📏"
+        },
+        {
+          "word": "Ni-na"
+        }
+      ]
+    },
+    {
+      "id": "r",
+      "upper": "R",
+      "lower": "r",
+      "anchor": {
+        "word": "Raupe",
+        "emoji": "🐛"
+      },
+      "facts": [
+        "Die Raupe hat einen langen, weichen Körper.",
+        "Sie frisst viele Blätter und wird immer dicker.",
+        "Dann spinnt sie sich ein – und wird zu einem Schmetterling!"
+      ],
+      "moreWords": [
+        {
+          "word": "Rose",
+          "emoji": "🌹"
+        },
+        {
+          "word": "Rad",
+          "emoji": "🚲"
+        },
+        {
+          "word": "Regen",
+          "emoji": "🌧️"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Raupe",
+          "emoji": "🐛",
+          "pos": "start"
+        },
+        {
+          "word": "Rose",
+          "emoji": "🌹",
+          "pos": "start"
+        },
+        {
+          "word": "Rad",
+          "emoji": "🚲",
+          "pos": "start"
+        },
+        {
+          "word": "Krone",
+          "emoji": "👑",
+          "pos": "middle"
+        },
+        {
+          "word": "Brot",
+          "emoji": "🍞",
+          "pos": "middle"
+        },
+        {
+          "word": "Krokodil",
+          "emoji": "🐊",
+          "pos": "middle"
+        }
+      ],
+      "syllables": [
+        "Ra",
+        "Ro",
+        "Ri",
+        "Ru",
+        "Re"
+      ],
+      "words": [
+        {
+          "word": "Ro-se",
+          "emoji": "🌹"
+        },
+        {
+          "word": "Rol-ler",
+          "emoji": "🛴"
+        },
+        {
+          "word": "Ra-sen"
+        },
+        {
+          "word": "Sa-ra"
+        },
+        {
+          "word": "Me-lo-ne",
+          "emoji": "🍉"
+        }
+      ]
+    },
+    {
+      "id": "t",
+      "upper": "T",
+      "lower": "t",
+      "anchor": {
+        "word": "Tiger",
+        "emoji": "🐯"
+      },
+      "facts": [
+        "Der Tiger ist die größte Raubkatze der Welt.",
+        "Sein Fell ist orange mit schwarzen Streifen.",
+        "Tiger können gut schwimmen und mögen Wasser."
+      ],
+      "moreWords": [
+        {
+          "word": "Tasse",
+          "emoji": "☕"
+        },
+        {
+          "word": "Teller",
+          "emoji": "🍽️"
+        },
+        {
+          "word": "Tomate",
+          "emoji": "🍅"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Tiger",
+          "emoji": "🐯",
+          "pos": "start"
+        },
+        {
+          "word": "Tasse",
+          "emoji": "☕",
+          "pos": "start"
+        },
+        {
+          "word": "Ente",
+          "emoji": "🦆",
+          "pos": "middle"
+        },
+        {
+          "word": "Kartoffel",
+          "emoji": "🥔",
+          "pos": "middle"
+        },
+        {
+          "word": "Hut",
+          "emoji": "👒",
+          "pos": "end"
+        },
+        {
+          "word": "Boot",
+          "emoji": "⛵",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Ta",
+        "To",
+        "Ti",
+        "Tu",
+        "Te"
+      ],
+      "words": [
+        {
+          "word": "To-ma-te",
+          "emoji": "🍅"
+        },
+        {
+          "word": "Ten-nis",
+          "emoji": "🎾"
+        },
+        {
+          "word": "Ot-ter",
+          "emoji": "🦦"
+        },
+        {
+          "word": "Tor",
+          "emoji": "🥅"
+        },
+        {
+          "word": "Ti-mo"
+        },
+        {
+          "word": "U-li- malt.",
+          "emoji": "🎨"
+        },
+        {
+          "word": "Ti-mo- turnt.",
+          "emoji": "🤸"
+        }
+      ]
+    },
+    {
+      "id": "f",
+      "upper": "F",
+      "lower": "f",
+      "anchor": {
+        "word": "Fuchs",
+        "emoji": "🦊"
+      },
+      "facts": [
+        "Der Fuchs hat ein rotes Fell und einen buschigen Schwanz.",
+        "Er wohnt im Wald in einer Höhle unter der Erde. Sie heißt Bau.",
+        "Er hat sehr gute Ohren und eine feine Nase."
+      ],
+      "moreWords": [
+        {
+          "word": "Fisch",
+          "emoji": "🐟"
+        },
+        {
+          "word": "Frosch",
+          "emoji": "🐸"
+        },
+        {
+          "word": "Feuer",
+          "emoji": "🔥"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Fuchs",
+          "emoji": "🦊",
+          "pos": "start"
+        },
+        {
+          "word": "Fisch",
+          "emoji": "🐟",
+          "pos": "start"
+        },
+        {
+          "word": "Elefant",
+          "emoji": "🐘",
+          "pos": "middle"
+        },
+        {
+          "word": "Sofa",
+          "emoji": "🛋️",
+          "pos": "middle"
+        },
+        {
+          "word": "Brief",
+          "emoji": "✉️",
+          "pos": "end"
+        },
+        {
+          "word": "Schiff",
+          "emoji": "🚢",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Fa",
+        "Fo",
+        "Fi",
+        "Fe",
+        "Fu",
+        "of"
+      ],
+      "words": [
+        {
+          "word": "So-fa",
+          "emoji": "🛋️"
+        },
+        {
+          "word": "Fo-to",
+          "emoji": "📷"
+        },
+        {
+          "word": "Af-fe",
+          "emoji": "🐒"
+        },
+        {
+          "word": "E-le-fant",
+          "emoji": "🐘"
+        },
+        {
+          "word": "Ta-fel"
+        },
+        {
+          "word": "Ma-ma- ruft."
         }
       ]
     }
