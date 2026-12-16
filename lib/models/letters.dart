@@ -172,14 +172,30 @@ class LetterCourse {
     return {for (final u in letters.take(i + 1)) u.lower.toLowerCase()};
   }
 
+  /// Letter groups read as one sound. Before their island they make a
+  /// word unreadable, even if the single letters are known ("Eis" needs
+  /// "ei", not "e" + "i").
+  static const groups = ['sch', 'ch', 'ei', 'au', 'eu', 'äu', 'ie', 'pf', 'qu'];
+
+  /// "St" and "Sp" at the start of a syllable sound like "scht", "schp".
+  static const syllableStarts = ['st', 'sp'];
+
   /// Whether [word] can be read with the letters known after [unit].
+  /// Syllables are separated by "-" ("Mu-se-um": e and u are not "eu").
   bool readable(String word, LetterUnit unit) {
     final known = knownUpTo(unit).toList()..sort((a, b) => b.length.compareTo(a.length));
-    var rest = word.toLowerCase().replaceAll(RegExp(r'[^a-zäöüß]'), '');
-    while (rest.isNotEmpty) {
-      final g = known.where(rest.startsWith).firstOrNull;
-      if (g == null) return false;
-      rest = rest.substring(g.length);
+    for (final syllable in word.toLowerCase().split(RegExp(r'[-\s]+'))) {
+      var rest = syllable.replaceAll(RegExp(r'[^a-zäöüß]'), '');
+      for (final s in syllableStarts) {
+        if (rest.startsWith(s) && !known.contains(s)) return false;
+      }
+      while (rest.isNotEmpty) {
+        final group = groups.where(rest.startsWith).firstOrNull;
+        if (group != null && !known.contains(group)) return false;
+        final g = known.where(rest.startsWith).firstOrNull;
+        if (g == null) return false;
+        rest = rest.substring(g.length);
+      }
     }
     return true;
   }
@@ -208,8 +224,17 @@ class LetterBoard {
         for (final s in [p, p.toLowerCase()])
           if (!_alike(s, up) && !_alike(s, low)) s,
     ]..shuffle(random);
-    return [...hits, ...others.take(size - targets)]..shuffle(random);
+    // Letter groups (Ei, Au): the classic mix-ups come first (ei/ie, au/eu).
+    final groups = low.length < 2
+        ? const <String>[]
+        : ([
+            for (final g in _groups)
+              if (g.toLowerCase() != low) ...[g, g.toLowerCase()],
+          ]..shuffle(random)).take(4).toList();
+    return [...hits, ...groups, ...others.take(size - targets - groups.length)]..shuffle(random);
   }
+
+  static const _groups = ['Ie', 'Eu', 'Au', 'Ei'];
 
   static bool isTarget(LetterUnit unit, String s) => s == unit.upper || s == unit.lower;
 }

@@ -20,6 +20,7 @@ void main() {
       expect(course().letters.map((u) => u.upper), [
         'M', 'A', 'I', 'O', 'L', 'U', // Phase 1
         'S', 'E', 'N', 'R', 'T', 'F', // Phase 2
+        'W', 'H', 'Ei', 'D', 'K', 'Au', // Phase 3
       ]);
     });
 
@@ -44,7 +45,7 @@ void main() {
       final c = course();
       for (final u in c.letters) {
         for (final w in u.words) {
-          expect(c.readable(w.text, u), isTrue, reason: '${u.upper}: ${w.text}');
+          expect(c.readable(w.syllableText, u), isTrue, reason: '${u.upper}: ${w.text}');
         }
         for (final s in u.syllables) {
           expect(c.readable(s, u), isTrue, reason: '${u.upper}: $s');
@@ -52,6 +53,13 @@ void main() {
       }
       expect(c.readable('Uli', c.letters[4]), isFalse, reason: 'U comes after L');
       expect(c.readable('Uli', c.letters[5]), isTrue);
+      // Diphthongs only after their island, not as single letters.
+      final w = c.letters.firstWhere((u) => u.id == 'w');
+      final ei = c.letters.firstWhere((u) => u.id == 'ei');
+      expect(c.readable('Eis', w), isFalse);
+      expect(c.readable('Eis', ei), isTrue);
+      expect(c.readable('Mu-se-um', c.letters.firstWhere((u) => u.id == 'e')), isTrue);
+      expect(c.readable('Stern', c.letters.last), isFalse, reason: 'St comes in phase 5');
     });
 
     test('Hör-Detektiv: the sound really is at the given position', () {
@@ -74,7 +82,7 @@ void main() {
       for (final u in course().letters) {
         expect(u.anchor.emoji, isNotNull);
         expect(u.facts.length, greaterThanOrEqualTo(3), reason: u.upper);
-        expect(u.anchor.text.toUpperCase(), startsWith(u.upper));
+        expect(u.anchor.text.toLowerCase(), startsWith(u.lower));
       }
       final uhu = course().letters.firstWhere((u) => u.id == 'u');
       expect(uhu.anchor.text, 'Uhu');
@@ -93,6 +101,17 @@ void main() {
           expect(wrong, isNot(contains('l')));
         }
       }
+    });
+
+    test('for Ei the look-alike groups (ie, eu, au) are among the wrong answers', () {
+      final ei = course().letters.firstWhere((u) => u.id == 'ei');
+      final board = LetterBoard.build(ei, Random(2));
+      expect(board, hasLength(LetterBoard.size));
+      expect(board.where((s) => LetterBoard.isTarget(ei, s)), hasLength(LetterBoard.targets));
+      expect(
+        board.where((s) => const ['Ie', 'ie', 'Eu', 'eu', 'Au', 'au'].contains(s)),
+        hasLength(4),
+      );
     });
 
     test('the first letter has no syllables or words yet, later ones all stations', () {

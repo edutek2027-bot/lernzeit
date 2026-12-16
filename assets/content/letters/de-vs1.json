@@ -1016,6 +1016,559 @@
           "word": "Ma-ma- ruft."
         }
       ]
+    },
+    {
+      "id": "w",
+      "upper": "W",
+      "lower": "w",
+      "anchor": {
+        "word": "Wal",
+        "emoji": "🐳"
+      },
+      "facts": [
+        "Der Wal lebt im Meer, aber er ist kein Fisch.",
+        "Er atmet Luft und taucht dafür immer wieder auf.",
+        "Der Blauwal ist das größte Tier der Welt."
+      ],
+      "moreWords": [
+        {
+          "word": "Wolke",
+          "emoji": "☁️"
+        },
+        {
+          "word": "Wasser",
+          "emoji": "💧"
+        },
+        {
+          "word": "Würfel",
+          "emoji": "🎲"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Wal",
+          "emoji": "🐳",
+          "pos": "start"
+        },
+        {
+          "word": "Wolke",
+          "emoji": "☁️",
+          "pos": "start"
+        },
+        {
+          "word": "Wurst",
+          "emoji": "🌭",
+          "pos": "start"
+        },
+        {
+          "word": "Löwe",
+          "emoji": "🦁",
+          "pos": "middle"
+        },
+        {
+          "word": "Schwein",
+          "emoji": "🐷",
+          "pos": "middle"
+        },
+        {
+          "word": "Krawatte",
+          "emoji": "👔",
+          "pos": "middle"
+        }
+      ],
+      "syllables": [
+        "Wa",
+        "Wo",
+        "Wi",
+        "We",
+        "Wu"
+      ],
+      "words": [
+        {
+          "word": "Was-ser",
+          "emoji": "💧"
+        },
+        {
+          "word": "Wol-le",
+          "emoji": "🧶"
+        },
+        {
+          "word": "Waf-fel",
+          "emoji": "🧇"
+        },
+        {
+          "word": "Wurm",
+          "emoji": "🪱"
+        },
+        {
+          "word": "Wan-ne",
+          "emoji": "🛁"
+        },
+        {
+          "word": "Es- ist- warm."
+        }
+      ]
+    },
+    {
+      "id": "h",
+      "upper": "H",
+      "lower": "h",
+      "anchor": {
+        "word": "Hase",
+        "emoji": "🐰"
+      },
+      "facts": [
+        "Der Hase hat lange Ohren und kräftige Hinterbeine.",
+        "Er kann sehr schnell laufen und Haken schlagen.",
+        "Er frisst Gras, Kräuter und Rinde."
+      ],
+      "moreWords": [
+        {
+          "word": "Hund",
+          "emoji": "🐶"
+        },
+        {
+          "word": "Haus",
+          "emoji": "🏠"
+        },
+        {
+          "word": "Hut",
+          "emoji": "👒"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Hase",
+          "emoji": "🐰",
+          "pos": "start"
+        },
+        {
+          "word": "Haus",
+          "emoji": "🏠",
+          "pos": "start"
+        },
+        {
+          "word": "Hund",
+          "emoji": "🐶",
+          "pos": "start"
+        },
+        {
+          "word": "Uhu",
+          "emoji": "🦉",
+          "pos": "middle"
+        },
+        {
+          "word": "Ahorn",
+          "emoji": "🍁",
+          "pos": "middle"
+        },
+        {
+          "word": "Gehirn",
+          "emoji": "🧠",
+          "pos": "middle"
+        }
+      ],
+      "syllables": [
+        "Ha",
+        "Ho",
+        "Hi",
+        "He",
+        "Hu"
+      ],
+      "words": [
+        {
+          "word": "Ho-se",
+          "emoji": "👖"
+        },
+        {
+          "word": "Hut",
+          "emoji": "👒"
+        },
+        {
+          "word": "Helm",
+          "emoji": "⛑️"
+        },
+        {
+          "word": "Ham-mer",
+          "emoji": "🔨"
+        },
+        {
+          "word": "Ha-se",
+          "emoji": "🐰"
+        },
+        {
+          "word": "Ma-ma- hat- Tee.",
+          "emoji": "☕"
+        }
+      ]
+    },
+    {
+      "id": "ei",
+      "upper": "Ei",
+      "lower": "ei",
+      "anchor": {
+        "word": "Eichhörnchen",
+        "emoji": "🐿️"
+      },
+      "facts": [
+        "Das Eichhörnchen hat einen langen, buschigen Schwanz.",
+        "Es klettert flink von Ast zu Ast.",
+        "Im Herbst versteckt es Nüsse für den Winter."
+      ],
+      "moreWords": [
+        {
+          "word": "Ei",
+          "emoji": "🥚"
+        },
+        {
+          "word": "Eis",
+          "emoji": "🍦"
+        },
+        {
+          "word": "Eimer",
+          "emoji": "🪣"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Eis",
+          "emoji": "🍦",
+          "pos": "start"
+        },
+        {
+          "word": "Eimer",
+          "emoji": "🪣",
+          "pos": "start"
+        },
+        {
+          "word": "Schwein",
+          "emoji": "🐷",
+          "pos": "middle"
+        },
+        {
+          "word": "Kleid",
+          "emoji": "👗",
+          "pos": "middle"
+        },
+        {
+          "word": "Seife",
+          "emoji": "🧼",
+          "pos": "middle"
+        },
+        {
+          "word": "Polizei",
+          "emoji": "👮",
+          "pos": "end"
+        },
+        {
+          "word": "Brei",
+          "emoji": "🥣",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Mei",
+        "Lei",
+        "Wei",
+        "Hei",
+        "Rei"
+      ],
+      "words": [
+        {
+          "word": "Eis",
+          "emoji": "🍦"
+        },
+        {
+          "word": "Ei-mer",
+          "emoji": "🪣"
+        },
+        {
+          "word": "Sei-fe",
+          "emoji": "🧼"
+        },
+        {
+          "word": "Lei-ter",
+          "emoji": "🪜"
+        },
+        {
+          "word": "Lei-la- isst- ein- Eis."
+        }
+      ]
+    },
+    {
+      "id": "d",
+      "upper": "D",
+      "lower": "d",
+      "anchor": {
+        "word": "Dachs",
+        "emoji": "🦡"
+      },
+      "facts": [
+        "Der Dachs hat ein schwarz-weiß gestreiftes Gesicht.",
+        "Mit seinen starken Krallen gräbt er tiefe Höhlen.",
+        "Am Tag schläft er, in der Nacht sucht er Futter."
+      ],
+      "moreWords": [
+        {
+          "word": "Dose",
+          "emoji": "🥫"
+        },
+        {
+          "word": "Dino",
+          "emoji": "🦕"
+        },
+        {
+          "word": "Drache",
+          "emoji": "🐉"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Dose",
+          "emoji": "🥫",
+          "pos": "start"
+        },
+        {
+          "word": "Dino",
+          "emoji": "🦕",
+          "pos": "start"
+        },
+        {
+          "word": "Delfin",
+          "emoji": "🐬",
+          "pos": "start"
+        },
+        {
+          "word": "Nudeln",
+          "emoji": "🍝",
+          "pos": "middle"
+        },
+        {
+          "word": "Sandale",
+          "emoji": "👡",
+          "pos": "middle"
+        },
+        {
+          "word": "Radio",
+          "emoji": "📻",
+          "pos": "middle"
+        }
+      ],
+      "syllables": [
+        "Da",
+        "Do",
+        "Di",
+        "De",
+        "Du"
+      ],
+      "words": [
+        {
+          "word": "Do-se",
+          "emoji": "🥫"
+        },
+        {
+          "word": "Di-no",
+          "emoji": "🦕"
+        },
+        {
+          "word": "Del-fin",
+          "emoji": "🐬"
+        },
+        {
+          "word": "Ra-di-o",
+          "emoji": "📻"
+        },
+        {
+          "word": "Nu-deln",
+          "emoji": "🍝"
+        },
+        {
+          "word": "Der- Hund- ist- da."
+        }
+      ]
+    },
+    {
+      "id": "k",
+      "upper": "K",
+      "lower": "k",
+      "anchor": {
+        "word": "Katze",
+        "emoji": "🐱"
+      },
+      "facts": [
+        "Die Katze hat weiches Fell und lange Schnurrhaare.",
+        "Sie kann im Dunkeln sehr gut sehen.",
+        "Wenn sie sich wohlfühlt, schnurrt sie."
+      ],
+      "moreWords": [
+        {
+          "word": "Kuh",
+          "emoji": "🐮"
+        },
+        {
+          "word": "Kerze",
+          "emoji": "🕯️"
+        },
+        {
+          "word": "Krone",
+          "emoji": "👑"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Kuh",
+          "emoji": "🐮",
+          "pos": "start"
+        },
+        {
+          "word": "Kamel",
+          "emoji": "🐫",
+          "pos": "start"
+        },
+        {
+          "word": "Rakete",
+          "emoji": "🚀",
+          "pos": "middle"
+        },
+        {
+          "word": "Anker",
+          "emoji": "⚓",
+          "pos": "middle"
+        },
+        {
+          "word": "Wolke",
+          "emoji": "☁️",
+          "pos": "middle"
+        },
+        {
+          "word": "Park",
+          "emoji": "🏞️",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Ka",
+        "Ko",
+        "Ki",
+        "Ke",
+        "Ku"
+      ],
+      "words": [
+        {
+          "word": "Ki-wi",
+          "emoji": "🥝"
+        },
+        {
+          "word": "Ra-ke-te",
+          "emoji": "🚀"
+        },
+        {
+          "word": "Kof-fer",
+          "emoji": "🧳"
+        },
+        {
+          "word": "Ka-mel",
+          "emoji": "🐫"
+        },
+        {
+          "word": "Kis-sen"
+        },
+        {
+          "word": "Ti-mo- ist- krank.",
+          "emoji": "🤒"
+        }
+      ]
+    },
+    {
+      "id": "au",
+      "upper": "Au",
+      "lower": "au",
+      "anchor": {
+        "word": "Auto",
+        "emoji": "🚗"
+      },
+      "facts": [
+        "Das Auto hat vier Räder und ein Lenkrad.",
+        "Im Auto schnallen wir uns immer an.",
+        "Viele Autos fahren heute mit Strom."
+      ],
+      "moreWords": [
+        {
+          "word": "Auge",
+          "emoji": "👁️"
+        },
+        {
+          "word": "Baum",
+          "emoji": "🌳"
+        },
+        {
+          "word": "Haus",
+          "emoji": "🏠"
+        }
+      ],
+      "detective": [
+        {
+          "word": "Auto",
+          "emoji": "🚗",
+          "pos": "start"
+        },
+        {
+          "word": "Auge",
+          "emoji": "👁️",
+          "pos": "start"
+        },
+        {
+          "word": "Maus",
+          "emoji": "🐭",
+          "pos": "middle"
+        },
+        {
+          "word": "Haus",
+          "emoji": "🏠",
+          "pos": "middle"
+        },
+        {
+          "word": "Baum",
+          "emoji": "🌳",
+          "pos": "middle"
+        },
+        {
+          "word": "Pfau",
+          "emoji": "🦚",
+          "pos": "end"
+        }
+      ],
+      "syllables": [
+        "Mau",
+        "Hau",
+        "Lau",
+        "Rau",
+        "Tau"
+      ],
+      "words": [
+        {
+          "word": "Haus",
+          "emoji": "🏠"
+        },
+        {
+          "word": "Maus",
+          "emoji": "🐭"
+        },
+        {
+          "word": "Au-to",
+          "emoji": "🚗"
+        },
+        {
+          "word": "Lau-ra"
+        },
+        {
+          "word": "Ei-ne- Maus- im- Haus.",
+          "emoji": "🐭"
+        },
+        {
+          "word": "Wir- fah-ren- Au-to."
+        }
+      ]
     }
   ]
 }
