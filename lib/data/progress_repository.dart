@@ -24,6 +24,11 @@ enum ProgressType {
 
   /// A station of a letter island (Buchstabenreise); item id `letterId:station`.
   letterStation,
+
+  /// The child's own rating in the Lernstandsheft ("Das kann ich schon"):
+  /// 1 = not yet, 2 = almost, 3 = I can do it; item id `letterId:station`.
+  /// Not counted as stars.
+  letterSelfCheck,
 }
 
 /// A stored result for one activity.
@@ -125,8 +130,25 @@ class ProgressRepository extends ChangeNotifier {
         .whenComplete(refresh);
   }
 
+  /// Stores a value that may go up or down (a self-rating), replacing the
+  /// old one. Kept in the stars column but left out of [totalStars].
+  Future<void> recordRating(ProgressType type, String itemId, int value) async {
+    await _db.insert('progress', {
+      'item_type': type.name,
+      'item_id': itemId,
+      'stars': value.clamp(0, 3),
+      'attempts': 1,
+      'completed_at': DateTime.now().millisecondsSinceEpoch,
+      'best_time_ms': null,
+    }, conflictAlgorithm: ConflictAlgorithm.replace);
+    notifyListeners();
+  }
+
   Future<int> totalStars() async {
-    final rows = await _db.rawQuery('SELECT COALESCE(SUM(stars), 0) AS s FROM progress');
+    final rows = await _db.rawQuery(
+      'SELECT COALESCE(SUM(stars), 0) AS s FROM progress WHERE item_type != ?',
+      [ProgressType.letterSelfCheck.name],
+    );
     return (rows.first['s'] as num).toInt();
   }
 

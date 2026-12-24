@@ -1983,6 +1983,114 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Tap the word to hear it.'**
   String get tapWordToListen;
+
+  /// No description provided for @canMeet.
+  ///
+  /// In en, this message translates to:
+  /// **'I know the letter {letter}.'**
+  String canMeet(String letter);
+
+  /// No description provided for @canListen.
+  ///
+  /// In en, this message translates to:
+  /// **'I can hear where {letter} is in a word.'**
+  String canListen(String letter);
+
+  /// No description provided for @canFind.
+  ///
+  /// In en, this message translates to:
+  /// **'I can find {letter} among other letters.'**
+  String canFind(String letter);
+
+  /// No description provided for @canTrace.
+  ///
+  /// In en, this message translates to:
+  /// **'I can write {letter} the right way.'**
+  String canTrace(String letter);
+
+  /// No description provided for @canSyllables.
+  ///
+  /// In en, this message translates to:
+  /// **'I can read syllables with {letter}.'**
+  String canSyllables(String letter);
+
+  /// No description provided for @canRead.
+  ///
+  /// In en, this message translates to:
+  /// **'I can read words with {letter}.'**
+  String canRead(String letter);
+
+  /// No description provided for @canPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'I read words aloud at home.'**
+  String get canPractice;
+
+  /// No description provided for @lernstandTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'I can do this already'**
+  String get lernstandTitle;
+
+  /// No description provided for @lernstandDone.
+  ///
+  /// In en, this message translates to:
+  /// **'done'**
+  String get lernstandDone;
+
+  /// No description provided for @lernstandPractising.
+  ///
+  /// In en, this message translates to:
+  /// **'practising'**
+  String get lernstandPractising;
+
+  /// No description provided for @lernstandNotStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'not started yet'**
+  String get lernstandNotStarted;
+
+  /// No description provided for @lernstandSelf.
+  ///
+  /// In en, this message translates to:
+  /// **'How I rate myself'**
+  String get lernstandSelf;
+
+  /// No description provided for @lernstandShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share progress'**
+  String get lernstandShare;
+
+  /// No description provided for @lernstandCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} letters done!'**
+  String lernstandCount(int done, int total);
+
+  /// No description provided for @lernstandHowWell.
+  ///
+  /// In en, this message translates to:
+  /// **'How well can you do this? Tap a face.'**
+  String get lernstandHowWell;
+
+  /// No description provided for @lernstandApp.
+  ///
+  /// In en, this message translates to:
+  /// **'In the app'**
+  String get lernstandApp;
+
+  /// No description provided for @lernstandNotPractised.
+  ///
+  /// In en, this message translates to:
+  /// **'Not practised yet'**
+  String get lernstandNotPractised;
+
+  /// No description provided for @lernstandOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'I can do this already – my progress'**
+  String get lernstandOpen;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

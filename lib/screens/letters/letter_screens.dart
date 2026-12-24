@@ -11,6 +11,7 @@ import '../../models/strokes.dart';
 import '../../services/audio_service.dart';
 import '../../widgets/playful.dart';
 import '../curriculum/worksheet_screen.dart' show shareOrCopy;
+import 'lernstand_screen.dart';
 import '../../widgets/mascot.dart';
 
 /// The bundled letter course for Volksschule 1 (German).
@@ -121,7 +122,33 @@ class _LetterMapScreenState extends State<LetterMapScreen> {
     final l = AppLocalizations.of(context);
     final scheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: Text('🔤  ${l.letterJourney}')),
+      appBar: AppBar(
+        title: Text('🔤  ${l.letterJourney}'),
+        actions: [
+          FutureBuilder(
+            future: _data,
+            builder: (context, snapshot) => snapshot.data == null
+                ? const SizedBox.shrink()
+                : IconButton(
+                    key: const Key('lernstandButton'),
+                    tooltip: l.lernstandTitle,
+                    icon: const Text('📒', style: TextStyle(fontSize: 24)),
+                    onPressed: () async {
+                      await Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => LernstandScreen(course: snapshot.data!.$1),
+                        ),
+                      );
+                      if (!mounted) return;
+                      final next = _load();
+                      setState(() {
+                        _data = next;
+                      });
+                    },
+                  ),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: FutureBuilder(
           future: _data,
@@ -357,6 +384,24 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
                           onTap: () => _open(s),
                         ),
                       ),
+                    Card(
+                      color: const Color(0xFFEAF2FF),
+                      child: ListTile(
+                        key: const Key('unitLernstand'),
+                        leading: const Text('📒', style: TextStyle(fontSize: 30)),
+                        title: Text(
+                          l.lernstandOpen,
+                          style: const TextStyle(fontWeight: FontWeight.w800),
+                        ),
+                        trailing: const Icon(Icons.chevron_right_rounded),
+                        onTap: () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) =>
+                                LernstandLetterScreen(course: widget.course, unit: unit),
+                          ),
+                        ),
+                      ),
+                    ),
                     if (allDone)
                       Confetti(
                         child: Card(

@@ -1060,4 +1060,72 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tapWordToListen => 'Tap the word to hear it.';
+
+  @override
+  String canMeet(String letter) {
+    return 'I know the letter $letter.';
+  }
+
+  @override
+  String canListen(String letter) {
+    return 'I can hear where $letter is in a word.';
+  }
+
+  @override
+  String canFind(String letter) {
+    return 'I can find $letter among other letters.';
+  }
+
+  @override
+  String canTrace(String letter) {
+    return 'I can write $letter the right way.';
+  }
+
+  @override
+  String canSyllables(String letter) {
+    return 'I can read syllables with $letter.';
+  }
+
+  @override
+  String canRead(String letter) {
+    return 'I can read words with $letter.';
+  }
+
+  @override
+  String get canPractice => 'I read words aloud at home.';
+
+  @override
+  String get lernstandTitle => 'I can do this already';
+
+  @override
+  String get lernstandDone => 'done';
+
+  @override
+  String get lernstandPractising => 'practising';
+
+  @override
+  String get lernstandNotStarted => 'not started yet';
+
+  @override
+  String get lernstandSelf => 'How I rate myself';
+
+  @override
+  String get lernstandShare => 'Share progress';
+
+  @override
+  String lernstandCount(int done, int total) {
+    return '$done of $total letters done!';
+  }
+
+  @override
+  String get lernstandHowWell => 'How well can you do this? Tap a face.';
+
+  @override
+  String get lernstandApp => 'In the app';
+
+  @override
+  String get lernstandNotPractised => 'Not practised yet';
+
+  @override
+  String get lernstandOpen => 'I can do this already – my progress';
 }

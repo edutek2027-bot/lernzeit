@@ -98,3 +98,15 @@ Die Inseln stehen in `assets/content/letters/de-vs1.json`. Eine neue Insel wird 
 
 - **Echte Lautaufnahmen**: Die Sprachausgabe spricht Silben und Wörter richtig. Einzelne Konsonanten spricht sie aber mit dem Buchstabennamen („Em“ statt „mmm“). Für die Lautiermethode sollten ca. 35 kurze Aufnahmen (je ca. 1 Sekunde) ergänzt werden.
 - Die Inseln sind derzeit in der App eingebaut. Ein späterer Schritt ist die Aktualisierung über `content/`, wie bei den Wochenthemen.
+
+## Lernstandsheft „Das kann ich schon“ ✅
+
+- Erreichbar über 📒 oben rechts auf der Buchstabenkarte und über eine Karte auf jeder Insel.
+- Übersicht: alle Buchstaben als Kacheln – grau = noch nicht begonnen, gelb = in Arbeit,
+  grün = alle Stationen geschafft; 😊 wenn sich das Kind überall „Kann ich!“ gibt.
+- Pro Buchstabe: ein Ich-kann-Satz je Station (zum Vorlesen antippen), daneben die Sterne
+  aus der App und drei Smileys zur Selbsteinschätzung (😟 noch nicht · 😐 fast · 😊 kann ich).
+  Die Einschätzung kann sich jederzeit ändern und zählt nicht als Sterne
+  (`ProgressType.letterSelfCheck`).
+- „Lernstand teilen“ erzeugt eine Textübersicht für Eltern und Lehrkraft.
+- Eigene Texte und Gestaltung, nichts aus Schulbüchern übernommen.

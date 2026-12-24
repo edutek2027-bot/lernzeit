@@ -1053,4 +1053,72 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get tapWordToListen => 'Kelimeye dokun, dinle.';
+
+  @override
+  String canMeet(String letter) {
+    return '$letter harfini tanıyorum.';
+  }
+
+  @override
+  String canListen(String letter) {
+    return '$letter sesinin kelimenin neresinde olduğunu duyuyorum.';
+  }
+
+  @override
+  String canFind(String letter) {
+    return '$letter harfini diğer harflerin arasında bulabiliyorum.';
+  }
+
+  @override
+  String canTrace(String letter) {
+    return '$letter harfini doğru yazabiliyorum.';
+  }
+
+  @override
+  String canSyllables(String letter) {
+    return '$letter ile heceleri okuyabiliyorum.';
+  }
+
+  @override
+  String canRead(String letter) {
+    return '$letter ile kelimeleri okuyabiliyorum.';
+  }
+
+  @override
+  String get canPractice => 'Evde kelimeleri sesli okuyorum.';
+
+  @override
+  String get lernstandTitle => 'Bunu artık yapabiliyorum';
+
+  @override
+  String get lernstandDone => 'tamamlandı';
+
+  @override
+  String get lernstandPractising => 'çalışılıyor';
+
+  @override
+  String get lernstandNotStarted => 'henüz başlanmadı';
+
+  @override
+  String get lernstandSelf => 'Kendimi böyle değerlendiriyorum';
+
+  @override
+  String get lernstandShare => 'Öğrenme durumunu paylaş';
+
+  @override
+  String lernstandCount(int done, int total) {
+    return '$total harften $done tanesi tamam!';
+  }
+
+  @override
+  String get lernstandHowWell => 'Bunu ne kadar iyi yapabiliyorsun? Bir yüze dokun.';
+
+  @override
+  String get lernstandApp => 'Uygulamada';
+
+  @override
+  String get lernstandNotPractised => 'Henüz çalışılmadı';
+
+  @override
+  String get lernstandOpen => 'Bunu artık yapabiliyorum – öğrenme durumum';
 }

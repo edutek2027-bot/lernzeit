@@ -694,5 +694,75 @@
       }
     }
   },
-  "tapWordToListen": "Tap the word to hear it."
+  "tapWordToListen": "Tap the word to hear it.",
+  "canMeet": "I know the letter {letter}.",
+  "canListen": "I can hear where {letter} is in a word.",
+  "canFind": "I can find {letter} among other letters.",
+  "canTrace": "I can write {letter} the right way.",
+  "canSyllables": "I can read syllables with {letter}.",
+  "canRead": "I can read words with {letter}.",
+  "canPractice": "I read words aloud at home.",
+  "lernstandTitle": "I can do this already",
+  "lernstandDone": "done",
+  "lernstandPractising": "practising",
+  "lernstandNotStarted": "not started yet",
+  "lernstandSelf": "How I rate myself",
+  "lernstandShare": "Share progress",
+  "lernstandCount": "{done} of {total} letters done!",
+  "lernstandHowWell": "How well can you do this? Tap a face.",
+  "lernstandApp": "In the app",
+  "lernstandNotPractised": "Not practised yet",
+  "lernstandOpen": "I can do this already – my progress",
+  "@canMeet": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "@canListen": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "@canFind": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "@canTrace": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "@canSyllables": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "@canRead": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "@lernstandCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
 }
