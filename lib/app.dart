@@ -136,8 +136,8 @@ class _LernzeitAppState extends State<LernzeitApp> with WidgetsBindingObserver {
               // setting; capped so layouts stay usable.
               final media = MediaQuery.of(context);
               final scale = (media.textScaler.scale(1) * style.textSize.factor).clamp(0.8, 1.6);
-              return MediaQuery(
-                data: media.copyWith(textScaler: TextScaler.linear(scale)),
+              return _TabletZoom(
+                media: media.copyWith(textScaler: TextScaler.linear(scale)),
                 child: Listener(
                   onPointerDown: (_) => widget.services.audio.userInteracted(),
                   child: Stack(
@@ -221,6 +221,40 @@ class _SubjectHome extends StatelessWidget {
             onPressed: () => openParentArea(state),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Tablets get the same layout, only bigger: the app is laid out for a
+/// smaller screen and scaled up, so pictures, letters and buttons grow
+/// together (about 1.3× on a 10-inch tablet). Phones are not scaled.
+class _TabletZoom extends StatelessWidget {
+  const _TabletZoom({required this.media, required this.child});
+
+  final MediaQueryData media;
+  final Widget child;
+
+  static double zoomFor(Size size) => (size.shortestSide / 640).clamp(1.0, 1.4);
+
+  @override
+  Widget build(BuildContext context) {
+    final zoom = zoomFor(media.size);
+    if (zoom == 1.0) return MediaQuery(data: media, child: child);
+    final size = media.size / zoom;
+    return FittedBox(
+      fit: BoxFit.fill,
+      child: SizedBox.fromSize(
+        size: size,
+        child: MediaQuery(
+          data: media.copyWith(
+            size: size,
+            padding: media.padding / zoom,
+            viewPadding: media.viewPadding / zoom,
+            viewInsets: media.viewInsets / zoom,
+          ),
+          child: child,
+        ),
       ),
     );
   }
