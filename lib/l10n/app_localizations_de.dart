@@ -1043,11 +1043,11 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String mascotHello(String name) {
-    return 'Hallo $name! Ich bin Pando, der Panda.';
+    return 'Hallo $name! Ich bin dein Lern-Panda.';
   }
 
   @override
-  String get mascotHi => 'Hallo! Ich bin Pando, der Panda.';
+  String get mascotHi => 'Hallo! Ich bin dein Lern-Panda.';
 
   @override
   String get subjectHintReligion => 'Glaube, Geschichten & Werte';

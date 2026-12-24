@@ -681,8 +681,8 @@
       }
     }
   },
-  "mascotHello": "Hi {name}! I'm Pando the panda.",
-  "mascotHi": "Hi! I'm Pando the panda.",
+  "mascotHello": "Hi {name}! I'm your learning panda.",
+  "mascotHi": "Hi! I'm your learning panda.",
   "subjectHintReligion": "Faith, stories & values",
   "subjectHintMath": "Numbers & sums",
   "subjectHintGerman": "Letters, reading & writing",

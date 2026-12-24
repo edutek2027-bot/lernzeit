@@ -28,7 +28,7 @@ class BreakScreen extends StatelessWidget {
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Mascot(size: 150, mood: PandoMood.sleepy),
+                        Mascot(size: 150, mood: MascotMood.sleepy),
                         Text('🌙', style: TextStyle(fontSize: 44)),
                       ],
                     ),

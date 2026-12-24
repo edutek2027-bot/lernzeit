@@ -6,7 +6,7 @@ import '../../models/subject.dart';
 import '../../widgets/mascot.dart';
 import '../../widgets/playful.dart';
 
-/// "Was möchtest du lernen?" – chosen once, changeable later. Pando the
+/// "Was möchtest du lernen?" – chosen once, changeable later. The learning
 /// panda greets the child; the four subjects are equal cards in a grid,
 /// Religionsunterricht first.
 class SubjectChoiceScreen extends StatelessWidget {

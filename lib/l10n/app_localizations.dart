@@ -1945,13 +1945,13 @@ abstract class AppLocalizations {
   /// No description provided for @mascotHello.
   ///
   /// In en, this message translates to:
-  /// **'Hi {name}! I\'m Pando the panda.'**
+  /// **'Hi {name}! I\'m your learning panda.'**
   String mascotHello(String name);
 
   /// No description provided for @mascotHi.
   ///
   /// In en, this message translates to:
-  /// **'Hi! I\'m Pando the panda.'**
+  /// **'Hi! I\'m your learning panda.'**
   String get mascotHi;
 
   /// No description provided for @subjectHintReligion.

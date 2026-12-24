@@ -129,7 +129,7 @@ class _WeekPlanScreenState extends State<WeekPlanScreen> {
                             ),
                             child: Row(
                               children: [
-                                const Mascot(size: 72, mood: PandoMood.cheer),
+                                const Mascot(size: 72, mood: MascotMood.cheer),
                                 const SizedBox(width: 8),
                                 Expanded(
                                   child: Text(

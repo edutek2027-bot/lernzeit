@@ -337,7 +337,7 @@ class _Feedback extends StatelessWidget {
         ),
         child: Column(
           children: [
-            Mascot(size: 56, mood: correct ? PandoMood.cheer : PandoMood.encourage),
+            Mascot(size: 56, mood: correct ? MascotMood.cheer : MascotMood.encourage),
             const SizedBox(height: 4),
             Text(
               correct ? '🎉 ${l.feedbackCorrect}' : '💪 ${l.feedbackWrong(question.correctAnswer)}',

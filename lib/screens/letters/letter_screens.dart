@@ -366,7 +366,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
                             padding: const EdgeInsets.all(18),
                             child: Column(
                               children: [
-                                const Mascot(size: 90, mood: PandoMood.cheer),
+                                const Mascot(size: 90, mood: MascotMood.cheer),
                                 Text(
                                   '🏆 ${l.letterDone}',
                                   style: const TextStyle(

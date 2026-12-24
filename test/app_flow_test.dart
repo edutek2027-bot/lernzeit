@@ -35,9 +35,9 @@ void main() {
     for (final s in Subject.values) {
       expect(find.byKey(Key('chooseSubject_${s.name}')), findsOneWidget);
     }
-    // Pando greets the child by name; all subjects are cards of one size.
+    // The panda greets the child by name; all subjects are cards of one size.
     expect(find.byKey(const Key('mascot')), findsOneWidget);
-    expect(find.text("Hi Mia! I'm Pando the panda."), findsOneWidget);
+    expect(find.text("Hi Mia! I'm your learning panda."), findsOneWidget);
     final sizes = {
       for (final s in Subject.values) tester.getSize(find.byKey(Key('chooseSubject_${s.name}'))),
     };

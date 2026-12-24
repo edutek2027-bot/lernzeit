@@ -390,7 +390,7 @@ class _QuizGameScreenState extends State<QuizGameScreen> with SingleTickerProvid
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Mascot(size: 140, mood: reached ? PandoMood.cheer : PandoMood.encourage),
+            Mascot(size: 140, mood: reached ? MascotMood.cheer : MascotMood.encourage),
             const SizedBox(height: 8),
             Text(
               reached ? l.goalReached : l.quizScore(_game.correctCount, _game.questions.length),

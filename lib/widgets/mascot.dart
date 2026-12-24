@@ -2,23 +2,23 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
-/// How Pando feels: waving hello, cheering (both arms up), encouraging
+/// How the panda feels: waving hello, cheering (both arms up), encouraging
 /// after a mistake ("you can do it!") or asleep (screen-time break).
-enum PandoMood { happy, cheer, encourage, sleepy }
+enum MascotMood { happy, cheer, encourage, sleepy }
 
-/// Pando, the panda who accompanies the children: drawn (not an emoji) so
+/// The learning panda who accompanies the children: drawn (not an emoji) so
 /// it looks the same on every device. It blinks and moves now and then.
 class Mascot extends StatefulWidget {
-  const Mascot({super.key, this.size = 110, this.mood = PandoMood.happy});
+  const Mascot({super.key, this.size = 110, this.mood = MascotMood.happy});
 
   final double size;
-  final PandoMood mood;
+  final MascotMood mood;
 
-  /// Pando's mood after a round with [stars] (0–3).
-  static PandoMood forStars(int stars) => switch (stars) {
-    3 => PandoMood.cheer,
-    >= 1 => PandoMood.happy,
-    _ => PandoMood.encourage,
+  /// The panda's mood after a round with [stars] (0–3).
+  static MascotMood forStars(int stars) => switch (stars) {
+    3 => MascotMood.cheer,
+    >= 1 => MascotMood.happy,
+    _ => MascotMood.encourage,
   };
 
   @override
@@ -55,7 +55,7 @@ class _PandaPainter extends CustomPainter {
 
   /// Animation time 0 … 1 (one loop).
   final double t;
-  final PandoMood mood;
+  final MascotMood mood;
 
   static const _black = Color(0xFF2B2B33);
   static const _white = Color(0xFFFFFFFF);
@@ -76,13 +76,13 @@ class _PandaPainter extends CustomPainter {
     final wave = t < 0.5 ? sin(t * 2 * pi * 3) * 0.45 : 0.0;
     final jump = sin(t * 2 * pi * 4);
     final (leftArm, rightArm) = switch (mood) {
-      PandoMood.happy => (0.5, -2.4 + wave),
-      PandoMood.cheer => (2.4 + jump * 0.25, -2.4 - jump * 0.25),
-      PandoMood.encourage => (0.5, -2.8 + sin(t * 2 * pi * 2) * 0.12),
-      PandoMood.sleepy => (0.35, -0.35),
+      MascotMood.happy => (0.5, -2.4 + wave),
+      MascotMood.cheer => (2.4 + jump * 0.25, -2.4 - jump * 0.25),
+      MascotMood.encourage => (0.5, -2.8 + sin(t * 2 * pi * 2) * 0.12),
+      MascotMood.sleepy => (0.35, -0.35),
     };
-    if (mood == PandoMood.cheer) canvas.translate(0, -jump.abs() * w * 0.05);
-    if (mood == PandoMood.sleepy) {
+    if (mood == MascotMood.cheer) canvas.translate(0, -jump.abs() * w * 0.05);
+    if (mood == MascotMood.sleepy) {
       // Slow breathing.
       final b = 1 + sin(t * 2 * pi) * 0.015;
       canvas.translate(w / 2, w);
@@ -91,7 +91,7 @@ class _PandaPainter extends CustomPainter {
     }
     // Blinking: eyes close briefly near the end of each loop.
     final open = (t > 0.86 && t < 0.92) ? 0.15 : 1.0;
-    final closedEyes = mood == PandoMood.cheer || mood == PandoMood.sleepy;
+    final closedEyes = mood == MascotMood.cheer || mood == MascotMood.sleepy;
 
     // Body and arms.
     final body = Rect.fromCenter(center: p(0.5, 0.98), width: w * 0.62, height: w * 0.42);
@@ -136,7 +136,7 @@ class _PandaPainter extends CustomPainter {
         // ^ ^ when cheering, ‿ ‿ when asleep.
         canvas.drawArc(
           Rect.fromCenter(center: eye, width: w * 0.09, height: w * 0.07),
-          mood == PandoMood.cheer ? pi : 0,
+          mood == MascotMood.cheer ? pi : 0,
           pi,
           false,
           Paint()
@@ -167,7 +167,7 @@ class _PandaPainter extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeWidth = w * 0.022
       ..strokeCap = StrokeCap.round;
-    if (mood == PandoMood.cheer) {
+    if (mood == MascotMood.cheer) {
       // Big open laugh with a pink tongue.
       final mouth = Rect.fromCenter(center: p(0.5, 0.6), width: w * 0.17, height: w * 0.13);
       canvas.drawArc(mouth, 0, pi, true, black);
@@ -180,7 +180,7 @@ class _PandaPainter extends CustomPainter {
       );
       return;
     }
-    if (mood == PandoMood.sleepy) {
+    if (mood == MascotMood.sleepy) {
       canvas.drawCircle(p(0.5, 0.615), w * 0.022, smile);
       // Floating "z z".
       for (final (i, z) in [(0, 0.06), (1, 0.085)].indexed) {
