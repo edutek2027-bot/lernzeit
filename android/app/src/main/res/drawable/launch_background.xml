@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Modify this file to customize your launch splash screen -->
+<!-- Start screen while the app process starts: Lernzeit cream background with
+     the Lern-Panda and the colourful title. Then the app shows the animated
+     start screen (lib/widgets/start_splash.dart). -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Lernzeit cream background, same as the app and the intro. -->
     <item android:drawable="@color/lernzeit_launch" />
-
-    <!-- You can insert your own image assets here -->
-    <!-- <item>
+    <item>
         <bitmap
             android:gravity="center"
-            android:src="@mipmap/launch_image" />
-    </item> -->
+            android:src="@drawable/splash" />
+    </item>
 </layer-list>
