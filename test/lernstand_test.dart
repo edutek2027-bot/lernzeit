@@ -103,6 +103,7 @@ void main() {
 
     await tester.tap(find.byKey(const Key('rate_meet_3')));
     await settle();
+    expect(app.speech.spoken, contains('Kann ich!'));
     final ratings = (await tester.runAsync(
       () => app.services.progress.all(ProgressType.letterSelfCheck),
     ))!;

@@ -1131,4 +1131,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get lernstandOpen => 'Das kann ich schon – mein Lernstand';
+
+  @override
+  String get rateNotYet => 'Kann ich noch nicht.';
+
+  @override
+  String get rateAlmost => 'Fast!';
+
+  @override
+  String get rateCanDo => 'Kann ich!';
 }

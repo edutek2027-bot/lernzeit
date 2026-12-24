@@ -239,6 +239,13 @@ class _LernstandLetterScreenState extends State<LernstandLetterScreen> {
   }
 
   Future<void> _rate(LetterStation s, SelfRating r) async {
+    // First-graders cannot read: say what the smiley means.
+    final l = AppLocalizations.of(context);
+    _sayInUi(switch (r) {
+      SelfRating.notYet => l.rateNotYet,
+      SelfRating.almost => l.rateAlmost,
+      SelfRating.canDo => l.rateCanDo,
+    });
     final progress = AppScope.servicesOf(context).progress;
     await progress.recordRating(ProgressType.letterSelfCheck, s.progressId(widget.unit), r.value);
     if (!mounted) return;
@@ -248,7 +255,11 @@ class _LernstandLetterScreenState extends State<LernstandLetterScreen> {
     });
   }
 
-  void _say(String text) => AppScope.speechOf(context).speak(text, language: 'de-DE');
+  void _sayInUi(String text) {
+    const tts = {'de': 'de-DE', 'tr': 'tr-TR', 'en': 'en-US'};
+    final lang = Localizations.localeOf(context).languageCode;
+    AppScope.speechOf(context).speak(text, language: tts[lang] ?? 'de-DE');
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -308,7 +319,7 @@ class _LernstandLetterScreenState extends State<LernstandLetterScreen> {
             InkWell(
               key: Key('competenceListen_${c.station.name}'),
               borderRadius: BorderRadius.circular(12),
-              onTap: () => _say(sentence),
+              onTap: () => _sayInUi(sentence),
               child: Row(
                 children: [
                   Text(c.station.emoji, style: const TextStyle(fontSize: 26)),

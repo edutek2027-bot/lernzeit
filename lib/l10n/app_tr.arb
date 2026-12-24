@@ -332,5 +332,8 @@
   "lernstandHowWell": "Bunu ne kadar iyi yapabiliyorsun? Bir yüze dokun.",
   "lernstandApp": "Uygulamada",
   "lernstandNotPractised": "Henüz çalışılmadı",
-  "lernstandOpen": "Bunu artık yapabiliyorum – öğrenme durumum"
+  "lernstandOpen": "Bunu artık yapabiliyorum – öğrenme durumum",
+  "rateNotYet": "Henüz yapamıyorum.",
+  "rateAlmost": "Neredeyse!",
+  "rateCanDo": "Yapabiliyorum!"
 }

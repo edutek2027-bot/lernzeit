@@ -2091,6 +2091,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'I can do this already – my progress'**
   String get lernstandOpen;
+
+  /// No description provided for @rateNotYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet.'**
+  String get rateNotYet;
+
+  /// No description provided for @rateAlmost.
+  ///
+  /// In en, this message translates to:
+  /// **'Almost!'**
+  String get rateAlmost;
+
+  /// No description provided for @rateCanDo.
+  ///
+  /// In en, this message translates to:
+  /// **'I can do it!'**
+  String get rateCanDo;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

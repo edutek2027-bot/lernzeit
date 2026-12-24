@@ -764,5 +764,8 @@
         "type": "int"
       }
     }
-  }
+  },
+  "rateNotYet": "Not yet.",
+  "rateAlmost": "Almost!",
+  "rateCanDo": "I can do it!"
 }

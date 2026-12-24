@@ -1121,4 +1121,13 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get lernstandOpen => 'Bunu artık yapabiliyorum – öğrenme durumum';
+
+  @override
+  String get rateNotYet => 'Henüz yapamıyorum.';
+
+  @override
+  String get rateAlmost => 'Neredeyse!';
+
+  @override
+  String get rateCanDo => 'Yapabiliyorum!';
 }

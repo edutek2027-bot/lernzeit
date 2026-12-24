@@ -332,5 +332,8 @@
   "lernstandHowWell": "Wie gut kannst du das? Tippe auf einen Smiley.",
   "lernstandApp": "In der App",
   "lernstandNotPractised": "Noch nicht geübt",
-  "lernstandOpen": "Das kann ich schon – mein Lernstand"
+  "lernstandOpen": "Das kann ich schon – mein Lernstand",
+  "rateNotYet": "Kann ich noch nicht.",
+  "rateAlmost": "Fast!",
+  "rateCanDo": "Kann ich!"
 }
