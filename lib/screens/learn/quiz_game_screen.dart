@@ -9,6 +9,7 @@ import '../../models/week_plan.dart';
 import '../../services/audio_service.dart';
 import '../../services/speech_service.dart';
 import '../../widgets/playful.dart';
+import '../../widgets/mascot.dart';
 
 /// A quiz game in the style of classroom quiz shows: a countdown per
 /// question, big coloured answer tiles, points for speed, a streak – and
@@ -389,10 +390,7 @@ class _QuizGameScreenState extends State<QuizGameScreen> with SingleTickerProvid
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Bobbing(
-              height: 10,
-              child: Text(reached ? '🏆' : '💪', style: const TextStyle(fontSize: 96)),
-            ),
+            Mascot(size: 140, mood: reached ? PandoMood.cheer : PandoMood.encourage),
             const SizedBox(height: 8),
             Text(
               reached ? l.goalReached : l.quizScore(_game.correctCount, _game.questions.length),

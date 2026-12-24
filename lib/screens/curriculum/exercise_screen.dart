@@ -13,6 +13,7 @@ import '../../models/lang_text.dart';
 import '../../services/audio_service.dart';
 import '../../widgets/new_badges_dialog.dart';
 import '../../widgets/star_row.dart';
+import '../../widgets/mascot.dart';
 
 /// The Übungen of a Wochenthema: multiple choice, true/false and matching,
 /// each with immediate feedback; stars at the end and a round with only the
@@ -386,16 +387,16 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     final text = Theme.of(context).textTheme;
     final stars = _session.stars;
     final mistakes = _session.mistakes;
-    final (emoji, title) = switch (stars) {
-      3 => ('🏆', l.resultGreat),
-      >= 1 => ('🌟', l.resultGood),
-      _ => ('🌱', l.resultTryAgain),
+    final title = switch (stars) {
+      3 => l.resultGreat,
+      >= 1 => l.resultGood,
+      _ => l.resultTryAgain,
     };
     return ListView(
       key: const Key('exerciseResult'),
       padding: const EdgeInsets.all(24),
       children: [
-        Text(emoji, textAlign: TextAlign.center, style: const TextStyle(fontSize: 88)),
+        Center(child: Mascot(size: 120, mood: Mascot.forStars(stars))),
         Text(
           title,
           textAlign: TextAlign.center,
@@ -455,6 +456,8 @@ class _FeedbackPanel extends StatelessWidget {
         ),
         child: Column(
           children: [
+            Mascot(size: 56, mood: correct ? PandoMood.cheer : PandoMood.encourage),
+            const SizedBox(height: 4),
             Text(
               correct
                   ? '🎉 ${l.feedbackCorrect}'

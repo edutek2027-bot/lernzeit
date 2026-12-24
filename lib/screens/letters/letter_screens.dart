@@ -11,6 +11,7 @@ import '../../models/strokes.dart';
 import '../../services/audio_service.dart';
 import '../../widgets/playful.dart';
 import '../curriculum/worksheet_screen.dart' show shareOrCopy;
+import '../../widgets/mascot.dart';
 
 /// The bundled letter course for Volksschule 1 (German).
 const letterCourseAsset = 'assets/content/letters/de-vs1.json';
@@ -365,6 +366,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
                             padding: const EdgeInsets.all(18),
                             child: Column(
                               children: [
+                                const Mascot(size: 90, mood: PandoMood.cheer),
                                 Text(
                                   '🏆 ${l.letterDone}',
                                   style: const TextStyle(

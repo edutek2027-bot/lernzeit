@@ -12,6 +12,7 @@ import '../../widgets/playful.dart';
 import '../curriculum/exercise_screen.dart';
 import '../curriculum/week_topic_screen.dart';
 import 'quiz_game_screen.dart';
+import '../../widgets/mascot.dart';
 
 /// The Wochenplan of one topic: goals, then four steps – learn
 /// (Erarbeitung), practise (Sicherung), quiz game, and the self-check
@@ -126,10 +127,21 @@ class _WeekPlanScreenState extends State<WeekPlanScreen> {
                               color: const Color(0xFFFFC93C),
                               borderRadius: BorderRadius.circular(24),
                             ),
-                            child: Text(
-                              '🏆  ${l.goalReached}',
-                              textAlign: TextAlign.center,
-                              style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900),
+                            child: Row(
+                              children: [
+                                const Mascot(size: 72, mood: PandoMood.cheer),
+                                const SizedBox(width: 8),
+                                Expanded(
+                                  child: Text(
+                                    '🏆  ${l.goalReached}',
+                                    textAlign: TextAlign.center,
+                                    style: const TextStyle(
+                                      fontSize: 22,
+                                      fontWeight: FontWeight.w900,
+                                    ),
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
                         ),

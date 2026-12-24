@@ -9,6 +9,7 @@ import '../models/question.dart';
 import '../models/subject.dart';
 import '../services/audio_service.dart';
 import 'result_screen.dart';
+import '../widgets/mascot.dart';
 
 class QuizScreen extends StatefulWidget {
   const QuizScreen({super.key, required this.subject, required this.level, this.bank});
@@ -336,6 +337,8 @@ class _Feedback extends StatelessWidget {
         ),
         child: Column(
           children: [
+            Mascot(size: 56, mood: correct ? PandoMood.cheer : PandoMood.encourage),
+            const SizedBox(height: 4),
             Text(
               correct ? '🎉 ${l.feedbackCorrect}' : '💪 ${l.feedbackWrong(question.correctAnswer)}',
               textAlign: TextAlign.center,

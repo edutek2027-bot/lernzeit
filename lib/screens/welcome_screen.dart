@@ -4,6 +4,7 @@ import '../core/app_scope.dart';
 import '../l10n/app_localizations.dart';
 import '../models/profile.dart';
 import '../widgets/language_picker.dart';
+import '../widgets/mascot.dart';
 
 /// First-run screen: name, avatar and language. No e-mail, no account.
 class WelcomeScreen extends StatefulWidget {
@@ -58,11 +59,14 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                   child: ListView(
                     padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
                     children: [
-                      const Text(
-                        '📚✨',
-                        textAlign: TextAlign.center,
-                        style: TextStyle(fontSize: 44),
+                      Row(
+                        children: [
+                          const Mascot(key: Key('mascot'), size: 84),
+                          const SizedBox(width: 6),
+                          Expanded(child: SpeechBubble(child: Text(l.mascotHi))),
+                        ],
                       ),
+                      const SizedBox(height: 8),
                       Text(
                         l.welcomeTitle,
                         textAlign: TextAlign.center,

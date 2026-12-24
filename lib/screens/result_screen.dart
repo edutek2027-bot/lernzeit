@@ -5,6 +5,7 @@ import '../models/badge.dart';
 import '../models/subject.dart';
 import '../widgets/star_row.dart';
 import 'quiz_screen.dart';
+import '../widgets/mascot.dart';
 
 class ResultScreen extends StatelessWidget {
   const ResultScreen({
@@ -30,10 +31,10 @@ class ResultScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
-    final (emoji, title) = switch (stars) {
-      3 => ('🏆', l.resultGreat),
-      >= 1 => ('🌟', l.resultGood),
-      _ => ('🌱', l.resultTryAgain),
+    final title = switch (stars) {
+      3 => l.resultGreat,
+      >= 1 => l.resultGood,
+      _ => l.resultTryAgain,
     };
     return Scaffold(
       body: SafeArea(
@@ -49,10 +50,12 @@ class ResultScreen extends StatelessWidget {
                   duration: const Duration(milliseconds: 600),
                   curve: Curves.elasticOut,
                   builder: (context, scale, child) => Transform.scale(scale: scale, child: child),
-                  child: Text(
-                    emoji,
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(fontSize: 96),
+                  child: Center(
+                    child: Mascot(
+                      key: const Key('mascot'),
+                      size: 130,
+                      mood: Mascot.forStars(stars),
+                    ),
                   ),
                 ),
                 Text(

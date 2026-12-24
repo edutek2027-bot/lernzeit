@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/app_localizations.dart';
+import '../widgets/mascot.dart';
 
 /// Shown over the whole app once the daily screen-time limit is reached.
 class BreakScreen extends StatelessWidget {
@@ -23,7 +24,14 @@ class BreakScreen extends StatelessWidget {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    const Text('🌙', style: TextStyle(fontSize: 96)),
+                    const Row(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Mascot(size: 150, mood: PandoMood.sleepy),
+                        Text('🌙', style: TextStyle(fontSize: 44)),
+                      ],
+                    ),
                     const SizedBox(height: 16),
                     Text(
                       l.breakTitle,

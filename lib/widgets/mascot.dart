@@ -2,13 +2,24 @@ import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
 
+/// How Pando feels: waving hello, cheering (both arms up), encouraging
+/// after a mistake ("you can do it!") or asleep (screen-time break).
+enum PandoMood { happy, cheer, encourage, sleepy }
+
 /// Pando, the panda who accompanies the children: drawn (not an emoji) so
-/// it looks the same on every device. It blinks and waves now and then.
+/// it looks the same on every device. It blinks and moves now and then.
 class Mascot extends StatefulWidget {
-  const Mascot({super.key, this.size = 110, this.wave = true});
+  const Mascot({super.key, this.size = 110, this.mood = PandoMood.happy});
 
   final double size;
-  final bool wave;
+  final PandoMood mood;
+
+  /// Pando's mood after a round with [stars] (0–3).
+  static PandoMood forStars(int stars) => switch (stars) {
+    3 => PandoMood.cheer,
+    >= 1 => PandoMood.happy,
+    _ => PandoMood.encourage,
+  };
 
   @override
   State<Mascot> createState() => _MascotState();
@@ -33,18 +44,18 @@ class _MascotState extends State<Mascot> with SingleTickerProviderStateMixin {
       animation: _c,
       builder: (_, _) => CustomPaint(
         size: Size(widget.size, widget.size * 1.1),
-        painter: _PandaPainter(t: _c.value, wave: widget.wave),
+        painter: _PandaPainter(t: _c.value, mood: widget.mood),
       ),
     ),
   );
 }
 
 class _PandaPainter extends CustomPainter {
-  _PandaPainter({required this.t, required this.wave});
+  _PandaPainter({required this.t, required this.mood});
 
   /// Animation time 0 … 1 (one loop).
   final double t;
-  final bool wave;
+  final PandoMood mood;
 
   static const _black = Color(0xFF2B2B33);
   static const _white = Color(0xFFFFFFFF);
@@ -61,10 +72,26 @@ class _PandaPainter extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeWidth = w * 0.012;
 
-    // Waving: the right arm swings during the first half of each loop.
-    final swing = wave && t < 0.5 ? sin(t * 2 * pi * 3) * 0.45 : 0.0;
+    // Arm angles (0 = hanging down; ±2.4 = raised) and a little bounce.
+    final wave = t < 0.5 ? sin(t * 2 * pi * 3) * 0.45 : 0.0;
+    final jump = sin(t * 2 * pi * 4);
+    final (leftArm, rightArm) = switch (mood) {
+      PandoMood.happy => (0.5, -2.4 + wave),
+      PandoMood.cheer => (2.4 + jump * 0.25, -2.4 - jump * 0.25),
+      PandoMood.encourage => (0.5, -2.8 + sin(t * 2 * pi * 2) * 0.12),
+      PandoMood.sleepy => (0.35, -0.35),
+    };
+    if (mood == PandoMood.cheer) canvas.translate(0, -jump.abs() * w * 0.05);
+    if (mood == PandoMood.sleepy) {
+      // Slow breathing.
+      final b = 1 + sin(t * 2 * pi) * 0.015;
+      canvas.translate(w / 2, w);
+      canvas.scale(b, b);
+      canvas.translate(-w / 2, -w);
+    }
     // Blinking: eyes close briefly near the end of each loop.
     final open = (t > 0.86 && t < 0.92) ? 0.15 : 1.0;
+    final closedEyes = mood == PandoMood.cheer || mood == PandoMood.sleepy;
 
     // Body and arms.
     final body = Rect.fromCenter(center: p(0.5, 0.98), width: w * 0.62, height: w * 0.42);
@@ -72,7 +99,7 @@ class _PandaPainter extends CustomPainter {
     canvas.drawOval(body, outline);
     canvas.save();
     canvas.translate(p(0.27, 0.86).dx, p(0.27, 0.86).dy);
-    canvas.rotate(0.5);
+    canvas.rotate(leftArm);
     canvas.drawRRect(
       RRect.fromRectAndRadius(Rect.fromLTWH(-w * 0.07, 0, w * 0.14, w * 0.24), Radius.circular(w)),
       black,
@@ -80,7 +107,7 @@ class _PandaPainter extends CustomPainter {
     canvas.restore();
     canvas.save();
     canvas.translate(p(0.74, 0.84).dx, p(0.74, 0.84).dy);
-    canvas.rotate(-2.4 + swing);
+    canvas.rotate(rightArm);
     canvas.drawRRect(
       RRect.fromRectAndRadius(Rect.fromLTWH(-w * 0.07, 0, w * 0.14, w * 0.26), Radius.circular(w)),
       black,
@@ -105,6 +132,21 @@ class _PandaPainter extends CustomPainter {
       );
       canvas.restore();
       final eye = p(x + (x < 0.5 ? 0.01 : -0.01), 0.42);
+      if (closedEyes) {
+        // ^ ^ when cheering, ‿ ‿ when asleep.
+        canvas.drawArc(
+          Rect.fromCenter(center: eye, width: w * 0.09, height: w * 0.07),
+          mood == PandoMood.cheer ? pi : 0,
+          pi,
+          false,
+          Paint()
+            ..color = _white
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = w * 0.022
+            ..strokeCap = StrokeCap.round,
+        );
+        continue;
+      }
       canvas.drawOval(
         Rect.fromCenter(center: eye, width: w * 0.09, height: w * 0.09 * open),
         white,
@@ -125,6 +167,39 @@ class _PandaPainter extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeWidth = w * 0.022
       ..strokeCap = StrokeCap.round;
+    if (mood == PandoMood.cheer) {
+      // Big open laugh with a pink tongue.
+      final mouth = Rect.fromCenter(center: p(0.5, 0.6), width: w * 0.17, height: w * 0.13);
+      canvas.drawArc(mouth, 0, pi, true, black);
+      canvas.drawArc(
+        Rect.fromCenter(center: p(0.5, 0.645), width: w * 0.09, height: w * 0.05),
+        0,
+        pi,
+        true,
+        Paint()..color = const Color(0xFFFF7A90),
+      );
+      return;
+    }
+    if (mood == PandoMood.sleepy) {
+      canvas.drawCircle(p(0.5, 0.615), w * 0.022, smile);
+      // Floating "z z".
+      for (final (i, z) in [(0, 0.06), (1, 0.085)].indexed) {
+        final rise = (t + i * 0.5) % 1;
+        final tp = TextPainter(
+          text: TextSpan(
+            text: 'z',
+            style: TextStyle(
+              color: const Color(0xFF8AB6F9).withValues(alpha: 1 - rise),
+              fontSize: w * z.$2 * 2.6,
+              fontWeight: FontWeight.w900,
+            ),
+          ),
+          textDirection: TextDirection.ltr,
+        )..layout();
+        tp.paint(canvas, p(0.84 + rise * 0.1, 0.18 - rise * 0.16));
+      }
+      return;
+    }
     canvas.drawArc(
       Rect.fromCenter(center: p(0.45, 0.59), width: w * 0.1, height: w * 0.08),
       0.2,
@@ -142,7 +217,7 @@ class _PandaPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_PandaPainter old) => old.t != t || old.wave != wave;
+  bool shouldRepaint(_PandaPainter old) => old.t != t || old.mood != mood;
 }
 
 /// A speech bubble pointing left, towards the mascot.

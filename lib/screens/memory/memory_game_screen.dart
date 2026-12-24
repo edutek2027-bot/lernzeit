@@ -13,6 +13,7 @@ import '../../services/audio_service.dart';
 import '../../widgets/new_badges_dialog.dart';
 import '../../widgets/star_row.dart';
 import 'memory_pack_screen.dart';
+import '../../widgets/mascot.dart';
 
 /// The memory board: picture cards and word cards. Each flip pronounces the
 /// word; two matching cards stay open, others turn back after a moment.
@@ -128,6 +129,8 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
         content: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
+            Mascot(size: 90, mood: Mascot.forStars(stars)),
+            const SizedBox(height: 8),
             StarRow(filled: stars, size: 48),
             const SizedBox(height: 8),
             Text(
