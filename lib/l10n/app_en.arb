@@ -663,5 +663,13 @@
   "practiceRepeat": "Repeat",
   "practiceHint": "Read each word aloud. Tap it to hear if you were right. Read a few words every day – at home too!",
   "practiceShare": "Share the reading list for home",
-  "practiceDone": "Done reading"
+  "practiceDone": "Done reading",
+  "letterFindOne": "Find every {letter}!",
+  "@letterFindOne": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  }
 }

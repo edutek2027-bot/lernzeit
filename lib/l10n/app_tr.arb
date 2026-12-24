@@ -304,5 +304,6 @@
   "practiceRepeat": "Tekrar",
   "practiceHint": "Her kelimeyi sesli oku. Doğru mu diye dinlemek için üstüne dokun. Her gün birkaç kelime oku – evde de!",
   "practiceShare": "Ev için okuma listesini paylaş",
-  "practiceDone": "Okumayı bitirdim"
+  "practiceDone": "Okumayı bitirdim",
+  "letterFindOne": "Bütün {letter} harflerini bul!"
 }

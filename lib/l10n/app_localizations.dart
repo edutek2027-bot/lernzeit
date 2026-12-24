@@ -1923,6 +1923,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Done reading'**
   String get practiceDone;
+
+  /// No description provided for @letterFindOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Find every {letter}!'**
+  String letterFindOne(String letter);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

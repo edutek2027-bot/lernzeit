@@ -1017,4 +1017,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get practiceDone => 'Okumayı bitirdim';
+
+  @override
+  String letterFindOne(String letter) {
+    return 'Bütün $letter harflerini bul!';
+  }
 }

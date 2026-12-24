@@ -140,6 +140,9 @@ class LetterUnit {
 
   String get spoken => say ?? upper;
 
+  /// "M m" on cards and titles; "ß" only once (it has no capital form here).
+  String get label => upper == lower ? upper : '$upper $lower';
+
   /// Stations that have content (the first letters have no words yet).
   /// Stations from this island's own content; [LetterCourse.stationsOf]
   /// adds the practice list from the word bank.
@@ -196,6 +199,14 @@ class LetterCourse {
   /// Whether [w] contains the sound of [unit] – not as part of a longer
   /// group ("ch" in "Schule" is "sch", "e" in "Eis" is "ei").
   bool _has(LetterWord w, LetterUnit unit) {
+    // St and Sp sound "scht", "schp" only at the start of a syllable
+    // (Stern, ge-stern) – not in "Nest" or "Wespe".
+    if (syllableStarts.contains(unit.lower)) {
+      return w.syllableText
+          .toLowerCase()
+          .split(RegExp(r'[-\s]+'))
+          .any((s) => s.replaceAll(RegExp(r'[^a-zäöüß]'), '').startsWith(unit.lower));
+    }
     var t = w.text.toLowerCase();
     for (final g in groups) {
       if (g != unit.lower && g.contains(unit.lower)) t = t.replaceAll(g, '#');
@@ -240,12 +251,13 @@ class LetterCourse {
         if (vowels.contains(v)) v,
     ];
     // Sounds that never start a German syllable (ach, ich – not "Cha").
-    const noOnset = {'ch', 'ck', 'ng', 'ß', 'x'};
+    const noOnset = {'ch', 'ck', 'ng', 'ß', 'x', 'y'};
+    const noCoda = {'h', 'st', 'sp', 'qu', 'j', 'v', 'y', 'c'};
     return [
       if (!noOnset.contains(g))
         for (final v in basic) cap(g + v),
-      // "ah" or "eh" would be a silent h: no closed syllables for H.
-      if (g != 'h')
+      // "ah" would be a silent h, "ast" is no "scht": no closed syllables.
+      if (!noCoda.contains(g))
         for (final v in basic)
           if (v.length == 1) v + g,
     ];
@@ -351,6 +363,21 @@ class LetterBoard {
     'sch': ['ch', 'Ch', 's', 'S'],
     'ch': ['sch', 'Sch', 'ck', 'c'],
     'g': ['q', 'p', 'j'],
+    'q': ['p', 'g', 'd'],
+    'qu': ['g', 'q', 'p', 'P'],
+    'eu': ['au', 'Au', 'ei', 'Ei', 'ie'],
+    'j': ['i', 'g', 'y'],
+    'ä': ['a', 'ö', 'ü', 'A'],
+    'ö': ['o', 'ä', 'ü', 'O'],
+    'ü': ['u', 'ö', 'ä', 'U'],
+    'st': ['sp', 'Sp', 's', 't'],
+    'sp': ['st', 'St', 's', 'p'],
+    'pf': ['p', 'f', 'P', 'F'],
+    'v': ['w', 'u', 'y', 'W'],
+    'ß': ['B', 'b', 's'],
+    'x': ['k', 'y', 'z', 'K'],
+    'y': ['v', 'j', 'x', 'V'],
+    'c': ['e', 'o', 'G'],
   };
 
   static bool isTarget(LetterUnit unit, String s) => s == unit.upper || s == unit.lower;

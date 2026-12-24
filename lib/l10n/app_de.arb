@@ -304,5 +304,6 @@
   "practiceRepeat": "Wiederholen",
   "practiceHint": "Lies jedes Wort laut. Tippe darauf, um zu hören, ob es stimmt. Lies jeden Tag ein paar Wörter – auch zu Hause!",
   "practiceShare": "Leseliste für zu Hause teilen",
-  "practiceDone": "Fertig gelesen"
+  "practiceDone": "Fertig gelesen",
+  "letterFindOne": "Finde alle {letter}!"
 }

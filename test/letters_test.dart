@@ -22,6 +22,7 @@ void main() {
         'S', 'N', 'R', 'T', 'F', // Phase 2
         'W', 'H', 'Ei', 'D', 'K', 'Au', // Phase 3
         'Sch', 'G', 'Z', 'Ie', 'B', 'Ch', // Phase 4
+        'P', 'Eu', 'J', 'Ä', 'Ö', 'Ü', 'St', 'Sp', 'Pf', 'V', 'ß', 'Qu', 'X', 'Y', 'C', // Phase 5
       ]);
     });
 
@@ -68,7 +69,9 @@ void main() {
       expect(c.readable('Eis', w), isFalse);
       expect(c.readable('Eis', ei), isTrue);
       expect(c.readable('Mu-se-um', at('s')), isTrue);
-      expect(c.readable('Stern', c.letters.last), isFalse, reason: 'St comes in phase 5');
+      expect(c.readable('Stern', at('ue')), isFalse, reason: 'St has its own island');
+      expect(c.readable('Stern', at('st')), isTrue);
+      expect(c.readable('Nest', at('t')), isTrue, reason: 'st inside a syllable is s + t');
     });
 
     test('Hör-Detektiv: the sound really is at the given position', () {
@@ -91,10 +94,12 @@ void main() {
       for (final u in course().letters) {
         expect(u.anchor.emoji, isNotNull);
         expect(u.facts.length, greaterThanOrEqualTo(3), reason: u.upper);
-        // Ie and Ch never start a word: Biene, Drache.
+        // Ie, Ch and ß never start a word (Biene, Drache, Fuß); for Ä, Ö, Ü,
+        // X and Y a well-known animal or thing is better (Känguru, Löwe, Taxi).
         final anchor = u.anchor.text.toLowerCase();
+        const inside = {'ie', 'ch', 'ä', 'ö', 'ü', 'ß', 'x', 'y'};
         expect(
-          u.id == 'ie' || u.id == 'ch' ? anchor.contains(u.lower) : anchor.startsWith(u.lower),
+          inside.contains(u.lower) ? anchor.contains(u.lower) : anchor.startsWith(u.lower),
           isTrue,
           reason: u.anchor.text,
         );
@@ -150,6 +155,26 @@ void main() {
       expect(board.where((s) => LetterBoard.isTarget(at('b'), s)), hasLength(LetterBoard.targets));
     });
 
+    test('phase 5: St/Sp only at the start of a syllable, ß shown once', () {
+      final c = course();
+      LetterUnit at(String id) => c.letters.firstWhere((u) => u.id == id);
+      final st = c.practiceWords(at('st')).fresh.map((w) => w.text);
+      expect(st, containsAll(['Stern', 'Stuhl', 'gestern']));
+      expect(st, isNot(contains('Nest')));
+      final carpet = c.syllableCarpet(at('st'));
+      expect(carpet.take(5), ['Sta', 'Ste', 'Sti', 'Sto', 'Stu']);
+      expect(carpet.where((s) => s.endsWith('st')), isEmpty, reason: 'ast is no scht');
+      expect(c.syllableCarpet(at('ss')), ['aß', 'eß', 'iß', 'oß', 'uß', 'äß', 'öß', 'üß']);
+      expect(at('ss').label, 'ß');
+      expect(at('p').label, 'P p');
+      expect(at('qu').spoken, 'kw');
+      expect(c.readable('Qual-le', at('v')), isFalse, reason: 'Qu comes after V');
+      expect(c.readable('Zu-cker', at('y')), isFalse, reason: 'ck needs the C');
+      expect(c.readable('Zu-cker', at('c')), isTrue);
+      final board = LetterBoard.build(at('ae'), Random(3));
+      expect(board.where((s) => const ['a', 'ö', 'ü', 'A'].contains(s)), hasLength(4));
+    });
+
     test('vowels: get to know, listen, find; from M on all six stations', () {
       final c = course();
       for (final v in c.letters.take(5)) {
@@ -184,7 +209,7 @@ void main() {
         before = all;
         expect(c.readWords(u).length, greaterThanOrEqualTo(4), reason: u.upper);
       }
-      expect(before, greaterThan(120), reason: 'after Au most of the word bank is readable');
+      expect(before, greaterThan(120), reason: 'by the end most of the word bank is readable');
     });
   });
 

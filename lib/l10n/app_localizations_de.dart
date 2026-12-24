@@ -1027,4 +1027,9 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get practiceDone => 'Fertig gelesen';
+
+  @override
+  String letterFindOne(String letter) {
+    return 'Finde alle $letter!';
+  }
 }

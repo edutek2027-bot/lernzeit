@@ -33,7 +33,7 @@ Fast alle Fibeln folgen denselben didaktischen Regeln. Nach diesen Regeln richte
 | 2 | Okt – Nov | **S, N, R, T, F** ✅ in der App | Sofa, Nase, Ananas, Roller, Tomate, Elefant, *Uli malt. Timo turnt.* |
 | 3 | Nov – Dez | **W, H, Ei, D, K, Au** ✅ in der App | Wasser, Hose, Uhu, Eis, Seife, Delfin, Rakete, Auto, *Eine Maus im Haus.* |
 | 4 | Jän – Feb | **Sch, G, Z, ie, B, Ch** ✅ in der App | Schule, Fisch, Igel, Zebra, Ziege, Banane, Biene, Buch, Kuchen, *Wir gehen in die Schule.* |
-| 5 | Feb – Apr | P (Opa), Eu, J, Ä, Ö, Ü, St, Sp, Pf, V, ß, Qu, X, Y, C | Pinsel, Eule, Jause, Käse, Öl, Übung, Stern … |
+| 5 | Feb – Apr | **P, Eu, J, Ä, Ö, Ü, St, Sp, Pf, V, ß, Qu, X, Y, C** ✅ in der App | Opa, Eule, Jause, Käse, Löwe, Küken, Stern, Spinne, Apfel, Vogel, Straße, Qualle, Taxi, Pony, Clown, Zucker |
 
 Ab Mai: Lesen von kurzen Sätzen und Texten, Wiederholung unsicherer Buchstaben.
 
@@ -86,6 +86,10 @@ Die Inseln stehen in `assets/content/letters/de-vs1.json`. Eine neue Insel wird 
 - **Ch beginnt keine Silbe**: Der Silbenteppich der Ch-Insel zeigt nur ach, ech, ich, och, uch.
 - Ein Wort zählt nur dann für einen Laut, wenn er nicht Teil einer längeren Gruppe ist. „Schule“ ist kein Ch-Wort, „Eis“ ist kein E-Wort.
 - **Verwechslungen** kommen beim Buchstaben-Fangen gezielt als falsche Antworten vor: b/d/p/q, m/n, sch/ch, ei/ie/eu/au. So lernt das Kind, genau hinzusehen.
+- **St und Sp** klingen nur am Silbenanfang wie „scht“, „schp“ (Stern, ge-stern). „Nest“ und „Wespe“ zählen nicht als St-/Sp-Wörter und sind schon vorher lesbar.
+- **ß** hat keine eigene Großform. Karte und Titel zeigen es nur einmal („ß“ statt „ß ß“). Ids bleiben ASCII: `ae`, `oe`, `ue`, `ss`.
+- **ck** gilt ab der C-Insel als lesbar (Zucker, Jacke, Schnecke). Bis dahin sind diese Wörter im Wortschatz ausgefiltert.
+- **äu** hat (noch) keine eigene Insel. Wörter wie „Bäume“ werden deshalb nicht angeboten.
 - Wörter ohne `emoji` (z. B. Namen) werden mit Vorlesen und Selbstkontrolle geübt.
 - `flutter test test/letters_test.dart` prüft, dass nur bekannte Buchstaben gelesen werden und die Hör-Detektiv-Angaben stimmen.
 

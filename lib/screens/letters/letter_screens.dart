@@ -231,10 +231,7 @@ class _Island extends StatelessWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Text(unit.anchor.emoji!, style: const TextStyle(fontSize: 34)),
-                Text(
-                  '${unit.upper} ${unit.lower}',
-                  style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900),
-                ),
+                Text(unit.label, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900)),
               ],
             ),
           ),
@@ -312,7 +309,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
     final i = widget.course.letters.indexOf(unit);
     final next = i + 1 < widget.course.letters.length ? widget.course.letters[i + 1] : null;
     return Scaffold(
-      appBar: AppBar(title: Text('${unit.upper} ${unit.lower}')),
+      appBar: AppBar(title: Text(unit.label)),
       body: SafeArea(
         child: FutureBuilder(
           future: _progress,
@@ -375,7 +372,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
                                 ),
                                 if (next != null)
                                   Text(
-                                    l.letterNext('${next.upper} ${next.lower}'),
+                                    l.letterNext(next.label),
                                     style: const TextStyle(color: Color(0xFF5D4300)),
                                   ),
                               ],
@@ -527,7 +524,7 @@ class _MeetLetterScreenState extends State<MeetLetterScreen> {
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Text(
-            '${u.upper} ${u.lower}',
+            u.label,
             key: const Key('bigLetter'),
             style: const TextStyle(fontSize: 110, fontWeight: FontWeight.w900),
           ),
@@ -798,7 +795,7 @@ class _FindLetterScreenState extends State<FindLetterScreen> {
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
     final u = widget.unit;
-    final task = l.letterFindTask(u.upper, u.lower);
+    final task = u.upper == u.lower ? l.letterFindOne(u.upper) : l.letterFindTask(u.upper, u.lower);
     const colors = [
       Color(0xFFFFCDD2),
       Color(0xFFBBDEFB),
@@ -1221,7 +1218,7 @@ class PracticeScreen extends StatefulWidget {
     final words = course.practiceWords(unit);
     String line(List<LetterWord> list) => list.map((w) => w.syllableText).join('   ');
     return [
-      '📚 ${l.letterStationPractice}: ${unit.upper} ${unit.lower}',
+      '📚 ${l.letterStationPractice}: ${unit.label}',
       if (course.syllableCarpet(unit).isNotEmpty) ...[
         '',
         '${l.practiceCarpet}:',
@@ -1347,7 +1344,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
               onPressed: () => shareOrCopy(
                 context,
                 PracticeScreen.shareText(course, u, l),
-                subject: '${l.letterStationPractice}: ${u.upper} ${u.lower}',
+                subject: '${l.letterStationPractice}: ${u.label}',
               ),
             ),
           ),
