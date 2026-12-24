@@ -5,7 +5,7 @@ import '../l10n/app_localizations.dart';
 /// The learning areas offered by Lernzeit.
 enum Subject {
   math(emoji: '🔢', color: Color(0xFF4F8EF7), levelCount: 6),
-  german(emoji: '🇩🇪', color: Color(0xFFF7B32B), levelCount: 5),
+  german(emoji: '📖', color: Color(0xFFF7B32B), levelCount: 5),
   english(emoji: '🇬🇧', color: Color(0xFF2EC4B6), levelCount: 5),
   religion(emoji: '🤲', color: Color(0xFFB57EDC), levelCount: 5);
 

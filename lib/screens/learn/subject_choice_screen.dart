@@ -3,10 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/app_scope.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/subject.dart';
+import '../../widgets/mascot.dart';
 import '../../widgets/playful.dart';
 
-/// "Was möchtest du lernen?" – chosen once, changeable later. Religion is
-/// the recommended first choice; the screen stays calm and simple.
+/// "Was möchtest du lernen?" – chosen once, changeable later. Pando the
+/// panda greets the child; the four subjects are equal cards in a grid,
+/// Religionsunterricht first.
 class SubjectChoiceScreen extends StatelessWidget {
   const SubjectChoiceScreen({super.key, this.canClose = false});
 
@@ -20,6 +22,7 @@ class SubjectChoiceScreen extends StatelessWidget {
     final l = AppLocalizations.of(context);
     final state = AppScope.of(context);
     final text = Theme.of(context).textTheme;
+    final name = state.profile?.name.trim() ?? '';
 
     Future<void> choose(Subject s) async {
       await state.setSubject(s.name);
@@ -31,40 +34,54 @@ class SubjectChoiceScreen extends StatelessWidget {
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 520),
+            constraints: const BoxConstraints(maxWidth: 560),
             child: ListView(
-              padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
+              padding: const EdgeInsets.fromLTRB(20, 24, 20, 24),
               children: [
                 PopIn(
-                  child: Text(
-                    l.chooseSubjectTitle,
-                    textAlign: TextAlign.center,
-                    style: text.headlineSmall?.copyWith(fontWeight: FontWeight.w800),
-                  ),
-                ),
-                const SizedBox(height: 28),
-                PopIn(
-                  delay: const Duration(milliseconds: 120),
-                  child: _BigChoice(
-                    subject: Subject.religion,
-                    onTap: () => choose(Subject.religion),
-                  ),
-                ),
-                const SizedBox(height: 16),
-                Row(
-                  children: [
-                    for (final (i, s) in order.skip(1).indexed) ...[
-                      if (i > 0) const SizedBox(width: 12),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      const Mascot(key: Key('mascot'), size: 104),
+                      const SizedBox(width: 6),
                       Expanded(
-                        child: PopIn(
-                          delay: Duration(milliseconds: 240 + 80 * i),
-                          child: _SmallChoice(subject: s, onTap: () => choose(s)),
+                        child: SpeechBubble(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                name.isEmpty ? l.mascotHi : l.mascotHello(name),
+                                style: text.bodyLarge,
+                              ),
+                              const SizedBox(height: 4),
+                              Text(
+                                l.chooseSubjectTitle,
+                                style: text.titleLarge?.copyWith(fontWeight: FontWeight.w900),
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ],
-                  ],
+                  ),
                 ),
                 const SizedBox(height: 24),
+                GridView.count(
+                  crossAxisCount: 2,
+                  shrinkWrap: true,
+                  physics: const NeverScrollableScrollPhysics(),
+                  mainAxisSpacing: 16,
+                  crossAxisSpacing: 16,
+                  childAspectRatio: 0.82,
+                  children: [
+                    for (final (i, s) in order.indexed)
+                      PopIn(
+                        delay: Duration(milliseconds: 120 + 90 * i),
+                        child: _SubjectCard(subject: s, index: i, onTap: () => choose(s)),
+                      ),
+                  ],
+                ),
+                const SizedBox(height: 20),
                 Text(l.chooseLaterHint, textAlign: TextAlign.center, style: text.bodyMedium),
               ],
             ),
@@ -75,93 +92,119 @@ class SubjectChoiceScreen extends StatelessWidget {
   }
 }
 
-class _BigChoice extends StatelessWidget {
-  const _BigChoice({required this.subject, required this.onTap});
+/// One subject: a big picture in a white circle with two little floating
+/// symbols, the name and what it is about. All four cards look alike.
+class _SubjectCard extends StatelessWidget {
+  const _SubjectCard({required this.subject, required this.index, required this.onTap});
 
   final Subject subject;
+  final int index;
   final VoidCallback onTap;
+
+  static const _decor = {
+    Subject.religion: ('🌙', '⭐'),
+    Subject.math: ('➕', '🔺'),
+    Subject.german: ('✏️', '🔤'),
+    Subject.english: ('💬', '🎵'),
+  };
+
+  String _hint(AppLocalizations l) => switch (subject) {
+    Subject.religion => l.subjectHintReligion,
+    Subject.math => l.subjectHintMath,
+    Subject.german => l.subjectHintGerman,
+    Subject.english => l.subjectHintEnglish,
+  };
 
   @override
   Widget build(BuildContext context) {
     final l = AppLocalizations.of(context);
+    final c = subject.color;
+    final (a, b) = _decor[subject]!;
     return Squishy(
       key: Key('chooseSubject_${subject.name}'),
       onTap: onTap,
       child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 28, horizontal: 20),
         decoration: BoxDecoration(
-          color: subject.color,
-          borderRadius: BorderRadius.circular(32),
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [Color.lerp(c, Colors.white, 0.25)!, c],
+          ),
+          borderRadius: BorderRadius.circular(28),
           boxShadow: [
-            BoxShadow(
-              color: subject.color.withValues(alpha: 0.35),
-              blurRadius: 24,
-              offset: const Offset(0, 10),
-            ),
+            BoxShadow(color: c.withValues(alpha: 0.35), blurRadius: 16, offset: const Offset(0, 8)),
           ],
         ),
+        padding: const EdgeInsets.fromLTRB(12, 14, 12, 12),
         child: Column(
           children: [
-            Bobbing(child: Text(subject.emoji, style: const TextStyle(fontSize: 72))),
-            const SizedBox(height: 8),
-            Text(
-              subject.title(l),
-              textAlign: TextAlign.center,
-              style: const TextStyle(
-                color: Colors.white,
-                fontSize: 26,
-                fontWeight: FontWeight.w900,
+            // The picture takes the space the texts leave, so long names
+            // or a large text size never overflow the card.
+            Expanded(
+              child: FittedBox(
+                child: SizedBox(
+                  width: 128,
+                  height: 100,
+                  child: Stack(
+                    alignment: Alignment.center,
+                    children: [
+                      Container(
+                        width: 100,
+                        height: 100,
+                        decoration: const BoxDecoration(
+                          color: Colors.white,
+                          shape: BoxShape.circle,
+                        ),
+                        alignment: Alignment.center,
+                        child: Bobbing(
+                          height: 3.0 + index,
+                          child: Text(subject.emoji, style: const TextStyle(fontSize: 50)),
+                        ),
+                      ),
+                      Positioned(
+                        left: 0,
+                        top: 0,
+                        child: Text(a, style: const TextStyle(fontSize: 22)),
+                      ),
+                      Positioned(
+                        right: 0,
+                        bottom: 2,
+                        child: Text(b, style: const TextStyle(fontSize: 22)),
+                      ),
+                    ],
+                  ),
+                ),
               ),
             ),
             const SizedBox(height: 8),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(20),
-              ),
+            // One line, shrunk if needed ("Religionsunterricht"), so all
+            // four cards keep the same picture size.
+            FittedBox(
+              fit: BoxFit.scaleDown,
               child: Text(
-                '⭐ ${l.recommended}',
-                style: TextStyle(color: subject.color, fontWeight: FontWeight.w800),
+                subject.title(l),
+                maxLines: 1,
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontSize: 19,
+                  fontWeight: FontWeight.w900,
+                ),
               ),
             ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _SmallChoice extends StatelessWidget {
-  const _SmallChoice({required this.subject, required this.onTap});
-
-  final Subject subject;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final l = AppLocalizations.of(context);
-    final scheme = Theme.of(context).colorScheme;
-    return Squishy(
-      key: Key('chooseSubject_${subject.name}'),
-      onTap: onTap,
-      child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 16, horizontal: 6),
-        decoration: BoxDecoration(
-          color: scheme.surface,
-          borderRadius: BorderRadius.circular(24),
-          border: Border.all(color: subject.color.withValues(alpha: 0.5), width: 2),
-        ),
-        child: Column(
-          children: [
-            Text(subject.emoji, style: const TextStyle(fontSize: 34)),
             const SizedBox(height: 4),
-            Text(
-              subject.title(l),
-              textAlign: TextAlign.center,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-              style: const TextStyle(fontWeight: FontWeight.w700),
+            SizedBox(
+              height: MediaQuery.textScalerOf(context).scale(13) * 1.3 * 2,
+              child: Text(
+                _hint(l),
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  color: Colors.white.withValues(alpha: 0.92),
+                  fontSize: 13,
+                  height: 1.25,
+                ),
+              ),
             ),
           ],
         ),

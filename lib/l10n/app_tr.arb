@@ -307,5 +307,11 @@
   "practiceDone": "Okumayı bitirdim",
   "letterFindOne": "Bütün {letter} harflerini bul!",
   "letterStationTrace": "Üzerinden git",
-  "traceTask": "{letter} harfinin üzerinden parmağınla git. Yeşil noktadan başla ve oku takip et."
+  "traceTask": "{letter} harfinin üzerinden parmağınla git. Yeşil noktadan başla ve oku takip et.",
+  "mascotHello": "Merhaba {name}! Ben panda Pando.",
+  "mascotHi": "Merhaba! Ben panda Pando.",
+  "subjectHintReligion": "İnanç, hikâyeler ve değerler",
+  "subjectHintMath": "Sayılar ve hesap",
+  "subjectHintGerman": "Harfler, okuma ve yazma",
+  "subjectHintEnglish": "İlk kelimeler ve şarkılar"
 }

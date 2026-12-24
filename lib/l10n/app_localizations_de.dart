@@ -1040,4 +1040,24 @@ class AppLocalizationsDe extends AppLocalizations {
   String traceTask(String letter) {
     return 'Spure $letter mit dem Finger nach. Beginne beim grünen Punkt und folge dem Pfeil.';
   }
+
+  @override
+  String mascotHello(String name) {
+    return 'Hallo $name! Ich bin Pando, der Panda.';
+  }
+
+  @override
+  String get mascotHi => 'Hallo! Ich bin Pando, der Panda.';
+
+  @override
+  String get subjectHintReligion => 'Glaube, Geschichten & Werte';
+
+  @override
+  String get subjectHintMath => 'Zahlen & Rechnen';
+
+  @override
+  String get subjectHintGerman => 'Buchstaben, Lesen & Schreiben';
+
+  @override
+  String get subjectHintEnglish => 'Erste Wörter & Lieder';
 }

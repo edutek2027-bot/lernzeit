@@ -307,5 +307,11 @@
   "practiceDone": "Fertig gelesen",
   "letterFindOne": "Finde alle {letter}!",
   "letterStationTrace": "Nachspuren",
-  "traceTask": "Spure {letter} mit dem Finger nach. Beginne beim grünen Punkt und folge dem Pfeil."
+  "traceTask": "Spure {letter} mit dem Finger nach. Beginne beim grünen Punkt und folge dem Pfeil.",
+  "mascotHello": "Hallo {name}! Ich bin Pando, der Panda.",
+  "mascotHi": "Hallo! Ich bin Pando, der Panda.",
+  "subjectHintReligion": "Glaube, Geschichten & Werte",
+  "subjectHintMath": "Zahlen & Rechnen",
+  "subjectHintGerman": "Buchstaben, Lesen & Schreiben",
+  "subjectHintEnglish": "Erste Wörter & Lieder"
 }

@@ -1037,4 +1037,24 @@ class AppLocalizationsEn extends AppLocalizations {
   String traceTask(String letter) {
     return 'Trace $letter with your finger. Start at the green dot and follow the arrow.';
   }
+
+  @override
+  String mascotHello(String name) {
+    return 'Hi $name! I\'m Pando the panda.';
+  }
+
+  @override
+  String get mascotHi => 'Hi! I\'m Pando the panda.';
+
+  @override
+  String get subjectHintReligion => 'Faith, stories & values';
+
+  @override
+  String get subjectHintMath => 'Numbers & sums';
+
+  @override
+  String get subjectHintGerman => 'Letters, reading & writing';
+
+  @override
+  String get subjectHintEnglish => 'First words & songs';
 }

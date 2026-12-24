@@ -1030,4 +1030,24 @@ class AppLocalizationsTr extends AppLocalizations {
   String traceTask(String letter) {
     return '$letter harfinin üzerinden parmağınla git. Yeşil noktadan başla ve oku takip et.';
   }
+
+  @override
+  String mascotHello(String name) {
+    return 'Merhaba $name! Ben panda Pando.';
+  }
+
+  @override
+  String get mascotHi => 'Merhaba! Ben panda Pando.';
+
+  @override
+  String get subjectHintReligion => 'İnanç, hikâyeler ve değerler';
+
+  @override
+  String get subjectHintMath => 'Sayılar ve hesap';
+
+  @override
+  String get subjectHintGerman => 'Harfler, okuma ve yazma';
+
+  @override
+  String get subjectHintEnglish => 'İlk kelimeler ve şarkılar';
 }

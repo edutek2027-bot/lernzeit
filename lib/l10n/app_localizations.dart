@@ -1941,6 +1941,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Trace {letter} with your finger. Start at the green dot and follow the arrow.'**
   String traceTask(String letter);
+
+  /// No description provided for @mascotHello.
+  ///
+  /// In en, this message translates to:
+  /// **'Hi {name}! I\'m Pando the panda.'**
+  String mascotHello(String name);
+
+  /// No description provided for @mascotHi.
+  ///
+  /// In en, this message translates to:
+  /// **'Hi! I\'m Pando the panda.'**
+  String get mascotHi;
+
+  /// No description provided for @subjectHintReligion.
+  ///
+  /// In en, this message translates to:
+  /// **'Faith, stories & values'**
+  String get subjectHintReligion;
+
+  /// No description provided for @subjectHintMath.
+  ///
+  /// In en, this message translates to:
+  /// **'Numbers & sums'**
+  String get subjectHintMath;
+
+  /// No description provided for @subjectHintGerman.
+  ///
+  /// In en, this message translates to:
+  /// **'Letters, reading & writing'**
+  String get subjectHintGerman;
+
+  /// No description provided for @subjectHintEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'First words & songs'**
+  String get subjectHintEnglish;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

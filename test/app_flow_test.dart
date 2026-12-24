@@ -35,8 +35,13 @@ void main() {
     for (final s in Subject.values) {
       expect(find.byKey(Key('chooseSubject_${s.name}')), findsOneWidget);
     }
-    expect(find.text('Recommended', findRichText: true), findsNothing); // shown with a star
-    expect(find.textContaining('Recommended'), findsOneWidget);
+    // Pando greets the child by name; all subjects are cards of one size.
+    expect(find.byKey(const Key('mascot')), findsOneWidget);
+    expect(find.text("Hi Mia! I'm Pando the panda."), findsOneWidget);
+    final sizes = {
+      for (final s in Subject.values) tester.getSize(find.byKey(Key('chooseSubject_${s.name}'))),
+    };
+    expect(sizes, hasLength(1));
 
     await tester.tap(find.byKey(const Key('chooseSubject_religion')));
     await tester.pumpAndSettle();

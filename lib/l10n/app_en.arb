@@ -680,5 +680,18 @@
         "type": "String"
       }
     }
+  },
+  "mascotHello": "Hi {name}! I'm Pando the panda.",
+  "mascotHi": "Hi! I'm Pando the panda.",
+  "subjectHintReligion": "Faith, stories & values",
+  "subjectHintMath": "Numbers & sums",
+  "subjectHintGerman": "Letters, reading & writing",
+  "subjectHintEnglish": "First words & songs",
+  "@mascotHello": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   }
 }
