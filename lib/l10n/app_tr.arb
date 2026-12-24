@@ -313,5 +313,6 @@
   "subjectHintReligion": "İnanç, hikâyeler ve değerler",
   "subjectHintMath": "Sayılar ve hesap",
   "subjectHintGerman": "Harfler, okuma ve yazma",
-  "subjectHintEnglish": "İlk kelimeler ve şarkılar"
+  "subjectHintEnglish": "İlk kelimeler ve şarkılar",
+  "tapWordToListen": "Kelimeye dokun, dinle."
 }

@@ -1977,6 +1977,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'First words & songs'**
   String get subjectHintEnglish;
+
+  /// No description provided for @tapWordToListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the word to hear it.'**
+  String get tapWordToListen;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

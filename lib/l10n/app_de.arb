@@ -313,5 +313,6 @@
   "subjectHintReligion": "Glaube, Geschichten & Werte",
   "subjectHintMath": "Zahlen & Rechnen",
   "subjectHintGerman": "Buchstaben, Lesen & Schreiben",
-  "subjectHintEnglish": "Erste Wörter & Lieder"
+  "subjectHintEnglish": "Erste Wörter & Lieder",
+  "tapWordToListen": "Tippe auf das Wort, dann hörst du es."
 }

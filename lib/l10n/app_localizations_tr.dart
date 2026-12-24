@@ -1050,4 +1050,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get subjectHintEnglish => 'İlk kelimeler ve şarkılar';
+
+  @override
+  String get tapWordToListen => 'Kelimeye dokun, dinle.';
 }

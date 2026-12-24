@@ -154,38 +154,53 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     final lang = AppScope.of(context).curriculumLanguage;
     final e = _session.current;
     final progress = (_session.index + (_session.answered ? 1 : 0)) / _session.total;
-    return ListView(
-      padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
+    // Feedback and "Weiter" sit below the scrolling task, always visible.
+    return Column(
       children: [
-        ClipRRect(
-          borderRadius: BorderRadius.circular(6),
-          child: LinearProgressIndicator(value: progress, minHeight: 8),
+        Expanded(
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(6),
+                child: LinearProgressIndicator(value: progress, minHeight: 8),
+              ),
+              const SizedBox(height: 16),
+              switch (e) {
+                MultipleChoiceExercise() => _multipleChoice(e, lang),
+                TrueFalseExercise() => _trueFalse(e, lang, l),
+                MatchingExercise() => _matchingView(e, lang, l),
+              },
+            ],
+          ),
         ),
-        const SizedBox(height: 16),
-        switch (e) {
-          MultipleChoiceExercise() => _multipleChoice(e, lang),
-          TrueFalseExercise() => _trueFalse(e, lang, l),
-          MatchingExercise() => _matchingView(e, lang, l),
-        },
-        if (_session.answered) ...[
-          const SizedBox(height: 16),
-          _FeedbackPanel(
-            correct: _session.resultOf(e)!,
-            correctAnswer: switch (e) {
-              MultipleChoiceExercise() => e.options[e.correct].resolve(lang),
-              TrueFalseExercise() => e.correct ? l.trueLabel : l.falseLabel,
-              MatchingExercise() => null,
-            },
-            explanation: e.explanation?.resolve(lang),
+        if (_session.answered)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                _FeedbackPanel(
+                  correct: _session.resultOf(e)!,
+                  correctAnswer: switch (e) {
+                    MultipleChoiceExercise() => e.options[e.correct].resolve(lang),
+                    TrueFalseExercise() => e.correct ? l.trueLabel : l.falseLabel,
+                    MatchingExercise() => null,
+                  },
+                  explanation: e.explanation?.resolve(lang),
+                ),
+                const SizedBox(height: 10),
+                FilledButton.icon(
+                  key: const Key('exerciseNext'),
+                  onPressed: _next,
+                  style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
+                  icon: Icon(_session.isLast ? Icons.flag_rounded : Icons.arrow_forward_rounded),
+                  label: Text(_session.isLast ? l.finish : l.next),
+                ),
+              ],
+            ),
           ),
-          const SizedBox(height: 16),
-          FilledButton.icon(
-            key: const Key('exerciseNext'),
-            onPressed: _next,
-            icon: Icon(_session.isLast ? Icons.flag_rounded : Icons.arrow_forward_rounded),
-            label: Text(_session.isLast ? l.finish : l.next),
-          ),
-        ],
       ],
     );
   }
@@ -449,28 +464,39 @@ class _FeedbackPanel extends StatelessWidget {
       liveRegion: true,
       child: Container(
         key: const Key('exerciseFeedback'),
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
         decoration: BoxDecoration(
           color: color.withValues(alpha: 0.12),
           borderRadius: BorderRadius.circular(20),
         ),
-        child: Column(
+        child: Row(
           children: [
-            Mascot(size: 56, mood: correct ? MascotMood.cheer : MascotMood.encourage),
-            const SizedBox(height: 4),
-            Text(
-              correct
-                  ? '🎉 ${l.feedbackCorrect}'
-                  : (correctAnswer == null
-                        ? '💪 ${l.resultTryAgain}'
-                        : '💪 ${l.feedbackWrong(correctAnswer!)}'),
-              textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: color),
+            Mascot(size: 52, mood: correct ? MascotMood.cheer : MascotMood.encourage),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    correct
+                        ? '🎉 ${l.feedbackCorrect}'
+                        : (correctAnswer == null
+                              ? '💪 ${l.resultTryAgain}'
+                              : '💪 ${l.feedbackWrong(correctAnswer!)}'),
+                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: color),
+                  ),
+                  if (explanation != null) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      explanation!,
+                      maxLines: 5,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(fontSize: 16),
+                    ),
+                  ],
+                ],
+              ),
             ),
-            if (explanation != null) ...[
-              const SizedBox(height: 8),
-              Text(explanation!, textAlign: TextAlign.center, style: const TextStyle(fontSize: 17)),
-            ],
           ],
         ),
       ),

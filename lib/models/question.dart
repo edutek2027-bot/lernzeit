@@ -10,6 +10,8 @@ class Question {
     this.explanation,
     this.speakText,
     this.speakLanguage,
+    this.visualSyllables,
+    this.optionSyllables,
   }) : assert(correctIndex >= 0);
 
   /// Instruction shown above the question, e.g. "What is the answer?".
@@ -33,6 +35,15 @@ class Question {
 
   /// BCP-47 language for [speakText], e.g. "de-DE".
   final String? speakLanguage;
+
+  /// [visual] with syllable marks ("die Ba-na-ne"), shown in syllable colours.
+  final String? visualSyllables;
+
+  /// [options] with syllable marks, shown in syllable colours.
+  final List<String>? optionSyllables;
+
+  /// A vocabulary question: the word(s) can be tapped and listened to.
+  bool get isWordQuestion => speakText != null && speakLanguage != null;
 
   String get correctAnswer => options[correctIndex];
 

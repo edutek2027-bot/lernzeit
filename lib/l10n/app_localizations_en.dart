@@ -1057,4 +1057,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get subjectHintEnglish => 'First words & songs';
+
+  @override
+  String get tapWordToListen => 'Tap the word to hear it.';
 }

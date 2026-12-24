@@ -1060,4 +1060,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get subjectHintEnglish => 'Erste Wörter & Lieder';
+
+  @override
+  String get tapWordToListen => 'Tippe auf das Wort, dann hörst du es.';
 }

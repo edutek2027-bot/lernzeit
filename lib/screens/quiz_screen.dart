@@ -10,6 +10,7 @@ import '../models/subject.dart';
 import '../services/audio_service.dart';
 import 'result_screen.dart';
 import '../widgets/mascot.dart';
+import '../widgets/syllable_text.dart';
 
 class QuizScreen extends StatefulWidget {
   const QuizScreen({super.key, required this.subject, required this.level, this.bank});
@@ -188,25 +189,56 @@ class _QuizScreenState extends State<QuizScreen> {
                 children: [
                   Text(q.prompt, textAlign: TextAlign.center, style: text.titleLarge),
                   const SizedBox(height: 16),
-                  if (q.visual != null) _Visual(text: q.visual!, color: widget.subject.color),
+                  if (q.visual != null && q.isWordQuestion && q.optionsAreVisual)
+                    _WordCard(
+                      question: q,
+                      color: widget.subject.color,
+                      onListen: () => _speak(q.speakText!, q.speakLanguage!),
+                    )
+                  else if (q.visual != null)
+                    _Visual(text: q.visual!, color: widget.subject.color),
                   const SizedBox(height: 20),
-                  _Options(question: q, selected: _selected, onTap: _answer),
-                  if (_answered) ...[
-                    const SizedBox(height: 20),
-                    _Feedback(question: q, correct: q.isCorrect(_selected!)),
-                    const SizedBox(height: 16),
-                    FilledButton.icon(
-                      key: const Key('nextButton'),
-                      onPressed: _next,
-                      icon: Icon(_isLast ? Icons.flag_rounded : Icons.arrow_forward_rounded),
-                      label: Text(_isLast ? l.finish : l.next),
-                    ),
-                  ],
+                  _Options(
+                    question: q,
+                    selected: _selected,
+                    onTap: _answer,
+                    onListen: (i) => _speak(q.options[i], q.speakLanguage ?? 'de-DE'),
+                  ),
                 ],
               ),
             ),
           ),
         ),
+        // Feedback and "Weiter" stay at the bottom of the screen, so they
+        // are visible right after choosing – no scrolling down.
+        bottomNavigationBar: _answered
+            ? SafeArea(
+                child: Center(
+                  heightFactor: 1,
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 640),
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          _Feedback(question: q, correct: q.isCorrect(_selected!)),
+                          const SizedBox(height: 10),
+                          FilledButton.icon(
+                            key: const Key('nextButton'),
+                            onPressed: _next,
+                            style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(52)),
+                            icon: Icon(_isLast ? Icons.flag_rounded : Icons.arrow_forward_rounded),
+                            label: Text(_isLast ? l.finish : l.next),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              )
+            : null,
       ),
     );
   }
@@ -252,12 +284,74 @@ class _Visual extends StatelessWidget {
   }
 }
 
+/// The word to read for "Which picture matches?": in syllable colours
+/// (German) and tappable – first-graders read it, then tap to hear it.
+class _WordCard extends StatelessWidget {
+  const _WordCard({required this.question, required this.color, required this.onListen});
+
+  final Question question;
+  final Color color;
+  final VoidCallback onListen;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final syllables = question.visualSyllables;
+    return Column(
+      children: [
+        Material(
+          color: Theme.of(context).colorScheme.surface,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(28),
+            side: BorderSide(color: color.withValues(alpha: 0.5), width: 3),
+          ),
+          child: InkWell(
+            key: const Key('wordListen'),
+            borderRadius: BorderRadius.circular(28),
+            onTap: onListen,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 22),
+              child: Row(
+                children: [
+                  const SizedBox(width: 40),
+                  Expanded(
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: syllables != null
+                          ? SyllableText(syllables, fontSize: 48)
+                          : Text(
+                              question.visual!,
+                              style: const TextStyle(fontSize: 44, fontWeight: FontWeight.w800),
+                            ),
+                    ),
+                  ),
+                  Icon(Icons.volume_up_rounded, size: 40, color: color),
+                ],
+              ),
+            ),
+          ),
+        ),
+        const SizedBox(height: 6),
+        Text(l.tapWordToListen, style: Theme.of(context).textTheme.bodySmall),
+      ],
+    );
+  }
+}
+
 class _Options extends StatelessWidget {
-  const _Options({required this.question, required this.selected, required this.onTap});
+  const _Options({
+    required this.question,
+    required this.selected,
+    required this.onTap,
+    required this.onListen,
+  });
 
   final Question question;
   final int? selected;
   final ValueChanged<int> onTap;
+
+  /// Listen to word option [i] (vocabulary questions).
+  final ValueChanged<int> onListen;
 
   Color? _background(int i) {
     if (selected == null) return null;
@@ -278,11 +372,44 @@ class _Options extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         side: BorderSide(color: bg ?? scheme.outlineVariant, width: 2),
       ),
-      child: Text(
-        question.options[i],
-        textAlign: TextAlign.center,
-        style: TextStyle(fontSize: fontSize, fontWeight: FontWeight.w700),
-      ),
+      child: question.isWordQuestion && !question.optionsAreVisual
+          ? _wordOption(i, fontSize, bg)
+          : Text(
+              question.options[i],
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: fontSize, fontWeight: FontWeight.w700),
+            ),
+    );
+  }
+
+  /// A word answer in syllable colours with its own speaker button, so the
+  /// child can listen to every word before choosing.
+  Widget _wordOption(int i, double fontSize, Color? bg) {
+    final syllables = question.optionSyllables?[i];
+    return Row(
+      children: [
+        Expanded(
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: syllables != null
+                ? SyllableText(
+                    syllables,
+                    fontSize: fontSize,
+                    plainColor: bg == null ? null : Colors.white,
+                  )
+                : Text(
+                    question.options[i],
+                    style: TextStyle(fontSize: fontSize, fontWeight: FontWeight.w700),
+                  ),
+          ),
+        ),
+        IconButton(
+          key: Key('optionListen_$i'),
+          visualDensity: VisualDensity.compact,
+          icon: const Icon(Icons.volume_up_rounded),
+          onPressed: () => onListen(i),
+        ),
+      ],
     );
   }
 
@@ -300,7 +427,7 @@ class _Options extends StatelessWidget {
         childAspectRatio: question.optionsAreVisual ? 1.4 : 2.2,
         children: [
           for (var i = 0; i < count; i++)
-            _button(context, i, fontSize: question.optionsAreVisual ? 44 : 24),
+            _button(context, i, fontSize: question.optionsAreVisual ? 64 : 24),
         ],
       );
     }
@@ -330,28 +457,37 @@ class _Feedback extends StatelessWidget {
     return Semantics(
       liveRegion: true,
       child: Container(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
         decoration: BoxDecoration(
           color: color.withValues(alpha: 0.12),
           borderRadius: BorderRadius.circular(20),
         ),
-        child: Column(
+        child: Row(
           children: [
-            Mascot(size: 56, mood: correct ? MascotMood.cheer : MascotMood.encourage),
-            const SizedBox(height: 4),
-            Text(
-              correct ? '🎉 ${l.feedbackCorrect}' : '💪 ${l.feedbackWrong(question.correctAnswer)}',
-              textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color),
-            ),
-            if (question.explanation != null) ...[
-              const SizedBox(height: 8),
-              Text(
-                question.explanation!,
-                textAlign: TextAlign.center,
-                style: const TextStyle(fontSize: 17),
+            Mascot(size: 52, mood: correct ? MascotMood.cheer : MascotMood.encourage),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    correct
+                        ? '🎉 ${l.feedbackCorrect}'
+                        : '💪 ${l.feedbackWrong(question.correctAnswer)}',
+                    style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: color),
+                  ),
+                  if (question.explanation != null) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      question.explanation!,
+                      maxLines: 4,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(fontSize: 16),
+                    ),
+                  ],
+                ],
               ),
-            ],
+            ),
           ],
         ),
       ),

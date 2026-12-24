@@ -67,6 +67,10 @@ class QuestionBank {
       explanation: translation,
       speakText: word,
       speakLanguage: _ttsLanguage[target],
+      visualSyllables: pictureToWord ? null : item.syllablesIn(target),
+      optionSyllables: pictureToWord && target == 'de'
+          ? [for (final c in choices) c.syllablesIn(target)!]
+          : null,
     );
   }
 

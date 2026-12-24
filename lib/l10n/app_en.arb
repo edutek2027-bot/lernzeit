@@ -693,5 +693,6 @@
         "type": "String"
       }
     }
-  }
+  },
+  "tapWordToListen": "Tap the word to hear it."
 }
