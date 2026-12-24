@@ -1032,4 +1032,12 @@ class AppLocalizationsDe extends AppLocalizations {
   String letterFindOne(String letter) {
     return 'Finde alle $letter!';
   }
+
+  @override
+  String get letterStationTrace => 'Nachspuren';
+
+  @override
+  String traceTask(String letter) {
+    return 'Spure $letter mit dem Finger nach. Beginne beim grünen Punkt und folge dem Pfeil.';
+  }
 }

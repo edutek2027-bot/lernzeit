@@ -1929,6 +1929,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Find every {letter}!'**
   String letterFindOne(String letter);
+
+  /// No description provided for @letterStationTrace.
+  ///
+  /// In en, this message translates to:
+  /// **'Trace'**
+  String get letterStationTrace;
+
+  /// No description provided for @traceTask.
+  ///
+  /// In en, this message translates to:
+  /// **'Trace {letter} with your finger. Start at the green dot and follow the arrow.'**
+  String traceTask(String letter);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

@@ -305,5 +305,7 @@
   "practiceHint": "Her kelimeyi sesli oku. Doğru mu diye dinlemek için üstüne dokun. Her gün birkaç kelime oku – evde de!",
   "practiceShare": "Ev için okuma listesini paylaş",
   "practiceDone": "Okumayı bitirdim",
-  "letterFindOne": "Bütün {letter} harflerini bul!"
+  "letterFindOne": "Bütün {letter} harflerini bul!",
+  "letterStationTrace": "Üzerinden git",
+  "traceTask": "{letter} harfinin üzerinden parmağınla git. Yeşil noktadan başla ve oku takip et."
 }

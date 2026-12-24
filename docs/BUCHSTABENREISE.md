@@ -90,11 +90,11 @@ Die Inseln stehen in `assets/content/letters/de-vs1.json`. Eine neue Insel wird 
 - **ß** hat keine eigene Großform. Karte und Titel zeigen es nur einmal („ß“ statt „ß ß“). Ids bleiben ASCII: `ae`, `oe`, `ue`, `ss`.
 - **ck** gilt ab der C-Insel als lesbar (Zucker, Jacke, Schnecke). Bis dahin sind diese Wörter im Wortschatz ausgefiltert.
 - **äu** hat (noch) keine eigene Insel. Wörter wie „Bäume“ werden deshalb nicht angeboten.
+- **Nachspuren ✍️** (Station nach „Buchstaben fangen“): zuerst der Großbuchstabe, dann der kleine, bei Gruppen Buchstabe für Buchstabe (S-c-h). Die Formen stehen in `lib/models/strokes.dart` als Striche in Schreibrichtung (Druckschrift), im Vierliniensystem: 0 Oberlinie, 0,5 Mittellinie, 1 Grundlinie, 1,4 Unterlinie. Das Kind beginnt beim grünen Punkt und folgt dem Pfeil. Rückwärts oder an der falschen Stelle anfangen zählt nicht. Wer die Linie verlässt, macht beim Punkt weiter, und das zählt als Fehler für die Sterne. Ein neuer Buchstabe braucht nur einen Eintrag in `_glyphs`.
 - Wörter ohne `emoji` (z. B. Namen) werden mit Vorlesen und Selbstkontrolle geübt.
 - `flutter test test/letters_test.dart` prüft, dass nur bekannte Buchstaben gelesen werden und die Hör-Detektiv-Angaben stimmen.
 
 ## Offene Punkte
 
 - **Echte Lautaufnahmen**: Die Sprachausgabe spricht Silben und Wörter richtig. Einzelne Konsonanten spricht sie aber mit dem Buchstabennamen („Em“ statt „mmm“). Für die Lautiermethode sollten ca. 35 kurze Aufnahmen (je ca. 1 Sekunde) ergänzt werden.
-- **Nachspuren** der Buchstaben mit dem Finger (Schreibrichtung) ist als nächste Station vorgesehen.
 - Die Inseln sind derzeit in der App eingebaut. Ein späterer Schritt ist die Aktualisierung über `content/`, wie bei den Wochenthemen.

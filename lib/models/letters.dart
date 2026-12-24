@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'story.dart' show ContentFormatException;
+import 'strokes.dart';
 
 /// A word on a letter island. Syllables are separated by "-" ("U-li"),
 /// shown in alternating colours (Silbenmethode).
@@ -53,6 +54,7 @@ enum LetterStation {
   meet('👋'),
   listen('👂'),
   find('🫧'),
+  trace('✍️'),
   syllables('🎠'),
   read('📖'),
   practice('📚');
@@ -150,6 +152,7 @@ class LetterUnit {
     LetterStation.meet,
     if (detective.length >= 3) LetterStation.listen,
     LetterStation.find,
+    if (TraceLayout.supports(upper) && TraceLayout.supports(lower)) LetterStation.trace,
     if (syllables.isNotEmpty) LetterStation.syllables,
     if (words.isNotEmpty) LetterStation.read,
   ];

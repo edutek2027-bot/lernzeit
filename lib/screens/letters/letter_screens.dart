@@ -7,6 +7,7 @@ import '../../core/app_scope.dart';
 import '../../data/progress_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../models/letters.dart';
+import '../../models/strokes.dart';
 import '../../services/audio_service.dart';
 import '../../widgets/playful.dart';
 import '../curriculum/worksheet_screen.dart' show shareOrCopy;
@@ -275,6 +276,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
       LetterStation.meet => MeetLetterScreen(unit: unit),
       LetterStation.listen => ListenDetectiveScreen(unit: unit, random: random),
       LetterStation.find => FindLetterScreen(unit: unit, random: random),
+      LetterStation.trace => TraceLetterScreen(unit: unit),
       LetterStation.syllables => SyllableScreen(course: widget.course, unit: unit, random: random),
       LetterStation.read => ReadWordsScreen(course: widget.course, unit: unit, random: random),
       LetterStation.practice => PracticeScreen(course: widget.course, unit: unit),
@@ -302,6 +304,7 @@ class _LetterUnitScreenState extends State<LetterUnitScreen> {
       LetterStation.meet: l.letterStationMeet,
       LetterStation.listen: l.letterStationListen,
       LetterStation.find: l.letterStationFind,
+      LetterStation.trace: l.letterStationTrace,
       LetterStation.syllables: l.letterStationSyllables,
       LetterStation.read: l.letterStationRead,
       LetterStation.practice: l.letterStationPractice,
@@ -867,6 +870,274 @@ class _FindLetterScreenState extends State<FindLetterScreen> {
       ),
     );
   }
+}
+
+// ===========================================================================
+// Nachspuren: trace the letter with a finger in writing direction
+// ===========================================================================
+
+class TraceLetterScreen extends StatefulWidget {
+  const TraceLetterScreen({super.key, required this.unit});
+
+  final LetterUnit unit;
+
+  @override
+  State<TraceLetterScreen> createState() => _TraceLetterScreenState();
+}
+
+class _TraceLetterScreenState extends State<TraceLetterScreen>
+    with _Rounds<TraceLetterScreen>, SingleTickerProviderStateMixin {
+  /// First the capital, then the small letter ("M", then "m").
+  late final List<String> _rounds = {widget.unit.upper, widget.unit.lower}.toList();
+  late Tracer _tracer = Tracer(TraceLayout.of(_rounds[0])!);
+  final List<Offset> _trail = [];
+  late final AnimationController _pulse = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 900),
+  )..repeat(reverse: true, count: 40);
+  bool _hint = false;
+
+  @override
+  int get total => _rounds.length;
+
+  @override
+  void dispose() {
+    _pulse.dispose();
+    super.dispose();
+  }
+
+  String _task(AppLocalizations l) => l.traceTask(_rounds[index]);
+
+  void _show() {
+    setState(() {
+      _tracer = Tracer(TraceLayout.of(_rounds[index])!);
+      _trail.clear();
+    });
+    _say(context, _task(AppLocalizations.of(context)));
+  }
+
+  void _down(Offset units) {
+    if (solved) return;
+    final ok = _tracer.down(units);
+    setState(() {
+      _trail
+        ..clear()
+        ..add(units);
+      _hint = !ok;
+    });
+    if (!ok) _pulse.forward(from: 0);
+    _check();
+  }
+
+  void _move(Offset units) {
+    if (solved || !_tracer.active) return;
+    final slips = _tracer.slips;
+    _tracer.move(units);
+    if (_tracer.slips > slips) {
+      AppScope.servicesOf(context).audio.playEffect(SoundEffect.tryAgain);
+      mistakes++;
+    }
+    setState(() => _trail.add(units));
+    _check();
+  }
+
+  void _up() {
+    _tracer.up();
+    setState(_trail.clear);
+  }
+
+  void _check() {
+    if (_tracer.done && !solved) answer(true);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l = AppLocalizations.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    return _StationScaffold(
+      title: l.letterStationTrace,
+      progress: (index + _tracer.progress) / total,
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          children: [
+            Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    _task(l),
+                    style: Theme.of(context).textTheme.titleMedium
+                        ?.copyWith(fontWeight: FontWeight.w800),
+                  ),
+                ),
+                _SpeakButton(onPressed: () => _say(context, _task(l))),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Expanded(
+              child: LayoutBuilder(
+                builder: (context, box) {
+                  final size = box.biggest;
+                  final fit = TraceFit(size, _tracer.layout);
+                  return Listener(
+                    key: const Key('traceCanvas'),
+                    behavior: HitTestBehavior.opaque,
+                    onPointerDown: (e) => _down(fit.toUnits(e.localPosition)),
+                    onPointerMove: (e) => _move(fit.toUnits(e.localPosition)),
+                    onPointerUp: (_) => _up(),
+                    onPointerCancel: (_) => _up(),
+                    child: AnimatedBuilder(
+                      animation: _pulse,
+                      builder: (_, _) => CustomPaint(
+                        size: size,
+                        painter: _TracePainter(
+                          tracer: _tracer,
+                          fit: fit,
+                          trail: List.of(_trail),
+                          pulse: _pulse.value,
+                          hint: _hint,
+                          done: solved,
+                          ink: scheme.primary,
+                        ),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+            const SizedBox(height: 8),
+            nextButton(_show),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _TracePainter extends CustomPainter {
+  _TracePainter({
+    required this.tracer,
+    required this.fit,
+    required this.trail,
+    required this.pulse,
+    required this.hint,
+    required this.done,
+    required this.ink,
+  });
+
+  final Tracer tracer;
+  final TraceFit fit;
+  final List<Offset> trail;
+  final double pulse;
+  final bool hint;
+  final bool done;
+  final Color ink;
+
+  static const _go = Color(0xFF2EB872);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final s = fit.scale;
+    // Vierliniensystem as in a first-grade notebook; the x-height band
+    // between middle and base line is lightly tinted.
+    double y(double u) => fit.toPx(Offset(0, u)).dy;
+    canvas.drawRect(
+      Rect.fromLTRB(0, y(0.5), size.width, y(1)),
+      Paint()..color = const Color(0xFF8AB6F9).withValues(alpha: 0.10),
+    );
+    for (final (u, a) in [(0.0, 0.35), (0.5, 0.35), (1.0, 0.8), (1.4, 0.35)]) {
+      canvas.drawLine(
+        Offset(0, y(u)),
+        Offset(size.width, y(u)),
+        Paint()
+          ..color = const Color(0xFF5B8DEF).withValues(alpha: a)
+          ..strokeWidth = u == 1.0 ? 2.5 : 1.5,
+      );
+    }
+
+    Path path(List<Offset> pts) {
+      final p = Path()..moveTo(fit.toPx(pts.first).dx, fit.toPx(pts.first).dy);
+      for (final q in pts.skip(1)) {
+        final px = fit.toPx(q);
+        p.lineTo(px.dx, px.dy);
+      }
+      return p;
+    }
+
+    Paint line(Color c, double w) => Paint()
+      ..color = c
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = w * s
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round;
+
+    // The letter to trace (grey), then what is already traced (colour).
+    final strokes = tracer.layout.strokes;
+    for (final st in strokes) {
+      if (st.isDot) {
+        canvas.drawCircle(
+          fit.toPx(st.points.first),
+          0.09 * s,
+          Paint()..color = const Color(0xFFDADCE5),
+        );
+      } else {
+        canvas.drawPath(path(st.points), line(const Color(0xFFDADCE5), 0.19));
+      }
+    }
+    final color = done ? _go : ink;
+    for (var i = 0; i < strokes.length; i++) {
+      final st = strokes[i];
+      final List<Offset> pts;
+      if (i < tracer.stroke) {
+        pts = st.points;
+      } else if (i == tracer.stroke && tracer.point > 0) {
+        pts = st.points.sublist(0, tracer.point + 1);
+      } else {
+        continue;
+      }
+      if (st.isDot) {
+        canvas.drawCircle(fit.toPx(pts.first), 0.08 * s, Paint()..color = color);
+      } else {
+        canvas.drawPath(path(pts), line(color, 0.12));
+      }
+    }
+
+    // The finger's own line.
+    if (trail.length > 1) {
+      canvas.drawPath(path(trail), line(const Color(0xFFFF9F43).withValues(alpha: 0.7), 0.05));
+    }
+
+    // Green dot where to go on, with an arrow showing the direction.
+    final next = tracer.next;
+    if (next != null && !done) {
+      final at = fit.toPx(next);
+      final r = (hint ? 0.13 : 0.085) * s * (1 + 0.15 * pulse);
+      canvas.drawCircle(at, r, Paint()..color = _go);
+      canvas.drawCircle(at, r * 0.4, Paint()..color = Colors.white);
+      final ahead = tracer.ahead;
+      if (ahead != null && !tracer.active) {
+        final to = fit.toPx(ahead);
+        final d = to - at;
+        if (d.distance > 1) {
+          final dir = d / d.distance;
+          final from = at + dir * (r + 4);
+          final tip = from + dir * 0.22 * s;
+          final side = Offset(-dir.dy, dir.dx) * 0.06 * s;
+          final arrow = Paint()
+            ..color = _go
+            ..strokeWidth = 0.035 * s
+            ..strokeCap = StrokeCap.round
+            ..style = PaintingStyle.stroke;
+          canvas.drawLine(from, tip, arrow);
+          canvas.drawLine(tip, tip - dir * 0.07 * s + side, arrow);
+          canvas.drawLine(tip, tip - dir * 0.07 * s - side, arrow);
+        }
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(_TracePainter old) => true;
 }
 
 // ===========================================================================

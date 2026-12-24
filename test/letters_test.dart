@@ -5,6 +5,7 @@ import 'dart:math';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lernzeit/data/progress_repository.dart';
 import 'package:lernzeit/models/letters.dart';
+import 'package:lernzeit/models/strokes.dart';
 import 'package:lernzeit/screens/letters/letter_screens.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -175,10 +176,15 @@ void main() {
       expect(board.where((s) => const ['a', 'ö', 'ü', 'A'].contains(s)), hasLength(4));
     });
 
-    test('vowels: get to know, listen, find; from M on all six stations', () {
+    test('vowels: get to know, listen, find, trace; from M on all stations', () {
       final c = course();
       for (final v in c.letters.take(5)) {
-        expect(c.stationsOf(v), [LetterStation.meet, LetterStation.listen, LetterStation.find]);
+        expect(c.stationsOf(v), [
+          LetterStation.meet,
+          LetterStation.listen,
+          LetterStation.find,
+          LetterStation.trace,
+        ]);
       }
       for (final u in c.letters.skip(5)) {
         expect(c.stationsOf(u), LetterStation.values, reason: u.upper);
@@ -213,7 +219,7 @@ void main() {
     });
   });
 
-  testWidgets('letter M: Maus, all six stations, reading list for home, letter done', (
+  testWidgets('letter M: Maus, all stations, reading list for home, letter done', (
     tester,
   ) async {
     final app = await TestApp.start(
@@ -297,6 +303,35 @@ void main() {
     await tester.pump(const Duration(seconds: 1));
     await settle();
 
+    // 3b. Nachspuren: M without a slip, m with one slip off the line.
+    await openStation(LetterStation.trace);
+    Future<void> trace(String text, {bool slip = false}) async {
+      final canvas = find.byKey(const Key('traceCanvas'));
+      final fit = TraceFit(tester.getSize(canvas), TraceLayout.of(text)!);
+      final topLeft = tester.getTopLeft(canvas);
+      Offset px(Offset u) => topLeft + fit.toPx(u);
+      for (final (i, st) in TraceLayout.of(text)!.strokes.indexed) {
+        var g = await tester.startGesture(px(st.points.first));
+        for (final (j, p) in st.points.indexed.skip(1)) {
+          if (slip && i == 0 && j == st.points.length ~/ 2) {
+            await g.moveTo(px(p + const Offset(0.9, 0)));
+            await g.up();
+            g = await tester.startGesture(px(st.points[j - 1]));
+          }
+          await g.moveTo(px(p));
+        }
+        await g.up();
+        await tester.pump();
+      }
+      await tester.pump(const Duration(milliseconds: 300));
+      await tester.tap(find.byKey(const Key('roundNext')));
+      await tester.pumpAndSettle();
+    }
+
+    await trace('M');
+    await trace('m', slip: true);
+    await settle();
+
     // 4. Silben-Schaukel: join, then pick the heard syllable.
     await openStation(LetterStation.syllables);
     for (var i = 0; i < unit.syllables.length; i++) {
@@ -351,8 +386,9 @@ void main() {
     );
     expect(stars!['m:meet']?.stars, 3);
     expect(stars['m:find']?.stars, 2, reason: 'one wrong tap');
+    expect(stars['m:trace']?.stars, 2, reason: 'one slip off the line');
     expect(stars['m:read']?.stars, 3);
-    expect(stars.keys.where((k) => k.startsWith('m:')), hasLength(6));
+    expect(stars.keys.where((k) => k.startsWith('m:')), hasLength(7));
     await tester.scrollUntilVisible(
       find.byKey(const Key('letterDone')),
       200,

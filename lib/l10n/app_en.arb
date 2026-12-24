@@ -671,5 +671,14 @@
         "type": "String"
       }
     }
+  },
+  "letterStationTrace": "Trace",
+  "traceTask": "Trace {letter} with your finger. Start at the green dot and follow the arrow.",
+  "@traceTask": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
   }
 }

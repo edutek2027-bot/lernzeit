@@ -1029,4 +1029,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String letterFindOne(String letter) {
     return 'Find every $letter!';
   }
+
+  @override
+  String get letterStationTrace => 'Trace';
+
+  @override
+  String traceTask(String letter) {
+    return 'Trace $letter with your finger. Start at the green dot and follow the arrow.';
+  }
 }

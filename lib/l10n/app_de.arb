@@ -305,5 +305,7 @@
   "practiceHint": "Lies jedes Wort laut. Tippe darauf, um zu hören, ob es stimmt. Lies jeden Tag ein paar Wörter – auch zu Hause!",
   "practiceShare": "Leseliste für zu Hause teilen",
   "practiceDone": "Fertig gelesen",
-  "letterFindOne": "Finde alle {letter}!"
+  "letterFindOne": "Finde alle {letter}!",
+  "letterStationTrace": "Nachspuren",
+  "traceTask": "Spure {letter} mit dem Finger nach. Beginne beim grünen Punkt und folge dem Pfeil."
 }

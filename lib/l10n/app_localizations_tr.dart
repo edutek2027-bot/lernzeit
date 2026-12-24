@@ -1022,4 +1022,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String letterFindOne(String letter) {
     return 'Bütün $letter harflerini bul!';
   }
+
+  @override
+  String get letterStationTrace => 'Üzerinden git';
+
+  @override
+  String traceTask(String letter) {
+    return '$letter harfinin üzerinden parmağınla git. Yeşil noktadan başla ve oku takip et.';
+  }
 }
